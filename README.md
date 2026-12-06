@@ -2,7 +2,9 @@
 
 懂偏好、可核验、可调整的旅行规划助手。项目把模型需求理解与行程构想、程序试排、独立核验和 PC / 手机地图工作台连接起来。
 
-**当前完整功能版在 [ShortTrip/](ShortTrip/README.md)。** 根目录的 ChinaTravel、reproduction 等早期复现代码保留，当前运行请使用 ShortTrip 子目录。
+**当前完整功能版在 [ShortTrip/](ShortTrip/README.md)，`main` 为默认运行入口。** 根目录的 ChinaTravel、reproduction 等早期复现代码保留，当前运行请使用 ShortTrip 子目录。
+
+[完整功能项目](https://github.com/ccc-cccst/travel-assistant/tree/main/ShortTrip) · [配置与交付说明](DELIVERY.md) · [固定版本与演示附件](https://github.com/ccc-cccst/travel-assistant/releases/tag/v2026.12.06-complete)
 
 ![逐日时间线、天气主题与真实路线](docs/screenshots/workbench-desktop.png)
 
@@ -11,10 +13,12 @@
 需要 Windows 64 位 Python 3.12。固定版本包括十二城数据、已有路线几何、18 条精选行程、必要示例及 59 个离线依赖包。
 
 ```powershell
-git clone --config core.longpaths=true --branch v2026.12.06-complete https://github.com/ccc-cccst/travel-assistant.git
+git clone --config core.longpaths=true --branch main https://github.com/ccc-cccst/travel-assistant.git
 cd travel-assistant/ShortTrip
 .\Demo.cmd
 ```
+
+如需复查本次定稿快照，可下载 [v2026.12.06-complete](https://github.com/ccc-cccst/travel-assistant/tree/v2026.12.06-complete)；`main` 包含同一完整版及后续说明更新。
 
 首次启动安装 Python 依赖并从随附 gzip 种子还原地点目录数据库。默认工作台为 http://127.0.0.1:8795/atlas.html?new=1 ，精选行程为 http://127.0.0.1:8795/archive-library.html 。没有启动本机服务时，这些地址不能直接访问。
 
@@ -53,4 +57,4 @@ cd travel-assistant/ShortTrip
 
 ## 来源与协作
 
-基于 ChinaTravel 研究框架与已有项目融合实现，原始源码、许可和数据来源说明保留在相应目录。参见 [第三方说明](THIRD_PARTY_NOTICES.md)。遵循 [协作流程](CONTRIBUTING.md)，本次完整版通过发布分支与 PR 提供，保留旧主分支历史。
+基于 ChinaTravel 研究框架与已有项目融合实现，原始源码、许可和数据来源说明保留在相应目录。参见 [第三方说明](THIRD_PARTY_NOTICES.md)。遵循 [协作流程](CONTRIBUTING.md)，完整版通过 PR 合并到 `main`，保留旧主分支历史与固定版本标签。

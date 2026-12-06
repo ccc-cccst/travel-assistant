@@ -2,6 +2,8 @@
 
 完整运行项目：自然语言与表单输入、个性化确认、模型构想与程序试排、核验与体验评价、方案比较、地图与时间线、手动 / AI 修改、天气营业核对、保存与重新打开。云端和本地模型入口均保留。
 
+[GitHub 仓库首页](https://github.com/ccc-cccst/travel-assistant) · [main 完整功能版](https://github.com/ccc-cccst/travel-assistant/tree/main/ShortTrip) · [定稿版本与附件](https://github.com/ccc-cccst/travel-assistant/releases/tag/v2026.12.06-complete)
+
 ## 先运行
 
 | 想做什么 | 双击哪个文件 |

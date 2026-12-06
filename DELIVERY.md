@@ -1,6 +1,6 @@
 # 完整功能版交付说明
 
-应用源码、旅游数据、界面与已有行程位于 [ShortTrip](ShortTrip/README.md)，当前固定版本为 v2026.12.06-complete。报告和源码在 [report](report/ShortTrip_Report.pdf)，视频与 PPT 在 [Release](https://github.com/ccc-cccst/travel-assistant/releases/tag/v2026.12.06-complete)。
+打开 [GitHub 仓库首页](https://github.com/ccc-cccst/travel-assistant) 即可查看完整功能版；应用源码、旅游数据、界面与已有行程位于 [main / ShortTrip](https://github.com/ccc-cccst/travel-assistant/tree/main/ShortTrip)。定稿快照 [v2026.12.06-complete](https://github.com/ccc-cccst/travel-assistant/tree/v2026.12.06-complete) 保留用于复查。报告和源码在 [report](report/ShortTrip_Report.pdf)，视频与 PPT 在 [Release](https://github.com/ccc-cccst/travel-assistant/releases/tag/v2026.12.06-complete)。
 
 ## 配置
 
