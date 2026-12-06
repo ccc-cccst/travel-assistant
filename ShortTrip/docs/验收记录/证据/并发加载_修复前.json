@@ -1,0 +1,534 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "tab": 0,
+      "errors": [],
+      "requestsFailed": [
+        {
+          "url": "http://127.0.0.1:8895/data/trips.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/config.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/api.js?v=delivery-20261206",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/transfer-review.js?v=timeline-weather",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/day-facts.js?v=opening-review",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/bookings.js?v=legacy-history",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/plan-differences.js?v=1",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/itinerary-edit.js?v=edit-map",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/atlas.js?v=plan-choice",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/app.js?v=native-map-20261206-2",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        }
+      ],
+      "badResponses": [],
+      "editorRequests": [],
+      "modules": {
+        "editor": "undefined",
+        "api": "undefined"
+      }
+    },
+    {
+      "round": 1,
+      "tab": 1,
+      "errors": [
+        "PlanDifferences is not defined"
+      ],
+      "requestsFailed": [
+        {
+          "url": "http://127.0.0.1:8895/data/road-reference.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/day-facts.js?v=opening-review",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/plan-differences.js?v=1",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/atlas.js?v=plan-choice",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        }
+      ],
+      "badResponses": [],
+      "editorRequests": [
+        {
+          "url": "http://127.0.0.1:8895/itinerary-edit.js?v=edit-map",
+          "status": 200
+        }
+      ],
+      "modules": {
+        "editor": "function",
+        "api": "object"
+      }
+    },
+    {
+      "round": 1,
+      "tab": 2,
+      "errors": [
+        "L is not defined"
+      ],
+      "requestsFailed": [
+        {
+          "url": "http://127.0.0.1:8895/vendor/leaflet.min.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/config.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/api.js?v=delivery-20261206",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/day-facts.js?v=opening-review",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/bookings.js?v=legacy-history",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/plan-differences.js?v=1",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/itinerary-edit.js?v=edit-map",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/study-cases.js?v=1",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/app.js?v=native-map-20261206-2",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        }
+      ],
+      "badResponses": [],
+      "editorRequests": [],
+      "modules": {
+        "editor": "undefined",
+        "api": "undefined"
+      }
+    },
+    {
+      "round": 2,
+      "tab": 0,
+      "errors": [],
+      "requestsFailed": [
+        {
+          "url": "http://127.0.0.1:8895/data/trips.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/data/road-reference.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/config.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/personalized.js?v=five-city",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/transfer-review.js?v=timeline-weather",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/day-facts.js?v=opening-review",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/bookings.js?v=legacy-history",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/plan-differences.js?v=1",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/itinerary-edit.js?v=edit-map",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/study-cases.js?v=1",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/atlas.js?v=plan-choice",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/app.js?v=native-map-20261206-2",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        }
+      ],
+      "badResponses": [],
+      "editorRequests": [],
+      "modules": {
+        "editor": "undefined",
+        "api": "object"
+      }
+    },
+    {
+      "round": 2,
+      "tab": 1,
+      "errors": [
+        "L.markerClusterGroup is not a function"
+      ],
+      "requestsFailed": [
+        {
+          "url": "http://127.0.0.1:8895/vendor/leaflet.markercluster.min.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/data/trips.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/data/road-reference.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/config.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/api.js?v=delivery-20261206",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/personalized.js?v=five-city",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/day-facts.js?v=opening-review",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/itinerary-edit.js?v=edit-map",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/atlas.js?v=plan-choice",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        }
+      ],
+      "badResponses": [],
+      "editorRequests": [],
+      "modules": {
+        "editor": "undefined",
+        "api": "undefined"
+      }
+    },
+    {
+      "round": 2,
+      "tab": 2,
+      "errors": [],
+      "requestsFailed": [],
+      "badResponses": [],
+      "editorRequests": [
+        {
+          "url": "http://127.0.0.1:8895/itinerary-edit.js?v=edit-map",
+          "status": 200
+        }
+      ],
+      "modules": {
+        "editor": "function",
+        "api": "object"
+      }
+    },
+    {
+      "round": 3,
+      "tab": 0,
+      "errors": [
+        "createItineraryEditor is not defined"
+      ],
+      "requestsFailed": [
+        {
+          "url": "http://127.0.0.1:8895/data/trips.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/api.js?v=delivery-20261206",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/transfer-review.js?v=timeline-weather",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/day-facts.js?v=opening-review",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/itinerary-edit.js?v=edit-map",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        }
+      ],
+      "badResponses": [],
+      "editorRequests": [],
+      "modules": {
+        "editor": "undefined",
+        "api": "undefined"
+      }
+    },
+    {
+      "round": 3,
+      "tab": 1,
+      "errors": [
+        "createTransferReview is not defined"
+      ],
+      "requestsFailed": [
+        {
+          "url": "http://127.0.0.1:8895/data/trips.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/config.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/api.js?v=delivery-20261206",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/transfer-review.js?v=timeline-weather",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/day-facts.js?v=opening-review",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        }
+      ],
+      "badResponses": [],
+      "editorRequests": [
+        {
+          "url": "http://127.0.0.1:8895/itinerary-edit.js?v=edit-map",
+          "status": 200
+        }
+      ],
+      "modules": {
+        "editor": "function",
+        "api": "undefined"
+      }
+    },
+    {
+      "round": 3,
+      "tab": 2,
+      "errors": [
+        "L.markerClusterGroup is not a function"
+      ],
+      "requestsFailed": [
+        {
+          "url": "http://127.0.0.1:8895/atlas.css?v=map-direction",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/vendor/leaflet.markercluster.min.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/data/trips.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/data/road-reference.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/config.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/personalized.js?v=five-city",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/transfer-review.js?v=timeline-weather",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        }
+      ],
+      "badResponses": [],
+      "editorRequests": [
+        {
+          "url": "http://127.0.0.1:8895/itinerary-edit.js?v=edit-map",
+          "status": 200
+        }
+      ],
+      "modules": {
+        "editor": "function",
+        "api": "object"
+      }
+    },
+    {
+      "round": 4,
+      "tab": 0,
+      "errors": [
+        "createPersonalizedFlow is not defined"
+      ],
+      "requestsFailed": [
+        {
+          "url": "http://127.0.0.1:8895/data/road-reference.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/config.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/api.js?v=delivery-20261206",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/personalized.js?v=five-city",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/transfer-review.js?v=timeline-weather",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/day-facts.js?v=opening-review",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/bookings.js?v=legacy-history",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/atlas.js?v=plan-choice",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        }
+      ],
+      "badResponses": [],
+      "editorRequests": [
+        {
+          "url": "http://127.0.0.1:8895/itinerary-edit.js?v=edit-map",
+          "status": 200
+        }
+      ],
+      "modules": {
+        "editor": "function",
+        "api": "undefined"
+      }
+    },
+    {
+      "round": 4,
+      "tab": 1,
+      "errors": [
+        "Cannot read properties of undefined (reading 'mode')"
+      ],
+      "requestsFailed": [
+        {
+          "url": "http://127.0.0.1:8895/config.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/api.js?v=delivery-20261206",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/atlas.js?v=plan-choice",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        }
+      ],
+      "badResponses": [],
+      "editorRequests": [
+        {
+          "url": "http://127.0.0.1:8895/itinerary-edit.js?v=edit-map",
+          "status": 200
+        }
+      ],
+      "modules": {
+        "editor": "function",
+        "api": "undefined"
+      }
+    },
+    {
+      "round": 4,
+      "tab": 2,
+      "errors": [
+        "L is not defined",
+        "L is not defined"
+      ],
+      "requestsFailed": [
+        {
+          "url": "http://127.0.0.1:8895/atlas.css?v=map-direction",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/vendor/leaflet.min.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/data/trips.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/config.js",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/api.js?v=delivery-20261206",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/personalized.js?v=five-city",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/day-facts.js?v=opening-review",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "url": "http://127.0.0.1:8895/bookings.js?v=legacy-history",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        }
+      ],
+      "badResponses": [],
+      "editorRequests": [
+        {
+          "url": "http://127.0.0.1:8895/itinerary-edit.js?v=edit-map",
+          "status": 200
+        }
+      ],
+      "modules": {
+        "editor": "function",
+        "api": "undefined"
+      }
+    }
+  ],
+  "scope": "Local script bootstrap stress only; no model calls or native map assertions"
+}

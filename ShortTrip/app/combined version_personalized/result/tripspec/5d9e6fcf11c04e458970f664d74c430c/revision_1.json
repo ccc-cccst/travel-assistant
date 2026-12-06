@@ -1,0 +1,113 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "",
+  "form": {
+    "start_city": "南京",
+    "target_city": "上海",
+    "days": 2,
+    "profile": {
+      "interests": [
+        "museum"
+      ],
+      "pace": "舒缓"
+    }
+  },
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "上海",
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "form",
+        "path": "days"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "pace",
+      "label": "节奏",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "local_experience",
+      "strength": "soft",
+      "value": "舒缓",
+      "source": {
+        "type": "form",
+        "path": "profile.pace"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "experience_theme",
+      "label": "体验主题",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "local_experience",
+      "strength": "soft",
+      "value": "博物馆",
+      "source": {
+        "type": "form",
+        "path": "profile.interests"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [
+    {
+      "code": "missing_required_field",
+      "field": "people",
+      "message": "这次一共几个人出行？",
+      "blocking": true,
+      "id": "q1",
+      "input_type": "number"
+    }
+  ],
+  "state": "needs_confirmation",
+  "ready": false,
+  "model": {
+    "attempts": 0,
+    "elapsed_seconds": 0,
+    "usage": {},
+    "error": null,
+    "name": null
+  },
+  "request_id": "5d9e6fcf11c04e458970f664d74c430c"
+}

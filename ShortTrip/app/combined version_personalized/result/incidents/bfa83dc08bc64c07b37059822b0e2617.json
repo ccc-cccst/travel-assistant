@@ -1,0 +1,42 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "bfa83dc08bc64c07b37059822b0e2617",
+  "incident_file": "result/incidents/bfa83dc08bc64c07b37059822b0e2617.json",
+  "occurred_at": "2026-11-20T03:51:38.384084+00:00",
+  "error_code": "TRIP-MODEL-002",
+  "reason_code": "model_request_failed",
+  "stage": "model_request",
+  "category": "model",
+  "message": "模型请求连接失败或超时，本次规划未完成。请检查服务连接后重试。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "stop_reason": "error",
+    "worker_exit": 0,
+    "internal_candidates": 0,
+    "independent_legal_candidates": 0,
+    "evidence": {
+      "worker_error": {
+        "type": "APIConnectionError",
+        "message": "Connection error."
+      },
+      "worker_exit": 0,
+      "candidate_count": 0
+    }
+  },
+  "request": {
+    "id": "e20241028161055792780",
+    "trip": {
+      "origin_city": "成都",
+      "destination_city": "南京",
+      "days": 2,
+      "people": 4,
+      "start_date": null
+    },
+    "money_budget": null
+  },
+  "lesson_ids": [],
+  "signature": "b64dcee4a93f255bb5fa",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P006_existing_prompts\\medium_052__trip_api",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "当前位置南京。我一个人想去武汉玩一天，预算1500人民币，请给我一个旅行规划。",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置南京",
+        "start": 0,
+        "end": 6
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "武汉",
+      "source": {
+        "type": "original_text",
+        "text": "去武汉",
+        "start": 12,
+        "end": 15
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "想去武汉玩",
+          "start": 11,
+          "end": 16
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 1,
+      "source": {
+        "type": "original_text",
+        "text": "一个人",
+        "start": 8,
+        "end": 11
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我一个人",
+          "start": 7,
+          "end": 11
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 1,
+      "source": {
+        "type": "original_text",
+        "text": "玩一天",
+        "start": 15,
+        "end": 18
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "budget",
+      "label": "预算上限",
+      "operator": "lte",
+      "unit": "CNY/group",
+      "scope": "total_trip",
+      "strength": "hard",
+      "value": 1500,
+      "source": {
+        "type": "original_text",
+        "text": "预算1500人民币",
+        "start": 19,
+        "end": 28
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.39536,
+    "usage": {
+      "prompt_tokens": 1503,
+      "completion_tokens": 180,
+      "total_tokens": 1683,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 223
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "e4865a7bc48e47b693d7fc5ccc285efd"
+}

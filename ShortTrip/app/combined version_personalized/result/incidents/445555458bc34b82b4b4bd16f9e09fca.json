@@ -1,0 +1,83 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "445555458bc34b82b4b4bd16f9e09fca",
+  "incident_file": "result/incidents/445555458bc34b82b4b4bd16f9e09fca.json",
+  "occurred_at": "2026-11-20T14:35:26.436377+00:00",
+  "error_code": "TRIP-SEARCH-002",
+  "reason_code": "search_exhausted",
+  "stage": "search",
+  "category": "search_result",
+  "message": "本轮试排没有得到通过核验的候选。试排的组合多次无法在可用时间内接上车站、机场或酒店。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "stop_reason": "trial_completed",
+    "evidence": {
+      "search_diagnostics": [
+        {
+          "sketch_id": "030a7029434b22633883dd2d",
+          "source": "program",
+          "slice_seconds": 6.0,
+          "metrics": {
+            "seconds": 0.27669069999683416,
+            "route_calls": 5,
+            "attempts": 36,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "terminal_access": 20,
+            "arrival_return_window": 16
+          }
+        },
+        {
+          "sketch_id": "dd65bf782d11817264613b9e",
+          "source": "program",
+          "slice_seconds": 6.0,
+          "metrics": {
+            "seconds": 0.37002209999627667,
+            "route_calls": 37,
+            "attempts": 36,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "terminal_access": 19,
+            "arrival_return_window": 16,
+            "no_attractions": 1
+          }
+        },
+        {
+          "sketch_id": null,
+          "source": "fallback",
+          "slice_seconds": 23.3521,
+          "metrics": {
+            "seconds": 0.1479816999999457,
+            "route_calls": 5,
+            "attempts": 54,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "terminal_access": 30,
+            "arrival_return_window": 24
+          }
+        }
+      ],
+      "issues": [],
+      "verification_rejections": {}
+    }
+  },
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L001",
+    "L007"
+  ],
+  "signature": "04fc5f9fbc484f32471a",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P016_meal_refinement\\paired_02\\easy_279\\refined",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

@@ -1,0 +1,175 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "从上海出发，我们两个人去杭州玩三天，往返都坐高铁。想看自然风景，晚上逛运河一带。",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "上海",
+      "source": {
+        "type": "original_text",
+        "text": "从上海",
+        "start": 0,
+        "end": 3
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "从上海出发",
+          "start": 0,
+          "end": 5
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "杭州",
+      "source": {
+        "type": "original_text",
+        "text": "去杭州",
+        "start": 11,
+        "end": 14
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "去杭州玩三天",
+          "start": 11,
+          "end": 17
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "两个人",
+        "start": 8,
+        "end": 11
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我们两个人",
+          "start": 6,
+          "end": 11
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "玩三天",
+        "start": 14,
+        "end": 17
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "去杭州玩三天",
+          "start": 11,
+          "end": 17
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "intercity_mode",
+      "label": "城际交通方式",
+      "operator": "select",
+      "unit": null,
+      "scope": "round_trip",
+      "strength": "hard",
+      "value": "高铁",
+      "source": {
+        "type": "original_text",
+        "text": "往返都坐高铁",
+        "start": 18,
+        "end": 24
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "experience_theme",
+      "label": "体验主题",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "自然风景",
+      "source": {
+        "type": "original_text",
+        "text": "想看自然风景",
+        "start": 25,
+        "end": 31
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "experience_theme",
+      "label": "晚间游览区域",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "运河一带",
+      "source": {
+        "type": "original_text",
+        "text": "晚上逛运河一带",
+        "start": 32,
+        "end": 39
+      },
+      "additional_sources": [],
+      "expected_action": "record",
+      "open_experience": true,
+      "area_term": "运河",
+      "preferred_start": "18:00"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.25752,
+    "usage": {
+      "prompt_tokens": 1508,
+      "completion_tokens": 253,
+      "total_tokens": 1761,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 228
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "24e8023a3e8d48c295a98d7d6743aa3b"
+}

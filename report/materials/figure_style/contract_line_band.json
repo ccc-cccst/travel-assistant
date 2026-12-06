@@ -1,0 +1,104 @@
+{
+  "id": "line_band",
+  "title": "趋势与给定范围",
+  "intents": [
+    "dynamics",
+    "response",
+    "generalization"
+  ],
+  "module": "ccfa_analysis_panels",
+  "function": "line_band",
+  "required": [
+    "x",
+    "y"
+  ],
+  "signature": "(ax, x, y, *, lower=None, upper=None, label=None, color=None, marker=None, xlabel='', ylabel='')",
+  "why": "沿有序条件连接观测，带状区域与主线共用横轴，便于同时读趋势和范围。",
+  "avoid_when": "无序类别不连成连续曲线；范围不自动当作置信区间。",
+  "fusion_role": "接响应热图的横纵切片",
+  "adaptation_controls": [
+    "panel width and aspect ratio",
+    "final-size typography",
+    "shared entity colors",
+    "axis meaning and units",
+    "selective annotations"
+  ],
+  "terms": [
+    "切片",
+    "趋势"
+  ],
+  "source_ids": [
+    "figstudy-iccv2025-calimatch-adaptive-calibration-for-improving-safe-semi-supervised-learni",
+    "figstudy-cvpr2025-image-generation-diversity-issues-and-how-to-tame-them",
+    "figstudy-cvpr2025-towards-precise-scaling-laws-for-video-diffusion-transformers",
+    "figstudy-iccv2025-scendi-score-prompt-aware-diversity-evaluation-via-schur-complement-of-c",
+    "figstudy-eccv2026-pushing-the-limits-of-high-resolution-weather-forecasting-through-data-s",
+    "acl-2026-multi-turn-calibration",
+    "nmi-2026-random-noise-calibration",
+    "nmi-2026-agent-collaboration",
+    "cellpose3-figure-layout",
+    "nature-2026-alphagenome",
+    "figstudy-icml2025-parameters-vs-flops-scaling-laws-for-optimal-sparsity-for-mixture-of-exp",
+    "figstudy-icml2025-distillation-scaling-laws",
+    "figstudy-iclr2025-reassessing-how-to-compare-and-improve-the-calibration-of-machine-learni",
+    "figstudy-iclr2026-the-art-of-scaling-reinforcement-learning-compute-for-llms",
+    "icml-2026-flexibility-trap-figures",
+    "figstudy-more-iclr2025-ada-k-routing-boosting-the-efficiency-of-moe-based-llms",
+    "figstudy-more-iclr2025-adaptive-data-optimization-dynamic-sample-selection-with-scaling-laws",
+    "figstudy-more-iclr2026-atlas-adaptive-transfer-scaling-laws-for-multilingual-pretraining-finetunin",
+    "figstudy-more-iclr2026-autoqd-automatic-discovery-of-diverse-behaviors-with-quality-diversity-opti",
+    "figstudy-more-icml2025-best-route-adaptive-llm-routing-with-test-time-optimal-compute",
+    "figstudy-more-icml2025-beyond-one-hot-labels-semantic-mixing-for-model-calibration",
+    "figstudy-more-icml2026-model-merging-scaling-laws-in-large-language-models",
+    "figstudy-more-neurips2026-calarena-a-large-scale-post-hoc-calibration-benchmark",
+    "figstudy-more-neurips2025-ai-research-agents-for-machine-learning-search-exploration-and-generalizati"
+  ],
+  "study_ids": [
+    "vision-calimatch-threshold",
+    "vision-diversity-saturation",
+    "vision-scaling-optimum-grid",
+    "vision-scaling-isoflop",
+    "vision-scendi-context-conditioned-metrics",
+    "vision-weather-scaling-facets",
+    "acl26-multi-turn-retention-facets",
+    "nmi26-parameter-surface-with-slices",
+    "nmi26-training-phase-trajectories",
+    "nmi26-capability-coordination-crossings",
+    "nmi26-agent-count-baseline-sweeps",
+    "nm25-acquisition-budget-threshold-pair",
+    "nature26-aligned-genomic-tracks",
+    "ml25-moe-isoflop-slices",
+    "ml25-moe-budget-design",
+    "ml25-distillation-fixed-budget",
+    "iclr25-calibration-generalization",
+    "iclr26-scaling-fit-observation",
+    "iclr26-scaling-controlled-ablations",
+    "icml26-quality-walltime",
+    "iclr25-adak-activation-knee",
+    "iclr25-ado-extrapolation-domain",
+    "iclr25-ado-learning-meta-loss",
+    "iclr26-atlas-language-scaling",
+    "iclr26-autoqd-adaptation-population",
+    "icml25-bestroute-sampling-returns",
+    "icml25-bestroute-cost-quality-envelope",
+    "icml25-calibration-training-distribution",
+    "icml26-merging-subsets-mean-variance",
+    "neurips26-calarena-class-count-boundary",
+    "neurips25-research-validation-test-trajectories",
+    "neurips25-research-selection-gap"
+  ],
+  "basis": "Adaptable statistical grammar; linked source cards describe inspected designs and explicit adaptations.",
+  "data_requirements": {
+    "ordered_x": true
+  },
+  "horizontal_labels": false,
+  "input_types": [
+    "ordered_series"
+  ],
+  "chart_types": [
+    "line"
+  ],
+  "analysis_elements": [
+    "curve"
+  ]
+}

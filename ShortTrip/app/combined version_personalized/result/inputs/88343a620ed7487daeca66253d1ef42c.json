@@ -1,0 +1,187 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "[当前位置成都,目标位置北京,旅行人数4,旅行天数5] 四个人组团去北京游玩，5天左右，想感受名校氛围，还想体验北京的历史文化，我们应该如何规划行程",
+  "form": {
+    "start_city": "成都",
+    "target_city": "北京",
+    "days": 5,
+    "people_number": 4,
+    "start_date": "2026-11-22"
+  },
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "成都",
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "当前位置成都",
+          "start": 1,
+          "end": 7
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "北京",
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "目标位置北京",
+          "start": 8,
+          "end": 14
+        },
+        {
+          "type": "original_text",
+          "text": "去北京",
+          "start": 33,
+          "end": 36
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 5,
+      "source": {
+        "type": "form",
+        "path": "days"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "旅行天数5",
+          "start": 21,
+          "end": 26
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 4,
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "旅行人数4",
+          "start": 15,
+          "end": 20
+        },
+        {
+          "type": "original_text",
+          "text": "四个人",
+          "start": 28,
+          "end": 31
+        },
+        {
+          "type": "original_text",
+          "text": "四个人组团去北京游玩",
+          "start": 28,
+          "end": 38
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "start_date",
+      "label": "出发日期",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "2026-11-22",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "experience_theme",
+      "label": "体验主题",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "名校氛围",
+      "source": {
+        "type": "original_text",
+        "text": "想感受名校氛围",
+        "start": 44,
+        "end": 51
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "experience_theme",
+      "label": "体验主题",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "北京的历史文化",
+      "source": {
+        "type": "original_text",
+        "text": "还想体验北京的历史文化",
+        "start": 52,
+        "end": 63
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 2.03495,
+    "usage": {
+      "prompt_tokens": 1564,
+      "completion_tokens": 324,
+      "total_tokens": 1888,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 284
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "model_provider": "deepseek",
+  "request_id": "9526508fc01d4095931670534e1f4d24"
+}

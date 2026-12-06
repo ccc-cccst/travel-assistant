@@ -1,0 +1,349 @@
+{
+  "schema_version": "trip_sketch_v1",
+  "snapshot_id": "600880acf0d70aa6a9dd09c841204311494c952bf3bf2d8ff979f64bef4d4661",
+  "request_id": null,
+  "request_revision": 1,
+  "state": "ready_for_trial",
+  "fixed_appointments": [],
+  "issues": [],
+  "sketches": [
+    {
+      "id": "3296a817ca3f7e6f489922fa",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:shanghai:0",
+            "attraction:shanghai:5"
+          ],
+          "alternative_ids": [
+            "attraction:shanghai:11",
+            "attraction:shanghai:6"
+          ],
+          "restaurant_ids": [
+            "restaurant:shanghai:10",
+            "restaurant:shanghai:11"
+          ],
+          "lodging_ids": [
+            "accommodation:shanghai:11",
+            "accommodation:shanghai:10"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:shanghai:1"
+          ],
+          "alternative_ids": [
+            "attraction:shanghai:10",
+            "attraction:shanghai:7"
+          ],
+          "restaurant_ids": [
+            "restaurant:shanghai:8",
+            "restaurant:shanghai:9"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "named_goals_and_geographic_proximity",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-5",
+          "status": "not_proposed",
+          "places": []
+        }
+      ]
+    },
+    {
+      "id": "6103b218390cf5f34d98826b",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:shanghai:1",
+            "attraction:shanghai:10"
+          ],
+          "alternative_ids": [
+            "attraction:shanghai:7",
+            "attraction:shanghai:11"
+          ],
+          "restaurant_ids": [
+            "restaurant:shanghai:8",
+            "restaurant:shanghai:9"
+          ],
+          "lodging_ids": [
+            "accommodation:shanghai:9",
+            "accommodation:shanghai:1"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:shanghai:2"
+          ],
+          "alternative_ids": [
+            "attraction:shanghai:7",
+            "attraction:shanghai:4"
+          ],
+          "restaurant_ids": [
+            "restaurant:shanghai:9",
+            "restaurant:shanghai:3"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "named_goals_and_geographic_proximity",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-5",
+          "status": "not_proposed",
+          "places": []
+        }
+      ]
+    },
+    {
+      "id": "0a0a3516db43db53081c702e",
+      "source": "model",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:shanghai:2",
+            "attraction:shanghai:9"
+          ],
+          "alternative_ids": [
+            "attraction:shanghai:7"
+          ],
+          "restaurant_ids": [
+            "restaurant:shanghai:2",
+            "restaurant:shanghai:4"
+          ],
+          "lodging_ids": [
+            "accommodation:shanghai:9"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:shanghai:0",
+            "attraction:shanghai:10"
+          ],
+          "alternative_ids": [
+            "attraction:shanghai:6"
+          ],
+          "restaurant_ids": [
+            "restaurant:shanghai:5",
+            "restaurant:shanghai:8"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "model_proposal",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-5",
+          "status": "proposed",
+          "places": [
+            {
+              "id": "restaurant:shanghai:4",
+              "days": [
+                1
+              ]
+            },
+            {
+              "id": "restaurant:shanghai:5",
+              "days": [
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ecf02ec4bb632123426e0708",
+      "source": "model",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:shanghai:9",
+            "attraction:shanghai:11"
+          ],
+          "alternative_ids": [
+            "attraction:shanghai:7"
+          ],
+          "restaurant_ids": [
+            "restaurant:shanghai:2",
+            "restaurant:shanghai:4"
+          ],
+          "lodging_ids": [
+            "accommodation:shanghai:9"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:shanghai:0",
+            "attraction:shanghai:4"
+          ],
+          "alternative_ids": [
+            "attraction:shanghai:6"
+          ],
+          "restaurant_ids": [
+            "restaurant:shanghai:5",
+            "restaurant:shanghai:8"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "model_proposal",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-5",
+          "status": "proposed",
+          "places": [
+            {
+              "id": "restaurant:shanghai:4",
+              "days": [
+                1
+              ]
+            },
+            {
+              "id": "restaurant:shanghai:5",
+              "days": [
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 10.842680499998096,
+    "usage": {
+      "completion_tokens": 377,
+      "prompt_tokens": 3328,
+      "total_tokens": 3705
+    },
+    "error": null,
+    "name": "qwen3.5-4b-q8",
+    "draft": {
+      "layouts": [
+        [
+          {
+            "day": 1,
+            "core_ids": [
+              "attraction:shanghai:2",
+              "attraction:shanghai:9"
+            ],
+            "alternative_ids": [
+              "attraction:shanghai:7"
+            ],
+            "restaurant_ids": [
+              "restaurant:shanghai:2",
+              "restaurant:shanghai:4"
+            ],
+            "lodging_ids": [
+              "accommodation:shanghai:9"
+            ]
+          },
+          {
+            "day": 2,
+            "core_ids": [
+              "attraction:shanghai:0",
+              "attraction:shanghai:10"
+            ],
+            "alternative_ids": [
+              "attraction:shanghai:6"
+            ],
+            "restaurant_ids": [
+              "restaurant:shanghai:5",
+              "restaurant:shanghai:8"
+            ],
+            "lodging_ids": []
+          }
+        ],
+        [
+          {
+            "day": 1,
+            "core_ids": [
+              "attraction:shanghai:9",
+              "attraction:shanghai:11"
+            ],
+            "alternative_ids": [
+              "attraction:shanghai:7"
+            ],
+            "restaurant_ids": [
+              "restaurant:shanghai:2",
+              "restaurant:shanghai:4"
+            ],
+            "lodging_ids": [
+              "accommodation:shanghai:9"
+            ]
+          },
+          {
+            "day": 2,
+            "core_ids": [
+              "attraction:shanghai:0",
+              "attraction:shanghai:4"
+            ],
+            "alternative_ids": [
+              "attraction:shanghai:6"
+            ],
+            "restaurant_ids": [
+              "restaurant:shanghai:5",
+              "restaurant:shanghai:8"
+            ],
+            "lodging_ids": []
+          }
+        ]
+      ]
+    },
+    "rejected": []
+  },
+  "regional_alternative": {
+    "id": "2ee86d92cae808e5ac0ea6fd",
+    "source": "nearby_regions",
+    "days": [
+      {
+        "day": 1,
+        "core_ids": [
+          "attraction:shanghai:4"
+        ],
+        "alternative_ids": [
+          "attraction:shanghai:6",
+          "attraction:shanghai:2"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:shanghai:9"
+        ]
+      },
+      {
+        "day": 2,
+        "core_ids": [
+          "attraction:shanghai:9"
+        ],
+        "alternative_ids": [
+          "attraction:shanghai:2",
+          "attraction:shanghai:7"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": []
+      }
+    ],
+    "basis": "daily_visit_clusters_and_shared_lodging",
+    "goal_evidence": [
+      {
+        "requirement_id": "requirement-5",
+        "status": "not_proposed",
+        "places": []
+      }
+    ]
+  }
+}

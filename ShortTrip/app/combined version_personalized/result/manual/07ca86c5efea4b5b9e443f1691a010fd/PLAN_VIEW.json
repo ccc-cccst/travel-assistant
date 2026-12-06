@@ -1,0 +1,1539 @@
+{
+  "recommended_id": "4bce9a23ba2e69d8dd061b9b",
+  "alternatives": [
+    {
+      "id": "0602a160d11219462847e59b",
+      "delta_from_recommended": {
+        "total_cost_cny": 1055.88,
+        "city_transit_minutes": 102,
+        "access_walk_minutes": 30,
+        "visit_minutes": 30
+      },
+      "improvements": [
+        "visit_minutes"
+      ],
+      "matched_named_goal_delta": 0
+    },
+    {
+      "id": "e1e5cc182c52b7610c2704be",
+      "delta_from_recommended": {
+        "total_cost_cny": 988.08,
+        "city_transit_minutes": 140,
+        "access_walk_minutes": 53,
+        "visit_minutes": 60
+      },
+      "improvements": [
+        "visit_minutes"
+      ],
+      "matched_named_goal_delta": 0
+    }
+  ],
+  "candidates": [
+    {
+      "id": "4bce9a23ba2e69d8dd061b9b",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "name": "广州白云国际机场 → 武汉天河国际机场",
+              "kind": "airplane",
+              "service": "FL307",
+              "time": "14:54–15:57",
+              "incoming_minutes": 0,
+              "incoming_modes": [],
+              "group_cost_cny": 391.11
+            },
+            {
+              "name": "麦当劳(佳丽店)",
+              "kind": "dinner",
+              "incoming_minutes": 33,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 15.0,
+              "stay_minutes": 60,
+              "tags": [
+                "快餐简餐"
+              ],
+              "location": {
+                "lat": 30.5791682,
+                "lon": 114.2911425,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [],
+              "opening_windows": [
+                [
+                  420,
+                  1320
+                ]
+              ]
+            },
+            {
+              "name": "晴川阁",
+              "kind": "attraction",
+              "incoming_minutes": 2,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 120,
+              "tags": [
+                "历史古迹"
+              ],
+              "location": {
+                "lat": 30.561283,
+                "lon": 114.291314,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                2.0,
+                3.5
+              ],
+              "opening_windows": [
+                [
+                  540,
+                  1290
+                ]
+              ]
+            },
+            {
+              "name": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+              "kind": "accommodation",
+              "rooms": 1,
+              "estimated_rooms": true,
+              "incoming_minutes": 12,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 37.0,
+              "tags": [
+                "24小时前台"
+              ],
+              "location": {
+                "lat": 30.522751,
+                "lon": 114.363274,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 120,
+          "transit_minutes": 47,
+          "group_cost_cny": 584.19
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "name": "武汉大学",
+              "kind": "attraction",
+              "incoming_minutes": 3,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 90,
+              "tags": [
+                "大学校园"
+              ],
+              "location": {
+                "lat": 30.544219,
+                "lon": 114.37213,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                1.5,
+                3.0
+              ],
+              "opening_windows": [
+                [
+                  480,
+                  1080
+                ]
+              ]
+            },
+            {
+              "name": "亢龙太子酒轩(东湖店)",
+              "kind": "lunch",
+              "incoming_minutes": 3,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 115.0,
+              "stay_minutes": 60,
+              "tags": [
+                "湖北菜"
+              ],
+              "location": {
+                "lat": 30.5649732,
+                "lon": 114.3647907,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "锅仔财鱼饺",
+                "武昌鱼(红烧)",
+                "沔阳三蒸"
+              ],
+              "opening_windows": [
+                [
+                  630,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "湖北省博物馆",
+              "kind": "attraction",
+              "incoming_minutes": 1,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 120,
+              "tags": [
+                "博物馆/纪念馆"
+              ],
+              "location": {
+                "lat": 30.567827,
+                "lon": 114.371879,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                2.0,
+                3.0
+              ],
+              "opening_windows": [
+                [
+                  540,
+                  1020
+                ]
+              ]
+            },
+            {
+              "name": "酒拾烤肉(武汉大学店)",
+              "kind": "dinner",
+              "incoming_minutes": 6,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 52.0,
+              "stay_minutes": 60,
+              "tags": [
+                "烧烤"
+              ],
+              "location": {
+                "lat": 30.53225,
+                "lon": 114.35689,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [],
+              "opening_windows": [
+                [
+                  630,
+                  1410
+                ]
+              ]
+            },
+            {
+              "name": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+              "kind": "accommodation",
+              "rooms": 1,
+              "estimated_rooms": true,
+              "incoming_minutes": 1,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 37.0,
+              "tags": [
+                "24小时前台"
+              ],
+              "location": {
+                "lat": 30.522751,
+                "lon": 114.363274,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 210,
+          "transit_minutes": 14,
+          "group_cost_cny": 272.06
+        },
+        {
+          "day": 3,
+          "activities": [
+            {
+              "name": "东湖",
+              "kind": "attraction",
+              "incoming_minutes": 10,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 60,
+              "tags": [
+                "公园"
+              ],
+              "location": {
+                "lat": 30.557869,
+                "lon": 114.420005,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                1.0,
+                2.0
+              ],
+              "opening_windows": [
+                [
+                  0,
+                  1440
+                ]
+              ]
+            },
+            {
+              "name": "厨嫂当家(东湖店)",
+              "kind": "lunch",
+              "incoming_minutes": 3,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 98.0,
+              "stay_minutes": 60,
+              "tags": [
+                "湖北菜"
+              ],
+              "location": {
+                "lat": 30.5386462,
+                "lon": 114.415407,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "鱼汤泡饭",
+                "桂鱼一锅鲜",
+                "平锅牛肉"
+              ],
+              "opening_windows": [
+                [
+                  660,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "武汉欢乐谷",
+              "kind": "attraction",
+              "incoming_minutes": 10,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 200.0,
+              "stay_minutes": 150,
+              "tags": [
+                "游乐园/体育娱乐"
+              ],
+              "location": {
+                "lat": 30.597669,
+                "lon": 114.400799,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                2.5,
+                3.0
+              ],
+              "opening_windows": [
+                [
+                  570,
+                  1080
+                ]
+              ]
+            },
+            {
+              "name": "顶屋咖喱(街道口总店)",
+              "kind": "dinner",
+              "incoming_minutes": 13,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 42.0,
+              "stay_minutes": 60,
+              "tags": [
+                "日本料理"
+              ],
+              "location": {
+                "lat": 30.5259984,
+                "lon": 114.3541822,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [],
+              "opening_windows": [
+                [
+                  660,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+              "kind": "accommodation",
+              "rooms": 1,
+              "estimated_rooms": true,
+              "incoming_minutes": 1,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 37.0,
+              "tags": [
+                "24小时前台"
+              ],
+              "location": {
+                "lat": 30.522751,
+                "lon": 114.363274,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 210,
+          "transit_minutes": 37,
+          "group_cost_cny": 493.17
+        },
+        {
+          "day": 4,
+          "activities": [
+            {
+              "name": "汉口江滩",
+              "kind": "attraction",
+              "incoming_minutes": 16,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 60,
+              "tags": [
+                "公园"
+              ],
+              "location": {
+                "lat": 30.61254,
+                "lon": 114.322857,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                0.5,
+                1.0
+              ],
+              "opening_windows": [
+                [
+                  0,
+                  1440
+                ]
+              ]
+            },
+            {
+              "name": "尊宝比萨(二七路店)",
+              "kind": "lunch",
+              "incoming_minutes": 2,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 30.0,
+              "stay_minutes": 60,
+              "tags": [
+                "西餐"
+              ],
+              "location": {
+                "lat": 30.624004,
+                "lon": 114.314094,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [],
+              "opening_windows": [
+                [
+                  540,
+                  1320
+                ]
+              ]
+            },
+            {
+              "name": "古德寺",
+              "kind": "attraction",
+              "incoming_minutes": 0,
+              "incoming_modes": [
+                "walk"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 90,
+              "tags": [
+                "历史古迹"
+              ],
+              "location": {
+                "lat": 30.624232,
+                "lon": 114.314087,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                1.5,
+                2.0
+              ],
+              "opening_windows": [
+                [
+                  510,
+                  990
+                ]
+              ]
+            },
+            {
+              "name": "武汉天河国际机场 → 广州白云国际机场",
+              "kind": "airplane",
+              "service": "FL593",
+              "time": "19:10–20:13",
+              "incoming_minutes": 28,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 449.77
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 150,
+          "transit_minutes": 46,
+          "group_cost_cny": 612.88
+        }
+      ],
+      "city": "武汉",
+      "guide_version": 1,
+      "metrics": {
+        "total_cost_cny": 1962.3,
+        "city_transit_minutes": 144,
+        "access_walk_minutes": 0,
+        "visit_minutes": 690,
+        "cost_breakdown_cny": {
+          "intercity": 840.88,
+          "admission": 200.0,
+          "meals": 352.0,
+          "lodging": 111.0,
+          "city_transit": 458.42
+        },
+        "longest_transfer_minutes": 33
+      },
+      "goals": [],
+      "delivery_status": "complete",
+      "room_notes": [],
+      "pending": [
+        "current_ticket_and_room_availability",
+        "date_specific_prices_and_opening",
+        "inside_attraction_walking",
+        "actual_room_type_and_occupancy"
+      ],
+      "budget_checks": []
+    },
+    {
+      "id": "0602a160d11219462847e59b",
+      "source": "model",
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "name": "广州白云国际机场 → 武汉天河国际机场",
+              "kind": "airplane",
+              "service": "FL307",
+              "time": "14:54–15:57",
+              "incoming_minutes": 0,
+              "incoming_modes": [],
+              "group_cost_cny": 391.11
+            },
+            {
+              "name": "夏氏砂锅(万松园店)",
+              "kind": "dinner",
+              "incoming_minutes": 60,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 107.0,
+              "stay_minutes": 60,
+              "tags": [
+                "湖北菜"
+              ],
+              "location": {
+                "lat": 30.5929476,
+                "lon": 114.2692705,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "干煸藕丝",
+                "锅边馍",
+                "莲藕排骨汤"
+              ],
+              "opening_windows": [
+                [
+                  660,
+                  1560
+                ]
+              ]
+            },
+            {
+              "name": "户部巷",
+              "kind": "attraction",
+              "incoming_minutes": 8,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 120,
+              "tags": [
+                "商业街区"
+              ],
+              "location": {
+                "lat": 30.552948,
+                "lon": 114.304701,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                2.0,
+                3.5
+              ],
+              "opening_windows": [
+                [
+                  0,
+                  1440
+                ]
+              ]
+            },
+            {
+              "name": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+              "kind": "accommodation",
+              "rooms": 1,
+              "estimated_rooms": true,
+              "incoming_minutes": 19,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 37.0,
+              "tags": [
+                "24小时前台"
+              ],
+              "location": {
+                "lat": 30.522751,
+                "lon": 114.363274,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 120,
+          "transit_minutes": 87,
+          "group_cost_cny": 568.36
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "name": "武汉大学",
+              "kind": "attraction",
+              "incoming_minutes": 3,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 90,
+              "tags": [
+                "大学校园"
+              ],
+              "location": {
+                "lat": 30.544219,
+                "lon": 114.37213,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                1.5,
+                3.0
+              ],
+              "opening_windows": [
+                [
+                  480,
+                  1080
+                ]
+              ]
+            },
+            {
+              "name": "虾皇(虎泉店)",
+              "kind": "lunch",
+              "incoming_minutes": 5,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 129.0,
+              "stay_minutes": 60,
+              "tags": [
+                "小吃"
+              ],
+              "location": {
+                "lat": 30.5091559,
+                "lon": 114.3745421,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "油焖大虾",
+                "蒜蓉虾",
+                "麻辣虾球"
+              ],
+              "opening_windows": [
+                [
+                  600,
+                  1440
+                ]
+              ]
+            },
+            {
+              "name": "湖北省博物馆",
+              "kind": "attraction",
+              "incoming_minutes": 9,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 120,
+              "tags": [
+                "博物馆/纪念馆"
+              ],
+              "location": {
+                "lat": 30.567827,
+                "lon": 114.371879,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                2.0,
+                3.0
+              ],
+              "opening_windows": [
+                [
+                  540,
+                  1020
+                ]
+              ]
+            },
+            {
+              "name": "青禾餐厅(东湖店)",
+              "kind": "dinner",
+              "incoming_minutes": 3,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 306.0,
+              "stay_minutes": 60,
+              "tags": [
+                "湖北菜"
+              ],
+              "location": {
+                "lat": 30.5842434,
+                "lon": 114.3842047,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "古法南非溏心鲍",
+                "青禾招牌翅",
+                "金蒜焗帝王蟹"
+              ],
+              "opening_windows": [
+                [
+                  630,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+              "kind": "accommodation",
+              "rooms": 1,
+              "estimated_rooms": true,
+              "incoming_minutes": 10,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 37.0,
+              "tags": [
+                "24小时前台"
+              ],
+              "location": {
+                "lat": 30.522751,
+                "lon": 114.363274,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 210,
+          "transit_minutes": 30,
+          "group_cost_cny": 573.23
+        },
+        {
+          "day": 3,
+          "activities": [
+            {
+              "name": "晴川阁",
+              "kind": "attraction",
+              "incoming_minutes": 12,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 120,
+              "tags": [
+                "历史古迹"
+              ],
+              "location": {
+                "lat": 30.561283,
+                "lon": 114.291314,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                2.0,
+                3.5
+              ],
+              "opening_windows": [
+                [
+                  540,
+                  1290
+                ]
+              ]
+            },
+            {
+              "name": "喜舍(江滩店)",
+              "kind": "lunch",
+              "incoming_minutes": 4,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 317.0,
+              "stay_minutes": 60,
+              "tags": [
+                "创意菜"
+              ],
+              "location": {
+                "lat": 30.5861811,
+                "lon": 114.3021129,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "莲子燕麦烧海参",
+                "文火和牛扣野鲍",
+                "招牌红汤甲鱼配油条"
+              ],
+              "opening_windows": [
+                [
+                  690,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "汉口江滩",
+              "kind": "attraction",
+              "incoming_minutes": 5,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 60,
+              "tags": [
+                "公园"
+              ],
+              "location": {
+                "lat": 30.61254,
+                "lon": 114.322857,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                0.5,
+                1.0
+              ],
+              "opening_windows": [
+                [
+                  0,
+                  1440
+                ]
+              ]
+            },
+            {
+              "name": "水樂棠江景餐厅(绿地江滩店)",
+              "kind": "dinner",
+              "incoming_minutes": 4,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 297.0,
+              "stay_minutes": 60,
+              "tags": [
+                "湖北菜"
+              ],
+              "location": {
+                "lat": 30.5854395,
+                "lon": 114.3215082,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "茅台生焖东海大黄鱼",
+                "十年陈皮焗鸡",
+                "牛油果酸奶燕窝"
+              ],
+              "opening_windows": [
+                [
+                  630,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "武汉文旅集团·夜游长江",
+              "kind": "attraction",
+              "incoming_minutes": 1,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 68.0,
+              "stay_minutes": 60,
+              "tags": [
+                "游乐园/体育娱乐"
+              ],
+              "location": {
+                "lat": 30.59431,
+                "lon": 114.314937,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                0.5,
+                1.5
+              ],
+              "opening_windows": [
+                [
+                  1080,
+                  1320
+                ]
+              ]
+            },
+            {
+              "name": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+              "kind": "accommodation",
+              "rooms": 1,
+              "estimated_rooms": true,
+              "incoming_minutes": 13,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 37.0,
+              "tags": [
+                "24小时前台"
+              ],
+              "location": {
+                "lat": 30.522751,
+                "lon": 114.363274,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 240,
+          "transit_minutes": 39,
+          "group_cost_cny": 847.3
+        },
+        {
+          "day": 4,
+          "activities": [
+            {
+              "name": "武汉欢乐谷",
+              "kind": "attraction",
+              "incoming_minutes": 13,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 200.0,
+              "stay_minutes": 150,
+              "tags": [
+                "游乐园/体育娱乐"
+              ],
+              "location": {
+                "lat": 30.597669,
+                "lon": 114.400799,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                2.5,
+                3.0
+              ],
+              "opening_windows": [
+                [
+                  570,
+                  1080
+                ]
+              ]
+            },
+            {
+              "name": "百分之五洋房餐厅",
+              "kind": "lunch",
+              "incoming_minutes": 14,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 298.0,
+              "stay_minutes": 60,
+              "tags": [
+                "融合菜"
+              ],
+              "location": {
+                "lat": 30.5815702,
+                "lon": 114.2998943,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "十四天干式熟成绿头鸭",
+                "热辣滚烫的鮰鱼",
+                "咖喱牡丹虾配油条"
+              ],
+              "opening_windows": [
+                [
+                  690,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "武汉天河国际机场 → 广州白云国际机场",
+              "kind": "airplane",
+              "service": "FL593",
+              "time": "19:10–20:13",
+              "incoming_minutes": 63,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 449.77
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 150,
+          "transit_minutes": 90,
+          "group_cost_cny": 1029.29
+        }
+      ],
+      "city": "武汉",
+      "guide_version": 1,
+      "metrics": {
+        "total_cost_cny": 3018.18,
+        "city_transit_minutes": 246,
+        "access_walk_minutes": 30,
+        "visit_minutes": 720,
+        "cost_breakdown_cny": {
+          "intercity": 840.88,
+          "admission": 268.0,
+          "meals": 1454.0,
+          "lodging": 111.0,
+          "city_transit": 344.3
+        },
+        "longest_transfer_minutes": 63
+      },
+      "goals": [],
+      "delivery_status": "complete",
+      "room_notes": [],
+      "pending": [
+        "current_ticket_and_room_availability",
+        "date_specific_prices_and_opening",
+        "inside_attraction_walking",
+        "actual_room_type_and_occupancy"
+      ],
+      "budget_checks": []
+    },
+    {
+      "id": "e1e5cc182c52b7610c2704be",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "name": "广州白云国际机场 → 武汉天河国际机场",
+              "kind": "airplane",
+              "service": "FL307",
+              "time": "14:54–15:57",
+              "incoming_minutes": 0,
+              "incoming_modes": [],
+              "group_cost_cny": 391.11
+            },
+            {
+              "name": "喜舍(江滩店)",
+              "kind": "dinner",
+              "incoming_minutes": 62,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 317.0,
+              "stay_minutes": 60,
+              "tags": [
+                "创意菜"
+              ],
+              "location": {
+                "lat": 30.5861811,
+                "lon": 114.3021129,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "莲子燕麦烧海参",
+                "文火和牛扣野鲍",
+                "招牌红汤甲鱼配油条"
+              ],
+              "opening_windows": [
+                [
+                  690,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "户部巷",
+              "kind": "attraction",
+              "incoming_minutes": 5,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 120,
+              "tags": [
+                "商业街区"
+              ],
+              "location": {
+                "lat": 30.552948,
+                "lon": 114.304701,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                2.0,
+                3.5
+              ],
+              "opening_windows": [
+                [
+                  0,
+                  1440
+                ]
+              ]
+            },
+            {
+              "name": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+              "kind": "accommodation",
+              "rooms": 1,
+              "estimated_rooms": true,
+              "incoming_minutes": 19,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 37.0,
+              "tags": [
+                "24小时前台"
+              ],
+              "location": {
+                "lat": 30.522751,
+                "lon": 114.363274,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 120,
+          "transit_minutes": 86,
+          "group_cost_cny": 771.73
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "name": "晴川阁",
+              "kind": "attraction",
+              "incoming_minutes": 12,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 120,
+              "tags": [
+                "历史古迹"
+              ],
+              "location": {
+                "lat": 30.561283,
+                "lon": 114.291314,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                2.0,
+                3.5
+              ],
+              "opening_windows": [
+                [
+                  540,
+                  1290
+                ]
+              ]
+            },
+            {
+              "name": "百分之五洋房餐厅",
+              "kind": "lunch",
+              "incoming_minutes": 3,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 298.0,
+              "stay_minutes": 60,
+              "tags": [
+                "融合菜"
+              ],
+              "location": {
+                "lat": 30.5815702,
+                "lon": 114.2998943,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "十四天干式熟成绿头鸭",
+                "热辣滚烫的鮰鱼",
+                "咖喱牡丹虾配油条"
+              ],
+              "opening_windows": [
+                [
+                  690,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "知音号",
+              "kind": "attraction",
+              "incoming_minutes": 4,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 268.0,
+              "stay_minutes": 150,
+              "tags": [
+                "游乐园/体育娱乐"
+              ],
+              "location": {
+                "lat": 30.602236,
+                "lon": 114.317824,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                2.5,
+                4.0
+              ],
+              "opening_windows": [
+                [
+                  600,
+                  990
+                ]
+              ]
+            },
+            {
+              "name": "茶颜悦色(武汉天地店)",
+              "kind": "dinner",
+              "incoming_minutes": 1,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 17.0,
+              "stay_minutes": 60,
+              "tags": [
+                "面包甜点"
+              ],
+              "location": {
+                "lat": 30.6073155,
+                "lon": 114.3108708,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [],
+              "opening_windows": [
+                [
+                  600,
+                  1320
+                ]
+              ]
+            },
+            {
+              "name": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+              "kind": "accommodation",
+              "rooms": 1,
+              "estimated_rooms": true,
+              "incoming_minutes": 31,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 37.0,
+              "tags": [
+                "24小时前台"
+              ],
+              "location": {
+                "lat": 30.522751,
+                "lon": 114.363274,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 270,
+          "transit_minutes": 51,
+          "group_cost_cny": 695.93
+        },
+        {
+          "day": 3,
+          "activities": [
+            {
+              "name": "武汉大学",
+              "kind": "attraction",
+              "incoming_minutes": 3,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 90,
+              "tags": [
+                "大学校园"
+              ],
+              "location": {
+                "lat": 30.544219,
+                "lon": 114.37213,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                1.5,
+                3.0
+              ],
+              "opening_windows": [
+                [
+                  480,
+                  1080
+                ]
+              ]
+            },
+            {
+              "name": "青禾餐厅(东湖店)",
+              "kind": "lunch",
+              "incoming_minutes": 6,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 306.0,
+              "stay_minutes": 60,
+              "tags": [
+                "湖北菜"
+              ],
+              "location": {
+                "lat": 30.5842434,
+                "lon": 114.3842047,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "古法南非溏心鲍",
+                "青禾招牌翅",
+                "金蒜焗帝王蟹"
+              ],
+              "opening_windows": [
+                [
+                  630,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "湖北省博物馆",
+              "kind": "attraction",
+              "incoming_minutes": 3,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 120,
+              "tags": [
+                "博物馆/纪念馆"
+              ],
+              "location": {
+                "lat": 30.567827,
+                "lon": 114.371879,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                2.0,
+                3.0
+              ],
+              "opening_windows": [
+                [
+                  540,
+                  1020
+                ]
+              ]
+            },
+            {
+              "name": "水樂棠江景餐厅(绿地江滩店)",
+              "kind": "dinner",
+              "incoming_minutes": 7,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 297.0,
+              "stay_minutes": 60,
+              "tags": [
+                "湖北菜"
+              ],
+              "location": {
+                "lat": 30.5854395,
+                "lon": 114.3215082,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "茅台生焖东海大黄鱼",
+                "十年陈皮焗鸡",
+                "牛油果酸奶燕窝"
+              ],
+              "opening_windows": [
+                [
+                  630,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+              "kind": "accommodation",
+              "rooms": 1,
+              "estimated_rooms": true,
+              "incoming_minutes": 27,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 37.0,
+              "tags": [
+                "24小时前台"
+              ],
+              "location": {
+                "lat": 30.522751,
+                "lon": 114.363274,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 210,
+          "transit_minutes": 46,
+          "group_cost_cny": 713.54
+        },
+        {
+          "day": 4,
+          "activities": [
+            {
+              "name": "武汉欢乐谷",
+              "kind": "attraction",
+              "incoming_minutes": 13,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 200.0,
+              "stay_minutes": 150,
+              "tags": [
+                "游乐园/体育娱乐"
+              ],
+              "location": {
+                "lat": 30.597669,
+                "lon": 114.400799,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                2.5,
+                3.0
+              ],
+              "opening_windows": [
+                [
+                  570,
+                  1080
+                ]
+              ]
+            },
+            {
+              "name": "老方沔阳三蒸(通达社区店)",
+              "kind": "lunch",
+              "incoming_minutes": 3,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 62.0,
+              "stay_minutes": 60,
+              "tags": [
+                "湖北菜"
+              ],
+              "location": {
+                "lat": 30.6214739,
+                "lon": 114.3969855,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "粉蒸牛肉",
+                "鱼子烧豆腐",
+                "粉蒸茼蒿"
+              ],
+              "opening_windows": [
+                [
+                  660,
+                  1230
+                ]
+              ]
+            },
+            {
+              "name": "武汉天河国际机场 → 广州白云国际机场",
+              "kind": "airplane",
+              "service": "FL593",
+              "time": "19:10–20:13",
+              "incoming_minutes": 85,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 449.77
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 150,
+          "transit_minutes": 101,
+          "group_cost_cny": 769.18
+        }
+      ],
+      "city": "武汉",
+      "guide_version": 1,
+      "metrics": {
+        "total_cost_cny": 2950.38,
+        "city_transit_minutes": 284,
+        "access_walk_minutes": 53,
+        "visit_minutes": 750,
+        "cost_breakdown_cny": {
+          "intercity": 840.88,
+          "admission": 468.0,
+          "meals": 1297.0,
+          "lodging": 111.0,
+          "city_transit": 233.5
+        },
+        "longest_transfer_minutes": 85
+      },
+      "goals": [],
+      "delivery_status": "complete",
+      "room_notes": [],
+      "pending": [
+        "current_ticket_and_room_availability",
+        "date_specific_prices_and_opening",
+        "inside_attraction_walking",
+        "actual_room_type_and_occupancy"
+      ],
+      "budget_checks": []
+    }
+  ],
+  "verified_count": 15
+}

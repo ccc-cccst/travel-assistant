@@ -1,0 +1,155 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "[当前位置南京,目标位置深圳,旅行人数3,旅行天数3] 我想和两个朋友去北深圳玩3天，想要坐飞机去，市内交通尽可能方便。请问我应当如何规划行程？",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置南京",
+        "start": 1,
+        "end": 7
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "深圳",
+      "source": {
+        "type": "original_text",
+        "text": "目标位置深圳",
+        "start": 8,
+        "end": 14
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "旅行人数3",
+        "start": 15,
+        "end": 20
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我想和两个朋友去北深圳玩3天",
+          "start": 28,
+          "end": 42
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "旅行天数3",
+        "start": 21,
+        "end": 26
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "玩3天",
+          "start": 39,
+          "end": 42
+        },
+        {
+          "type": "original_text",
+          "text": "我想和两个朋友去北深圳玩3天",
+          "start": 28,
+          "end": 42
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "intercity_mode",
+      "label": "城际交通方式",
+      "operator": "select",
+      "unit": null,
+      "scope": "outbound",
+      "strength": "hard",
+      "value": "飞机",
+      "source": {
+        "type": "original_text",
+        "text": "想要坐飞机去",
+        "start": 43,
+        "end": 49
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "transport_accessibility",
+      "label": "交通便利",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "方便",
+      "source": {
+        "type": "original_text",
+        "text": "市内交通尽可能方便",
+        "start": 50,
+        "end": 59
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [
+    {
+      "code": "unverified_requirement",
+      "field": "local_mode",
+      "message": "请检查市内交通方式的来源或值。",
+      "blocking": true,
+      "id": "q1"
+    }
+  ],
+  "state": "needs_confirmation",
+  "ready": false,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 2.04006,
+    "usage": {
+      "prompt_tokens": 1417,
+      "completion_tokens": 364,
+      "total_tokens": 1781,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 137
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "45ce61a6396a441c993634a06aa2f75d"
+}

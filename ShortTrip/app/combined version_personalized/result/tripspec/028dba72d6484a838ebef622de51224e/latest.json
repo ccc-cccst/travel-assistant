@@ -1,0 +1,188 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "[当前位置苏州,目标位置南京,旅行人数4,旅行天数3] 当前位置苏州，我们四个同学想去南京玩三天，希望多去自然风景较多的地方，预算3000元，晚上需要两个双床房",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "苏州",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置苏州",
+        "start": 1,
+        "end": 7
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "original_text",
+        "text": "目标位置南京",
+        "start": 8,
+        "end": 14
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "去南京",
+          "start": 42,
+          "end": 45
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 4,
+      "source": {
+        "type": "original_text",
+        "text": "旅行人数4",
+        "start": 15,
+        "end": 20
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我们四个同学",
+          "start": 35,
+          "end": 41
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "旅行天数3",
+        "start": 21,
+        "end": 26
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "玩三天",
+          "start": 45,
+          "end": 48
+        },
+        {
+          "type": "original_text",
+          "text": "想去南京玩三天",
+          "start": 41,
+          "end": 48
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "budget",
+      "label": "预算上限",
+      "operator": "lte",
+      "unit": "CNY/group",
+      "scope": "total_trip",
+      "strength": "hard",
+      "value": 3000,
+      "source": {
+        "type": "original_text",
+        "text": "预算3000元",
+        "start": 63,
+        "end": 70
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "room_count",
+      "label": "房间数量",
+      "operator": "eq",
+      "unit": "room",
+      "scope": "lodging",
+      "strength": "hard",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "晚上需要两个双床房",
+        "start": 71,
+        "end": 80
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "experience_theme",
+      "label": "体验主题",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "自然风景",
+      "source": {
+        "type": "original_text",
+        "text": "希望多去自然风景较多的地方",
+        "start": 49,
+        "end": 62
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "room_type",
+      "label": "房型意向",
+      "operator": "record",
+      "unit": null,
+      "scope": "lodging",
+      "strength": "fact",
+      "value": "双床房",
+      "source": {
+        "type": "original_text",
+        "text": "晚上需要两个双床房",
+        "start": 71,
+        "end": 80
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.51149,
+    "usage": {
+      "prompt_tokens": 1419,
+      "completion_tokens": 301,
+      "total_tokens": 1720,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 139
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "028dba72d6484a838ebef622de51224e"
+}

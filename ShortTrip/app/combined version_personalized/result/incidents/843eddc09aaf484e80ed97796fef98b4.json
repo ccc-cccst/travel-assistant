@@ -1,0 +1,109 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "843eddc09aaf484e80ed97796fef98b4",
+  "incident_file": "result/incidents/843eddc09aaf484e80ed97796fef98b4.json",
+  "occurred_at": "2026-11-20T16:13:39.170948+00:00",
+  "error_code": "TRIP-SEARCH-002",
+  "reason_code": "search_exhausted",
+  "stage": "search",
+  "category": "search_result",
+  "message": "本轮试排没有得到通过核验的候选。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "stop_reason": "trial_completed",
+    "evidence": {
+      "search_diagnostics": [
+        {
+          "sketch_id": "b7a70c0a46f75ea87836d280",
+          "source": "program",
+          "slice_seconds": 4.8,
+          "metrics": {
+            "seconds": 0.24314130000129808,
+            "route_calls": 0,
+            "attempts": 1,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "no_compatible_hotel": 1
+          }
+        },
+        {
+          "sketch_id": "d7ffca640fc09d9b86f0c52a",
+          "source": "program",
+          "slice_seconds": 5.939,
+          "metrics": {
+            "seconds": 0.23937369999475777,
+            "route_calls": 0,
+            "attempts": 1,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "no_compatible_hotel": 1
+          }
+        },
+        {
+          "sketch_id": "52d39bcbaab11a795402919e",
+          "source": "model",
+          "slice_seconds": 6.0,
+          "metrics": {
+            "seconds": 0.21721809999871766,
+            "route_calls": 0,
+            "attempts": 1,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "no_compatible_hotel": 1
+          }
+        },
+        {
+          "sketch_id": "38cdcf2a24f4c5a9c874362f",
+          "source": "model",
+          "slice_seconds": 6.0,
+          "metrics": {
+            "seconds": 0.24339399999735178,
+            "route_calls": 0,
+            "attempts": 1,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "no_compatible_hotel": 1
+          }
+        },
+        {
+          "sketch_id": null,
+          "source": "fallback",
+          "slice_seconds": 23.0543,
+          "metrics": {
+            "seconds": 0.2456564000021899,
+            "route_calls": 0,
+            "attempts": 1,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "no_compatible_hotel": 1
+          }
+        }
+      ],
+      "issues": [],
+      "verification_rejections": {}
+    }
+  },
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L001",
+    "L007"
+  ],
+  "signature": "04fc5f9fbc484f32471a",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P024_sealed_planning_acceptance\\live_02\\medium_18\\model_sketch",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

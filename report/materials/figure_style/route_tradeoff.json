@@ -1,0 +1,76 @@
+{
+  "question": "tradeoff",
+  "intents": [
+    "tradeoff"
+  ],
+  "randomness": "automatic",
+  "fields_checked": true,
+  "candidates": [
+    {
+      "id": "pareto_scatter",
+      "title": "双指标非支配关系",
+      "score": 10,
+      "input_types": [
+        "estimates_intervals",
+        "raw_xy"
+      ],
+      "chart_types": [
+        "scatter"
+      ],
+      "element_plan": {
+        "base": [
+          "joint_metrics"
+        ],
+        "add_from_supplied_data": [],
+        "needs_enrichment": true,
+        "rule": "Select supported relationships from the article; legends and labels do not replace analysis."
+      },
+      "why": "点位置保留两项指标，明确优化方向后仅连接非支配点，展示取舍。",
+      "required": [
+        "x",
+        "y",
+        "labels"
+      ],
+      "paper_fit": [],
+      "check_before_use": [],
+      "previous_selections": 0,
+      "family_id": "figure-family-3ffcd8de328dc484",
+      "variant_id": "figure-variant-001c4bfd83dc1b4a",
+      "design_card": "explain pareto_scatter"
+    },
+    {
+      "id": "quadrant_scatter",
+      "title": "双目标变化的协同与冲突",
+      "score": 10,
+      "input_types": [
+        "raw_xy",
+        "estimates_intervals"
+      ],
+      "chart_types": [
+        "scatter"
+      ],
+      "element_plan": {
+        "base": [
+          "joint_metrics",
+          "quadrant_reference"
+        ],
+        "add_from_supplied_data": [],
+        "needs_enrichment": false,
+        "rule": "Select supported relationships from the article; legends and labels do not replace analysis."
+      },
+      "why": "两条参考线划分协同、牺牲与共同退化区域，逐点保留同一候选的两项变化。",
+      "required": [
+        "x",
+        "y",
+        "labels"
+      ],
+      "paper_fit": [],
+      "check_before_use": [],
+      "previous_selections": 0,
+      "family_id": "figure-family-ea9fcdb2de93a753",
+      "variant_id": "figure-variant-a42e5a13adc51caa",
+      "design_card": "explain quadrant_scatter"
+    }
+  ],
+  "selection_policy": "paper meaning and declared data conditions, one candidate per declared drawing family, then random choice within the best fit; optional history breaks ties"
+}

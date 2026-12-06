@@ -1,0 +1,3210 @@
+{
+  "schema_version": "sketch_trial_v1",
+  "state": "complete",
+  "snapshot_id": "d8c4c5ce919e232d235809a4042e9ddf5035bdbead1a394278842f7ae264b452",
+  "message": "已产生快照下通过核验的候选。",
+  "stop_reason": "candidate_limit",
+  "archive": [
+    {
+      "id": "6e7d6c4cae4248b40a3d0b3f",
+      "sketch_id": "e37c34d47a91dada9c963e83",
+      "source": "program",
+      "itinerary": {
+        "people_number": 2,
+        "start_city": "南京",
+        "target_city": "苏州",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "07:10",
+                "end_time": "10:11",
+                "start": "南京站",
+                "end": "苏州站",
+                "price": 75.63,
+                "cost": 151.26,
+                "tickets": 2,
+                "transports": [],
+                "TrainID": "K784"
+              },
+              {
+                "position": "苏州古运河游船(山塘街白居易码头)",
+                "type": "attraction",
+                "price": 95.0,
+                "cost": 190.0,
+                "start_time": "10:12",
+                "end_time": "12:12",
+                "transports": [
+                  {
+                    "start": "苏州站",
+                    "end": "苏州古运河游船(山塘街白居易码头)",
+                    "mode": "taxi",
+                    "start_time": "10:11",
+                    "end_time": "10:12",
+                    "cost": 11.0,
+                    "distance": 0.93,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "孙盛兴奥灶面馆(山塘街店)",
+                "type": "lunch",
+                "price": 57.0,
+                "cost": 114.0,
+                "start_time": "12:13",
+                "end_time": "13:13",
+                "transports": [
+                  {
+                    "start": "苏州古运河游船(山塘街白居易码头)",
+                    "end": "孙盛兴奥灶面馆(山塘街店)",
+                    "mode": "taxi",
+                    "start_time": "12:12",
+                    "end_time": "12:13",
+                    "cost": 11.0,
+                    "distance": 0.97,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "裕面堂·精品苏式面馆(石路店)",
+                "type": "dinner",
+                "price": 128.0,
+                "cost": 256.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "孙盛兴奥灶面馆(山塘街店)",
+                    "end": "裕面堂·精品苏式面馆(石路店)",
+                    "mode": "walk",
+                    "start_time": "16:57",
+                    "end_time": "17:00",
+                    "cost": 0.0,
+                    "distance": 0.31184866550241325,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+                "type": "accommodation",
+                "price": 225.0,
+                "cost": 225.0,
+                "rooms": 1,
+                "start_time": "18:04",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "裕面堂·精品苏式面馆(石路店)",
+                    "end": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:04",
+                    "cost": 15.4,
+                    "distance": 3.06,
+                    "price": 15.4,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 2
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "拙政园",
+                "type": "attraction",
+                "price": 80.0,
+                "cost": 160.0,
+                "start_time": "08:39",
+                "end_time": "10:09",
+                "transports": [
+                  {
+                    "start": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+                    "end": "拙政园",
+                    "mode": "taxi",
+                    "start_time": "08:30",
+                    "end_time": "08:39",
+                    "cost": 26.16,
+                    "distance": 6.13,
+                    "price": 26.16,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "苏州书香府邸平江府·木香中餐厅",
+                "type": "lunch",
+                "price": 125.0,
+                "cost": 250.0,
+                "start_time": "11:00",
+                "end_time": "12:00",
+                "transports": [
+                  {
+                    "start": "拙政园",
+                    "end": "苏州书香府邸平江府·木香中餐厅",
+                    "mode": "taxi",
+                    "start_time": "10:09",
+                    "end_time": "10:10",
+                    "cost": 11.0,
+                    "distance": 1.22,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "type": "train",
+                "start_time": "17:58",
+                "end_time": "21:48",
+                "start": "苏州站",
+                "end": "南京站",
+                "price": 75.63,
+                "cost": 151.26,
+                "tickets": 2,
+                "transports": [
+                  {
+                    "start": "苏州书香府邸平江府·木香中餐厅",
+                    "end": "苏州站",
+                    "mode": "taxi",
+                    "start_time": "16:55",
+                    "end_time": "16:58",
+                    "cost": 13.14,
+                    "distance": 2.41,
+                    "price": 13.14,
+                    "cars": 1
+                  }
+                ],
+                "TrainID": "K48"
+              }
+            ]
+          }
+        ]
+      },
+      "validation": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 1585.22,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "K784",
+              "records": [
+                {
+                  "id": "南京:苏州:train:43:K784",
+                  "mode": "train",
+                  "service": "K784",
+                  "train_type": "快速",
+                  "from": "南京站",
+                  "to": "苏州站",
+                  "departure": "07:10",
+                  "arrival": "10:11",
+                  "source_duration_hours": 3.62,
+                  "duration_minutes": 217,
+                  "fare": {
+                    "value": 75.63,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_苏州.json",
+                    "sha256": "0eb4eef9c2480daad3eeb4d1ae7a117ea6ae2b30a43c6d550917f50444240cce",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K784",
+                      "From": "南京站",
+                      "To": "苏州站",
+                      "BeginTime": "07:10"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "K48",
+              "records": [
+                {
+                  "id": "苏州:南京:train:214:K48",
+                  "mode": "train",
+                  "service": "K48",
+                  "train_type": "快速",
+                  "from": "苏州站",
+                  "to": "南京站",
+                  "departure": "17:58",
+                  "arrival": "21:48",
+                  "source_duration_hours": 3.9,
+                  "duration_minutes": 234,
+                  "fare": {
+                    "value": 75.63,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_苏州_to_南京.json",
+                    "sha256": "6dcd38429293240ee92e800db3eaa28a307d1160acdf9497add0dd8f27319c79",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K48",
+                      "From": "苏州站",
+                      "To": "南京站",
+                      "BeginTime": "17:58"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:suzhou:288",
+              "name": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/suzhou/accommodations.csv",
+                "sha256": "94ea0c421cef50b1c7a869d8e389ef935b160aa94d5721fdec82443f6cd83088",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 288,
+                "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+              },
+              "features": {
+                "values": [
+                  "免费停车"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "免费停车"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 2.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:suzhou:0",
+            "attraction:suzhou:16"
+          ]
+        }
+      },
+      "quality": {
+        "total_cost_cny": 1585.22,
+        "city_transit_minutes": 22,
+        "access_walk_minutes": 3,
+        "visit_minutes": 210,
+        "distinct_attractions": 2
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "苏州古运河游船(山塘街白居易码头)",
+          "id": "attraction:suzhou:16",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+            "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 16,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "孙盛兴奥灶面馆(山塘街店)",
+          "id": "restaurant:suzhou:7",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+            "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 7,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "小吃"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "裕面堂·精品苏式面馆(石路店)",
+          "id": "restaurant:suzhou:6",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+            "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 6,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "小吃"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+          "id": "accommodation:suzhou:288",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/suzhou/accommodations.csv",
+            "sha256": "94ea0c421cef50b1c7a869d8e389ef935b160aa94d5721fdec82443f6cd83088",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 288,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "免费停车"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "拙政园",
+          "id": "attraction:suzhou:0",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+            "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 0,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "园林"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "苏州书香府邸平江府·木香中餐厅",
+          "id": "restaurant:suzhou:11",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+            "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 11,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        }
+      ],
+      "adoption": [
+        {
+          "day": 1,
+          "proposed_core": [
+            "attraction:suzhou:16"
+          ],
+          "adopted_core": [
+            "attraction:suzhou:16"
+          ]
+        },
+        {
+          "day": 2,
+          "proposed_core": [
+            "attraction:suzhou:0"
+          ],
+          "adopted_core": [
+            "attraction:suzhou:0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83f38529d9dc6f8974233c46",
+      "sketch_id": "581dd1d41eb51100593ce75d",
+      "source": "program",
+      "itinerary": {
+        "people_number": 2,
+        "start_city": "南京",
+        "target_city": "苏州",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "07:10",
+                "end_time": "10:11",
+                "start": "南京站",
+                "end": "苏州站",
+                "price": 75.63,
+                "cost": 151.26,
+                "tickets": 2,
+                "transports": [],
+                "TrainID": "K784"
+              },
+              {
+                "position": "枫桥景区",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "10:16",
+                "end_time": "11:46",
+                "transports": [
+                  {
+                    "start": "苏州站",
+                    "end": "枫桥景区",
+                    "mode": "taxi",
+                    "start_time": "10:11",
+                    "end_time": "10:16",
+                    "cost": 18.27,
+                    "distance": 3.88,
+                    "price": 18.27,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "孙盛兴奥灶面馆(山塘街店)",
+                "type": "lunch",
+                "price": 57.0,
+                "cost": 114.0,
+                "start_time": "11:50",
+                "end_time": "12:50",
+                "transports": [
+                  {
+                    "start": "枫桥景区",
+                    "end": "孙盛兴奥灶面馆(山塘街店)",
+                    "mode": "taxi",
+                    "start_time": "11:46",
+                    "end_time": "11:50",
+                    "cost": 14.8,
+                    "distance": 2.89,
+                    "price": 14.8,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "寒山寺",
+                "type": "attraction",
+                "price": 18.0,
+                "cost": 36.0,
+                "start_time": "12:54",
+                "end_time": "13:54",
+                "transports": [
+                  {
+                    "start": "孙盛兴奥灶面馆(山塘街店)",
+                    "end": "寒山寺",
+                    "mode": "taxi",
+                    "start_time": "12:50",
+                    "end_time": "12:54",
+                    "cost": 14.33,
+                    "distance": 2.75,
+                    "price": 14.33,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "苏州香格里拉大酒店·香宫",
+                "type": "dinner",
+                "price": 231.0,
+                "cost": 462.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "寒山寺",
+                    "end": "苏州香格里拉大酒店·香宫",
+                    "mode": "taxi",
+                    "start_time": "16:56",
+                    "end_time": "17:00",
+                    "cost": 15.41,
+                    "distance": 3.06,
+                    "price": 15.41,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+                "type": "accommodation",
+                "price": 225.0,
+                "cost": 225.0,
+                "rooms": 1,
+                "start_time": "18:04",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "苏州香格里拉大酒店·香宫",
+                    "end": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:04",
+                    "cost": 14.76,
+                    "distance": 2.87,
+                    "price": 14.76,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 2
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "苏州古运河游船(山塘街白居易码头)",
+                "type": "attraction",
+                "price": 95.0,
+                "cost": 190.0,
+                "start_time": "09:00",
+                "end_time": "11:00",
+                "transports": [
+                  {
+                    "start": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+                    "end": "苏州古运河游船(山塘街白居易码头)",
+                    "mode": "taxi",
+                    "start_time": "08:30",
+                    "end_time": "08:35",
+                    "cost": 17.33,
+                    "distance": 3.61,
+                    "price": 17.33,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "裕面堂·精品苏式面馆(石路店)",
+                "type": "lunch",
+                "price": 128.0,
+                "cost": 256.0,
+                "start_time": "11:01",
+                "end_time": "12:01",
+                "transports": [
+                  {
+                    "start": "苏州古运河游船(山塘街白居易码头)",
+                    "end": "裕面堂·精品苏式面馆(石路店)",
+                    "mode": "taxi",
+                    "start_time": "11:00",
+                    "end_time": "11:01",
+                    "cost": 11.0,
+                    "distance": 1.07,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "type": "train",
+                "start_time": "17:58",
+                "end_time": "21:48",
+                "start": "苏州站",
+                "end": "南京站",
+                "price": 75.63,
+                "cost": 151.26,
+                "tickets": 2,
+                "transports": [
+                  {
+                    "start": "裕面堂·精品苏式面馆(石路店)",
+                    "end": "苏州站",
+                    "mode": "taxi",
+                    "start_time": "16:56",
+                    "end_time": "16:58",
+                    "cost": 11.49,
+                    "distance": 1.94,
+                    "price": 11.49,
+                    "cars": 1
+                  }
+                ],
+                "TrainID": "K48"
+              }
+            ]
+          }
+        ]
+      },
+      "validation": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 1702.91,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "K784",
+              "records": [
+                {
+                  "id": "南京:苏州:train:43:K784",
+                  "mode": "train",
+                  "service": "K784",
+                  "train_type": "快速",
+                  "from": "南京站",
+                  "to": "苏州站",
+                  "departure": "07:10",
+                  "arrival": "10:11",
+                  "source_duration_hours": 3.62,
+                  "duration_minutes": 217,
+                  "fare": {
+                    "value": 75.63,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_苏州.json",
+                    "sha256": "0eb4eef9c2480daad3eeb4d1ae7a117ea6ae2b30a43c6d550917f50444240cce",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K784",
+                      "From": "南京站",
+                      "To": "苏州站",
+                      "BeginTime": "07:10"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "K48",
+              "records": [
+                {
+                  "id": "苏州:南京:train:214:K48",
+                  "mode": "train",
+                  "service": "K48",
+                  "train_type": "快速",
+                  "from": "苏州站",
+                  "to": "南京站",
+                  "departure": "17:58",
+                  "arrival": "21:48",
+                  "source_duration_hours": 3.9,
+                  "duration_minutes": 234,
+                  "fare": {
+                    "value": 75.63,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_苏州_to_南京.json",
+                    "sha256": "6dcd38429293240ee92e800db3eaa28a307d1160acdf9497add0dd8f27319c79",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K48",
+                      "From": "苏州站",
+                      "To": "南京站",
+                      "BeginTime": "17:58"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:suzhou:288",
+              "name": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/suzhou/accommodations.csv",
+                "sha256": "94ea0c421cef50b1c7a869d8e389ef935b160aa94d5721fdec82443f6cd83088",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 288,
+                "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+              },
+              "features": {
+                "values": [
+                  "免费停车"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "免费停车"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 2.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:suzhou:1",
+            "attraction:suzhou:16",
+            "attraction:suzhou:2"
+          ]
+        }
+      },
+      "quality": {
+        "total_cost_cny": 1702.91,
+        "city_transit_minutes": 29,
+        "access_walk_minutes": 0,
+        "visit_minutes": 270,
+        "distinct_attractions": 3
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "枫桥景区",
+          "id": "attraction:suzhou:2",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+            "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "文化旅游区"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "孙盛兴奥灶面馆(山塘街店)",
+          "id": "restaurant:suzhou:7",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+            "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 7,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "小吃"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "寒山寺",
+          "id": "attraction:suzhou:1",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+            "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 1,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "历史古迹"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "苏州香格里拉大酒店·香宫",
+          "id": "restaurant:suzhou:1",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+            "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 1,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+          "id": "accommodation:suzhou:288",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/suzhou/accommodations.csv",
+            "sha256": "94ea0c421cef50b1c7a869d8e389ef935b160aa94d5721fdec82443f6cd83088",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 288,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "免费停车"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "苏州古运河游船(山塘街白居易码头)",
+          "id": "attraction:suzhou:16",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+            "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 16,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "裕面堂·精品苏式面馆(石路店)",
+          "id": "restaurant:suzhou:6",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+            "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 6,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "小吃"
+          ]
+        }
+      ],
+      "adoption": [
+        {
+          "day": 1,
+          "proposed_core": [
+            "attraction:suzhou:1",
+            "attraction:suzhou:2"
+          ],
+          "adopted_core": [
+            "attraction:suzhou:1",
+            "attraction:suzhou:2"
+          ]
+        },
+        {
+          "day": 2,
+          "proposed_core": [
+            "attraction:suzhou:16"
+          ],
+          "adopted_core": [
+            "attraction:suzhou:16"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2205ca45652a27b5c4ead66",
+      "sketch_id": "135f95ab50566bd9944ece98",
+      "source": "model",
+      "itinerary": {
+        "people_number": 2,
+        "start_city": "南京",
+        "target_city": "苏州",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "07:10",
+                "end_time": "10:11",
+                "start": "南京站",
+                "end": "苏州站",
+                "price": 75.63,
+                "cost": 151.26,
+                "tickets": 2,
+                "transports": [],
+                "TrainID": "K784"
+              },
+              {
+                "position": "苏州古运河游船(山塘街白居易码头)",
+                "type": "attraction",
+                "price": 95.0,
+                "cost": 190.0,
+                "start_time": "10:12",
+                "end_time": "12:12",
+                "transports": [
+                  {
+                    "start": "苏州站",
+                    "end": "苏州古运河游船(山塘街白居易码头)",
+                    "mode": "taxi",
+                    "start_time": "10:11",
+                    "end_time": "10:12",
+                    "cost": 11.0,
+                    "distance": 0.93,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "孙盛兴奥灶面馆(山塘街店)",
+                "type": "lunch",
+                "price": 57.0,
+                "cost": 114.0,
+                "start_time": "12:13",
+                "end_time": "13:13",
+                "transports": [
+                  {
+                    "start": "苏州古运河游船(山塘街白居易码头)",
+                    "end": "孙盛兴奥灶面馆(山塘街店)",
+                    "mode": "taxi",
+                    "start_time": "12:12",
+                    "end_time": "12:13",
+                    "cost": 11.0,
+                    "distance": 0.97,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "狮子林",
+                "type": "attraction",
+                "price": 40.0,
+                "cost": 80.0,
+                "start_time": "13:17",
+                "end_time": "14:17",
+                "transports": [
+                  {
+                    "start": "孙盛兴奥灶面馆(山塘街店)",
+                    "end": "狮子林",
+                    "mode": "taxi",
+                    "start_time": "13:13",
+                    "end_time": "13:17",
+                    "cost": 16.28,
+                    "distance": 3.31,
+                    "price": 16.28,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "伴园私房菜(平江路总店)",
+                "type": "dinner",
+                "price": 255.0,
+                "cost": 510.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "狮子林",
+                    "end": "伴园私房菜(平江路总店)",
+                    "mode": "taxi",
+                    "start_time": "16:59",
+                    "end_time": "17:00",
+                    "cost": 11.0,
+                    "distance": 0.73,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "苏州古运河游船(齐门码头)",
+                "type": "attraction",
+                "price": 76.0,
+                "cost": 152.0,
+                "start_time": "18:02",
+                "end_time": "19:02",
+                "transports": [
+                  {
+                    "start": "伴园私房菜(平江路总店)",
+                    "end": "苏州古运河游船(齐门码头)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:02",
+                    "cost": 11.0,
+                    "distance": 1.62,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+                "type": "accommodation",
+                "price": 225.0,
+                "cost": 225.0,
+                "rooms": 1,
+                "start_time": "19:11",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "苏州古运河游船(齐门码头)",
+                    "end": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+                    "mode": "taxi",
+                    "start_time": "19:02",
+                    "end_time": "19:11",
+                    "cost": 27.53,
+                    "distance": 6.52,
+                    "price": 27.53,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 2
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "枫桥景区",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "08:30",
+                "end_time": "10:00",
+                "transports": [
+                  {
+                    "start": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+                    "end": "枫桥景区",
+                    "mode": "walk",
+                    "start_time": "08:30",
+                    "end_time": "08:30",
+                    "cost": 0.0,
+                    "distance": 0.07561331309740528,
+                    "price": 0.0
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "裕面堂·精品苏式面馆(石路店)",
+                "type": "lunch",
+                "price": 128.0,
+                "cost": 256.0,
+                "start_time": "11:00",
+                "end_time": "12:00",
+                "transports": [
+                  {
+                    "start": "枫桥景区",
+                    "end": "裕面堂·精品苏式面馆(石路店)",
+                    "mode": "taxi",
+                    "start_time": "10:00",
+                    "end_time": "10:04",
+                    "cost": 15.5,
+                    "distance": 3.09,
+                    "price": 15.5,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "苏州古运河游船(新市桥码头)",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "12:03",
+                "end_time": "14:03",
+                "transports": [
+                  {
+                    "start": "裕面堂·精品苏式面馆(石路店)",
+                    "end": "苏州古运河游船(新市桥码头)",
+                    "mode": "taxi",
+                    "start_time": "12:00",
+                    "end_time": "12:03",
+                    "cost": 11.95,
+                    "distance": 2.07,
+                    "price": 11.95,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "寒山寺",
+                "type": "attraction",
+                "price": 18.0,
+                "cost": 36.0,
+                "start_time": "14:09",
+                "end_time": "15:09",
+                "transports": [
+                  {
+                    "start": "苏州古运河游船(新市桥码头)",
+                    "end": "寒山寺",
+                    "mode": "taxi",
+                    "start_time": "14:03",
+                    "end_time": "14:09",
+                    "cost": 20.85,
+                    "distance": 4.61,
+                    "price": 20.85,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "type": "train",
+                "start_time": "17:58",
+                "end_time": "21:48",
+                "start": "苏州站",
+                "end": "南京站",
+                "price": 75.63,
+                "cost": 151.26,
+                "tickets": 2,
+                "transports": [
+                  {
+                    "start": "寒山寺",
+                    "end": "苏州站",
+                    "mode": "taxi",
+                    "start_time": "16:53",
+                    "end_time": "16:58",
+                    "cost": 17.72,
+                    "distance": 3.72,
+                    "price": 17.72,
+                    "cars": 1
+                  }
+                ],
+                "TrainID": "K48"
+              }
+            ]
+          }
+        ]
+      },
+      "validation": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 2019.35,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "K784",
+              "records": [
+                {
+                  "id": "南京:苏州:train:43:K784",
+                  "mode": "train",
+                  "service": "K784",
+                  "train_type": "快速",
+                  "from": "南京站",
+                  "to": "苏州站",
+                  "departure": "07:10",
+                  "arrival": "10:11",
+                  "source_duration_hours": 3.62,
+                  "duration_minutes": 217,
+                  "fare": {
+                    "value": 75.63,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_苏州.json",
+                    "sha256": "0eb4eef9c2480daad3eeb4d1ae7a117ea6ae2b30a43c6d550917f50444240cce",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K784",
+                      "From": "南京站",
+                      "To": "苏州站",
+                      "BeginTime": "07:10"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "K48",
+              "records": [
+                {
+                  "id": "苏州:南京:train:214:K48",
+                  "mode": "train",
+                  "service": "K48",
+                  "train_type": "快速",
+                  "from": "苏州站",
+                  "to": "南京站",
+                  "departure": "17:58",
+                  "arrival": "21:48",
+                  "source_duration_hours": 3.9,
+                  "duration_minutes": 234,
+                  "fare": {
+                    "value": 75.63,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_苏州_to_南京.json",
+                    "sha256": "6dcd38429293240ee92e800db3eaa28a307d1160acdf9497add0dd8f27319c79",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K48",
+                      "From": "苏州站",
+                      "To": "南京站",
+                      "BeginTime": "17:58"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:suzhou:288",
+              "name": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/suzhou/accommodations.csv",
+                "sha256": "94ea0c421cef50b1c7a869d8e389ef935b160aa94d5721fdec82443f6cd83088",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 288,
+                "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+              },
+              "features": {
+                "values": [
+                  "免费停车"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "免费停车"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 2.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:suzhou:1",
+            "attraction:suzhou:16",
+            "attraction:suzhou:180",
+            "attraction:suzhou:2",
+            "attraction:suzhou:4",
+            "attraction:suzhou:52"
+          ]
+        }
+      },
+      "quality": {
+        "total_cost_cny": 2019.35,
+        "city_transit_minutes": 36,
+        "access_walk_minutes": 0,
+        "visit_minutes": 510,
+        "distinct_attractions": 6
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "苏州古运河游船(山塘街白居易码头)",
+          "id": "attraction:suzhou:16",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+            "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 16,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "孙盛兴奥灶面馆(山塘街店)",
+          "id": "restaurant:suzhou:7",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+            "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 7,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "小吃"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "狮子林",
+          "id": "attraction:suzhou:4",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+            "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 4,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "园林"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "伴园私房菜(平江路总店)",
+          "id": "restaurant:suzhou:9",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+            "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 9,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "苏州古运河游船(齐门码头)",
+          "id": "attraction:suzhou:180",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+            "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 180,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+          "id": "accommodation:suzhou:288",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/suzhou/accommodations.csv",
+            "sha256": "94ea0c421cef50b1c7a869d8e389ef935b160aa94d5721fdec82443f6cd83088",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 288,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "免费停车"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "枫桥景区",
+          "id": "attraction:suzhou:2",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+            "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "文化旅游区"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "裕面堂·精品苏式面馆(石路店)",
+          "id": "restaurant:suzhou:6",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+            "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 6,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "小吃"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "苏州古运河游船(新市桥码头)",
+          "id": "attraction:suzhou:52",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+            "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 52,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "寒山寺",
+          "id": "attraction:suzhou:1",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+            "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 1,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "历史古迹"
+          ]
+        }
+      ],
+      "adoption": [
+        {
+          "day": 1,
+          "proposed_core": [
+            "attraction:suzhou:0",
+            "attraction:suzhou:4",
+            "attraction:suzhou:16"
+          ],
+          "adopted_core": [
+            "attraction:suzhou:4",
+            "attraction:suzhou:16"
+          ]
+        },
+        {
+          "day": 2,
+          "proposed_core": [
+            "attraction:suzhou:1",
+            "attraction:suzhou:2",
+            "attraction:suzhou:52"
+          ],
+          "adopted_core": [
+            "attraction:suzhou:1",
+            "attraction:suzhou:2",
+            "attraction:suzhou:52"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4bf4814c70b0da81e44b502b",
+      "sketch_id": "48858b3273ea2ededebc1cd3",
+      "source": "model",
+      "itinerary": {
+        "people_number": 2,
+        "start_city": "南京",
+        "target_city": "苏州",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "07:10",
+                "end_time": "10:11",
+                "start": "南京站",
+                "end": "苏州站",
+                "price": 75.63,
+                "cost": 151.26,
+                "tickets": 2,
+                "transports": [],
+                "TrainID": "K784"
+              },
+              {
+                "position": "狮子林",
+                "type": "attraction",
+                "price": 40.0,
+                "cost": 80.0,
+                "start_time": "10:14",
+                "end_time": "11:14",
+                "transports": [
+                  {
+                    "start": "苏州站",
+                    "end": "狮子林",
+                    "mode": "taxi",
+                    "start_time": "10:11",
+                    "end_time": "10:14",
+                    "cost": 13.01,
+                    "distance": 2.37,
+                    "price": 13.01,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "苏州书香府邸平江府·木香中餐厅",
+                "type": "lunch",
+                "price": 125.0,
+                "cost": 250.0,
+                "start_time": "11:15",
+                "end_time": "12:15",
+                "transports": [
+                  {
+                    "start": "狮子林",
+                    "end": "苏州书香府邸平江府·木香中餐厅",
+                    "mode": "taxi",
+                    "start_time": "11:14",
+                    "end_time": "11:15",
+                    "cost": 11.0,
+                    "distance": 0.88,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "苏州古运河游船(相门码头)",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "12:16",
+                "end_time": "15:16",
+                "transports": [
+                  {
+                    "start": "苏州书香府邸平江府·木香中餐厅",
+                    "end": "苏州古运河游船(相门码头)",
+                    "mode": "taxi",
+                    "start_time": "12:15",
+                    "end_time": "12:16",
+                    "cost": 11.0,
+                    "distance": 1.29,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "新聚丰菜馆(太监弄店)",
+                "type": "dinner",
+                "price": 192.0,
+                "cost": 384.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "苏州古运河游船(相门码头)",
+                    "end": "新聚丰菜馆(太监弄店)",
+                    "mode": "taxi",
+                    "start_time": "16:57",
+                    "end_time": "17:00",
+                    "cost": 12.47,
+                    "distance": 2.22,
+                    "price": 12.47,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "苏州古运河游船(齐门码头)",
+                "type": "attraction",
+                "price": 76.0,
+                "cost": 152.0,
+                "start_time": "18:04",
+                "end_time": "19:04",
+                "transports": [
+                  {
+                    "start": "新聚丰菜馆(太监弄店)",
+                    "end": "苏州古运河游船(齐门码头)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:04",
+                    "cost": 14.96,
+                    "distance": 2.93,
+                    "price": 14.96,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+                "type": "accommodation",
+                "price": 225.0,
+                "cost": 225.0,
+                "rooms": 1,
+                "start_time": "19:13",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "苏州古运河游船(齐门码头)",
+                    "end": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+                    "mode": "taxi",
+                    "start_time": "19:04",
+                    "end_time": "19:13",
+                    "cost": 27.53,
+                    "distance": 6.52,
+                    "price": 27.53,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 2
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "枫桥景区",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "08:30",
+                "end_time": "10:00",
+                "transports": [
+                  {
+                    "start": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+                    "end": "枫桥景区",
+                    "mode": "walk",
+                    "start_time": "08:30",
+                    "end_time": "08:30",
+                    "cost": 0.0,
+                    "distance": 0.07561331309740528,
+                    "price": 0.0
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "裕面堂·精品苏式面馆(石路店)",
+                "type": "lunch",
+                "price": 128.0,
+                "cost": 256.0,
+                "start_time": "11:00",
+                "end_time": "12:00",
+                "transports": [
+                  {
+                    "start": "枫桥景区",
+                    "end": "裕面堂·精品苏式面馆(石路店)",
+                    "mode": "taxi",
+                    "start_time": "10:00",
+                    "end_time": "10:04",
+                    "cost": 15.5,
+                    "distance": 3.09,
+                    "price": 15.5,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "苏州古运河游船（胥门码头）",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "12:02",
+                "end_time": "13:02",
+                "transports": [
+                  {
+                    "start": "裕面堂·精品苏式面馆(石路店)",
+                    "end": "苏州古运河游船（胥门码头）",
+                    "mode": "taxi",
+                    "start_time": "12:00",
+                    "end_time": "12:02",
+                    "cost": 11.0,
+                    "distance": 1.54,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "寒山寺",
+                "type": "attraction",
+                "price": 18.0,
+                "cost": 36.0,
+                "start_time": "13:08",
+                "end_time": "14:08",
+                "transports": [
+                  {
+                    "start": "苏州古运河游船（胥门码头）",
+                    "end": "寒山寺",
+                    "mode": "taxi",
+                    "start_time": "13:02",
+                    "end_time": "13:08",
+                    "cost": 19.89,
+                    "distance": 4.34,
+                    "price": 19.89,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "type": "train",
+                "start_time": "17:58",
+                "end_time": "21:48",
+                "start": "苏州站",
+                "end": "南京站",
+                "price": 75.63,
+                "cost": 151.26,
+                "tickets": 2,
+                "transports": [
+                  {
+                    "start": "寒山寺",
+                    "end": "苏州站",
+                    "mode": "taxi",
+                    "start_time": "16:53",
+                    "end_time": "16:58",
+                    "cost": 17.72,
+                    "distance": 3.72,
+                    "price": 17.72,
+                    "cars": 1
+                  }
+                ],
+                "TrainID": "K48"
+              }
+            ]
+          }
+        ]
+      },
+      "validation": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 1839.6,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "K784",
+              "records": [
+                {
+                  "id": "南京:苏州:train:43:K784",
+                  "mode": "train",
+                  "service": "K784",
+                  "train_type": "快速",
+                  "from": "南京站",
+                  "to": "苏州站",
+                  "departure": "07:10",
+                  "arrival": "10:11",
+                  "source_duration_hours": 3.62,
+                  "duration_minutes": 217,
+                  "fare": {
+                    "value": 75.63,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_苏州.json",
+                    "sha256": "0eb4eef9c2480daad3eeb4d1ae7a117ea6ae2b30a43c6d550917f50444240cce",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K784",
+                      "From": "南京站",
+                      "To": "苏州站",
+                      "BeginTime": "07:10"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "K48",
+              "records": [
+                {
+                  "id": "苏州:南京:train:214:K48",
+                  "mode": "train",
+                  "service": "K48",
+                  "train_type": "快速",
+                  "from": "苏州站",
+                  "to": "南京站",
+                  "departure": "17:58",
+                  "arrival": "21:48",
+                  "source_duration_hours": 3.9,
+                  "duration_minutes": 234,
+                  "fare": {
+                    "value": 75.63,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_苏州_to_南京.json",
+                    "sha256": "6dcd38429293240ee92e800db3eaa28a307d1160acdf9497add0dd8f27319c79",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K48",
+                      "From": "苏州站",
+                      "To": "南京站",
+                      "BeginTime": "17:58"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:suzhou:288",
+              "name": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/suzhou/accommodations.csv",
+                "sha256": "94ea0c421cef50b1c7a869d8e389ef935b160aa94d5721fdec82443f6cd83088",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 288,
+                "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+              },
+              "features": {
+                "values": [
+                  "免费停车"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "免费停车"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 2.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:suzhou:1",
+            "attraction:suzhou:170",
+            "attraction:suzhou:180",
+            "attraction:suzhou:2",
+            "attraction:suzhou:230",
+            "attraction:suzhou:4"
+          ]
+        }
+      },
+      "quality": {
+        "total_cost_cny": 1839.6,
+        "city_transit_minutes": 38,
+        "access_walk_minutes": 0,
+        "visit_minutes": 510,
+        "distinct_attractions": 6
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "狮子林",
+          "id": "attraction:suzhou:4",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+            "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 4,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "园林"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "苏州书香府邸平江府·木香中餐厅",
+          "id": "restaurant:suzhou:11",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+            "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 11,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "苏州古运河游船(相门码头)",
+          "id": "attraction:suzhou:170",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+            "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 170,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "新聚丰菜馆(太监弄店)",
+          "id": "restaurant:suzhou:8",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+            "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 8,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "苏州古运河游船(齐门码头)",
+          "id": "attraction:suzhou:180",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+            "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 180,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+          "id": "accommodation:suzhou:288",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/suzhou/accommodations.csv",
+            "sha256": "94ea0c421cef50b1c7a869d8e389ef935b160aa94d5721fdec82443f6cd83088",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 288,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "免费停车"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "枫桥景区",
+          "id": "attraction:suzhou:2",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+            "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "文化旅游区"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "裕面堂·精品苏式面馆(石路店)",
+          "id": "restaurant:suzhou:6",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+            "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 6,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "小吃"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "苏州古运河游船（胥门码头）",
+          "id": "attraction:suzhou:230",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+            "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 230,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "寒山寺",
+          "id": "attraction:suzhou:1",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+            "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 1,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "历史古迹"
+          ]
+        }
+      ],
+      "adoption": [
+        {
+          "day": 1,
+          "proposed_core": [
+            "attraction:suzhou:0",
+            "attraction:suzhou:4",
+            "attraction:suzhou:170"
+          ],
+          "adopted_core": [
+            "attraction:suzhou:4",
+            "attraction:suzhou:170"
+          ]
+        },
+        {
+          "day": 2,
+          "proposed_core": [
+            "attraction:suzhou:1",
+            "attraction:suzhou:2",
+            "attraction:suzhou:230"
+          ],
+          "adopted_core": [
+            "attraction:suzhou:1",
+            "attraction:suzhou:2",
+            "attraction:suzhou:230"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54efe029866ddc76fd5ef1af",
+      "sketch_id": "e37c34d47a91dada9c963e83",
+      "source": "program",
+      "itinerary": {
+        "people_number": 2,
+        "start_city": "南京",
+        "target_city": "苏州",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "07:10",
+                "end_time": "10:11",
+                "start": "南京站",
+                "end": "苏州站",
+                "price": 75.63,
+                "cost": 151.26,
+                "tickets": 2,
+                "transports": [],
+                "TrainID": "K784"
+              },
+              {
+                "position": "苏州古运河游船(山塘街白居易码头)",
+                "type": "attraction",
+                "price": 95.0,
+                "cost": 190.0,
+                "start_time": "10:22",
+                "end_time": "12:22",
+                "transports": [
+                  {
+                    "start": "苏州站",
+                    "end": "苏州古运河游船(山塘街白居易码头)",
+                    "mode": "walk",
+                    "start_time": "10:11",
+                    "end_time": "10:22",
+                    "cost": 0.0,
+                    "distance": 0.9268470316271624,
+                    "price": 0.0
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "王氏林记烧饼(双塔总店)",
+                "type": "lunch",
+                "price": 9.0,
+                "cost": 18.0,
+                "start_time": "12:43",
+                "end_time": "13:43",
+                "transports": [
+                  {
+                    "start": "苏州古运河游船(山塘街白居易码头)",
+                    "end": "北寺塔-地铁站",
+                    "mode": "walk",
+                    "start_time": "12:22",
+                    "end_time": "12:32",
+                    "cost": 0.0,
+                    "distance": 0.84,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "北寺塔-地铁站",
+                    "end": "望星桥苏大-地铁站",
+                    "mode": "metro",
+                    "start_time": "12:32",
+                    "end_time": "12:38",
+                    "cost": 4.0,
+                    "distance": 3.46,
+                    "price": 2.0,
+                    "tickets": 2
+                  },
+                  {
+                    "start": "望星桥苏大-地铁站",
+                    "end": "王氏林记烧饼(双塔总店)",
+                    "mode": "walk",
+                    "start_time": "12:38",
+                    "end_time": "12:43",
+                    "cost": 0.0,
+                    "distance": 0.42,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "老王蛋饼(书院巷店)",
+                "type": "dinner",
+                "price": 10.0,
+                "cost": 20.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "王氏林记烧饼(双塔总店)",
+                    "end": "望星桥苏大-地铁站",
+                    "mode": "walk",
+                    "start_time": "16:47",
+                    "end_time": "16:52",
+                    "cost": 0.0,
+                    "distance": 0.42,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "望星桥苏大-地铁站",
+                    "end": "三元坊-地铁站",
+                    "mode": "metro",
+                    "start_time": "16:52",
+                    "end_time": "16:57",
+                    "cost": 4.0,
+                    "distance": 2.62,
+                    "price": 2.0,
+                    "tickets": 2
+                  },
+                  {
+                    "start": "三元坊-地铁站",
+                    "end": "老王蛋饼(书院巷店)",
+                    "mode": "walk",
+                    "start_time": "16:57",
+                    "end_time": "17:00",
+                    "cost": 0.0,
+                    "distance": 0.3,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+                "type": "accommodation",
+                "price": 225.0,
+                "cost": 225.0,
+                "rooms": 1,
+                "start_time": "18:31",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "老王蛋饼(书院巷店)",
+                    "end": "三元坊-地铁站",
+                    "mode": "walk",
+                    "start_time": "18:00",
+                    "end_time": "18:03",
+                    "cost": 0.0,
+                    "distance": 0.3,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "三元坊-地铁站",
+                    "end": "西环路-地铁站",
+                    "mode": "metro",
+                    "start_time": "18:03",
+                    "end_time": "18:13",
+                    "cost": 6.0,
+                    "distance": 5.18,
+                    "price": 3.0,
+                    "tickets": 2
+                  },
+                  {
+                    "start": "西环路-地铁站",
+                    "end": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+                    "mode": "walk",
+                    "start_time": "18:13",
+                    "end_time": "18:31",
+                    "cost": 0.0,
+                    "distance": 1.54,
+                    "price": 0.0
+                  }
+                ],
+                "room_type": 2
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "拙政园",
+                "type": "attraction",
+                "price": 80.0,
+                "cost": 160.0,
+                "start_time": "09:11",
+                "end_time": "10:41",
+                "transports": [
+                  {
+                    "start": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+                    "end": "西环路-地铁站",
+                    "mode": "walk",
+                    "start_time": "08:30",
+                    "end_time": "08:48",
+                    "cost": 0.0,
+                    "distance": 1.54,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "西环路-地铁站",
+                    "end": "梅巷-地铁站",
+                    "mode": "metro",
+                    "start_time": "08:48",
+                    "end_time": "09:03",
+                    "cost": 6.0,
+                    "distance": 7.81,
+                    "price": 3.0,
+                    "tickets": 2
+                  },
+                  {
+                    "start": "梅巷-地铁站",
+                    "end": "拙政园",
+                    "mode": "walk",
+                    "start_time": "09:03",
+                    "end_time": "09:11",
+                    "cost": 0.0,
+                    "distance": 0.75,
+                    "price": 0.0
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "老客满蛋饼",
+                "type": "lunch",
+                "price": 11.0,
+                "cost": 22.0,
+                "start_time": "11:01",
+                "end_time": "12:01",
+                "transports": [
+                  {
+                    "start": "拙政园",
+                    "end": "梅巷-地铁站",
+                    "mode": "walk",
+                    "start_time": "10:41",
+                    "end_time": "10:49",
+                    "cost": 0.0,
+                    "distance": 0.75,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "梅巷-地铁站",
+                    "end": "望星桥苏大-地铁站",
+                    "mode": "metro",
+                    "start_time": "10:49",
+                    "end_time": "10:56",
+                    "cost": 4.0,
+                    "distance": 3.89,
+                    "price": 2.0,
+                    "tickets": 2
+                  },
+                  {
+                    "start": "望星桥苏大-地铁站",
+                    "end": "老客满蛋饼",
+                    "mode": "walk",
+                    "start_time": "10:56",
+                    "end_time": "11:01",
+                    "cost": 0.0,
+                    "distance": 0.45,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "type": "train",
+                "start_time": "17:58",
+                "end_time": "21:48",
+                "start": "苏州站",
+                "end": "南京站",
+                "price": 75.63,
+                "cost": 151.26,
+                "tickets": 2,
+                "transports": [
+                  {
+                    "start": "老客满蛋饼",
+                    "end": "望星桥苏大-地铁站",
+                    "mode": "walk",
+                    "start_time": "16:43",
+                    "end_time": "16:48",
+                    "cost": 0.0,
+                    "distance": 0.45,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "望星桥苏大-地铁站",
+                    "end": "苏州火车站-地铁站",
+                    "mode": "metro",
+                    "start_time": "16:48",
+                    "end_time": "16:57",
+                    "cost": 6.0,
+                    "distance": 4.92,
+                    "price": 3.0,
+                    "tickets": 2
+                  },
+                  {
+                    "start": "苏州火车站-地铁站",
+                    "end": "苏州站",
+                    "mode": "walk",
+                    "start_time": "16:57",
+                    "end_time": "16:58",
+                    "cost": 0.0,
+                    "distance": 0.13,
+                    "price": 0.0
+                  }
+                ],
+                "TrainID": "K48"
+              }
+            ]
+          }
+        ]
+      },
+      "validation": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 967.52,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "K784",
+              "records": [
+                {
+                  "id": "南京:苏州:train:43:K784",
+                  "mode": "train",
+                  "service": "K784",
+                  "train_type": "快速",
+                  "from": "南京站",
+                  "to": "苏州站",
+                  "departure": "07:10",
+                  "arrival": "10:11",
+                  "source_duration_hours": 3.62,
+                  "duration_minutes": 217,
+                  "fare": {
+                    "value": 75.63,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_苏州.json",
+                    "sha256": "0eb4eef9c2480daad3eeb4d1ae7a117ea6ae2b30a43c6d550917f50444240cce",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K784",
+                      "From": "南京站",
+                      "To": "苏州站",
+                      "BeginTime": "07:10"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "K48",
+              "records": [
+                {
+                  "id": "苏州:南京:train:214:K48",
+                  "mode": "train",
+                  "service": "K48",
+                  "train_type": "快速",
+                  "from": "苏州站",
+                  "to": "南京站",
+                  "departure": "17:58",
+                  "arrival": "21:48",
+                  "source_duration_hours": 3.9,
+                  "duration_minutes": 234,
+                  "fare": {
+                    "value": 75.63,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_苏州_to_南京.json",
+                    "sha256": "6dcd38429293240ee92e800db3eaa28a307d1160acdf9497add0dd8f27319c79",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K48",
+                      "From": "苏州站",
+                      "To": "南京站",
+                      "BeginTime": "17:58"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:suzhou:288",
+              "name": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/suzhou/accommodations.csv",
+                "sha256": "94ea0c421cef50b1c7a869d8e389ef935b160aa94d5721fdec82443f6cd83088",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 288,
+                "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+              },
+              "features": {
+                "values": [
+                  "免费停车"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "免费停车"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 2.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:suzhou:0",
+            "attraction:suzhou:16"
+          ]
+        }
+      },
+      "quality": {
+        "total_cost_cny": 967.52,
+        "city_transit_minutes": 152,
+        "access_walk_minutes": 100,
+        "visit_minutes": 210,
+        "distinct_attractions": 2
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "苏州古运河游船(山塘街白居易码头)",
+          "id": "attraction:suzhou:16",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+            "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 16,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "王氏林记烧饼(双塔总店)",
+          "id": "restaurant:suzhou:172",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+            "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 172,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "小吃"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "老王蛋饼(书院巷店)",
+          "id": "restaurant:suzhou:81",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+            "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 81,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "小吃"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+          "id": "accommodation:suzhou:288",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/suzhou/accommodations.csv",
+            "sha256": "94ea0c421cef50b1c7a869d8e389ef935b160aa94d5721fdec82443f6cd83088",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 288,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "免费停车"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "拙政园",
+          "id": "attraction:suzhou:0",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+            "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 0,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "园林"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "老客满蛋饼",
+          "id": "restaurant:suzhou:66",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+            "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 66,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "小吃"
+          ]
+        }
+      ],
+      "adoption": [
+        {
+          "day": 1,
+          "proposed_core": [
+            "attraction:suzhou:16"
+          ],
+          "adopted_core": [
+            "attraction:suzhou:16"
+          ]
+        },
+        {
+          "day": 2,
+          "proposed_core": [
+            "attraction:suzhou:0"
+          ],
+          "adopted_core": [
+            "attraction:suzhou:0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "67f154171e18c7deee019238",
+      "sketch_id": "e37c34d47a91dada9c963e83",
+      "source": "program",
+      "itinerary": {
+        "people_number": 2,
+        "start_city": "南京",
+        "target_city": "苏州",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "07:10",
+                "end_time": "10:11",
+                "start": "南京站",
+                "end": "苏州站",
+                "price": 75.63,
+                "cost": 151.26,
+                "tickets": 2,
+                "transports": [],
+                "TrainID": "K784"
+              },
+              {
+                "position": "苏州古运河游船(山塘街白居易码头)",
+                "type": "attraction",
+                "price": 95.0,
+                "cost": 190.0,
+                "start_time": "10:12",
+                "end_time": "12:12",
+                "transports": [
+                  {
+                    "start": "苏州站",
+                    "end": "苏州古运河游船(山塘街白居易码头)",
+                    "mode": "taxi",
+                    "start_time": "10:11",
+                    "end_time": "10:12",
+                    "cost": 11.0,
+                    "distance": 0.93,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "孙盛兴奥灶面馆(山塘街店)",
+                "type": "lunch",
+                "price": 57.0,
+                "cost": 114.0,
+                "start_time": "12:13",
+                "end_time": "13:13",
+                "transports": [
+                  {
+                    "start": "苏州古运河游船(山塘街白居易码头)",
+                    "end": "孙盛兴奥灶面馆(山塘街店)",
+                    "mode": "taxi",
+                    "start_time": "12:12",
+                    "end_time": "12:13",
+                    "cost": 11.0,
+                    "distance": 0.97,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "五德居",
+                "type": "dinner",
+                "price": 33.0,
+                "cost": 66.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "孙盛兴奥灶面馆(山塘街店)",
+                    "end": "五德居",
+                    "mode": "taxi",
+                    "start_time": "13:13",
+                    "end_time": "13:13",
+                    "cost": 11.0,
+                    "distance": 0.25,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+                "type": "accommodation",
+                "price": 225.0,
+                "cost": 225.0,
+                "rooms": 1,
+                "start_time": "18:04",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "五德居",
+                    "end": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:04",
+                    "cost": 15.6,
+                    "distance": 3.12,
+                    "price": 15.6,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 2
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "拙政园",
+                "type": "attraction",
+                "price": 80.0,
+                "cost": 160.0,
+                "start_time": "08:39",
+                "end_time": "10:09",
+                "transports": [
+                  {
+                    "start": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+                    "end": "拙政园",
+                    "mode": "taxi",
+                    "start_time": "08:30",
+                    "end_time": "08:39",
+                    "cost": 26.16,
+                    "distance": 6.13,
+                    "price": 26.16,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "藏书小朱羊肉(桃花坞店)",
+                "type": "lunch",
+                "price": 69.0,
+                "cost": 138.0,
+                "start_time": "11:00",
+                "end_time": "12:00",
+                "transports": [
+                  {
+                    "start": "拙政园",
+                    "end": "藏书小朱羊肉(桃花坞店)",
+                    "mode": "taxi",
+                    "start_time": "10:09",
+                    "end_time": "10:11",
+                    "cost": 11.39,
+                    "distance": 1.91,
+                    "price": 11.39,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "type": "train",
+                "start_time": "17:58",
+                "end_time": "21:48",
+                "start": "苏州站",
+                "end": "南京站",
+                "price": 75.63,
+                "cost": 151.26,
+                "tickets": 2,
+                "transports": [
+                  {
+                    "start": "藏书小朱羊肉(桃花坞店)",
+                    "end": "苏州站",
+                    "mode": "taxi",
+                    "start_time": "12:00",
+                    "end_time": "12:01",
+                    "cost": 11.0,
+                    "distance": 1.24,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "TrainID": "K48"
+              }
+            ]
+          }
+        ]
+      },
+      "validation": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 1292.67,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "K784",
+              "records": [
+                {
+                  "id": "南京:苏州:train:43:K784",
+                  "mode": "train",
+                  "service": "K784",
+                  "train_type": "快速",
+                  "from": "南京站",
+                  "to": "苏州站",
+                  "departure": "07:10",
+                  "arrival": "10:11",
+                  "source_duration_hours": 3.62,
+                  "duration_minutes": 217,
+                  "fare": {
+                    "value": 75.63,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_苏州.json",
+                    "sha256": "0eb4eef9c2480daad3eeb4d1ae7a117ea6ae2b30a43c6d550917f50444240cce",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K784",
+                      "From": "南京站",
+                      "To": "苏州站",
+                      "BeginTime": "07:10"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "K48",
+              "records": [
+                {
+                  "id": "苏州:南京:train:214:K48",
+                  "mode": "train",
+                  "service": "K48",
+                  "train_type": "快速",
+                  "from": "苏州站",
+                  "to": "南京站",
+                  "departure": "17:58",
+                  "arrival": "21:48",
+                  "source_duration_hours": 3.9,
+                  "duration_minutes": 234,
+                  "fare": {
+                    "value": 75.63,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_苏州_to_南京.json",
+                    "sha256": "6dcd38429293240ee92e800db3eaa28a307d1160acdf9497add0dd8f27319c79",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K48",
+                      "From": "苏州站",
+                      "To": "南京站",
+                      "BeginTime": "17:58"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:suzhou:288",
+              "name": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/suzhou/accommodations.csv",
+                "sha256": "94ea0c421cef50b1c7a869d8e389ef935b160aa94d5721fdec82443f6cd83088",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 288,
+                "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+              },
+              "features": {
+                "values": [
+                  "免费停车"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "免费停车"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 2.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:suzhou:0",
+            "attraction:suzhou:16"
+          ]
+        },
+        "hard_requirements": []
+      },
+      "quality": {
+        "total_cost_cny": 1292.67,
+        "city_transit_minutes": 18,
+        "access_walk_minutes": 0,
+        "visit_minutes": 210,
+        "distinct_attractions": 2,
+        "cost_breakdown_cny": {
+          "intercity": 302.52,
+          "admission": 350.0,
+          "meals": 318.0,
+          "lodging": 225.0,
+          "city_transit": 97.15
+        },
+        "meal_cost_cny": 318.0,
+        "lodging_cost_cny": 225.0,
+        "meal_share": 0.246,
+        "meal_access_minutes": 1.0,
+        "highest_cost_meal": {
+          "day": 2,
+          "name": "藏书小朱羊肉(桃花坞店)",
+          "cost_cny": 138.0,
+          "pax_cny": 69.0,
+          "approach_minutes": 2
+        },
+        "peak_daily_city_transit_minutes": 12,
+        "terminal_access_minutes": 2,
+        "other_city_transit_minutes": 16,
+        "longest_transfer_minutes": 9,
+        "days": [
+          {
+            "day": 1,
+            "visit_minutes": 120,
+            "city_transit_minutes": 6,
+            "access_walk_minutes": 0,
+            "attractions": 1,
+            "longest_transfer_minutes": 4,
+            "terminal_access_minutes": 1,
+            "other_city_transit_minutes": 5
+          },
+          {
+            "day": 2,
+            "visit_minutes": 90,
+            "city_transit_minutes": 12,
+            "access_walk_minutes": 0,
+            "attractions": 1,
+            "longest_transfer_minutes": 9,
+            "terminal_access_minutes": 1,
+            "other_city_transit_minutes": 11
+          }
+        ]
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "苏州古运河游船(山塘街白居易码头)",
+          "id": "attraction:suzhou:16",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+            "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 16,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "孙盛兴奥灶面馆(山塘街店)",
+          "id": "restaurant:suzhou:7",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+            "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 7,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "小吃"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "五德居",
+          "id": "restaurant:suzhou:75",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+            "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 75,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+          "id": "accommodation:suzhou:288",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/suzhou/accommodations.csv",
+            "sha256": "94ea0c421cef50b1c7a869d8e389ef935b160aa94d5721fdec82443f6cd83088",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 288,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "免费停车"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "拙政园",
+          "id": "attraction:suzhou:0",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+            "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 0,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "园林"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "藏书小朱羊肉(桃花坞店)",
+          "id": "restaurant:suzhou:316",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+            "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 316,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        }
+      ],
+      "adoption": [
+        {
+          "day": 1,
+          "proposed_core": [
+            "attraction:suzhou:16"
+          ],
+          "adopted_core": [
+            "attraction:suzhou:16"
+          ]
+        },
+        {
+          "day": 2,
+          "proposed_core": [
+            "attraction:suzhou:0"
+          ],
+          "adopted_core": [
+            "attraction:suzhou:0"
+          ]
+        }
+      ],
+      "meal_refined_from": "6e7d6c4cae4248b40a3d0b3f"
+    }
+  ],
+  "checked": [
+    {
+      "sketch_id": "e37c34d47a91dada9c963e83",
+      "passed": true,
+      "issues": [],
+      "seconds": 0.08382069999061059
+    },
+    {
+      "sketch_id": "581dd1d41eb51100593ce75d",
+      "passed": true,
+      "issues": [],
+      "seconds": 0.05416720001085196
+    },
+    {
+      "sketch_id": "135f95ab50566bd9944ece98",
+      "passed": true,
+      "issues": [],
+      "seconds": 0.06016160000581294
+    },
+    {
+      "sketch_id": "48858b3273ea2ededebc1cd3",
+      "passed": true,
+      "issues": [],
+      "seconds": 0.0612435000075493
+    },
+    {
+      "sketch_id": "e37c34d47a91dada9c963e83",
+      "passed": true,
+      "issues": [],
+      "seconds": 0.12355570000363514
+    },
+    {
+      "sketch_id": "581dd1d41eb51100593ce75d",
+      "passed": true,
+      "issues": [],
+      "seconds": 0.09888459999638144
+    }
+  ],
+  "diagnostics": [
+    {
+      "sketch_id": "e37c34d47a91dada9c963e83",
+      "source": "program",
+      "slice_seconds": 4.8,
+      "metrics": {
+        "seconds": 0.3497328999947058,
+        "route_calls": 87,
+        "attempts": 1,
+        "candidates": 1,
+        "budget_exhausted": false
+      },
+      "reasons": {},
+      "meal_rejections": {},
+      "first_meal_failure": null
+    },
+    {
+      "sketch_id": "581dd1d41eb51100593ce75d",
+      "source": "program",
+      "slice_seconds": 5.9125,
+      "metrics": {
+        "seconds": 0.20051339999190532,
+        "route_calls": 93,
+        "attempts": 1,
+        "candidates": 1,
+        "budget_exhausted": false
+      },
+      "reasons": {},
+      "meal_rejections": {},
+      "first_meal_failure": null
+    },
+    {
+      "sketch_id": "135f95ab50566bd9944ece98",
+      "source": "model",
+      "slice_seconds": 6.0,
+      "metrics": {
+        "seconds": 0.2532991000043694,
+        "route_calls": 120,
+        "attempts": 1,
+        "candidates": 1,
+        "budget_exhausted": false
+      },
+      "reasons": {},
+      "meal_rejections": {},
+      "first_meal_failure": null
+    },
+    {
+      "sketch_id": "48858b3273ea2ededebc1cd3",
+      "source": "model",
+      "slice_seconds": 6.0,
+      "metrics": {
+        "seconds": 0.2548357999912696,
+        "route_calls": 115,
+        "attempts": 1,
+        "candidates": 1,
+        "budget_exhausted": false
+      },
+      "reasons": {},
+      "meal_rejections": {},
+      "first_meal_failure": null
+    },
+    {
+      "sketch_id": "e37c34d47a91dada9c963e83",
+      "source": "program",
+      "slice_seconds": 3.0,
+      "metrics": {
+        "seconds": 0.2620840000017779,
+        "route_calls": 65,
+        "attempts": 1,
+        "candidates": 1,
+        "budget_exhausted": false
+      },
+      "reasons": {},
+      "meal_rejections": {},
+      "first_meal_failure": null
+    },
+    {
+      "sketch_id": "581dd1d41eb51100593ce75d",
+      "source": "program",
+      "slice_seconds": 3.0,
+      "metrics": {
+        "seconds": 0.2320828999945661,
+        "route_calls": 78,
+        "attempts": 1,
+        "candidates": 1,
+        "budget_exhausted": false
+      },
+      "reasons": {},
+      "meal_rejections": {},
+      "first_meal_failure": null
+    }
+  ],
+  "first_verified_seconds": 2.7641622999944957,
+  "planning_seconds": 4.023908599992865,
+  "preparation_seconds": 2.4700050999963423,
+  "search_seconds": 1.5539034999965224,
+  "verification_seconds": 0.48183330001484137,
+  "route_calls": 558,
+  "model_calls": 0
+}

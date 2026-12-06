@@ -1,0 +1,191 @@
+{
+  "schema_version": "trip_sketch_v1",
+  "snapshot_id": "953ab4f7e5437dece05a38e0d538d653526e6d0fa01f80f728d28d061cc57283",
+  "request_id": "7ca742c539e54435bfe16e4daf0d71dd",
+  "request_revision": 1,
+  "state": "ready_for_trial",
+  "fixed_appointments": [],
+  "issues": [],
+  "sketches": [
+    {
+      "id": "2a96a3b72e0ff97f33d74a8d",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:xiamen:194961818784519",
+            "attraction:xiamen:203143007676623"
+          ],
+          "alternative_ids": [
+            "attraction:xiamen:165511573851304",
+            "attraction:xiamen:155680731809938"
+          ],
+          "restaurant_ids": [
+            "restaurant:xiamen:235721631278506",
+            "restaurant:xiamen:94480642414157"
+          ],
+          "lodging_ids": [
+            "accommodation:xiamen:236518648794745",
+            "accommodation:xiamen:31868108174272"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:xiamen:155680731809938",
+            "attraction:xiamen:30438949398486"
+          ],
+          "alternative_ids": [
+            "attraction:xiamen:165511573851304",
+            "attraction:xiamen:216163219282179"
+          ],
+          "restaurant_ids": [
+            "restaurant:xiamen:235721631278506",
+            "restaurant:xiamen:94480642414157"
+          ],
+          "lodging_ids": [
+            "accommodation:xiamen:31868108174272",
+            "accommodation:xiamen:236518648794745"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [
+            "attraction:xiamen:165511573851304"
+          ],
+          "alternative_ids": [
+            "attraction:xiamen:216163219282179",
+            "attraction:xiamen:228597371954287"
+          ],
+          "restaurant_ids": [
+            "restaurant:xiamen:235721631278506",
+            "restaurant:xiamen:94480642414157"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "named_goals_and_geographic_proximity",
+      "goal_evidence": []
+    },
+    {
+      "id": "cf95d1465f2bd7c0aedef30a",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:xiamen:155680731809938",
+            "attraction:xiamen:194961818784519"
+          ],
+          "alternative_ids": [
+            "attraction:xiamen:203143007676623",
+            "attraction:xiamen:30438949398486"
+          ],
+          "restaurant_ids": [
+            "restaurant:xiamen:235721631278506",
+            "restaurant:xiamen:94480642414157"
+          ],
+          "lodging_ids": [
+            "accommodation:xiamen:31868108174272",
+            "accommodation:xiamen:236518648794745"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:xiamen:165511573851304",
+            "attraction:xiamen:216163219282179"
+          ],
+          "alternative_ids": [
+            "attraction:xiamen:203143007676623",
+            "attraction:xiamen:228597371954287"
+          ],
+          "restaurant_ids": [
+            "restaurant:xiamen:235721631278506",
+            "restaurant:xiamen:94480642414157"
+          ],
+          "lodging_ids": [
+            "accommodation:xiamen:236518648794745",
+            "accommodation:xiamen:31868108174272"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [
+            "attraction:xiamen:30438949398486"
+          ],
+          "alternative_ids": [
+            "attraction:xiamen:270739968555340",
+            "attraction:xiamen:109516666595107"
+          ],
+          "restaurant_ids": [
+            "restaurant:xiamen:168254621507712",
+            "restaurant:xiamen:277852022898045"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "named_goals_and_geographic_proximity",
+      "goal_evidence": []
+    }
+  ],
+  "model": {
+    "attempts": 0,
+    "elapsed_seconds": 0,
+    "usage": {},
+    "error": null,
+    "name": null,
+    "draft": null,
+    "rejected": []
+  },
+  "regional_alternative": {
+    "id": "7d80664d7c5fd95e2209272e",
+    "source": "nearby_regions",
+    "days": [
+      {
+        "day": 1,
+        "core_ids": [
+          "attraction:xiamen:155680731809938"
+        ],
+        "alternative_ids": [
+          "attraction:xiamen:194961818784519",
+          "attraction:xiamen:203143007676623"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:xiamen:236518648794745"
+        ]
+      },
+      {
+        "day": 2,
+        "core_ids": [
+          "attraction:xiamen:194961818784519",
+          "attraction:xiamen:203143007676623"
+        ],
+        "alternative_ids": [
+          "attraction:xiamen:165511573851304",
+          "attraction:xiamen:216163219282179"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:xiamen:236518648794745"
+        ]
+      },
+      {
+        "day": 3,
+        "core_ids": [
+          "attraction:xiamen:165511573851304"
+        ],
+        "alternative_ids": [
+          "attraction:xiamen:216163219282179",
+          "attraction:xiamen:228597371954287"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": []
+      }
+    ],
+    "basis": "daily_visit_clusters_and_shared_lodging",
+    "goal_evidence": []
+  }
+}

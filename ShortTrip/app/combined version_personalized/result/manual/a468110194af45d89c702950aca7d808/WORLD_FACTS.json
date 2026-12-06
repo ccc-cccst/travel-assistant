@@ -1,0 +1,3593 @@
+{
+  "schema_version": "world_snapshot_v1",
+  "selection_policy": "confirmed_trip_v1",
+  "data": {
+    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+    "profile": "xiamen12_historical_v20_completion",
+    "source": "installed_snapshot",
+    "live_lookup": false
+  },
+  "request_id": "39849aaa0834475eb457a755ffef3b38",
+  "request_revision": 1,
+  "origin": "广州",
+  "destination": "深圳",
+  "days": 2,
+  "people": 2,
+  "requested_start_date": "2026-11-22",
+  "requested_return_date": "2026-11-23",
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "origin_city",
+      "value": "广州",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      }
+    },
+    {
+      "id": "requirement-2",
+      "field": "destination_city",
+      "value": "深圳",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      }
+    },
+    {
+      "id": "requirement-3",
+      "field": "days",
+      "value": 2,
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": "day",
+      "source": {
+        "type": "form",
+        "path": "days"
+      }
+    },
+    {
+      "id": "requirement-4",
+      "field": "people",
+      "value": 2,
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": "person",
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      }
+    },
+    {
+      "id": "requirement-5",
+      "field": "start_date",
+      "value": "2026-11-22",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      }
+    },
+    {
+      "id": "requirement-6",
+      "field": "hotel",
+      "value": "深圳大梅沙京基洲际度假酒店",
+      "strength": "hard",
+      "operator": "select",
+      "scope": "lodging",
+      "unit": null,
+      "source": {
+        "type": "original_text",
+        "text": "住深圳大梅沙京基洲际度假酒店",
+        "start": 22,
+        "end": 36
+      }
+    }
+  ],
+  "place_groundings": [
+    {
+      "requirement_id": "requirement-6",
+      "status": "found",
+      "query": "深圳大梅沙京基洲际度假酒店",
+      "records": [
+        {
+          "id": "accommodation:shenzhen:106",
+          "kind": "accommodation",
+          "name": "深圳大梅沙京基洲际度假酒店",
+          "city": "深圳",
+          "aliases": [
+            {
+              "name": "InterContinental Shenzhen Dameisha Resort",
+              "source_id": "508",
+              "source_row_index": 508,
+              "evidence": "same_native_source_id_and_selected_fields",
+              "native_name": "深圳大梅沙京基洲际度假酒店",
+              "native_id": "127",
+              "source_zh_sha256": "5e0c0e401420c6fa4711893465c8afa4f05947390e350f243de3008c963d415b",
+              "source_en_sha256": "09bcf8d86cb1a7c4d601e6b1535304ae68e1065dac970e2d3b46aca8dc9dcca7"
+            }
+          ],
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shenzhen/accommodations.csv",
+            "sha256": "c8aa80ea68a4c4ab49224f501cb55cd3441b46f0cd1467c6953864cbf82cb522",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 106,
+            "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+          },
+          "supplemental_sources": {},
+          "location": {
+            "lat": 22.597504,
+            "lon": 114.314252,
+            "basis": "snapshot_reference"
+          },
+          "routable_in_snapshot": true,
+          "planning_catalog": true,
+          "tags": {
+            "values": [
+              "私人泳池"
+            ],
+            "source_field": "featurehoteltype",
+            "raw": "私人泳池"
+          },
+          "opening": {
+            "status": "not_applicable",
+            "windows_minutes": [],
+            "verified_for_date": false
+          },
+          "price": {
+            "value": 1418.0,
+            "currency": "CNY",
+            "unit": "per_room_per_night",
+            "status": "snapshot_reference",
+            "unit_basis": "benchmark_convention",
+            "source_status": "not_exposed_by_frozen_csv",
+            "source_context": null,
+            "usable_for_snapshot_budget": true,
+            "verified_for_date": false,
+            "inventory": "unknown"
+          },
+          "recommended_stay_hours": null,
+          "benchmark_bed_count": 2.0,
+          "missing_fields": []
+        }
+      ]
+    }
+  ],
+  "candidates": {
+    "attraction": [
+      {
+        "id": "attraction:shenzhen:0",
+        "kind": "attraction",
+        "name": "世界之窗",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Window of the World",
+            "source_id": "306",
+            "source_row_index": 306,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "世界之窗",
+            "native_id": "0",
+            "source_zh_sha256": "001aa18995b37403e63b24eb1ba38e9f7ae2ec8614c0a343809298f285d2317c",
+            "source_en_sha256": "ac985e4cc519866af5dc204ee68eec2ce682971363721af33baac173f7e9ffb1"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shenzhen/attractions.csv",
+          "sha256": "4b8aa4fa48e9a8e093490c4adcdb114872fa05d29462545cfd9573aaea44846a",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.540746,
+          "lon": 113.979399,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "游乐园/体育娱乐"
+          ],
+          "source_field": "type",
+          "raw": "游乐园/体育娱乐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              570,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:30",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 115.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:shenzhen:1",
+        "kind": "attraction",
+        "name": "锦绣中华民俗村",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Splendid China Folk Village",
+            "source_id": "307",
+            "source_row_index": 307,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "锦绣中华民俗村",
+            "native_id": "1",
+            "source_zh_sha256": "001aa18995b37403e63b24eb1ba38e9f7ae2ec8614c0a343809298f285d2317c",
+            "source_en_sha256": "ac985e4cc519866af5dc204ee68eec2ce682971363721af33baac173f7e9ffb1"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shenzhen/attractions.csv",
+          "sha256": "4b8aa4fa48e9a8e093490c4adcdb114872fa05d29462545cfd9573aaea44846a",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.537131,
+          "lon": 113.995003,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "文化旅游区"
+          ],
+          "source_field": "type",
+          "raw": "文化旅游区"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              600,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:00",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 69.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:shenzhen:2",
+        "kind": "attraction",
+        "name": "深圳平安金融中心云际观光层",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Ping An Finance Centre Sky-High Observation Deck in Shenzhen",
+            "source_id": "308",
+            "source_row_index": 308,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "深圳平安金融中心云际观光层",
+            "native_id": "2",
+            "source_zh_sha256": "001aa18995b37403e63b24eb1ba38e9f7ae2ec8614c0a343809298f285d2317c",
+            "source_en_sha256": "ac985e4cc519866af5dc204ee68eec2ce682971363721af33baac173f7e9ffb1"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shenzhen/attractions.csv",
+          "sha256": "4b8aa4fa48e9a8e093490c4adcdb114872fa05d29462545cfd9573aaea44846a",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.538844,
+          "lon": 114.062186,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "人文景观"
+          ],
+          "source_field": "type",
+          "raw": "人文景观"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              600,
+              1200
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:00",
+            "close": "20:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 180.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          1.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:shenzhen:3",
+        "kind": "attraction",
+        "name": "深圳欢乐谷",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Shenzhen Happy Valley",
+            "source_id": "309",
+            "source_row_index": 309,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "深圳欢乐谷",
+            "native_id": "3",
+            "source_zh_sha256": "001aa18995b37403e63b24eb1ba38e9f7ae2ec8614c0a343809298f285d2317c",
+            "source_en_sha256": "ac985e4cc519866af5dc204ee68eec2ce682971363721af33baac173f7e9ffb1"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shenzhen/attractions.csv",
+          "sha256": "4b8aa4fa48e9a8e093490c4adcdb114872fa05d29462545cfd9573aaea44846a",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.548012,
+          "lon": 113.986939,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "游乐园/体育娱乐"
+          ],
+          "source_field": "type",
+          "raw": "游乐园/体育娱乐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:00",
+            "close": "19:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 130.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          1.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:shenzhen:4",
+        "kind": "attraction",
+        "name": "深圳野生动物园",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Shenzhen Safari Park",
+            "source_id": "310",
+            "source_row_index": 310,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "深圳野生动物园",
+            "native_id": "4",
+            "source_zh_sha256": "001aa18995b37403e63b24eb1ba38e9f7ae2ec8614c0a343809298f285d2317c",
+            "source_en_sha256": "ac985e4cc519866af5dc204ee68eec2ce682971363721af33baac173f7e9ffb1"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shenzhen/attractions.csv",
+          "sha256": "4b8aa4fa48e9a8e093490c4adcdb114872fa05d29462545cfd9573aaea44846a",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.602723,
+          "lon": 113.97699,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "游乐园/体育娱乐"
+          ],
+          "source_field": "type",
+          "raw": "游乐园/体育娱乐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              570,
+              1080
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:30",
+            "close": "18:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 99.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.5,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:shenzhen:5",
+        "kind": "attraction",
+        "name": "东部华侨城",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Overseas Chinese Town East",
+            "source_id": "311",
+            "source_row_index": 311,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "东部华侨城",
+            "native_id": "5",
+            "source_zh_sha256": "001aa18995b37403e63b24eb1ba38e9f7ae2ec8614c0a343809298f285d2317c",
+            "source_en_sha256": "ac985e4cc519866af5dc204ee68eec2ce682971363721af33baac173f7e9ffb1"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shenzhen/attractions.csv",
+          "sha256": "4b8aa4fa48e9a8e093490c4adcdb114872fa05d29462545cfd9573aaea44846a",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.632382,
+          "lon": 114.294208,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "游乐园/体育娱乐"
+          ],
+          "source_field": "type",
+          "raw": "游乐园/体育娱乐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              570,
+              1080
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:30",
+            "close": "18:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 200.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.0,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:shenzhen:6",
+        "kind": "attraction",
+        "name": "欢乐港湾",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Happy Harbor",
+            "source_id": "312",
+            "source_row_index": 312,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "欢乐港湾",
+            "native_id": "6",
+            "source_zh_sha256": "001aa18995b37403e63b24eb1ba38e9f7ae2ec8614c0a343809298f285d2317c",
+            "source_en_sha256": "ac985e4cc519866af5dc204ee68eec2ce682971363721af33baac173f7e9ffb1"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shenzhen/attractions.csv",
+          "sha256": "4b8aa4fa48e9a8e093490c4adcdb114872fa05d29462545cfd9573aaea44846a",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.550112,
+          "lon": 113.888645,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "游乐园/体育娱乐"
+          ],
+          "source_field": "type",
+          "raw": "游乐园/体育娱乐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              630,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:30",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.0,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:shenzhen:7",
+        "kind": "attraction",
+        "name": "大梅沙海滨公园",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Dameisha Seaside Park",
+            "source_id": "313",
+            "source_row_index": 313,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "大梅沙海滨公园",
+            "native_id": "7",
+            "source_zh_sha256": "001aa18995b37403e63b24eb1ba38e9f7ae2ec8614c0a343809298f285d2317c",
+            "source_en_sha256": "ac985e4cc519866af5dc204ee68eec2ce682971363721af33baac173f7e9ffb1"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shenzhen/attractions.csv",
+          "sha256": "4b8aa4fa48e9a8e093490c4adcdb114872fa05d29462545cfd9573aaea44846a",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.598129,
+          "lon": 114.313955,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "公园"
+          ],
+          "source_field": "type",
+          "raw": "公园"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              420,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "07:00",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          2.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:shenzhen:8",
+        "kind": "attraction",
+        "name": "招商蛇口邮轮母港游览",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "China Merchants Shekou Cruise Home Port Tour",
+            "source_id": "314",
+            "source_row_index": 314,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "招商蛇口邮轮母港游览",
+            "native_id": "8",
+            "source_zh_sha256": "001aa18995b37403e63b24eb1ba38e9f7ae2ec8614c0a343809298f285d2317c",
+            "source_en_sha256": "ac985e4cc519866af5dc204ee68eec2ce682971363721af33baac173f7e9ffb1"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shenzhen/attractions.csv",
+          "sha256": "4b8aa4fa48e9a8e093490c4adcdb114872fa05d29462545cfd9573aaea44846a",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.474665,
+          "lon": 113.919967,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "游乐园/体育娱乐"
+          ],
+          "source_field": "type",
+          "raw": "游乐园/体育娱乐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              420,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "07:00",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:shenzhen:9",
+        "kind": "attraction",
+        "name": "地王观光·深港之窗",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Dìwáng Sightseeing · Shenzhen-Hong Kong Window",
+            "source_id": "315",
+            "source_row_index": 315,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "地王观光·深港之窗",
+            "native_id": "9",
+            "source_zh_sha256": "001aa18995b37403e63b24eb1ba38e9f7ae2ec8614c0a343809298f285d2317c",
+            "source_en_sha256": "ac985e4cc519866af5dc204ee68eec2ce682971363721af33baac173f7e9ffb1"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shenzhen/attractions.csv",
+          "sha256": "4b8aa4fa48e9a8e093490c4adcdb114872fa05d29462545cfd9573aaea44846a",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 9,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.54878,
+          "lon": 114.116522,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "人文景观"
+          ],
+          "source_field": "type",
+          "raw": "人文景观"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              480,
+              1350
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:00",
+            "close": "22:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 79.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:shenzhen:10",
+        "kind": "attraction",
+        "name": "大湾区一号（港珠澳大桥航线）",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Greater Bay Area No. 1 (Hong Kong-Zhuhai-Macao Bridge Route)",
+            "source_id": "316",
+            "source_row_index": 316,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "大湾区一号（港珠澳大桥航线）",
+            "native_id": "10",
+            "source_zh_sha256": "001aa18995b37403e63b24eb1ba38e9f7ae2ec8614c0a343809298f285d2317c",
+            "source_en_sha256": "ac985e4cc519866af5dc204ee68eec2ce682971363721af33baac173f7e9ffb1"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shenzhen/attractions.csv",
+          "sha256": "4b8aa4fa48e9a8e093490c4adcdb114872fa05d29462545cfd9573aaea44846a",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.474665,
+          "lon": 113.919967,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "游乐园/体育娱乐"
+          ],
+          "source_field": "type",
+          "raw": "游乐园/体育娱乐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              0,
+              1440
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "00:00",
+            "close": "24:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:shenzhen:11",
+        "kind": "attraction",
+        "name": "玫瑰海岸文化旅游度假区",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Rose Coast Cultural Tourism Resort",
+            "source_id": "317",
+            "source_row_index": 317,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "玫瑰海岸文化旅游度假区",
+            "native_id": "11",
+            "source_zh_sha256": "001aa18995b37403e63b24eb1ba38e9f7ae2ec8614c0a343809298f285d2317c",
+            "source_en_sha256": "ac985e4cc519866af5dc204ee68eec2ce682971363721af33baac173f7e9ffb1"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shenzhen/attractions.csv",
+          "sha256": "4b8aa4fa48e9a8e093490c4adcdb114872fa05d29462545cfd9573aaea44846a",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 11,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.615927,
+          "lon": 114.383865,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "文化旅游区"
+          ],
+          "source_field": "type",
+          "raw": "文化旅游区"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              0,
+              1440
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "00:00",
+            "close": "24:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 46.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          2.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      }
+    ],
+    "restaurant": [
+      {
+        "id": "restaurant:shenzhen:0",
+        "kind": "restaurant",
+        "name": "深圳文华东方酒店·东湾",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Shenzhen Mandarin Oriental Hotel · East Bay",
+            "source_id": "478",
+            "source_row_index": 478,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "深圳文华东方酒店·东湾",
+            "native_id": "0",
+            "source_zh_sha256": "c1adf97293e968c20afe618406e1943b9f262f79453d4b2e19a025a48ad48038",
+            "source_en_sha256": "b7ad458c202ccc8fd87d7e354aeded006d0e0a779ad22668a4958f2e9e9e46af"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shenzhen/restaurants_shenzhen.csv",
+          "sha256": "8776e90b13b43ec9184e097373c23800e0b9f693bd79f77886be197523bf2e88",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.5574302,
+          "lon": 114.071873,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "粤菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "粤菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 835.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:shenzhen:1",
+        "kind": "restaurant",
+        "name": "金茂深圳JW万豪酒店·万豪中餐厅",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "JW Marriott Hotel Shenzhen JINMAO - Marriott Chinese Restaurant",
+            "source_id": "479",
+            "source_row_index": 479,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "金茂深圳JW万豪酒店·万豪中餐厅",
+            "native_id": "1",
+            "source_zh_sha256": "c1adf97293e968c20afe618406e1943b9f262f79453d4b2e19a025a48ad48038",
+            "source_en_sha256": "b7ad458c202ccc8fd87d7e354aeded006d0e0a779ad22668a4958f2e9e9e46af"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shenzhen/restaurants_shenzhen.csv",
+          "sha256": "8776e90b13b43ec9184e097373c23800e0b9f693bd79f77886be197523bf2e88",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.5364996,
+          "lon": 114.0323004,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "粤菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "粤菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 500.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:shenzhen:2",
+        "kind": "restaurant",
+        "name": "深圳大梅沙京基洲际度假酒店·行政俱乐部·蔚蓝阁餐厅·牛排·海鲜·红酒威士忌",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Shenzhen Dameisha InterContinental Resort - Executive Club - Azure Pavilion Restaurant - Steak, Seafood, Red Wine, Whiskey",
+            "source_id": "480",
+            "source_row_index": 480,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "深圳大梅沙京基洲际度假酒店·行政俱乐部·蔚蓝阁餐厅·牛排·海鲜·红酒威士忌",
+            "native_id": "2",
+            "source_zh_sha256": "c1adf97293e968c20afe618406e1943b9f262f79453d4b2e19a025a48ad48038",
+            "source_en_sha256": "b7ad458c202ccc8fd87d7e354aeded006d0e0a779ad22668a4958f2e9e9e46af"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shenzhen/restaurants_shenzhen.csv",
+          "sha256": "8776e90b13b43ec9184e097373c23800e0b9f693bd79f77886be197523bf2e88",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.5982115,
+          "lon": 114.31567,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "融合菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "融合菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              720,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "12:00",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 519.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:shenzhen:3",
+        "kind": "restaurant",
+        "name": "深圳星河丽思卡尔顿酒店·星丽中餐厅",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Shenzhen St. Regis Hotel · Starry Chinese Restaurant",
+            "source_id": "481",
+            "source_row_index": 481,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "深圳星河丽思卡尔顿酒店·星丽中餐厅",
+            "native_id": "3",
+            "source_zh_sha256": "c1adf97293e968c20afe618406e1943b9f262f79453d4b2e19a025a48ad48038",
+            "source_en_sha256": "b7ad458c202ccc8fd87d7e354aeded006d0e0a779ad22668a4958f2e9e9e46af"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shenzhen/restaurants_shenzhen.csv",
+          "sha256": "8776e90b13b43ec9184e097373c23800e0b9f693bd79f77886be197523bf2e88",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.5331079,
+          "lon": 114.061508,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "粤菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "粤菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1350
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "22:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 590.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:shenzhen:4",
+        "kind": "restaurant",
+        "name": "深圳君悦酒店·主席楼",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Shenzhen Grand Hyatt Hotel - Chairman's Building",
+            "source_id": "482",
+            "source_row_index": 482,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "深圳君悦酒店·主席楼",
+            "native_id": "4",
+            "source_zh_sha256": "c1adf97293e968c20afe618406e1943b9f262f79453d4b2e19a025a48ad48038",
+            "source_en_sha256": "b7ad458c202ccc8fd87d7e354aeded006d0e0a779ad22668a4958f2e9e9e46af"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shenzhen/restaurants_shenzhen.csv",
+          "sha256": "8776e90b13b43ec9184e097373c23800e0b9f693bd79f77886be197523bf2e88",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.5371792,
+          "lon": 114.1112416,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "粤菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "粤菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 706.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:shenzhen:5",
+        "kind": "restaurant",
+        "name": "深圳益田威斯汀酒店·威斯汀扒房",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Shenzhen Yitian Westin Hotel - The Westin Grill",
+            "source_id": "483",
+            "source_row_index": 483,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "深圳益田威斯汀酒店·威斯汀扒房",
+            "native_id": "5",
+            "source_zh_sha256": "c1adf97293e968c20afe618406e1943b9f262f79453d4b2e19a025a48ad48038",
+            "source_en_sha256": "b7ad458c202ccc8fd87d7e354aeded006d0e0a779ad22668a4958f2e9e9e46af"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shenzhen/restaurants_shenzhen.csv",
+          "sha256": "8776e90b13b43ec9184e097373c23800e0b9f693bd79f77886be197523bf2e88",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.5377046,
+          "lon": 113.9759988,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "西餐"
+          ],
+          "source_field": "cuisine",
+          "raw": "西餐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              840,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "14:00",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 400.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:shenzhen:6",
+        "kind": "restaurant",
+        "name": "Ensue",
+        "city": "深圳",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shenzhen/restaurants_shenzhen.csv",
+          "sha256": "8776e90b13b43ec9184e097373c23800e0b9f693bd79f77886be197523bf2e88",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.536362,
+          "lon": 114.0570788,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "西餐"
+          ],
+          "source_field": "cuisine",
+          "raw": "西餐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              1050,
+              1500
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "17:30",
+            "close": "01:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 2480.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:shenzhen:7",
+        "kind": "restaurant",
+        "name": "嘉苑饭店",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Jia Yuan Restaurant",
+            "source_id": "484",
+            "source_row_index": 484,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "嘉苑饭店",
+            "native_id": "7",
+            "source_zh_sha256": "c1adf97293e968c20afe618406e1943b9f262f79453d4b2e19a025a48ad48038",
+            "source_en_sha256": "b7ad458c202ccc8fd87d7e354aeded006d0e0a779ad22668a4958f2e9e9e46af"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shenzhen/restaurants_shenzhen.csv",
+          "sha256": "8776e90b13b43ec9184e097373c23800e0b9f693bd79f77886be197523bf2e88",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.5358724,
+          "lon": 114.0581565,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "粤菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "粤菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 844.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:shenzhen:8",
+        "kind": "restaurant",
+        "name": "利宝阁(嘉里店)",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Libaoge (Kerry Store)",
+            "source_id": "485",
+            "source_row_index": 485,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "利宝阁(嘉里店)",
+            "native_id": "8",
+            "source_zh_sha256": "c1adf97293e968c20afe618406e1943b9f262f79453d4b2e19a025a48ad48038",
+            "source_en_sha256": "b7ad458c202ccc8fd87d7e354aeded006d0e0a779ad22668a4958f2e9e9e46af"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shenzhen/restaurants_shenzhen.csv",
+          "sha256": "8776e90b13b43ec9184e097373c23800e0b9f693bd79f77886be197523bf2e88",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.5353225,
+          "lon": 114.0568892,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "粤菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "粤菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              630,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:30",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 156.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:shenzhen:9",
+        "kind": "restaurant",
+        "name": "深圳四季酒店·卓粤轩",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Shenzhen Four Seasons Hotel · Zhuoyue Court",
+            "source_id": "486",
+            "source_row_index": 486,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "深圳四季酒店·卓粤轩",
+            "native_id": "9",
+            "source_zh_sha256": "c1adf97293e968c20afe618406e1943b9f262f79453d4b2e19a025a48ad48038",
+            "source_en_sha256": "b7ad458c202ccc8fd87d7e354aeded006d0e0a779ad22668a4958f2e9e9e46af"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shenzhen/restaurants_shenzhen.csv",
+          "sha256": "8776e90b13b43ec9184e097373c23800e0b9f693bd79f77886be197523bf2e88",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 9,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.5335431,
+          "lon": 114.0579511,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "粤菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "粤菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              870
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "14:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 526.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:shenzhen:10",
+        "kind": "restaurant",
+        "name": "新荣记(平安金融中心店)",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Xin Rong Ji (Ping An Finance Center Branch)",
+            "source_id": "487",
+            "source_row_index": 487,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "新荣记(平安金融中心店)",
+            "native_id": "10",
+            "source_zh_sha256": "c1adf97293e968c20afe618406e1943b9f262f79453d4b2e19a025a48ad48038",
+            "source_en_sha256": "b7ad458c202ccc8fd87d7e354aeded006d0e0a779ad22668a4958f2e9e9e46af"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shenzhen/restaurants_shenzhen.csv",
+          "sha256": "8776e90b13b43ec9184e097373c23800e0b9f693bd79f77886be197523bf2e88",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.5331423,
+          "lon": 114.0556405,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 823.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:shenzhen:11",
+        "kind": "restaurant",
+        "name": "深圳柏悦酒店·榕阁中餐厅",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Shenzhen Park Hyatt Hotel · Banyan Pavilion Chinese Restaurant",
+            "source_id": "488",
+            "source_row_index": 488,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "深圳柏悦酒店·榕阁中餐厅",
+            "native_id": "11",
+            "source_zh_sha256": "c1adf97293e968c20afe618406e1943b9f262f79453d4b2e19a025a48ad48038",
+            "source_en_sha256": "b7ad458c202ccc8fd87d7e354aeded006d0e0a779ad22668a4958f2e9e9e46af"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shenzhen/restaurants_shenzhen.csv",
+          "sha256": "8776e90b13b43ec9184e097373c23800e0b9f693bd79f77886be197523bf2e88",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 11,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.5319009,
+          "lon": 114.0555408,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "粤菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "粤菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 629.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      }
+    ],
+    "accommodation": [
+      {
+        "id": "accommodation:shenzhen:106",
+        "kind": "accommodation",
+        "name": "深圳大梅沙京基洲际度假酒店",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "InterContinental Shenzhen Dameisha Resort",
+            "source_id": "508",
+            "source_row_index": 508,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "深圳大梅沙京基洲际度假酒店",
+            "native_id": "127",
+            "source_zh_sha256": "5e0c0e401420c6fa4711893465c8afa4f05947390e350f243de3008c963d415b",
+            "source_en_sha256": "09bcf8d86cb1a7c4d601e6b1535304ae68e1065dac970e2d3b46aca8dc9dcca7"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shenzhen/accommodations.csv",
+          "sha256": "c8aa80ea68a4c4ab49224f501cb55cd3441b46f0cd1467c6953864cbf82cb522",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 106,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.597504,
+          "lon": 114.314252,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "私人泳池"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "私人泳池"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 1418.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:shenzhen:0",
+        "kind": "accommodation",
+        "name": "铂尔登美瑾酒店(深圳南山西丽地铁站店)",
+        "city": "深圳",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shenzhen/accommodations.csv",
+          "sha256": "c8aa80ea68a4c4ab49224f501cb55cd3441b46f0cd1467c6953864cbf82cb522",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.581022,
+          "lon": 113.953854,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "停车场"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "停车场"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 331.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:shenzhen:1",
+        "kind": "accommodation",
+        "name": "深圳南山美爵酒店",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Grand Mercure Shenzhen Nanshan",
+            "source_id": "403",
+            "source_row_index": 403,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "深圳南山美爵酒店",
+            "native_id": "1",
+            "source_zh_sha256": "5e0c0e401420c6fa4711893465c8afa4f05947390e350f243de3008c963d415b",
+            "source_en_sha256": "09bcf8d86cb1a7c4d601e6b1535304ae68e1065dac970e2d3b46aca8dc9dcca7"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shenzhen/accommodations.csv",
+          "sha256": "c8aa80ea68a4c4ab49224f501cb55cd3441b46f0cd1467c6953864cbf82cb522",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.521164,
+          "lon": 113.918912,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "管家服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "管家服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 572.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:shenzhen:2",
+        "kind": "accommodation",
+        "name": "深圳罗湖地王亚朵酒店",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Atour Hotel (Shenzhen Luohu Diwang)",
+            "source_id": "404",
+            "source_row_index": 404,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "深圳罗湖地王亚朵酒店",
+            "native_id": "2",
+            "source_zh_sha256": "5e0c0e401420c6fa4711893465c8afa4f05947390e350f243de3008c963d415b",
+            "source_en_sha256": "09bcf8d86cb1a7c4d601e6b1535304ae68e1065dac970e2d3b46aca8dc9dcca7"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shenzhen/accommodations.csv",
+          "sha256": "c8aa80ea68a4c4ab49224f501cb55cd3441b46f0cd1467c6953864cbf82cb522",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.544854,
+          "lon": 114.11107,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "管家服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "管家服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 517.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:shenzhen:3",
+        "kind": "accommodation",
+        "name": "秋果S酒店(深圳会展中心联合广场店)",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Shenzhen Convention and Exhibition Center Union Plaza Qiuguo S Hotel",
+            "source_id": "405",
+            "source_row_index": 405,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "秋果S酒店(深圳会展中心联合广场店)",
+            "native_id": "3",
+            "source_zh_sha256": "5e0c0e401420c6fa4711893465c8afa4f05947390e350f243de3008c963d415b",
+            "source_en_sha256": "09bcf8d86cb1a7c4d601e6b1535304ae68e1065dac970e2d3b46aca8dc9dcca7"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shenzhen/accommodations.csv",
+          "sha256": "c8aa80ea68a4c4ab49224f501cb55cd3441b46f0cd1467c6953864cbf82cb522",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.529522,
+          "lon": 114.06968,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 499.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:shenzhen:4",
+        "kind": "accommodation",
+        "name": "深圳坂田希尔顿欢朋酒店",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Hampton by Hilton Shenzhen Bantian",
+            "source_id": "406",
+            "source_row_index": 406,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "深圳坂田希尔顿欢朋酒店",
+            "native_id": "4",
+            "source_zh_sha256": "5e0c0e401420c6fa4711893465c8afa4f05947390e350f243de3008c963d415b",
+            "source_en_sha256": "09bcf8d86cb1a7c4d601e6b1535304ae68e1065dac970e2d3b46aca8dc9dcca7"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shenzhen/accommodations.csv",
+          "sha256": "c8aa80ea68a4c4ab49224f501cb55cd3441b46f0cd1467c6953864cbf82cb522",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.64597,
+          "lon": 114.065743,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 545.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:shenzhen:5",
+        "kind": "accommodation",
+        "name": "深圳蛇口太子湾逸扉酒店",
+        "city": "深圳",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shenzhen/accommodations.csv",
+          "sha256": "c8aa80ea68a4c4ab49224f501cb55cd3441b46f0cd1467c6953864cbf82cb522",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.472324,
+          "lon": 113.911549,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "自营影音房"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "自营影音房"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 518.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:shenzhen:6",
+        "kind": "accommodation",
+        "name": "深圳汉普斯酒店",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Hamps hotel ShenZhen",
+            "source_id": "408",
+            "source_row_index": 408,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "深圳汉普斯酒店",
+            "native_id": "6",
+            "source_zh_sha256": "5e0c0e401420c6fa4711893465c8afa4f05947390e350f243de3008c963d415b",
+            "source_en_sha256": "09bcf8d86cb1a7c4d601e6b1535304ae68e1065dac970e2d3b46aca8dc9dcca7"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shenzhen/accommodations.csv",
+          "sha256": "c8aa80ea68a4c4ab49224f501cb55cd3441b46f0cd1467c6953864cbf82cb522",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.532653,
+          "lon": 113.941615,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "动人夜景"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "动人夜景"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 574.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:shenzhen:7",
+        "kind": "accommodation",
+        "name": "深圳世纪花园酒店(南山科技园店)",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Shenzhen Century Garden Hotel (Nanshan Science and Technology Park)",
+            "source_id": "409",
+            "source_row_index": 409,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "深圳世纪花园酒店(南山科技园店)",
+            "native_id": "7",
+            "source_zh_sha256": "5e0c0e401420c6fa4711893465c8afa4f05947390e350f243de3008c963d415b",
+            "source_en_sha256": "09bcf8d86cb1a7c4d601e6b1535304ae68e1065dac970e2d3b46aca8dc9dcca7"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shenzhen/accommodations.csv",
+          "sha256": "c8aa80ea68a4c4ab49224f501cb55cd3441b46f0cd1467c6953864cbf82cb522",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.534199,
+          "lon": 113.964544,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "健身室"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "健身室"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 325.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:shenzhen:8",
+        "kind": "accommodation",
+        "name": "深圳圣淘沙酒店(南山桃园店)",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "Sentosa Hotel (Taoyuan  Branch)",
+            "source_id": "410",
+            "source_row_index": 410,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "深圳圣淘沙酒店(南山桃园店)",
+            "native_id": "8",
+            "source_zh_sha256": "5e0c0e401420c6fa4711893465c8afa4f05947390e350f243de3008c963d415b",
+            "source_en_sha256": "09bcf8d86cb1a7c4d601e6b1535304ae68e1065dac970e2d3b46aca8dc9dcca7"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shenzhen/accommodations.csv",
+          "sha256": "c8aa80ea68a4c4ab49224f501cb55cd3441b46f0cd1467c6953864cbf82cb522",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.533047,
+          "lon": 113.927509,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "机器人服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "机器人服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 488.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:shenzhen:9",
+        "kind": "accommodation",
+        "name": "高新富悦酒店(深圳南山科技园店)",
+        "city": "深圳",
+        "aliases": [
+          {
+            "name": "FuYue Hotel Shenzhen",
+            "source_id": "411",
+            "source_row_index": 411,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "高新富悦酒店(深圳南山科技园店)",
+            "native_id": "9",
+            "source_zh_sha256": "5e0c0e401420c6fa4711893465c8afa4f05947390e350f243de3008c963d415b",
+            "source_en_sha256": "09bcf8d86cb1a7c4d601e6b1535304ae68e1065dac970e2d3b46aca8dc9dcca7"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shenzhen/accommodations.csv",
+          "sha256": "c8aa80ea68a4c4ab49224f501cb55cd3441b46f0cd1467c6953864cbf82cb522",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 9,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.542402,
+          "lon": 113.935079,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "SPA"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "SPA"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 547.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:shenzhen:10",
+        "kind": "accommodation",
+        "name": "深圳皇悦豪生酒店",
+        "city": "深圳",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shenzhen/accommodations.csv",
+          "sha256": "c8aa80ea68a4c4ab49224f501cb55cd3441b46f0cd1467c6953864cbf82cb522",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "834432219c029c91e7cfc397c9567a67add9d4b9e78c8a14491ad3064693050f"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 22.74192,
+          "lon": 113.828399,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "网红泳池"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "网红泳池"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 565.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      }
+    ]
+  },
+  "coverage": {
+    "attraction": {
+      "discoverable": 306,
+      "planning_catalog": 306,
+      "matched": 306,
+      "returned": 12
+    },
+    "restaurant": {
+      "discoverable": 478,
+      "planning_catalog": 478,
+      "matched": 478,
+      "returned": 12
+    },
+    "accommodation": {
+      "discoverable": 402,
+      "planning_catalog": 402,
+      "matched": 402,
+      "returned": 12
+    }
+  },
+  "intercity": {
+    "outbound": [
+      {
+        "origin": "广州",
+        "destination": "深圳",
+        "requested_date": "2026-11-22",
+        "status": "evidence_found",
+        "counts": {
+          "snapshot_records": 317,
+          "dated_observations": 0,
+          "conditional_records": 0,
+          "other_references": 0
+        },
+        "records": [
+          {
+            "id": "广州:深圳:train:0:K9259",
+            "mode": "train",
+            "service": "K9259",
+            "train_type": "快速",
+            "from": "广州北站",
+            "to": "深圳东站",
+            "departure": "05:03",
+            "arrival": "06:55",
+            "source_duration_hours": 1.9500000000000002,
+            "duration_minutes": 117,
+            "fare": {
+              "value": 41.68,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_广州_to_深圳.json",
+              "sha256": "be1bbbb96f462c60e858502745e5ebe1a65dcd8d55877e60de77dba8b73ade47",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "K9259",
+                "From": "广州北站",
+                "To": "深圳东站",
+                "BeginTime": "05:03"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "广州:深圳:train:1:K9262",
+            "mode": "train",
+            "service": "K9262",
+            "train_type": "快速",
+            "from": "广州北站",
+            "to": "深圳东站",
+            "departure": "05:03",
+            "arrival": "06:55",
+            "source_duration_hours": 1.9500000000000002,
+            "duration_minutes": 117,
+            "fare": {
+              "value": 41.68,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_广州_to_深圳.json",
+              "sha256": "be1bbbb96f462c60e858502745e5ebe1a65dcd8d55877e60de77dba8b73ade47",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "K9262",
+                "From": "广州北站",
+                "To": "深圳东站",
+                "BeginTime": "05:03"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "广州:深圳:train:2:T95",
+            "mode": "train",
+            "service": "T95",
+            "train_type": "特快",
+            "from": "广州北站",
+            "to": "深圳东站",
+            "departure": "05:38",
+            "arrival": "07:25",
+            "source_duration_hours": 1.85,
+            "duration_minutes": 111,
+            "fare": {
+              "value": 52.1,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_广州_to_深圳.json",
+              "sha256": "be1bbbb96f462c60e858502745e5ebe1a65dcd8d55877e60de77dba8b73ade47",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "T95",
+                "From": "广州北站",
+                "To": "深圳东站",
+                "BeginTime": "05:38"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "广州:深圳:train:3:C7001",
+            "mode": "train",
+            "service": "C7001",
+            "train_type": "城际动车",
+            "from": "广州东站",
+            "to": "深圳站",
+            "departure": "06:00",
+            "arrival": "07:24",
+            "source_duration_hours": 1.4,
+            "duration_minutes": 84,
+            "fare": {
+              "value": 46.89,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_广州_to_深圳.json",
+              "sha256": "be1bbbb96f462c60e858502745e5ebe1a65dcd8d55877e60de77dba8b73ade47",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "C7001",
+                "From": "广州东站",
+                "To": "深圳站",
+                "BeginTime": "06:00"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "广州:深圳:train:4:K1234",
+            "mode": "train",
+            "service": "K1234",
+            "train_type": "快速",
+            "from": "广州站",
+            "to": "深圳东站",
+            "departure": "06:12",
+            "arrival": "08:30",
+            "source_duration_hours": 2.75,
+            "duration_minutes": 165,
+            "fare": {
+              "value": 41.68,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_广州_to_深圳.json",
+              "sha256": "be1bbbb96f462c60e858502745e5ebe1a65dcd8d55877e60de77dba8b73ade47",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "K1234",
+                "From": "广州站",
+                "To": "深圳东站",
+                "BeginTime": "06:12"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "广州:深圳:train:5:C7011",
+            "mode": "train",
+            "service": "C7011",
+            "train_type": "城际动车",
+            "from": "广州东站",
+            "to": "深圳站",
+            "departure": "06:12",
+            "arrival": "07:32",
+            "source_duration_hours": 1.33,
+            "duration_minutes": 80,
+            "fare": {
+              "value": 46.89,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_广州_to_深圳.json",
+              "sha256": "be1bbbb96f462c60e858502745e5ebe1a65dcd8d55877e60de77dba8b73ade47",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "C7011",
+                "From": "广州东站",
+                "To": "深圳站",
+                "BeginTime": "06:12"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "广州:深圳:train:6:C7017",
+            "mode": "train",
+            "service": "C7017",
+            "train_type": "城际动车",
+            "from": "广州东站",
+            "to": "深圳站",
+            "departure": "06:23",
+            "arrival": "07:39",
+            "source_duration_hours": 1.27,
+            "duration_minutes": 76,
+            "fare": {
+              "value": 46.89,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_广州_to_深圳.json",
+              "sha256": "be1bbbb96f462c60e858502745e5ebe1a65dcd8d55877e60de77dba8b73ade47",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "C7017",
+                "From": "广州东站",
+                "To": "深圳站",
+                "BeginTime": "06:23"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "广州:深圳:train:7:C7025",
+            "mode": "train",
+            "service": "C7025",
+            "train_type": "城际动车",
+            "from": "广州东站",
+            "to": "深圳站",
+            "departure": "06:34",
+            "arrival": "07:57",
+            "source_duration_hours": 1.38,
+            "duration_minutes": 83,
+            "fare": {
+              "value": 46.89,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_广州_to_深圳.json",
+              "sha256": "be1bbbb96f462c60e858502745e5ebe1a65dcd8d55877e60de77dba8b73ade47",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "C7025",
+                "From": "广州东站",
+                "To": "深圳站",
+                "BeginTime": "06:34"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "广州:深圳:train:8:D903",
+            "mode": "train",
+            "service": "D903",
+            "train_type": "动车",
+            "from": "广州南站",
+            "to": "深圳北站",
+            "departure": "06:36",
+            "arrival": "07:08",
+            "source_duration_hours": 0.58,
+            "duration_minutes": 35,
+            "fare": {
+              "value": 62.52,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_广州_to_深圳.json",
+              "sha256": "be1bbbb96f462c60e858502745e5ebe1a65dcd8d55877e60de77dba8b73ade47",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D903",
+                "From": "广州南站",
+                "To": "深圳北站",
+                "BeginTime": "06:36"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "广州:深圳:train:9:K9275",
+            "mode": "train",
+            "service": "K9275",
+            "train_type": "快速",
+            "from": "广州北站",
+            "to": "深圳站",
+            "departure": "06:38",
+            "arrival": "08:40",
+            "source_duration_hours": 2.1,
+            "duration_minutes": 126,
+            "fare": {
+              "value": 41.68,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_广州_to_深圳.json",
+              "sha256": "be1bbbb96f462c60e858502745e5ebe1a65dcd8d55877e60de77dba8b73ade47",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "K9275",
+                "From": "广州北站",
+                "To": "深圳站",
+                "BeginTime": "06:38"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "广州:深圳:train:10:C6701",
+            "mode": "train",
+            "service": "C6701",
+            "train_type": "城际动车",
+            "from": "广州东站",
+            "to": "深圳机场北站",
+            "departure": "06:43",
+            "arrival": "08:33",
+            "source_duration_hours": 1.83,
+            "duration_minutes": 110,
+            "fare": {
+              "value": 46.89,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_广州_to_深圳.json",
+              "sha256": "be1bbbb96f462c60e858502745e5ebe1a65dcd8d55877e60de77dba8b73ade47",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "C6701",
+                "From": "广州东站",
+                "To": "深圳机场北站",
+                "BeginTime": "06:43"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "广州:深圳:train:11:D901",
+            "mode": "train",
+            "service": "D901",
+            "train_type": "动车",
+            "from": "广州南站",
+            "to": "深圳北站",
+            "departure": "06:43",
+            "arrival": "07:15",
+            "source_duration_hours": 0.62,
+            "duration_minutes": 37,
+            "fare": {
+              "value": 62.52,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_广州_to_深圳.json",
+              "sha256": "be1bbbb96f462c60e858502745e5ebe1a65dcd8d55877e60de77dba8b73ade47",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D901",
+                "From": "广州南站",
+                "To": "深圳北站",
+                "BeginTime": "06:43"
+              }
+            },
+            "extra_evidence": {}
+          }
+        ],
+        "dated_observations": [],
+        "conditional_records": [],
+        "other_references": [],
+        "errors": [],
+        "current_availability": "unknown"
+      }
+    ],
+    "return": [
+      {
+        "origin": "深圳",
+        "destination": "广州",
+        "requested_date": "2026-11-23",
+        "status": "evidence_found",
+        "counts": {
+          "snapshot_records": 323,
+          "dated_observations": 0,
+          "conditional_records": 1,
+          "other_references": 1
+        },
+        "records": [
+          {
+            "id": "深圳:广州:train:0:D941",
+            "mode": "train",
+            "service": "D941",
+            "train_type": "动车",
+            "from": "深圳北站",
+            "to": "广州南站",
+            "departure": "06:25",
+            "arrival": "06:58",
+            "source_duration_hours": 0.62,
+            "duration_minutes": 37,
+            "fare": {
+              "value": 62.52,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_深圳_to_广州.json",
+              "sha256": "4669d3e826a37bd6e421bec3172973998dda90f38e521de58866395823a215d0",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D941",
+                "From": "深圳北站",
+                "To": "广州南站",
+                "BeginTime": "06:25"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "深圳:广州:train:1:D931",
+            "mode": "train",
+            "service": "D931",
+            "train_type": "动车",
+            "from": "深圳北站",
+            "to": "广州南站",
+            "departure": "06:30",
+            "arrival": "07:08",
+            "source_duration_hours": 0.7000000000000001,
+            "duration_minutes": 42,
+            "fare": {
+              "value": 62.52,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_深圳_to_广州.json",
+              "sha256": "4669d3e826a37bd6e421bec3172973998dda90f38e521de58866395823a215d0",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D931",
+                "From": "深圳北站",
+                "To": "广州南站",
+                "BeginTime": "06:30"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "深圳:广州:train:2:G1023",
+            "mode": "train",
+            "service": "G1023",
+            "train_type": "高铁",
+            "from": "深圳坪山站",
+            "to": "广州南站",
+            "departure": "06:33",
+            "arrival": "07:23",
+            "source_duration_hours": 0.8300000000000001,
+            "duration_minutes": 50,
+            "fare": {
+              "value": 67.73,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_深圳_to_广州.json",
+              "sha256": "4669d3e826a37bd6e421bec3172973998dda90f38e521de58866395823a215d0",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1023",
+                "From": "深圳坪山站",
+                "To": "广州南站",
+                "BeginTime": "06:33"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "深圳:广州:train:3:G1022",
+            "mode": "train",
+            "service": "G1022",
+            "train_type": "高铁",
+            "from": "深圳坪山站",
+            "to": "广州南站",
+            "departure": "06:33",
+            "arrival": "07:23",
+            "source_duration_hours": 0.8300000000000001,
+            "duration_minutes": 50,
+            "fare": {
+              "value": 67.73,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_深圳_to_广州.json",
+              "sha256": "4669d3e826a37bd6e421bec3172973998dda90f38e521de58866395823a215d0",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1022",
+                "From": "深圳坪山站",
+                "To": "广州南站",
+                "BeginTime": "06:33"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "深圳:广州:train:4:D935",
+            "mode": "train",
+            "service": "D935",
+            "train_type": "动车",
+            "from": "深圳北站",
+            "to": "广州南站",
+            "departure": "06:41",
+            "arrival": "07:13",
+            "source_duration_hours": 0.67,
+            "duration_minutes": 40,
+            "fare": {
+              "value": 62.52,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_深圳_to_广州.json",
+              "sha256": "4669d3e826a37bd6e421bec3172973998dda90f38e521de58866395823a215d0",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D935",
+                "From": "深圳北站",
+                "To": "广州南站",
+                "BeginTime": "06:41"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "深圳:广州:train:5:G6202",
+            "mode": "train",
+            "service": "G6202",
+            "train_type": "高铁",
+            "from": "深圳北站",
+            "to": "广州南站",
+            "departure": "06:46",
+            "arrival": "07:18",
+            "source_duration_hours": 0.53,
+            "duration_minutes": 32,
+            "fare": {
+              "value": 67.73,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_深圳_to_广州.json",
+              "sha256": "4669d3e826a37bd6e421bec3172973998dda90f38e521de58866395823a215d0",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G6202",
+                "From": "深圳北站",
+                "To": "广州南站",
+                "BeginTime": "06:46"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "深圳:广州:train:6:C7068",
+            "mode": "train",
+            "service": "C7068",
+            "train_type": "城际动车",
+            "from": "深圳站",
+            "to": "广州东站",
+            "departure": "06:47",
+            "arrival": "08:19",
+            "source_duration_hours": 1.53,
+            "duration_minutes": 92,
+            "fare": {
+              "value": 46.89,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_深圳_to_广州.json",
+              "sha256": "4669d3e826a37bd6e421bec3172973998dda90f38e521de58866395823a215d0",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "C7068",
+                "From": "深圳站",
+                "To": "广州东站",
+                "BeginTime": "06:47"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "深圳:广州:train:7:G2956",
+            "mode": "train",
+            "service": "G2956",
+            "train_type": "高铁",
+            "from": "深圳北站",
+            "to": "广州南站",
+            "departure": "06:59",
+            "arrival": "07:28",
+            "source_duration_hours": 0.48,
+            "duration_minutes": 29,
+            "fare": {
+              "value": 67.73,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_深圳_to_广州.json",
+              "sha256": "4669d3e826a37bd6e421bec3172973998dda90f38e521de58866395823a215d0",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G2956",
+                "From": "深圳北站",
+                "To": "广州南站",
+                "BeginTime": "06:59"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "深圳:广州:train:8:C8012",
+            "mode": "train",
+            "service": "C8012",
+            "train_type": "城际动车",
+            "from": "深圳站",
+            "to": "广州东站",
+            "departure": "07:00",
+            "arrival": "08:04",
+            "source_duration_hours": 1.07,
+            "duration_minutes": 64,
+            "fare": {
+              "value": 46.89,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_深圳_to_广州.json",
+              "sha256": "4669d3e826a37bd6e421bec3172973998dda90f38e521de58866395823a215d0",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "C8012",
+                "From": "深圳站",
+                "To": "广州东站",
+                "BeginTime": "07:00"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "深圳:广州:train:9:G2942",
+            "mode": "train",
+            "service": "G2942",
+            "train_type": "高铁",
+            "from": "深圳北站",
+            "to": "广州南站",
+            "departure": "07:09",
+            "arrival": "07:38",
+            "source_duration_hours": 0.48,
+            "duration_minutes": 29,
+            "fare": {
+              "value": 67.73,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_深圳_to_广州.json",
+              "sha256": "4669d3e826a37bd6e421bec3172973998dda90f38e521de58866395823a215d0",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G2942",
+                "From": "深圳北站",
+                "To": "广州南站",
+                "BeginTime": "07:09"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "深圳:广州:train:10:C7090",
+            "mode": "train",
+            "service": "C7090",
+            "train_type": "城际动车",
+            "from": "深圳站",
+            "to": "广州东站",
+            "departure": "07:12",
+            "arrival": "08:35",
+            "source_duration_hours": 1.38,
+            "duration_minutes": 83,
+            "fare": {
+              "value": 46.89,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_深圳_to_广州.json",
+              "sha256": "4669d3e826a37bd6e421bec3172973998dda90f38e521de58866395823a215d0",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "C7090",
+                "From": "深圳站",
+                "To": "广州东站",
+                "BeginTime": "07:12"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "深圳:广州:train:11:G6091",
+            "mode": "train",
+            "service": "G6091",
+            "train_type": "高铁",
+            "from": "深圳坪山站",
+            "to": "广州南站",
+            "departure": "07:14",
+            "arrival": "08:15",
+            "source_duration_hours": 1.02,
+            "duration_minutes": 61,
+            "fare": {
+              "value": 67.73,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_深圳_to_广州.json",
+              "sha256": "4669d3e826a37bd6e421bec3172973998dda90f38e521de58866395823a215d0",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G6091",
+                "From": "深圳坪山站",
+                "To": "广州南站",
+                "BeginTime": "07:14"
+              }
+            },
+            "extra_evidence": {}
+          }
+        ],
+        "dated_observations": [],
+        "conditional_records": [
+          {
+            "mode": "train",
+            "name": "G9695",
+            "data": {
+              "TrainID": "G9695",
+              "TrainType": "高铁",
+              "From": "深圳北站",
+              "To": "广州南站",
+              "BeginTime": "05:42",
+              "EndTime": "13:44",
+              "Duration": null,
+              "Cost": 67.73
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Duration"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_深圳_to_广州.json",
+              "sha256": "4669d3e826a37bd6e421bec3172973998dda90f38e521de58866395823a215d0",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          }
+        ],
+        "other_references": [
+          {
+            "mode": "train",
+            "name": "G9695",
+            "from": "深圳北站",
+            "to": "广州南站",
+            "status": "reference_only",
+            "missing_fields": [
+              "Duration"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          }
+        ],
+        "errors": [],
+        "current_availability": "unknown"
+      }
+    ]
+  },
+  "unapplied_fact_filters": [],
+  "verification_scope": {
+    "kind": "snapshot_reference",
+    "current_inventory": "unknown",
+    "actual_room_type_and_occupancy_verified": false,
+    "room_type_policy": "booking_note"
+  },
+  "snapshot_id": "68e3b8eb2bf9a1b6f8d66613922b4c66dcd694aa76536bea9f5adc28a1a84584"
+}

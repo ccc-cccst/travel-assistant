@@ -1,0 +1,100 @@
+{
+  "candidate": {
+    "id": "6e7d6c4cae4248b40a3d0b3f",
+    "source": "program",
+    "days": [
+      {
+        "day": 1,
+        "activities": [
+          {
+            "name": "南京站 → 苏州站",
+            "kind": "train",
+            "service": "K784",
+            "time": "07:10–10:11"
+          },
+          {
+            "name": "苏州古运河游船(山塘街白居易码头)",
+            "kind": "attraction"
+          },
+          {
+            "name": "裕面堂·精品苏式面馆(石路店)",
+            "kind": "dinner"
+          },
+          {
+            "name": "孙盛兴奥灶面馆(山塘街店)",
+            "kind": "lunch"
+          },
+          {
+            "name": "H酒店(苏州留园寒山寺虎丘婚纱城店)",
+            "kind": "accommodation",
+            "rooms": 1,
+            "estimated_rooms": true
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "activities": [
+          {
+            "name": "苏州站 → 南京站",
+            "kind": "train",
+            "service": "K48",
+            "time": "17:58–21:48"
+          },
+          {
+            "name": "拙政园",
+            "kind": "attraction"
+          },
+          {
+            "name": "苏州书香府邸平江府·木香中餐厅",
+            "kind": "lunch"
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "total_cost_cny": 1585.22,
+      "city_transit_minutes": 22,
+      "access_walk_minutes": 3,
+      "visit_minutes": 210,
+      "cost_breakdown_cny": {
+        "intercity": 302.52,
+        "admission": 350.0,
+        "meals": 620.0,
+        "lodging": 225.0,
+        "city_transit": 87.7
+      },
+      "longest_transfer_minutes": 9
+    },
+    "goals": [
+      {
+        "field": "attraction",
+        "operator": "prefer",
+        "value": "苏州古运河游船",
+        "status": "insufficient_evidence",
+        "reason": "ambiguous_reference",
+        "primary": false,
+        "matched_count": null
+      },
+      {
+        "field": "experience_theme",
+        "operator": "eq",
+        "value": "水乡风情",
+        "status": "unmet",
+        "reason": null,
+        "primary": false,
+        "matched_count": null
+      }
+    ],
+    "delivery_status": "complete",
+    "room_notes": [],
+    "pending": [
+      "current_ticket_and_room_availability",
+      "date_specific_prices_and_opening",
+      "inside_attraction_walking",
+      "actual_room_type_and_occupancy"
+    ],
+    "budget_checks": []
+  },
+  "elapsed_seconds": 6.688352999990457
+}

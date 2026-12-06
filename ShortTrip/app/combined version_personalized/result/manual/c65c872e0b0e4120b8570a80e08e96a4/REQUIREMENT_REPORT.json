@@ -1,0 +1,79 @@
+{
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "origin_city",
+      "value": "北京",
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-2",
+      "field": "destination_city",
+      "value": "上海",
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-3",
+      "field": "days",
+      "value": 4,
+      "source": {
+        "type": "form",
+        "path": "days"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-4",
+      "field": "people",
+      "value": 3,
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-5",
+      "field": "start_date",
+      "value": "2026-11-22",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    }
+  ],
+  "issues": [],
+  "hard_pins": {},
+  "candidate_id": "597355ee4d2364e93db90af5",
+  "hard_checks": [],
+  "goals": []
+}

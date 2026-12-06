@@ -1,0 +1,179 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 2,
+  "raw_text": "[当前位置杭州,目标位置广州,旅行人数4,旅行天数5] 我和老婆想在中秋节从杭州飞去广州旅游五天，两个孩子们想去海洋馆和动物园，有没有好的推荐?",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "杭州",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置杭州",
+        "start": 1,
+        "end": 7
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "广州",
+      "source": {
+        "type": "original_text",
+        "text": "目标位置广州",
+        "start": 8,
+        "end": 14
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "去广州",
+          "start": 41,
+          "end": 44
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 4,
+      "source": {
+        "type": "original_text",
+        "text": "旅行人数4",
+        "start": 15,
+        "end": 20
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 5,
+      "source": {
+        "type": "original_text",
+        "text": "旅行天数5",
+        "start": 21,
+        "end": 26
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "旅游五天",
+          "start": 44,
+          "end": 48
+        },
+        {
+          "type": "original_text",
+          "text": "从杭州飞去广州旅游五天",
+          "start": 37,
+          "end": 48
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "experience_theme",
+      "label": "体验主题",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "海洋馆",
+      "source": {
+        "type": "original_text",
+        "text": "两个孩子们想去海洋馆和动物园",
+        "start": 49,
+        "end": 63
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "experience_theme",
+      "label": "体验主题",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "动物园",
+      "source": {
+        "type": "original_text",
+        "text": "两个孩子们想去海洋馆和动物园",
+        "start": 49,
+        "end": 63
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "intercity_mode",
+      "label": "城际交通方式",
+      "operator": "select",
+      "unit": null,
+      "scope": "outbound",
+      "strength": "hard",
+      "value": "飞机",
+      "source": {
+        "type": "original_text",
+        "text": "从杭州飞去广州",
+        "start": 37,
+        "end": 44
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "start_date",
+      "label": "出发日期",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "2027-09-15",
+      "source": {
+        "type": "user_confirmation",
+        "issue": "q2"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.64574,
+    "usage": {
+      "prompt_tokens": 1413,
+      "completion_tokens": 369,
+      "total_tokens": 1782,
+      "prompt_cache_hit_tokens": 1152,
+      "prompt_cache_miss_tokens": 261
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "961b34cea58f40d3b704d1f02862d7e7"
+}

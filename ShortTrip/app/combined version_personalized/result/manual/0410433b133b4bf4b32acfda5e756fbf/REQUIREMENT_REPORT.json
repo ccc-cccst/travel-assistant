@@ -1,0 +1,191 @@
+{
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "origin_city",
+      "value": "上海",
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-2",
+      "field": "destination_city",
+      "value": "杭州",
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-3",
+      "field": "days",
+      "value": 2,
+      "source": {
+        "type": "form",
+        "path": "days"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-4",
+      "field": "people",
+      "value": 2,
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-5",
+      "field": "start_date",
+      "value": "2026-12-12",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-6",
+      "field": "pace",
+      "value": "舒缓",
+      "source": {
+        "type": "original_text",
+        "text": "希望行程舒缓一些",
+        "start": 6,
+        "end": 14
+      },
+      "strength": "soft",
+      "treatment": "preference",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-7",
+      "field": "experience_theme",
+      "value": "博物馆",
+      "source": {
+        "type": "original_text",
+        "text": "喜欢博物馆",
+        "start": 0,
+        "end": 5
+      },
+      "strength": "soft",
+      "treatment": "preference",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    }
+  ],
+  "issues": [],
+  "hard_pins": {},
+  "candidate_id": "78b4299fe6df9792d476c209",
+  "hard_checks": [],
+  "goals": [
+    {
+      "requirement_id": "requirement-6",
+      "field": "pace",
+      "operator": "prefer",
+      "value": "舒缓",
+      "source": {
+        "type": "original_text",
+        "text": "希望行程舒缓一些",
+        "start": 6,
+        "end": 14
+      },
+      "status": "measured",
+      "reason": null,
+      "matched_places": [],
+      "metric": "peak_daily_city_transit_minutes",
+      "direction": "minimize",
+      "observed": 29,
+      "primary": false,
+      "maximize_matches": false
+    },
+    {
+      "requirement_id": "requirement-7",
+      "field": "experience_theme",
+      "operator": "prefer",
+      "value": "博物馆",
+      "source": {
+        "type": "original_text",
+        "text": "喜欢博物馆",
+        "start": 0,
+        "end": 5
+      },
+      "status": "matched",
+      "reason": null,
+      "matched_places": [
+        {
+          "day": 1,
+          "name": "中国丝绸博物馆",
+          "id": "attraction:hangzhou:118",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 118,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "博物馆/纪念馆"
+          ],
+          "start_time": "09:59",
+          "end_time": "11:29"
+        },
+        {
+          "day": 2,
+          "name": "浙江自然博物院(杭州馆)",
+          "id": "attraction:hangzhou:40",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 40,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "博物馆/纪念馆"
+          ],
+          "start_time": "09:00",
+          "end_time": "10:00"
+        }
+      ],
+      "metric": null,
+      "direction": null,
+      "observed": null,
+      "primary": false,
+      "maximize_matches": false,
+      "resolved_tags": [
+        "博物馆/纪念馆"
+      ],
+      "literal_terms": []
+    }
+  ]
+}

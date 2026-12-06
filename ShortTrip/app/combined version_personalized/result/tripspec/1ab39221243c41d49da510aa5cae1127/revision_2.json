@@ -1,0 +1,123 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 2,
+  "raw_text": "[当前位置南京,目标位置成都,旅行人数3,旅行天数5] 我们一家三口想去成都旅游一周，主要想逛一些适合带小朋友的景点，预算8000元，然后品尝一些当地的美食",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置南京",
+        "start": 1,
+        "end": 7
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "成都",
+      "source": {
+        "type": "original_text",
+        "text": "目标位置成都",
+        "start": 8,
+        "end": 14
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "去成都",
+          "start": 35,
+          "end": 38
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "旅行人数3",
+        "start": 15,
+        "end": 20
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "一家三口",
+          "start": 30,
+          "end": 34
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "budget",
+      "label": "预算上限",
+      "operator": "lte",
+      "unit": "CNY/group",
+      "scope": "total_trip",
+      "strength": "hard",
+      "value": 8000,
+      "source": {
+        "type": "original_text",
+        "text": "预算8000元",
+        "start": 59,
+        "end": 66
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 7,
+      "source": {
+        "type": "original_text",
+        "text": "旅游一周",
+        "start": 38,
+        "end": 42
+      },
+      "additional_sources": [
+        {
+          "type": "user_confirmation",
+          "issue": "q1"
+        }
+      ],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 0,
+    "usage": {},
+    "error": null,
+    "name": null
+  },
+  "request_id": "1ab39221243c41d49da510aa5cae1127"
+}

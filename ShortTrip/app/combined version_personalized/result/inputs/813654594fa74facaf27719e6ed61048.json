@@ -1,0 +1,200 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "[当前位置上海,目标位置北京,旅行人数1,旅行天数3] 我要从上海出发，到北京玩三天，希望看一些名胜古迹，吃一些当地特色，预算充分。",
+  "form": {
+    "start_date": "2026-11-22"
+  },
+  "items": [
+    {
+      "field": "start_date",
+      "label": "出发日期",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "2026-11-22",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "上海",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置上海",
+        "start": 1,
+        "end": 7
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "从上海",
+          "start": 30,
+          "end": 33
+        },
+        {
+          "type": "original_text",
+          "text": "我要从上海出发",
+          "start": 28,
+          "end": 35
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "北京",
+      "source": {
+        "type": "original_text",
+        "text": "目标位置北京",
+        "start": 8,
+        "end": 14
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "到北京",
+          "start": 36,
+          "end": 39
+        },
+        {
+          "type": "original_text",
+          "text": "到北京玩三天",
+          "start": 36,
+          "end": 42
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 1,
+      "source": {
+        "type": "original_text",
+        "text": "旅行人数1",
+        "start": 15,
+        "end": 20
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "旅行天数3",
+        "start": 21,
+        "end": 26
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "玩三天",
+          "start": 39,
+          "end": 42
+        },
+        {
+          "type": "original_text",
+          "text": "到北京玩三天",
+          "start": 36,
+          "end": 42
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "experience_theme",
+      "label": "体验主题",
+      "operator": "include",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "名胜古迹",
+      "source": {
+        "type": "original_text",
+        "text": "希望看一些名胜古迹",
+        "start": 43,
+        "end": 52
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "cuisine",
+      "label": "菜系",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "当地特色",
+      "source": {
+        "type": "original_text",
+        "text": "吃一些当地特色",
+        "start": 53,
+        "end": 60
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "budget_attitude",
+      "label": "预算倾向",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "预算充分",
+      "source": {
+        "type": "original_text",
+        "text": "预算充分",
+        "start": 61,
+        "end": 65
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.57154,
+    "usage": {
+      "prompt_tokens": 1534,
+      "completion_tokens": 310,
+      "total_tokens": 1844,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 254
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "cc941e9cdef64822a77e65c4e7e73a9c"
+}

@@ -1,0 +1,142 @@
+{
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "origin_city",
+      "value": "重庆",
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-2",
+      "field": "destination_city",
+      "value": "成都",
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-3",
+      "field": "days",
+      "value": 3,
+      "source": {
+        "type": "form",
+        "path": "days"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-4",
+      "field": "people",
+      "value": 2,
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-5",
+      "field": "start_date",
+      "value": "2026-11-22",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-6",
+      "field": "hotel",
+      "value": "璞丽精品酒店(成都中铁产业园凤凰山体育公园店)",
+      "source": {
+        "type": "original_text",
+        "text": "希望住在璞丽精品酒店(成都中铁产业园凤凰山体育公园店)",
+        "start": 26,
+        "end": 53
+      },
+      "strength": "hard",
+      "treatment": "required",
+      "target": null,
+      "primary": false,
+      "grounding": [
+        {
+          "status": "found",
+          "places": [
+            "璞丽精品酒店(成都中铁产业园凤凰山体育公园店)"
+          ]
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "hard_pins": {
+    "requirement-6": {
+      "id": "accommodation:chengdu:312",
+      "name": "璞丽精品酒店(成都中铁产业园凤凰山体育公园店)"
+    }
+  },
+  "candidate_id": "be738ce6e798d10187211534",
+  "hard_checks": [
+    {
+      "requirement_id": "requirement-6",
+      "field": "hotel",
+      "label": "指定酒店实体",
+      "status": "passed",
+      "reason": null,
+      "expected": "璞丽精品酒店(成都中铁产业园凤凰山体育公园店)",
+      "observed": {
+        "requested_place": {
+          "id": "accommodation:chengdu:312",
+          "name": "璞丽精品酒店(成都中铁产业园凤凰山体育公园店)"
+        },
+        "overnight_places": [
+          {
+            "day": 1,
+            "id": "accommodation:chengdu:312",
+            "name": "璞丽精品酒店(成都中铁产业园凤凰山体育公园店)"
+          },
+          {
+            "day": 2,
+            "id": "accommodation:chengdu:312",
+            "name": "璞丽精品酒店(成都中铁产业园凤凰山体育公园店)"
+          }
+        ]
+      },
+      "unit": null,
+      "scope": "lodging",
+      "source": {
+        "type": "original_text",
+        "text": "希望住在璞丽精品酒店(成都中铁产业园凤凰山体育公园店)",
+        "start": 26,
+        "end": 53
+      }
+    }
+  ],
+  "goals": []
+}

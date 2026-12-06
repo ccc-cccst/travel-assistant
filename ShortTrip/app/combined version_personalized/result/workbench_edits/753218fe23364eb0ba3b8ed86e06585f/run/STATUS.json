@@ -1,0 +1,183 @@
+{
+  "protocol": "integrated_planning_v1",
+  "stage": "itinerary_edit",
+  "request_id": "e8c542a5a37a4d73a0543c1eb06c50d9",
+  "request_revision": 1,
+  "state": "complete",
+  "message": "修改预览已通过核验。",
+  "edit": {
+    "action": "replace",
+    "day": 2,
+    "slot": 4,
+    "original_name": "沪西老弄堂面馆(广东路店)",
+    "name": "阿根酒家(襄阳南路店)",
+    "original_time": [
+      "17:00",
+      "18:00"
+    ],
+    "time": [
+      "17:00",
+      "18:00"
+    ],
+    "connections": [
+      {
+        "from": "上海博物馆",
+        "to_before": "沪西老弄堂面馆(广东路店)",
+        "to": "阿根酒家(襄阳南路店)",
+        "before": 1,
+        "after": 5
+      },
+      {
+        "from_before": "沪西老弄堂面馆(广东路店)",
+        "from": "阿根酒家(襄阳南路店)",
+        "to": "美豪丽致酒店(上海徐家汇衡山路店)",
+        "before": 7,
+        "after": 2
+      }
+    ],
+    "before": {
+      "total_cost_cny": 3856.14,
+      "city_transit_minutes": 97,
+      "access_walk_minutes": 8,
+      "visit_minutes": 720,
+      "distinct_attractions": 8,
+      "cost_breakdown_cny": {
+        "intercity": 701.12,
+        "admission": 120.0,
+        "meals": 960.0,
+        "lodging": 1845.0,
+        "city_transit": 230.02
+      },
+      "meal_cost_cny": 960.0,
+      "lodging_cost_cny": 1845.0,
+      "meal_share": 0.249,
+      "meal_access_minutes": 1.6,
+      "highest_cost_meal": {
+        "day": 3,
+        "name": "人和馆(肇嘉浜路店)",
+        "cost_cny": 406.0,
+        "pax_cny": 203.0,
+        "approach_minutes": 2
+      },
+      "peak_daily_city_transit_minutes": 47,
+      "terminal_access_minutes": 57,
+      "other_city_transit_minutes": 40,
+      "longest_transfer_minutes": 39,
+      "full_visit_days": 4,
+      "days": [
+        {
+          "day": 1,
+          "visit_minutes": 240,
+          "city_transit_minutes": 27,
+          "access_walk_minutes": 4,
+          "attractions": 2,
+          "longest_transfer_minutes": 18,
+          "terminal_access_minutes": 18,
+          "other_city_transit_minutes": 9
+        },
+        {
+          "day": 2,
+          "visit_minutes": 150,
+          "city_transit_minutes": 15,
+          "access_walk_minutes": 1,
+          "attractions": 2,
+          "longest_transfer_minutes": 7,
+          "terminal_access_minutes": 0,
+          "other_city_transit_minutes": 15
+        },
+        {
+          "day": 3,
+          "visit_minutes": 210,
+          "city_transit_minutes": 8,
+          "access_walk_minutes": 0,
+          "attractions": 2,
+          "longest_transfer_minutes": 2,
+          "terminal_access_minutes": 0,
+          "other_city_transit_minutes": 8
+        },
+        {
+          "day": 4,
+          "visit_minutes": 120,
+          "city_transit_minutes": 47,
+          "access_walk_minutes": 3,
+          "attractions": 2,
+          "longest_transfer_minutes": 39,
+          "terminal_access_minutes": 39,
+          "other_city_transit_minutes": 8
+        }
+      ]
+    },
+    "after": {
+      "total_cost_cny": 4060.63,
+      "city_transit_minutes": 96,
+      "access_walk_minutes": 7,
+      "visit_minutes": 720,
+      "distinct_attractions": 8,
+      "cost_breakdown_cny": {
+        "intercity": 701.12,
+        "admission": 120.0,
+        "meals": 1158.0,
+        "lodging": 1845.0,
+        "city_transit": 236.51
+      },
+      "meal_cost_cny": 1158.0,
+      "lodging_cost_cny": 1845.0,
+      "meal_share": 0.2852,
+      "meal_access_minutes": 2.1,
+      "highest_cost_meal": {
+        "day": 3,
+        "name": "人和馆(肇嘉浜路店)",
+        "cost_cny": 406.0,
+        "pax_cny": 203.0,
+        "approach_minutes": 2
+      },
+      "peak_daily_city_transit_minutes": 47,
+      "terminal_access_minutes": 57,
+      "other_city_transit_minutes": 39,
+      "longest_transfer_minutes": 39,
+      "full_visit_days": 4,
+      "days": [
+        {
+          "day": 1,
+          "visit_minutes": 240,
+          "city_transit_minutes": 27,
+          "access_walk_minutes": 4,
+          "attractions": 2,
+          "longest_transfer_minutes": 18,
+          "terminal_access_minutes": 18,
+          "other_city_transit_minutes": 9
+        },
+        {
+          "day": 2,
+          "visit_minutes": 150,
+          "city_transit_minutes": 14,
+          "access_walk_minutes": 0,
+          "attractions": 2,
+          "longest_transfer_minutes": 5,
+          "terminal_access_minutes": 0,
+          "other_city_transit_minutes": 14
+        },
+        {
+          "day": 3,
+          "visit_minutes": 210,
+          "city_transit_minutes": 8,
+          "access_walk_minutes": 0,
+          "attractions": 2,
+          "longest_transfer_minutes": 2,
+          "terminal_access_minutes": 0,
+          "other_city_transit_minutes": 8
+        },
+        {
+          "day": 4,
+          "visit_minutes": 120,
+          "city_transit_minutes": 47,
+          "access_walk_minutes": 3,
+          "attractions": 2,
+          "longest_transfer_minutes": 39,
+          "terminal_access_minutes": 39,
+          "other_city_transit_minutes": 8
+        }
+      ]
+    }
+  }
+}

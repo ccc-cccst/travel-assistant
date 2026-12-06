@@ -1,0 +1,3554 @@
+{
+  "schema_version": "world_snapshot_v1",
+  "selection_policy": "confirmed_trip_v1",
+  "data": {
+    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+    "profile": "xiamen12_historical_v20_completion",
+    "source": "installed_snapshot",
+    "live_lookup": false
+  },
+  "request_id": "74d1fa6353824e02930ba6ff68aebbee",
+  "request_revision": 1,
+  "origin": "南京",
+  "destination": "杭州",
+  "days": 1,
+  "people": 1,
+  "requested_start_date": "2026-11-22",
+  "requested_return_date": "2026-11-22",
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "origin_city",
+      "value": "南京",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      }
+    },
+    {
+      "id": "requirement-2",
+      "field": "destination_city",
+      "value": "杭州",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      }
+    },
+    {
+      "id": "requirement-3",
+      "field": "days",
+      "value": 1,
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": "day",
+      "source": {
+        "type": "form",
+        "path": "days"
+      }
+    },
+    {
+      "id": "requirement-4",
+      "field": "people",
+      "value": 1,
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": "person",
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      }
+    },
+    {
+      "id": "requirement-5",
+      "field": "start_date",
+      "value": "2026-11-22",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      }
+    }
+  ],
+  "place_groundings": [],
+  "candidates": {
+    "attraction": [
+      {
+        "id": "attraction:hangzhou:0",
+        "kind": "attraction",
+        "name": "灵隐寺",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Lingyin Temple",
+            "source_id": "377",
+            "source_row_index": 377,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "灵隐寺",
+            "native_id": "0",
+            "source_zh_sha256": "e208779f8e3b5d1fba2e9c1293c8a09c336c70b57dac90ed3c53209fc31fc0c6",
+            "source_en_sha256": "c5997cfe1e85cb58edf834f1973e34b3a24e771e311784e0ad2be74cd00d60d3"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+          "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.246914,
+          "lon": 120.107833,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "历史古迹"
+          ],
+          "source_field": "type",
+          "raw": "历史古迹"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              390,
+              1065
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "06:30",
+            "close": "17:45"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          1.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:hangzhou:1",
+        "kind": "attraction",
+        "name": "杭州宋城",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Hangzhou Songcheng",
+            "source_id": "378",
+            "source_row_index": 378,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "杭州宋城",
+            "native_id": "1",
+            "source_zh_sha256": "e208779f8e3b5d1fba2e9c1293c8a09c336c70b57dac90ed3c53209fc31fc0c6",
+            "source_en_sha256": "c5997cfe1e85cb58edf834f1973e34b3a24e771e311784e0ad2be74cd00d60d3"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+          "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.175794,
+          "lon": 120.105381,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "游乐园/体育娱乐"
+          ],
+          "source_field": "type",
+          "raw": "游乐园/体育娱乐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              570,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:30",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 300.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.5,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:hangzhou:2",
+        "kind": "attraction",
+        "name": "西湖风景名胜区",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "West Lake Scenic Area",
+            "source_id": "379",
+            "source_row_index": 379,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "西湖风景名胜区",
+            "native_id": "2",
+            "source_zh_sha256": "e208779f8e3b5d1fba2e9c1293c8a09c336c70b57dac90ed3c53209fc31fc0c6",
+            "source_en_sha256": "c5997cfe1e85cb58edf834f1973e34b3a24e771e311784e0ad2be74cd00d60d3"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+          "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.228932,
+          "lon": 120.12792,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "自然风光"
+          ],
+          "source_field": "type",
+          "raw": "自然风光"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              0,
+              1440
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "00:00",
+            "close": "24:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.0,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:hangzhou:3",
+        "kind": "attraction",
+        "name": "西湖游船",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "West Lake Boat Tour",
+            "source_id": "380",
+            "source_row_index": 380,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "西湖游船",
+            "native_id": "3",
+            "source_zh_sha256": "e208779f8e3b5d1fba2e9c1293c8a09c336c70b57dac90ed3c53209fc31fc0c6",
+            "source_en_sha256": "c5997cfe1e85cb58edf834f1973e34b3a24e771e311784e0ad2be74cd00d60d3"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+          "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.253883,
+          "lon": 120.155772,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "自然风光"
+          ],
+          "source_field": "type",
+          "raw": "自然风光"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              480,
+              1020
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:00",
+            "close": "17:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 55.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:hangzhou:4",
+        "kind": "attraction",
+        "name": "千岛湖景区",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Thousand Island Lake Scenic Area",
+            "source_id": "381",
+            "source_row_index": 381,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "千岛湖景区",
+            "native_id": "4",
+            "source_zh_sha256": "e208779f8e3b5d1fba2e9c1293c8a09c336c70b57dac90ed3c53209fc31fc0c6",
+            "source_en_sha256": "c5997cfe1e85cb58edf834f1973e34b3a24e771e311784e0ad2be74cd00d60d3"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+          "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.593224,
+          "lon": 118.963964,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "自然风光"
+          ],
+          "source_field": "type",
+          "raw": "自然风光"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              0,
+              1440
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "00:00",
+            "close": "24:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 185.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.0,
+          2.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:hangzhou:5",
+        "kind": "attraction",
+        "name": "西溪国家湿地公园",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Xixi National Wetland Park",
+            "source_id": "382",
+            "source_row_index": 382,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "西溪国家湿地公园",
+            "native_id": "5",
+            "source_zh_sha256": "e208779f8e3b5d1fba2e9c1293c8a09c336c70b57dac90ed3c53209fc31fc0c6",
+            "source_en_sha256": "c5997cfe1e85cb58edf834f1973e34b3a24e771e311784e0ad2be74cd00d60d3"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+          "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.27289,
+          "lon": 120.071528,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "公园"
+          ],
+          "source_field": "type",
+          "raw": "公园"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              450,
+              1110
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "07:30",
+            "close": "18:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 70.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          1.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:hangzhou:6",
+        "kind": "attraction",
+        "name": "灵隐飞来峰景区",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Lingyin Feilai Peak Scenic Area",
+            "source_id": "383",
+            "source_row_index": 383,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "灵隐飞来峰景区",
+            "native_id": "6",
+            "source_zh_sha256": "e208779f8e3b5d1fba2e9c1293c8a09c336c70b57dac90ed3c53209fc31fc0c6",
+            "source_en_sha256": "c5997cfe1e85cb58edf834f1973e34b3a24e771e311784e0ad2be74cd00d60d3"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+          "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.245216,
+          "lon": 120.108516,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "文化旅游区"
+          ],
+          "source_field": "type",
+          "raw": "文化旅游区"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              390,
+              1050
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "06:30",
+            "close": "17:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 45.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          1.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:hangzhou:7",
+        "kind": "attraction",
+        "name": "垂云通天河",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Chuiyun Tongtian River",
+            "source_id": "384",
+            "source_row_index": 384,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "垂云通天河",
+            "native_id": "7",
+            "source_zh_sha256": "e208779f8e3b5d1fba2e9c1293c8a09c336c70b57dac90ed3c53209fc31fc0c6",
+            "source_en_sha256": "c5997cfe1e85cb58edf834f1973e34b3a24e771e311784e0ad2be74cd00d60d3"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+          "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.931531,
+          "lon": 119.539381,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "游乐园/体育娱乐"
+          ],
+          "source_field": "type",
+          "raw": "游乐园/体育娱乐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              480,
+              1110
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:00",
+            "close": "18:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 100.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          2.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:hangzhou:8",
+        "kind": "attraction",
+        "name": "OMG心跳乐园",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "OMG Heartbeat Amusement Park",
+            "source_id": "385",
+            "source_row_index": 385,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "OMG心跳乐园",
+            "native_id": "8",
+            "source_zh_sha256": "e208779f8e3b5d1fba2e9c1293c8a09c336c70b57dac90ed3c53209fc31fc0c6",
+            "source_en_sha256": "c5997cfe1e85cb58edf834f1973e34b3a24e771e311784e0ad2be74cd00d60d3"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+          "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.931461,
+          "lon": 119.538763,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "游乐园/体育娱乐"
+          ],
+          "source_field": "type",
+          "raw": "游乐园/体育娱乐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              480,
+              1110
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:00",
+            "close": "18:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 100.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:hangzhou:9",
+        "kind": "attraction",
+        "name": "雷峰塔",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Leifeng Pagoda",
+            "source_id": "386",
+            "source_row_index": 386,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "雷峰塔",
+            "native_id": "9",
+            "source_zh_sha256": "e208779f8e3b5d1fba2e9c1293c8a09c336c70b57dac90ed3c53209fc31fc0c6",
+            "source_en_sha256": "c5997cfe1e85cb58edf834f1973e34b3a24e771e311784e0ad2be74cd00d60d3"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+          "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 9,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.236901,
+          "lon": 120.155363,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "历史古迹"
+          ],
+          "source_field": "type",
+          "raw": "历史古迹"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              480,
+              1200
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:00",
+            "close": "20:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:hangzhou:10",
+        "kind": "attraction",
+        "name": "钱塘江",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Qiantang River",
+            "source_id": "387",
+            "source_row_index": 387,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "钱塘江",
+            "native_id": "10",
+            "source_zh_sha256": "e208779f8e3b5d1fba2e9c1293c8a09c336c70b57dac90ed3c53209fc31fc0c6",
+            "source_en_sha256": "c5997cfe1e85cb58edf834f1973e34b3a24e771e311784e0ad2be74cd00d60d3"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+          "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.135244,
+          "lon": 120.15319,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "自然风光"
+          ],
+          "source_field": "type",
+          "raw": "自然风光"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              0,
+              1440
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "00:00",
+            "close": "24:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:hangzhou:11",
+        "kind": "attraction",
+        "name": "钱塘江夜游",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Qiantang River Night Cruise",
+            "source_id": "388",
+            "source_row_index": 388,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "钱塘江夜游",
+            "native_id": "11",
+            "source_zh_sha256": "e208779f8e3b5d1fba2e9c1293c8a09c336c70b57dac90ed3c53209fc31fc0c6",
+            "source_en_sha256": "c5997cfe1e85cb58edf834f1973e34b3a24e771e311784e0ad2be74cd00d60d3"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+          "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 11,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.216289,
+          "lon": 120.206476,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "人文景观"
+          ],
+          "source_field": "type",
+          "raw": "人文景观"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              540,
+              1160
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:00",
+            "close": "19:20"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 85.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          1.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      }
+    ],
+    "restaurant": [
+      {
+        "id": "restaurant:hangzhou:0",
+        "kind": "restaurant",
+        "name": "杭州西湖国宾馆·西湖第一名园·紫薇厅",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Hangzhou West Lake State Guest House · West Lake's Premier Garden · Ziwei Hall",
+            "source_id": "458",
+            "source_row_index": 458,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "杭州西湖国宾馆·西湖第一名园·紫薇厅",
+            "native_id": "0",
+            "source_zh_sha256": "0e4e6148e45c2432123457dd57cdcc0294b8af1b2522d999f06172e33848adb9",
+            "source_en_sha256": "b7e03af09ec9943356d5b0f17363e2c9afe9ae9ee406214cc3be4a4bb11477ac"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+          "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.2351506,
+          "lon": 120.1330332,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 468.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:hangzhou:1",
+        "kind": "restaurant",
+        "name": "杭州西子湖四季酒店·金沙厅",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Hangzhou Xizi Lake Four Seasons Hotel · Jin Sha Restaurant",
+            "source_id": "459",
+            "source_row_index": 459,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "杭州西子湖四季酒店·金沙厅",
+            "native_id": "1",
+            "source_zh_sha256": "0e4e6148e45c2432123457dd57cdcc0294b8af1b2522d999f06172e33848adb9",
+            "source_en_sha256": "b7e03af09ec9943356d5b0f17363e2c9afe9ae9ee406214cc3be4a4bb11477ac"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+          "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.2518881,
+          "lon": 120.129645,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 873.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:hangzhou:2",
+        "kind": "restaurant",
+        "name": "茶人村·只此江南",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Tea Village: The Essence of Jiangnan",
+            "source_id": "460",
+            "source_row_index": 460,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "茶人村·只此江南",
+            "native_id": "2",
+            "source_zh_sha256": "0e4e6148e45c2432123457dd57cdcc0294b8af1b2522d999f06172e33848adb9",
+            "source_en_sha256": "b7e03af09ec9943356d5b0f17363e2c9afe9ae9ee406214cc3be4a4bb11477ac"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+          "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.2281884,
+          "lon": 120.1200366,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1230
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "20:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 138.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:hangzhou:3",
+        "kind": "restaurant",
+        "name": "杭州西溪喜来登度假大酒店·采悦轩中餐厅",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Sheraton Grand Hangzhou Xixi Resort - Cai Yue Xuan Chinese Restaurant",
+            "source_id": "461",
+            "source_row_index": 461,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "杭州西溪喜来登度假大酒店·采悦轩中餐厅",
+            "native_id": "3",
+            "source_zh_sha256": "0e4e6148e45c2432123457dd57cdcc0294b8af1b2522d999f06172e33848adb9",
+            "source_en_sha256": "b7e03af09ec9943356d5b0f17363e2c9afe9ae9ee406214cc3be4a4bb11477ac"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+          "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.2676195,
+          "lon": 120.0887349,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 220.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:hangzhou:4",
+        "kind": "restaurant",
+        "name": "杭州君悦酒店·湖滨28中餐厅",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Hangzhou Junyue Hotel · Lakeside 28 Chinese Restaurant",
+            "source_id": "462",
+            "source_row_index": 462,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "杭州君悦酒店·湖滨28中餐厅",
+            "native_id": "4",
+            "source_zh_sha256": "0e4e6148e45c2432123457dd57cdcc0294b8af1b2522d999f06172e33848adb9",
+            "source_en_sha256": "b7e03af09ec9943356d5b0f17363e2c9afe9ae9ee406214cc3be4a4bb11477ac"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+          "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.254689,
+          "lon": 120.1618984,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 498.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:hangzhou:5",
+        "kind": "restaurant",
+        "name": "杭州西子湖四季酒店·WL BISTRO西湖餐厅",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Hangzhou West Lake Four Seasons Hotel · WL BISTRO West Lake Restaurant",
+            "source_id": "463",
+            "source_row_index": 463,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "杭州西子湖四季酒店·WL BISTRO西湖餐厅",
+            "native_id": "5",
+            "source_zh_sha256": "0e4e6148e45c2432123457dd57cdcc0294b8af1b2522d999f06172e33848adb9",
+            "source_en_sha256": "b7e03af09ec9943356d5b0f17363e2c9afe9ae9ee406214cc3be4a4bb11477ac"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+          "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.2510966,
+          "lon": 120.1277566,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "西餐"
+          ],
+          "source_field": "cuisine",
+          "raw": "西餐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              390,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "06:30",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 460.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:hangzhou:6",
+        "kind": "restaurant",
+        "name": "罗莱夏朵·杭州紫萱度假村·解香楼(八盘岭路店)",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Relais & Châteaux Hangzhou Zixuan Resort - Jiexianglou (Bapanling Road Branch)",
+            "source_id": "464",
+            "source_row_index": 464,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "罗莱夏朵·杭州紫萱度假村·解香楼(八盘岭路店)",
+            "native_id": "6",
+            "source_zh_sha256": "0e4e6148e45c2432123457dd57cdcc0294b8af1b2522d999f06172e33848adb9",
+            "source_en_sha256": "b7e03af09ec9943356d5b0f17363e2c9afe9ae9ee406214cc3be4a4bb11477ac"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+          "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.2293844,
+          "lon": 120.1339737,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "创意菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "创意菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1230
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "20:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 650.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:hangzhou:7",
+        "kind": "restaurant",
+        "name": "兰轩村庄食坊",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Lanxuan Village Dining House",
+            "source_id": "465",
+            "source_row_index": 465,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "兰轩村庄食坊",
+            "native_id": "7",
+            "source_zh_sha256": "0e4e6148e45c2432123457dd57cdcc0294b8af1b2522d999f06172e33848adb9",
+            "source_en_sha256": "b7e03af09ec9943356d5b0f17363e2c9afe9ae9ee406214cc3be4a4bb11477ac"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+          "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.2352737,
+          "lon": 120.0972774,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 744.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:hangzhou:8",
+        "kind": "restaurant",
+        "name": "江浙荟(西湖湖滨in77B区店)",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Jiangzhe Hui (West Lake Lakeside in77 Zone B Store)",
+            "source_id": "466",
+            "source_row_index": 466,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "江浙荟(西湖湖滨in77B区店)",
+            "native_id": "8",
+            "source_zh_sha256": "0e4e6148e45c2432123457dd57cdcc0294b8af1b2522d999f06172e33848adb9",
+            "source_en_sha256": "b7e03af09ec9943356d5b0f17363e2c9afe9ae9ee406214cc3be4a4bb11477ac"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+          "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.2548566,
+          "lon": 120.1637714,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              600,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:00",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 139.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:hangzhou:9",
+        "kind": "restaurant",
+        "name": "楼外楼(西湖景区孤山路店)",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Lou Wai Lou (Gushan Road Store, West Lake Scenic Area)",
+            "source_id": "467",
+            "source_row_index": 467,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "楼外楼(西湖景区孤山路店)",
+            "native_id": "9",
+            "source_zh_sha256": "0e4e6148e45c2432123457dd57cdcc0294b8af1b2522d999f06172e33848adb9",
+            "source_en_sha256": "b7e03af09ec9943356d5b0f17363e2c9afe9ae9ee406214cc3be4a4bb11477ac"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+          "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 9,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.2502465,
+          "lon": 120.1407155,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              630,
+              1230
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:30",
+            "close": "20:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 177.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:hangzhou:10",
+        "kind": "restaurant",
+        "name": "知味观·味庄(杨公堤店)",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Zhiweiguan Weizhuang (Yang Gongdi Branch)",
+            "source_id": "468",
+            "source_row_index": 468,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "知味观·味庄(杨公堤店)",
+            "native_id": "10",
+            "source_zh_sha256": "0e4e6148e45c2432123457dd57cdcc0294b8af1b2522d999f06172e33848adb9",
+            "source_en_sha256": "b7e03af09ec9943356d5b0f17363e2c9afe9ae9ee406214cc3be4a4bb11477ac"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+          "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.2305558,
+          "lon": 120.1372912,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              630,
+              1200
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:30",
+            "close": "20:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 161.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:hangzhou:11",
+        "kind": "restaurant",
+        "name": "杭州柏悦酒店·悦轩中餐厅",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Hangzhou Park Hyatt Hotel · Yue Xuan Chinese Restaurant",
+            "source_id": "469",
+            "source_row_index": 469,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "杭州柏悦酒店·悦轩中餐厅",
+            "native_id": "11",
+            "source_zh_sha256": "0e4e6148e45c2432123457dd57cdcc0294b8af1b2522d999f06172e33848adb9",
+            "source_en_sha256": "b7e03af09ec9943356d5b0f17363e2c9afe9ae9ee406214cc3be4a4bb11477ac"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+          "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 11,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.2538781,
+          "lon": 120.2150809,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 670.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      }
+    ],
+    "accommodation": [
+      {
+        "id": "accommodation:hangzhou:0",
+        "kind": "accommodation",
+        "name": "杭州西湖湖滨平海路亚朵酒店",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Atour Hotel Pinghai Road, West Lake, Hangzhou",
+            "source_id": "378",
+            "source_row_index": 378,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "杭州西湖湖滨平海路亚朵酒店",
+            "native_id": "0",
+            "source_zh_sha256": "844e32ee235545c24d31d58eade392b40879a73a77bb983b8ca06b08dfaafc1a",
+            "source_en_sha256": "d15c4a944c9e0aa5427d64a350fbb629514dbafc769ae286eef934e470272947"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+          "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.254433,
+          "lon": 120.169771,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "家庭房"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "家庭房"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 482.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:hangzhou:1",
+        "kind": "accommodation",
+        "name": "杭州滨江开元名都大酒店",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Grand New Century Hotel Binjiang Hangzhou",
+            "source_id": "379",
+            "source_row_index": 379,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "杭州滨江开元名都大酒店",
+            "native_id": "1",
+            "source_zh_sha256": "844e32ee235545c24d31d58eade392b40879a73a77bb983b8ca06b08dfaafc1a",
+            "source_en_sha256": "d15c4a944c9e0aa5427d64a350fbb629514dbafc769ae286eef934e470272947"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+          "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.169152,
+          "lon": 120.168127,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "管家服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "管家服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 498.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:hangzhou:2",
+        "kind": "accommodation",
+        "name": "杭州西溪谷君亭酒店",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "SSAW Boutique Hotel Hangzhou Xixi Park",
+            "source_id": "380",
+            "source_row_index": 380,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "杭州西溪谷君亭酒店",
+            "native_id": "2",
+            "source_zh_sha256": "844e32ee235545c24d31d58eade392b40879a73a77bb983b8ca06b08dfaafc1a",
+            "source_en_sha256": "d15c4a944c9e0aa5427d64a350fbb629514dbafc769ae286eef934e470272947"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+          "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.264508,
+          "lon": 120.106204,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "管家服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "管家服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 598.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:hangzhou:3",
+        "kind": "accommodation",
+        "name": "杭州海外海皇冠大酒店",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Haiwaihai Crown Hotel",
+            "source_id": "381",
+            "source_row_index": 381,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "杭州海外海皇冠大酒店",
+            "native_id": "3",
+            "source_zh_sha256": "844e32ee235545c24d31d58eade392b40879a73a77bb983b8ca06b08dfaafc1a",
+            "source_en_sha256": "d15c4a944c9e0aa5427d64a350fbb629514dbafc769ae286eef934e470272947"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+          "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.294193,
+          "lon": 120.159412,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "泳池"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "泳池"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 598.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:hangzhou:4",
+        "kind": "accommodation",
+        "name": "杭州湖山雷迪森庄园",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Landison hushan Resort Hangzhou",
+            "source_id": "382",
+            "source_row_index": 382,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "杭州湖山雷迪森庄园",
+            "native_id": "4",
+            "source_zh_sha256": "844e32ee235545c24d31d58eade392b40879a73a77bb983b8ca06b08dfaafc1a",
+            "source_en_sha256": "d15c4a944c9e0aa5427d64a350fbb629514dbafc769ae286eef934e470272947"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+          "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.358211,
+          "lon": 120.201935,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "湖景房"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "湖景房"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 466.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:hangzhou:5",
+        "kind": "accommodation",
+        "name": "杭州西溪湿地亚朵酒店",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Atour Hotel (Hangzhou Xixi Wetland)",
+            "source_id": "383",
+            "source_row_index": 383,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "杭州西溪湿地亚朵酒店",
+            "native_id": "5",
+            "source_zh_sha256": "844e32ee235545c24d31d58eade392b40879a73a77bb983b8ca06b08dfaafc1a",
+            "source_en_sha256": "d15c4a944c9e0aa5427d64a350fbb629514dbafc769ae286eef934e470272947"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+          "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.257955,
+          "lon": 120.071142,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 350.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:hangzhou:6",
+        "kind": "accommodation",
+        "name": "浙江三立开元名都大酒店",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Grand New Century Hotel Canal Hangzhou",
+            "source_id": "384",
+            "source_row_index": 384,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "浙江三立开元名都大酒店",
+            "native_id": "6",
+            "source_zh_sha256": "844e32ee235545c24d31d58eade392b40879a73a77bb983b8ca06b08dfaafc1a",
+            "source_en_sha256": "d15c4a944c9e0aa5427d64a350fbb629514dbafc769ae286eef934e470272947"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+          "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.310393,
+          "lon": 120.159222,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "行政酒廊"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "行政酒廊"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 459.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:hangzhou:7",
+        "kind": "accommodation",
+        "name": "杭州钱塘璞硯酒店",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "The PuYan Hotel",
+            "source_id": "385",
+            "source_row_index": 385,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "杭州钱塘璞硯酒店",
+            "native_id": "7",
+            "source_zh_sha256": "844e32ee235545c24d31d58eade392b40879a73a77bb983b8ca06b08dfaafc1a",
+            "source_en_sha256": "d15c4a944c9e0aa5427d64a350fbb629514dbafc769ae286eef934e470272947"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+          "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.310149,
+          "lon": 120.33805,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 528.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:hangzhou:8",
+        "kind": "accommodation",
+        "name": "杭州中山西子湖酒店",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Zhongshan West Lake Hotel Hangzhou",
+            "source_id": "386",
+            "source_row_index": 386,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "杭州中山西子湖酒店",
+            "native_id": "8",
+            "source_zh_sha256": "844e32ee235545c24d31d58eade392b40879a73a77bb983b8ca06b08dfaafc1a",
+            "source_en_sha256": "d15c4a944c9e0aa5427d64a350fbb629514dbafc769ae286eef934e470272947"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+          "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.254004,
+          "lon": 120.169733,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "湖景房"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "湖景房"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 499.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:hangzhou:9",
+        "kind": "accommodation",
+        "name": "杭州钱潮开元酒店",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "New Century Hotel Binjiang Hangzhou",
+            "source_id": "387",
+            "source_row_index": 387,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "杭州钱潮开元酒店",
+            "native_id": "9",
+            "source_zh_sha256": "844e32ee235545c24d31d58eade392b40879a73a77bb983b8ca06b08dfaafc1a",
+            "source_en_sha256": "d15c4a944c9e0aa5427d64a350fbb629514dbafc769ae286eef934e470272947"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+          "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 9,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.205832,
+          "lon": 120.209218,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江河景房"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "江河景房"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 514.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:hangzhou:10",
+        "kind": "accommodation",
+        "name": "杭州火车东站亚朵酒店",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Atour Hotel Hangzhou east railway station",
+            "source_id": "388",
+            "source_row_index": 388,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "杭州火车东站亚朵酒店",
+            "native_id": "10",
+            "source_zh_sha256": "844e32ee235545c24d31d58eade392b40879a73a77bb983b8ca06b08dfaafc1a",
+            "source_en_sha256": "d15c4a944c9e0aa5427d64a350fbb629514dbafc769ae286eef934e470272947"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+          "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.296208,
+          "lon": 120.202809,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 412.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:hangzhou:11",
+        "kind": "accommodation",
+        "name": "杭州华盛达雷迪森广场酒店",
+        "city": "杭州",
+        "aliases": [
+          {
+            "name": "Landison HSD Plaza Hotel Hangzhou",
+            "source_id": "389",
+            "source_row_index": 389,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "杭州华盛达雷迪森广场酒店",
+            "native_id": "11",
+            "source_zh_sha256": "844e32ee235545c24d31d58eade392b40879a73a77bb983b8ca06b08dfaafc1a",
+            "source_en_sha256": "d15c4a944c9e0aa5427d64a350fbb629514dbafc769ae286eef934e470272947"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+          "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 11,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.324772,
+          "lon": 120.17902,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "多功能厅"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "多功能厅"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 507.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      }
+    ]
+  },
+  "coverage": {
+    "attraction": {
+      "discoverable": 377,
+      "planning_catalog": 377,
+      "matched": 377,
+      "returned": 12
+    },
+    "restaurant": {
+      "discoverable": 458,
+      "planning_catalog": 458,
+      "matched": 458,
+      "returned": 12
+    },
+    "accommodation": {
+      "discoverable": 378,
+      "planning_catalog": 378,
+      "matched": 378,
+      "returned": 12
+    }
+  },
+  "intercity": {
+    "outbound": [
+      {
+        "origin": "南京",
+        "destination": "杭州",
+        "requested_date": "2026-11-22",
+        "status": "evidence_found",
+        "counts": {
+          "snapshot_records": 209,
+          "dated_observations": 0,
+          "conditional_records": 1,
+          "other_references": 1
+        },
+        "records": [
+          {
+            "id": "南京:杭州:train:0:Z175",
+            "mode": "train",
+            "service": "Z175",
+            "train_type": "直达特快",
+            "from": "南京站",
+            "to": "杭州站",
+            "departure": "00:03",
+            "arrival": "05:50",
+            "source_duration_hours": 5.88,
+            "duration_minutes": 353,
+            "fare": {
+              "value": 118.47,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_杭州.json",
+              "sha256": "6cdf052fbec5c5a09b833aafe68f76d2d7bbc176978f5ae720b503b00af03c2c",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "Z175",
+                "From": "南京站",
+                "To": "杭州站",
+                "BeginTime": "00:03"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:杭州:train:1:Z178",
+            "mode": "train",
+            "service": "Z178",
+            "train_type": "直达特快",
+            "from": "南京站",
+            "to": "杭州站",
+            "departure": "00:03",
+            "arrival": "05:50",
+            "source_duration_hours": 5.88,
+            "duration_minutes": 353,
+            "fare": {
+              "value": 118.47,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_杭州.json",
+              "sha256": "6cdf052fbec5c5a09b833aafe68f76d2d7bbc176978f5ae720b503b00af03c2c",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "Z178",
+                "From": "南京站",
+                "To": "杭州站",
+                "BeginTime": "00:03"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:杭州:train:2:K5837",
+            "mode": "train",
+            "service": "K5837",
+            "train_type": "快速",
+            "from": "南京站",
+            "to": "杭州站",
+            "departure": "00:38",
+            "arrival": "10:03",
+            "source_duration_hours": 9.52,
+            "duration_minutes": 571,
+            "fare": {
+              "value": 94.78,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_杭州.json",
+              "sha256": "6cdf052fbec5c5a09b833aafe68f76d2d7bbc176978f5ae720b503b00af03c2c",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "K5837",
+                "From": "南京站",
+                "To": "杭州站",
+                "BeginTime": "00:38"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:杭州:train:3:K1091",
+            "mode": "train",
+            "service": "K1091",
+            "train_type": "快速",
+            "from": "南京站",
+            "to": "杭州站",
+            "departure": "00:38",
+            "arrival": "10:03",
+            "source_duration_hours": 9.52,
+            "duration_minutes": 571,
+            "fare": {
+              "value": 94.78,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_杭州.json",
+              "sha256": "6cdf052fbec5c5a09b833aafe68f76d2d7bbc176978f5ae720b503b00af03c2c",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "K1091",
+                "From": "南京站",
+                "To": "杭州站",
+                "BeginTime": "00:38"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:杭州:train:4:T135",
+            "mode": "train",
+            "service": "T135",
+            "train_type": "特快",
+            "from": "南京站",
+            "to": "杭州南站",
+            "departure": "00:49",
+            "arrival": "06:46",
+            "source_duration_hours": 6.05,
+            "duration_minutes": 363,
+            "fare": {
+              "value": 118.47,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_杭州.json",
+              "sha256": "6cdf052fbec5c5a09b833aafe68f76d2d7bbc176978f5ae720b503b00af03c2c",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "T135",
+                "From": "南京站",
+                "To": "杭州南站",
+                "BeginTime": "00:49"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:杭州:train:5:K1511",
+            "mode": "train",
+            "service": "K1511",
+            "train_type": "快速",
+            "from": "南京站",
+            "to": "杭州南站",
+            "departure": "00:56",
+            "arrival": "07:00",
+            "source_duration_hours": 6.17,
+            "duration_minutes": 370,
+            "fare": {
+              "value": 94.78,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_杭州.json",
+              "sha256": "6cdf052fbec5c5a09b833aafe68f76d2d7bbc176978f5ae720b503b00af03c2c",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "K1511",
+                "From": "南京站",
+                "To": "杭州南站",
+                "BeginTime": "00:56"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:杭州:train:6:K8351",
+            "mode": "train",
+            "service": "K8351",
+            "train_type": "快速",
+            "from": "南京站",
+            "to": "杭州站",
+            "departure": "01:04",
+            "arrival": "06:28",
+            "source_duration_hours": 5.5,
+            "duration_minutes": 330,
+            "fare": {
+              "value": 94.78,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_杭州.json",
+              "sha256": "6cdf052fbec5c5a09b833aafe68f76d2d7bbc176978f5ae720b503b00af03c2c",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "K8351",
+                "From": "南京站",
+                "To": "杭州站",
+                "BeginTime": "01:04"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:杭州:train:7:K8354",
+            "mode": "train",
+            "service": "K8354",
+            "train_type": "快速",
+            "from": "南京站",
+            "to": "杭州站",
+            "departure": "01:04",
+            "arrival": "06:28",
+            "source_duration_hours": 5.5,
+            "duration_minutes": 330,
+            "fare": {
+              "value": 94.78,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_杭州.json",
+              "sha256": "6cdf052fbec5c5a09b833aafe68f76d2d7bbc176978f5ae720b503b00af03c2c",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "K8354",
+                "From": "南京站",
+                "To": "杭州站",
+                "BeginTime": "01:04"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:杭州:train:8:K335",
+            "mode": "train",
+            "service": "K335",
+            "train_type": "快速",
+            "from": "南京站",
+            "to": "杭州南站",
+            "departure": "01:16",
+            "arrival": "07:27",
+            "source_duration_hours": 6.28,
+            "duration_minutes": 377,
+            "fare": {
+              "value": 94.78,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_杭州.json",
+              "sha256": "6cdf052fbec5c5a09b833aafe68f76d2d7bbc176978f5ae720b503b00af03c2c",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "K335",
+                "From": "南京站",
+                "To": "杭州南站",
+                "BeginTime": "01:16"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:杭州:train:9:K338",
+            "mode": "train",
+            "service": "K338",
+            "train_type": "快速",
+            "from": "南京站",
+            "to": "杭州南站",
+            "departure": "01:16",
+            "arrival": "07:27",
+            "source_duration_hours": 6.28,
+            "duration_minutes": 377,
+            "fare": {
+              "value": 94.78,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_杭州.json",
+              "sha256": "6cdf052fbec5c5a09b833aafe68f76d2d7bbc176978f5ae720b503b00af03c2c",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "K338",
+                "From": "南京站",
+                "To": "杭州南站",
+                "BeginTime": "01:16"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:杭州:train:10:K47",
+            "mode": "train",
+            "service": "K47",
+            "train_type": "快速",
+            "from": "南京站",
+            "to": "杭州站",
+            "departure": "01:38",
+            "arrival": "09:12",
+            "source_duration_hours": 7.68,
+            "duration_minutes": 461,
+            "fare": {
+              "value": 94.78,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_杭州.json",
+              "sha256": "6cdf052fbec5c5a09b833aafe68f76d2d7bbc176978f5ae720b503b00af03c2c",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "K47",
+                "From": "南京站",
+                "To": "杭州站",
+                "BeginTime": "01:38"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:杭州:train:11:K50",
+            "mode": "train",
+            "service": "K50",
+            "train_type": "快速",
+            "from": "南京站",
+            "to": "杭州站",
+            "departure": "01:38",
+            "arrival": "09:12",
+            "source_duration_hours": 7.68,
+            "duration_minutes": 461,
+            "fare": {
+              "value": 94.78,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_杭州.json",
+              "sha256": "6cdf052fbec5c5a09b833aafe68f76d2d7bbc176978f5ae720b503b00af03c2c",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "K50",
+                "From": "南京站",
+                "To": "杭州站",
+                "BeginTime": "01:38"
+              }
+            },
+            "extra_evidence": {}
+          }
+        ],
+        "dated_observations": [],
+        "conditional_records": [
+          {
+            "mode": "train",
+            "name": "Y464",
+            "data": {
+              "TrainID": "Y464",
+              "TrainType": "旅游列车",
+              "From": "南京站",
+              "To": "杭州站",
+              "BeginTime": "05:42",
+              "EndTime": "14:26",
+              "Duration": 9.02,
+              "Cost": null
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_杭州.json",
+              "sha256": "6cdf052fbec5c5a09b833aafe68f76d2d7bbc176978f5ae720b503b00af03c2c",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          }
+        ],
+        "other_references": [
+          {
+            "mode": "train",
+            "name": "Y464",
+            "from": "南京站",
+            "to": "杭州站",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          }
+        ],
+        "errors": [],
+        "current_availability": "unknown"
+      }
+    ],
+    "return": [
+      {
+        "origin": "杭州",
+        "destination": "南京",
+        "requested_date": "2026-11-22",
+        "status": "evidence_found",
+        "counts": {
+          "snapshot_records": 193,
+          "dated_observations": 0,
+          "conditional_records": 0,
+          "other_references": 0
+        },
+        "records": [
+          {
+            "id": "杭州:南京:train:0:K348",
+            "mode": "train",
+            "service": "K348",
+            "train_type": "快速",
+            "from": "杭州站",
+            "to": "南京站",
+            "departure": "01:55",
+            "arrival": "07:09",
+            "source_duration_hours": 5.43,
+            "duration_minutes": 326,
+            "fare": {
+              "value": 94.78,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_杭州_to_南京.json",
+              "sha256": "b766f78eb6aaa59328aea018cb10d2550994d77ef021ed7ff184ab037d720ddd",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "K348",
+                "From": "杭州站",
+                "To": "南京站",
+                "BeginTime": "01:55"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "杭州:南京:train:1:K345",
+            "mode": "train",
+            "service": "K345",
+            "train_type": "快速",
+            "from": "杭州站",
+            "to": "南京站",
+            "departure": "01:55",
+            "arrival": "07:09",
+            "source_duration_hours": 5.43,
+            "duration_minutes": 326,
+            "fare": {
+              "value": 94.78,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_杭州_to_南京.json",
+              "sha256": "b766f78eb6aaa59328aea018cb10d2550994d77ef021ed7ff184ab037d720ddd",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "K345",
+                "From": "杭州站",
+                "To": "南京站",
+                "BeginTime": "01:55"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "杭州:南京:train:2:G172",
+            "mode": "train",
+            "service": "G172",
+            "train_type": "高铁",
+            "from": "杭州东站",
+            "to": "南京南站",
+            "departure": "06:50",
+            "arrival": "08:19",
+            "source_duration_hours": 1.48,
+            "duration_minutes": 89,
+            "fare": {
+              "value": 154.02,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_杭州_to_南京.json",
+              "sha256": "b766f78eb6aaa59328aea018cb10d2550994d77ef021ed7ff184ab037d720ddd",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G172",
+                "From": "杭州东站",
+                "To": "南京南站",
+                "BeginTime": "06:50"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "杭州:南京:train:3:G1862",
+            "mode": "train",
+            "service": "G1862",
+            "train_type": "高铁",
+            "from": "杭州西站",
+            "to": "南京南站",
+            "departure": "07:05",
+            "arrival": "08:35",
+            "source_duration_hours": 1.5,
+            "duration_minutes": 90,
+            "fare": {
+              "value": 154.02,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_杭州_to_南京.json",
+              "sha256": "b766f78eb6aaa59328aea018cb10d2550994d77ef021ed7ff184ab037d720ddd",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1862",
+                "From": "杭州西站",
+                "To": "南京南站",
+                "BeginTime": "07:05"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "杭州:南京:train:4:G1544",
+            "mode": "train",
+            "service": "G1544",
+            "train_type": "高铁",
+            "from": "杭州西站",
+            "to": "南京南站",
+            "departure": "07:19",
+            "arrival": "08:39",
+            "source_duration_hours": 1.33,
+            "duration_minutes": 80,
+            "fare": {
+              "value": 154.02,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_杭州_to_南京.json",
+              "sha256": "b766f78eb6aaa59328aea018cb10d2550994d77ef021ed7ff184ab037d720ddd",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1544",
+                "From": "杭州西站",
+                "To": "南京南站",
+                "BeginTime": "07:19"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "杭州:南京:train:5:G1545",
+            "mode": "train",
+            "service": "G1545",
+            "train_type": "高铁",
+            "from": "杭州西站",
+            "to": "南京南站",
+            "departure": "07:19",
+            "arrival": "08:39",
+            "source_duration_hours": 1.33,
+            "duration_minutes": 80,
+            "fare": {
+              "value": 154.02,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_杭州_to_南京.json",
+              "sha256": "b766f78eb6aaa59328aea018cb10d2550994d77ef021ed7ff184ab037d720ddd",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1545",
+                "From": "杭州西站",
+                "To": "南京南站",
+                "BeginTime": "07:19"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "杭州:南京:train:6:G1866",
+            "mode": "train",
+            "service": "G1866",
+            "train_type": "高铁",
+            "from": "杭州东站",
+            "to": "南京南站",
+            "departure": "07:26",
+            "arrival": "10:25",
+            "source_duration_hours": 3.05,
+            "duration_minutes": 183,
+            "fare": {
+              "value": 154.02,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_杭州_to_南京.json",
+              "sha256": "b766f78eb6aaa59328aea018cb10d2550994d77ef021ed7ff184ab037d720ddd",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1866",
+                "From": "杭州东站",
+                "To": "南京南站",
+                "BeginTime": "07:26"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "杭州:南京:train:7:G3192",
+            "mode": "train",
+            "service": "G3192",
+            "train_type": "高铁",
+            "from": "杭州东站",
+            "to": "南京南站",
+            "departure": "07:30",
+            "arrival": "08:44",
+            "source_duration_hours": 1.3,
+            "duration_minutes": 78,
+            "fare": {
+              "value": 154.02,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_杭州_to_南京.json",
+              "sha256": "b766f78eb6aaa59328aea018cb10d2550994d77ef021ed7ff184ab037d720ddd",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G3192",
+                "From": "杭州东站",
+                "To": "南京南站",
+                "BeginTime": "07:30"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "杭州:南京:train:8:G3110",
+            "mode": "train",
+            "service": "G3110",
+            "train_type": "高铁",
+            "from": "杭州西站",
+            "to": "南京南站",
+            "departure": "07:41",
+            "arrival": "09:08",
+            "source_duration_hours": 1.45,
+            "duration_minutes": 87,
+            "fare": {
+              "value": 154.02,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_杭州_to_南京.json",
+              "sha256": "b766f78eb6aaa59328aea018cb10d2550994d77ef021ed7ff184ab037d720ddd",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G3110",
+                "From": "杭州西站",
+                "To": "南京南站",
+                "BeginTime": "07:41"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "杭州:南京:train:9:G7493",
+            "mode": "train",
+            "service": "G7493",
+            "train_type": "高铁",
+            "from": "杭州东站",
+            "to": "南京南站",
+            "departure": "07:44",
+            "arrival": "11:10",
+            "source_duration_hours": 3.5700000000000003,
+            "duration_minutes": 214,
+            "fare": {
+              "value": 154.02,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_杭州_to_南京.json",
+              "sha256": "b766f78eb6aaa59328aea018cb10d2550994d77ef021ed7ff184ab037d720ddd",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G7493",
+                "From": "杭州东站",
+                "To": "南京南站",
+                "BeginTime": "07:44"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "杭州:南京:train:10:G7492",
+            "mode": "train",
+            "service": "G7492",
+            "train_type": "高铁",
+            "from": "杭州东站",
+            "to": "南京南站",
+            "departure": "07:44",
+            "arrival": "11:10",
+            "source_duration_hours": 3.5700000000000003,
+            "duration_minutes": 214,
+            "fare": {
+              "value": 154.02,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_杭州_to_南京.json",
+              "sha256": "b766f78eb6aaa59328aea018cb10d2550994d77ef021ed7ff184ab037d720ddd",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G7492",
+                "From": "杭州东站",
+                "To": "南京南站",
+                "BeginTime": "07:44"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "杭州:南京:train:11:G32",
+            "mode": "train",
+            "service": "G32",
+            "train_type": "高铁",
+            "from": "杭州东站",
+            "to": "南京南站",
+            "departure": "07:48",
+            "arrival": "08:56",
+            "source_duration_hours": 1.13,
+            "duration_minutes": 68,
+            "fare": {
+              "value": 154.02,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_杭州_to_南京.json",
+              "sha256": "b766f78eb6aaa59328aea018cb10d2550994d77ef021ed7ff184ab037d720ddd",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G32",
+                "From": "杭州东站",
+                "To": "南京南站",
+                "BeginTime": "07:48"
+              }
+            },
+            "extra_evidence": {}
+          }
+        ],
+        "dated_observations": [],
+        "conditional_records": [],
+        "other_references": [],
+        "errors": [],
+        "current_availability": "unknown"
+      }
+    ]
+  },
+  "unapplied_fact_filters": [],
+  "verification_scope": {
+    "kind": "snapshot_reference",
+    "current_inventory": "unknown",
+    "actual_room_type_and_occupancy_verified": false,
+    "room_type_policy": "booking_note"
+  },
+  "snapshot_id": "9f7b1bbc98cc726cdc61b7d9b4e2c76d26c2271c9da635d980e61603d53eee9a"
+}

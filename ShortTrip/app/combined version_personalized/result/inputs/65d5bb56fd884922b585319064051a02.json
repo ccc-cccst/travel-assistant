@@ -1,0 +1,182 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "当前位置广州。我三个人想去深圳玩2天，预算2000人民币，住两间房，期间坐地铁，想去深圳市儿童乐园，请给我一个旅行规划。",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "广州",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置广州",
+        "start": 0,
+        "end": 6
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "深圳",
+      "source": {
+        "type": "original_text",
+        "text": "去深圳",
+        "start": 12,
+        "end": 15
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "想去深圳玩2天",
+          "start": 11,
+          "end": 18
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "三个人",
+        "start": 8,
+        "end": 11
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我三个人",
+          "start": 7,
+          "end": 11
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "玩2天",
+        "start": 15,
+        "end": 18
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "想去深圳玩2天",
+          "start": 11,
+          "end": 18
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "budget",
+      "label": "预算上限",
+      "operator": "lte",
+      "unit": "CNY/group",
+      "scope": "total_trip",
+      "strength": "hard",
+      "value": 2000,
+      "source": {
+        "type": "original_text",
+        "text": "预算2000人民币",
+        "start": 19,
+        "end": 28
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "room_count",
+      "label": "房间数量",
+      "operator": "eq",
+      "unit": "room",
+      "scope": "lodging",
+      "strength": "hard",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "住两间房",
+        "start": 29,
+        "end": 33
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "local_mode",
+      "label": "市内交通方式",
+      "operator": "select",
+      "unit": null,
+      "scope": "local_travel",
+      "strength": "hard",
+      "value": "地铁",
+      "source": {
+        "type": "original_text",
+        "text": "期间坐地铁",
+        "start": 34,
+        "end": 39
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "attraction",
+      "label": "景点",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "深圳市儿童乐园",
+      "source": {
+        "type": "original_text",
+        "text": "想去深圳市儿童乐园",
+        "start": 40,
+        "end": 49
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.93153,
+    "usage": {
+      "prompt_tokens": 1519,
+      "completion_tokens": 292,
+      "total_tokens": 1811,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 239
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "6a697ab651d3409c857e37aa070f5d4c"
+}

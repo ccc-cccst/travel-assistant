@@ -1,0 +1,52 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "3e35e0cf7a154bfa94dd346a3abba462",
+  "incident_file": "result/incidents/3e35e0cf7a154bfa94dd346a3abba462.json",
+  "occurred_at": "2026-11-21T03:30:31.246648+00:00",
+  "error_code": "TRIP-SEARCH-002",
+  "reason_code": "search_exhausted",
+  "stage": "search",
+  "category": "search_result",
+  "message": "本轮试排没有得到通过核验的候选。试排组合加上游览、餐食和市内交通后超过整团预算。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "stop_reason": "trial_completed",
+    "evidence": {
+      "search_diagnostics": [
+        {
+          "sketch_id": null,
+          "source": "fallback",
+          "slice_seconds": 9.9773,
+          "metrics": {
+            "seconds": 0.8087072000053013,
+            "route_calls": 1242,
+            "attempts": 36,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "actual_budget": 35,
+            "fixed_budget": 1
+          },
+          "meal_rejections": {},
+          "first_meal_failure": null
+        }
+      ],
+      "issues": [],
+      "verification_rejections": {}
+    }
+  },
+  "request": {
+    "id": "0d93a91fe5884d3e8b0ed49d0a58d0fc",
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L001",
+    "L007"
+  ],
+  "signature": "04fc5f9fbc484f32471a",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\manual\\a2c8dc14eebe4e5c927be520e33b4627\\attempt_1",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

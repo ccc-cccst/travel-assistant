@@ -1,0 +1,148 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "当前位置广州。我和朋友两个人想去深圳玩2天，住深圳大梅沙京基洲际度假酒店，请给我们一个旅行规划。",
+  "form": {
+    "start_date": "2026-11-22"
+  },
+  "items": [
+    {
+      "field": "start_date",
+      "label": "出发日期",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "2026-11-22",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "广州",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置广州",
+        "start": 0,
+        "end": 6
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "深圳",
+      "source": {
+        "type": "original_text",
+        "text": "去深圳",
+        "start": 15,
+        "end": 18
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "想去深圳玩2天",
+          "start": 14,
+          "end": 21
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "两个人",
+        "start": 11,
+        "end": 14
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我和朋友两个人",
+          "start": 7,
+          "end": 14
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "玩2天",
+        "start": 18,
+        "end": 21
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "想去深圳玩2天",
+          "start": 14,
+          "end": 21
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "hotel",
+      "label": "酒店",
+      "operator": "select",
+      "unit": null,
+      "scope": "lodging",
+      "strength": "hard",
+      "value": "深圳大梅沙京基洲际度假酒店",
+      "source": {
+        "type": "original_text",
+        "text": "住深圳大梅沙京基洲际度假酒店",
+        "start": 22,
+        "end": 36
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.27698,
+    "usage": {
+      "prompt_tokens": 1524,
+      "completion_tokens": 245,
+      "total_tokens": 1769,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 244
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "8e590646f6724955a453e604c3696cfe"
+}

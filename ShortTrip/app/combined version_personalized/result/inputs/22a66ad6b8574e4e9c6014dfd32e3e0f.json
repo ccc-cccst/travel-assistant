@@ -1,0 +1,121 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "当前位置杭州。我计划去深圳玩三天，选择飞机出行。请给我一个旅行规划。",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "杭州",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置杭州",
+        "start": 0,
+        "end": 6
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "深圳",
+      "source": {
+        "type": "original_text",
+        "text": "去深圳",
+        "start": 10,
+        "end": 13
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我计划去深圳玩三天",
+          "start": 7,
+          "end": 16
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "玩三天",
+        "start": 13,
+        "end": 16
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我计划去深圳玩三天",
+          "start": 7,
+          "end": 16
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "intercity_mode",
+      "label": "城际交通方式",
+      "operator": "select",
+      "unit": null,
+      "scope": "intercity_trip",
+      "strength": "hard",
+      "value": "飞机",
+      "source": {
+        "type": "original_text",
+        "text": "选择飞机出行",
+        "start": 17,
+        "end": 23
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数（可修改默认值）",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 1,
+      "source": {
+        "type": "assumption"
+      },
+      "additional_sources": [],
+      "expected_action": "assumption"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.12129,
+    "usage": {
+      "prompt_tokens": 1503,
+      "completion_tokens": 151,
+      "total_tokens": 1654,
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 1119
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "88cab859975c42b4a829da3ff70bb934"
+}

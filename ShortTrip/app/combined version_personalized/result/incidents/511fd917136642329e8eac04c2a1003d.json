@@ -1,0 +1,47 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "511fd917136642329e8eac04c2a1003d",
+  "incident_file": "result/incidents/511fd917136642329e8eac04c2a1003d.json",
+  "occurred_at": "2026-11-20T14:39:59.651803+00:00",
+  "error_code": "TRIP-INPUT-001",
+  "reason_code": "needs_confirmation",
+  "stage": "input",
+  "category": "input",
+  "message": "当前规划器还无法核验部分要求。请查看具体条目。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "evidence": {
+      "unsupported_requirements": [
+        {
+          "field": "room_type",
+          "label": "房型",
+          "operator": "select",
+          "unit": null,
+          "scope": "lodging",
+          "strength": "hard",
+          "value": "单人房",
+          "source": {
+            "type": "original_text",
+            "text": "开一间单人房",
+            "start": 35,
+            "end": 41
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        }
+      ]
+    }
+  },
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L006"
+  ],
+  "signature": "88eac6b493d89cf5856f",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P016_meal_refinement\\paired_02\\medium_27\\refined",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

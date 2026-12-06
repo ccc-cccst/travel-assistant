@@ -1,0 +1,85 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "6036a8ccba6b4486a980ce80fee49d3d",
+  "incident_file": "result/incidents/6036a8ccba6b4486a980ce80fee49d3d.json",
+  "occurred_at": "2026-11-21T09:50:00.628754+00:00",
+  "error_code": "TRIP-INPUT-001",
+  "reason_code": "needs_confirmation",
+  "stage": "input",
+  "category": "input",
+  "message": "请先确认需求中的待处理事项。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "issues": [
+      {
+        "code": "conflicting_values",
+        "field": "destination_city",
+        "message": "请确认目的地采用哪一项。",
+        "blocking": true,
+        "choices": [
+          {
+            "field": "destination_city",
+            "label": "目的地",
+            "operator": "eq",
+            "unit": null,
+            "scope": "total_trip",
+            "strength": "fact",
+            "value": "重庆",
+            "source": {
+              "type": "original_text",
+              "text": "目标位置重庆",
+              "start": 8,
+              "end": 14
+            },
+            "additional_sources": [
+              {
+                "type": "original_text",
+                "text": "中间会在重庆待一天",
+                "start": 37,
+                "end": 46
+              }
+            ],
+            "expected_action": "record"
+          },
+          {
+            "field": "destination_city",
+            "label": "目的地",
+            "operator": "eq",
+            "unit": null,
+            "scope": "total_trip",
+            "strength": "fact",
+            "value": "成都",
+            "source": {
+              "type": "original_text",
+              "text": "去成都",
+              "start": 32,
+              "end": 35
+            },
+            "additional_sources": [
+              {
+                "type": "original_text",
+                "text": "要和对象去成都玩",
+                "start": 28,
+                "end": 36
+              }
+            ],
+            "expected_action": "record"
+          }
+        ],
+        "id": "q1"
+      }
+    ]
+  },
+  "request": {
+    "id": "09f81e1d7073450dabda0add8dc476dd",
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L006"
+  ],
+  "signature": "88eac6b493d89cf5856f",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P039_full_pace\\replay_01\\human_30",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

@@ -1,0 +1,3514 @@
+{
+  "schema_version": "world_snapshot_v1",
+  "selection_policy": "confirmed_trip_v1",
+  "data": {
+    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+    "profile": "xiamen12_historical_v20_completion",
+    "source": "installed_snapshot",
+    "live_lookup": false
+  },
+  "request_id": "aad9882dd79b43a5be36d89cbe208329",
+  "request_revision": 1,
+  "origin": "深圳",
+  "destination": "重庆",
+  "days": 5,
+  "people": 12,
+  "requested_start_date": "2026-11-25",
+  "requested_return_date": "2026-11-29",
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "origin_city",
+      "value": "深圳",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      }
+    },
+    {
+      "id": "requirement-2",
+      "field": "destination_city",
+      "value": "重庆",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      }
+    },
+    {
+      "id": "requirement-3",
+      "field": "days",
+      "value": 5,
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": "day",
+      "source": {
+        "type": "form",
+        "path": "days"
+      }
+    },
+    {
+      "id": "requirement-4",
+      "field": "people",
+      "value": 12,
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": "person",
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      }
+    },
+    {
+      "id": "requirement-5",
+      "field": "start_date",
+      "value": "2026-11-25",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      }
+    }
+  ],
+  "place_groundings": [],
+  "candidates": {
+    "attraction": [
+      {
+        "id": "attraction:chongqing:0",
+        "kind": "attraction",
+        "name": "长江索道",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Yangtze River Cableway",
+            "source_id": "347",
+            "source_row_index": 347,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "长江索道",
+            "native_id": "0",
+            "source_zh_sha256": "b2aa26f18d4cc8bec1a42ae823318d87aebc4a08f9814b7e6df245d43ed2a99e",
+            "source_en_sha256": "6da18891bd12145e1c8705881653893542151da6e8bd5a5fd9e5fa481805305b"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chongqing/attractions.csv",
+          "sha256": "5bc0488eb1236b4ece49326c75be964d22df0f749b1d58612bbf76610845455c",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.563863,
+          "lon": 106.589285,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "游乐园/体育娱乐"
+          ],
+          "source_field": "type",
+          "raw": "游乐园/体育娱乐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              480,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:00",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 20.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          1.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:chongqing:1",
+        "kind": "attraction",
+        "name": "武隆天生三桥",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Wulong Natural Three Bridges",
+            "source_id": "348",
+            "source_row_index": 348,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "武隆天生三桥",
+            "native_id": "1",
+            "source_zh_sha256": "b2aa26f18d4cc8bec1a42ae823318d87aebc4a08f9814b7e6df245d43ed2a99e",
+            "source_en_sha256": "6da18891bd12145e1c8705881653893542151da6e8bd5a5fd9e5fa481805305b"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chongqing/attractions.csv",
+          "sha256": "5bc0488eb1236b4ece49326c75be964d22df0f749b1d58612bbf76610845455c",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.439361,
+          "lon": 107.811703,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "自然风光"
+          ],
+          "source_field": "type",
+          "raw": "自然风光"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              510,
+              990
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:30",
+            "close": "16:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 125.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.5,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:chongqing:2",
+        "kind": "attraction",
+        "name": "武隆喀斯特旅游区",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Wulong Karst Tourist Area",
+            "source_id": "349",
+            "source_row_index": 349,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "武隆喀斯特旅游区",
+            "native_id": "2",
+            "source_zh_sha256": "b2aa26f18d4cc8bec1a42ae823318d87aebc4a08f9814b7e6df245d43ed2a99e",
+            "source_en_sha256": "6da18891bd12145e1c8705881653893542151da6e8bd5a5fd9e5fa481805305b"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chongqing/attractions.csv",
+          "sha256": "5bc0488eb1236b4ece49326c75be964d22df0f749b1d58612bbf76610845455c",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.42398,
+          "lon": 107.774556,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "自然风光"
+          ],
+          "source_field": "type",
+          "raw": "自然风光"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              510,
+              990
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:30",
+            "close": "16:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 50.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          1.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:chongqing:3",
+        "kind": "attraction",
+        "name": "重庆动物园",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Chongqing Zoo",
+            "source_id": "350",
+            "source_row_index": 350,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "重庆动物园",
+            "native_id": "3",
+            "source_zh_sha256": "b2aa26f18d4cc8bec1a42ae823318d87aebc4a08f9814b7e6df245d43ed2a99e",
+            "source_en_sha256": "6da18891bd12145e1c8705881653893542151da6e8bd5a5fd9e5fa481805305b"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chongqing/attractions.csv",
+          "sha256": "5bc0488eb1236b4ece49326c75be964d22df0f749b1d58612bbf76610845455c",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.509218,
+          "lon": 106.512622,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "游乐园/体育娱乐"
+          ],
+          "source_field": "type",
+          "raw": "游乐园/体育娱乐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              480,
+              1020
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:00",
+            "close": "17:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 24.5,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.0,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:chongqing:4",
+        "kind": "attraction",
+        "name": "重庆两江游",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Chongqing Two Rivers Cruise",
+            "source_id": "351",
+            "source_row_index": 351,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "重庆两江游",
+            "native_id": "4",
+            "source_zh_sha256": "b2aa26f18d4cc8bec1a42ae823318d87aebc4a08f9814b7e6df245d43ed2a99e",
+            "source_en_sha256": "6da18891bd12145e1c8705881653893542151da6e8bd5a5fd9e5fa481805305b"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chongqing/attractions.csv",
+          "sha256": "5bc0488eb1236b4ece49326c75be964d22df0f749b1d58612bbf76610845455c",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.56859,
+          "lon": 106.582999,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "游乐园/体育娱乐"
+          ],
+          "source_field": "type",
+          "raw": "游乐园/体育娱乐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              720,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "12:00",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 138.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.0,
+          1.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:chongqing:5",
+        "kind": "attraction",
+        "name": "仙女山国家森林公园",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Fairy Mountain National Forest Park",
+            "source_id": "352",
+            "source_row_index": 352,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "仙女山国家森林公园",
+            "native_id": "5",
+            "source_zh_sha256": "b2aa26f18d4cc8bec1a42ae823318d87aebc4a08f9814b7e6df245d43ed2a99e",
+            "source_en_sha256": "6da18891bd12145e1c8705881653893542151da6e8bd5a5fd9e5fa481805305b"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chongqing/attractions.csv",
+          "sha256": "5bc0488eb1236b4ece49326c75be964d22df0f749b1d58612bbf76610845455c",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.503326,
+          "lon": 107.745381,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "公园"
+          ],
+          "source_field": "type",
+          "raw": "公园"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              0,
+              1440
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "00:00",
+            "close": "24:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 50.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.5,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:chongqing:6",
+        "kind": "attraction",
+        "name": "洪崖洞",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Hongya Cave",
+            "source_id": "353",
+            "source_row_index": 353,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "洪崖洞",
+            "native_id": "6",
+            "source_zh_sha256": "b2aa26f18d4cc8bec1a42ae823318d87aebc4a08f9814b7e6df245d43ed2a99e",
+            "source_en_sha256": "6da18891bd12145e1c8705881653893542151da6e8bd5a5fd9e5fa481805305b"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chongqing/attractions.csv",
+          "sha256": "5bc0488eb1236b4ece49326c75be964d22df0f749b1d58612bbf76610845455c",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.568126,
+          "lon": 106.584807,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "文化旅游区"
+          ],
+          "source_field": "type",
+          "raw": "文化旅游区"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              540,
+              1380
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:00",
+            "close": "23:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          3.0,
+          3.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:chongqing:7",
+        "kind": "attraction",
+        "name": "重庆湖广会馆",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Chongqing Huguang Guild Hall",
+            "source_id": "354",
+            "source_row_index": 354,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "重庆湖广会馆",
+            "native_id": "7",
+            "source_zh_sha256": "b2aa26f18d4cc8bec1a42ae823318d87aebc4a08f9814b7e6df245d43ed2a99e",
+            "source_en_sha256": "6da18891bd12145e1c8705881653893542151da6e8bd5a5fd9e5fa481805305b"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chongqing/attractions.csv",
+          "sha256": "5bc0488eb1236b4ece49326c75be964d22df0f749b1d58612bbf76610845455c",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.563904,
+          "lon": 106.59329,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "历史古迹"
+          ],
+          "source_field": "type",
+          "raw": "历史古迹"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              540,
+              1140
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:00",
+            "close": "19:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 25.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.0,
+          2.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:chongqing:8",
+        "kind": "attraction",
+        "name": "白帝城·瞿塘峡景区",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Baidi City and Qutang Gorge Scenic Area",
+            "source_id": "355",
+            "source_row_index": 355,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "白帝城·瞿塘峡景区",
+            "native_id": "8",
+            "source_zh_sha256": "b2aa26f18d4cc8bec1a42ae823318d87aebc4a08f9814b7e6df245d43ed2a99e",
+            "source_en_sha256": "6da18891bd12145e1c8705881653893542151da6e8bd5a5fd9e5fa481805305b"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chongqing/attractions.csv",
+          "sha256": "5bc0488eb1236b4ece49326c75be964d22df0f749b1d58612bbf76610845455c",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.047242,
+          "lon": 109.581821,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "文化旅游区"
+          ],
+          "source_field": "type",
+          "raw": "文化旅游区"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              510,
+              1140
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:30",
+            "close": "19:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 95.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.0,
+          1.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:chongqing:9",
+        "kind": "attraction",
+        "name": "磁器口古镇",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Ci Qi Kou Ancient Town",
+            "source_id": "356",
+            "source_row_index": 356,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "磁器口古镇",
+            "native_id": "9",
+            "source_zh_sha256": "b2aa26f18d4cc8bec1a42ae823318d87aebc4a08f9814b7e6df245d43ed2a99e",
+            "source_en_sha256": "6da18891bd12145e1c8705881653893542151da6e8bd5a5fd9e5fa481805305b"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chongqing/attractions.csv",
+          "sha256": "5bc0488eb1236b4ece49326c75be964d22df0f749b1d58612bbf76610845455c",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 9,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.587707,
+          "lon": 106.456424,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "历史古迹"
+          ],
+          "source_field": "type",
+          "raw": "历史古迹"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              0,
+              1440
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "00:00",
+            "close": "24:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          3.0,
+          3.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:chongqing:10",
+        "kind": "attraction",
+        "name": "大足石刻",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Dazu Rock Carvings",
+            "source_id": "357",
+            "source_row_index": 357,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "大足石刻",
+            "native_id": "10",
+            "source_zh_sha256": "b2aa26f18d4cc8bec1a42ae823318d87aebc4a08f9814b7e6df245d43ed2a99e",
+            "source_en_sha256": "6da18891bd12145e1c8705881653893542151da6e8bd5a5fd9e5fa481805305b"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chongqing/attractions.csv",
+          "sha256": "5bc0488eb1236b4ece49326c75be964d22df0f749b1d58612bbf76610845455c",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.75248,
+          "lon": 105.776324,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "历史古迹"
+          ],
+          "source_field": "type",
+          "raw": "历史古迹"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              510,
+              1080
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:30",
+            "close": "18:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 110.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.5,
+          4.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:chongqing:11",
+        "kind": "attraction",
+        "name": "重庆云端之眼观景台",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Chongqing Cloud Eye Observation Deck",
+            "source_id": "358",
+            "source_row_index": 358,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "重庆云端之眼观景台",
+            "native_id": "11",
+            "source_zh_sha256": "b2aa26f18d4cc8bec1a42ae823318d87aebc4a08f9814b7e6df245d43ed2a99e",
+            "source_en_sha256": "6da18891bd12145e1c8705881653893542151da6e8bd5a5fd9e5fa481805305b"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chongqing/attractions.csv",
+          "sha256": "5bc0488eb1236b4ece49326c75be964d22df0f749b1d58612bbf76610845455c",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 11,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.563434,
+          "lon": 106.588648,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "人文景观"
+          ],
+          "source_field": "type",
+          "raw": "人文景观"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              540,
+              1380
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:00",
+            "close": "23:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 68.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      }
+    ],
+    "restaurant": [
+      {
+        "id": "restaurant:chongqing:0",
+        "kind": "restaurant",
+        "name": "杨记隆府(解放碑总店)",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Yang Ji Long Fu (Liberation Monument Main Store)",
+            "source_id": "437",
+            "source_row_index": 437,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "杨记隆府(解放碑总店)",
+            "native_id": "0",
+            "source_zh_sha256": "f0f5cde31667a09adbd5145a8435eaedebb14410dc402f026348a4ea59d75ed3",
+            "source_en_sha256": "7e89fc9c446e902425e6344b17e9c76ac1383b57950dad400b5a763edcae34ef"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/chongqing/restaurants_chongqing.csv",
+          "sha256": "0f3dad8d302b48c68831b36c860a61fff547b7efce6107f3e8d8c7739f04a1d8",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.5609878,
+          "lon": 106.5781935,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "川菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "川菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 96.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:chongqing:1",
+        "kind": "restaurant",
+        "name": "重庆丽晶酒店·罗宾斯牛排馆",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Chongqing Regent Hotel · Robbins Steakhouse",
+            "source_id": "438",
+            "source_row_index": 438,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "重庆丽晶酒店·罗宾斯牛排馆",
+            "native_id": "1",
+            "source_zh_sha256": "f0f5cde31667a09adbd5145a8435eaedebb14410dc402f026348a4ea59d75ed3",
+            "source_en_sha256": "7e89fc9c446e902425e6344b17e9c76ac1383b57950dad400b5a763edcae34ef"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/chongqing/restaurants_chongqing.csv",
+          "sha256": "0f3dad8d302b48c68831b36c860a61fff547b7efce6107f3e8d8c7739f04a1d8",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.5712366,
+          "lon": 106.5707349,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "西餐"
+          ],
+          "source_field": "cuisine",
+          "raw": "西餐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 665.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:chongqing:2",
+        "kind": "restaurant",
+        "name": "重庆国贸格兰维大酒店·山城映像中餐厅",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Chongqing International Trade Granvia Hotel · Mountain City Impression Chinese Restaurant",
+            "source_id": "439",
+            "source_row_index": 439,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "重庆国贸格兰维大酒店·山城映像中餐厅",
+            "native_id": "2",
+            "source_zh_sha256": "f0f5cde31667a09adbd5145a8435eaedebb14410dc402f026348a4ea59d75ed3",
+            "source_en_sha256": "7e89fc9c446e902425e6344b17e9c76ac1383b57950dad400b5a763edcae34ef"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/chongqing/restaurants_chongqing.csv",
+          "sha256": "0f3dad8d302b48c68831b36c860a61fff547b7efce6107f3e8d8c7739f04a1d8",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.5561504,
+          "lon": 106.5738772,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "川菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "川菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 210.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:chongqing:3",
+        "kind": "restaurant",
+        "name": "重庆丽晶酒店·丽晶轩 - 三楼",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Chongqing Regent Hotel · Regent Court - Third Floor",
+            "source_id": "440",
+            "source_row_index": 440,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "重庆丽晶酒店·丽晶轩 - 三楼",
+            "native_id": "3",
+            "source_zh_sha256": "f0f5cde31667a09adbd5145a8435eaedebb14410dc402f026348a4ea59d75ed3",
+            "source_en_sha256": "7e89fc9c446e902425e6344b17e9c76ac1383b57950dad400b5a763edcae34ef"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/chongqing/restaurants_chongqing.csv",
+          "sha256": "0f3dad8d302b48c68831b36c860a61fff547b7efce6107f3e8d8c7739f04a1d8",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.571272,
+          "lon": 106.5708926,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "粤菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "粤菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 312.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:chongqing:4",
+        "kind": "restaurant",
+        "name": "滟设火锅料理(南滨路店)",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Yan She Hot Pot Cuisine (Nanbin Road Branch)",
+            "source_id": "441",
+            "source_row_index": 441,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "滟设火锅料理(南滨路店)",
+            "native_id": "4",
+            "source_zh_sha256": "f0f5cde31667a09adbd5145a8435eaedebb14410dc402f026348a4ea59d75ed3",
+            "source_en_sha256": "7e89fc9c446e902425e6344b17e9c76ac1383b57950dad400b5a763edcae34ef"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/chongqing/restaurants_chongqing.csv",
+          "sha256": "0f3dad8d302b48c68831b36c860a61fff547b7efce6107f3e8d8c7739f04a1d8",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.5735896,
+          "lon": 106.5906088,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "火锅"
+          ],
+          "source_field": "cuisine",
+          "raw": "火锅"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              1020,
+              1380
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "17:00",
+            "close": "23:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 488.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:chongqing:5",
+        "kind": "restaurant",
+        "name": "重庆解放碑威斯汀酒店·锦肴轩·川上",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Chongqing Jiefangbei Westin Hotel · Jinxiao Xuan · Chuanshang",
+            "source_id": "442",
+            "source_row_index": 442,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "重庆解放碑威斯汀酒店·锦肴轩·川上",
+            "native_id": "5",
+            "source_zh_sha256": "f0f5cde31667a09adbd5145a8435eaedebb14410dc402f026348a4ea59d75ed3",
+            "source_en_sha256": "7e89fc9c446e902425e6344b17e9c76ac1383b57950dad400b5a763edcae34ef"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/chongqing/restaurants_chongqing.csv",
+          "sha256": "0f3dad8d302b48c68831b36c860a61fff547b7efce6107f3e8d8c7739f04a1d8",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.5566992,
+          "lon": 106.5805113,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "川菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "川菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 264.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:chongqing:6",
+        "kind": "restaurant",
+        "name": "仪表厂火锅(解放碑店)",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Instrument Factory Hot Pot (Jiefangbei Branch)",
+            "source_id": "443",
+            "source_row_index": 443,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "仪表厂火锅(解放碑店)",
+            "native_id": "6",
+            "source_zh_sha256": "f0f5cde31667a09adbd5145a8435eaedebb14410dc402f026348a4ea59d75ed3",
+            "source_en_sha256": "7e89fc9c446e902425e6344b17e9c76ac1383b57950dad400b5a763edcae34ef"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/chongqing/restaurants_chongqing.csv",
+          "sha256": "0f3dad8d302b48c68831b36c860a61fff547b7efce6107f3e8d8c7739f04a1d8",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.5589518,
+          "lon": 106.5710451,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "火锅"
+          ],
+          "source_field": "cuisine",
+          "raw": "火锅"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              630,
+              1410
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:30",
+            "close": "23:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 100.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:chongqing:7",
+        "kind": "restaurant",
+        "name": "巴将军·非遗原味火锅(解放碑店)",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "General Ba's Intangible Cultural Heritage Original Flavor Hot Pot (Jiefangbei Branch)",
+            "source_id": "444",
+            "source_row_index": 444,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "巴将军·非遗原味火锅(解放碑店)",
+            "native_id": "7",
+            "source_zh_sha256": "f0f5cde31667a09adbd5145a8435eaedebb14410dc402f026348a4ea59d75ed3",
+            "source_en_sha256": "7e89fc9c446e902425e6344b17e9c76ac1383b57950dad400b5a763edcae34ef"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/chongqing/restaurants_chongqing.csv",
+          "sha256": "0f3dad8d302b48c68831b36c860a61fff547b7efce6107f3e8d8c7739f04a1d8",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.556122,
+          "lon": 106.5766709,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "火锅"
+          ],
+          "source_field": "cuisine",
+          "raw": "火锅"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              600,
+              1440
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:00",
+            "close": "24:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 89.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:chongqing:8",
+        "kind": "restaurant",
+        "name": "重庆大都会凯悦酒店·长安壹号中餐厅",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Changan Yi Hao Chinese Restaurant at Grand Hyatt Chongqing",
+            "source_id": "445",
+            "source_row_index": 445,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "重庆大都会凯悦酒店·长安壹号中餐厅",
+            "native_id": "8",
+            "source_zh_sha256": "f0f5cde31667a09adbd5145a8435eaedebb14410dc402f026348a4ea59d75ed3",
+            "source_en_sha256": "7e89fc9c446e902425e6344b17e9c76ac1383b57950dad400b5a763edcae34ef"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/chongqing/restaurants_chongqing.csv",
+          "sha256": "0f3dad8d302b48c68831b36c860a61fff547b7efce6107f3e8d8c7739f04a1d8",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.5567001,
+          "lon": 106.5787643,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "其他中餐"
+          ],
+          "source_field": "cuisine",
+          "raw": "其他中餐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 284.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:chongqing:9",
+        "kind": "restaurant",
+        "name": "重庆既下山·SUNYATA度假酒店·望耳餐厅",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Chongqing Jishan · SUNYATA Resort Hotel · Wang'er Restaurant",
+            "source_id": "446",
+            "source_row_index": 446,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "重庆既下山·SUNYATA度假酒店·望耳餐厅",
+            "native_id": "9",
+            "source_zh_sha256": "f0f5cde31667a09adbd5145a8435eaedebb14410dc402f026348a4ea59d75ed3",
+            "source_en_sha256": "7e89fc9c446e902425e6344b17e9c76ac1383b57950dad400b5a763edcae34ef"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/chongqing/restaurants_chongqing.csv",
+          "sha256": "0f3dad8d302b48c68831b36c860a61fff547b7efce6107f3e8d8c7739f04a1d8",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 9,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.5558992,
+          "lon": 106.595113,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "西餐"
+          ],
+          "source_field": "cuisine",
+          "raw": "西餐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 271.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:chongqing:10",
+        "kind": "restaurant",
+        "name": "老甘家小龙虾江湖菜(洋河总店)",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Old Gan's Spicy Crayfish and Sichuan Cuisine (Yanghe Main Store)",
+            "source_id": "447",
+            "source_row_index": 447,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "老甘家小龙虾江湖菜(洋河总店)",
+            "native_id": "10",
+            "source_zh_sha256": "f0f5cde31667a09adbd5145a8435eaedebb14410dc402f026348a4ea59d75ed3",
+            "source_en_sha256": "7e89fc9c446e902425e6344b17e9c76ac1383b57950dad400b5a763edcae34ef"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/chongqing/restaurants_chongqing.csv",
+          "sha256": "0f3dad8d302b48c68831b36c860a61fff547b7efce6107f3e8d8c7739f04a1d8",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.5827441,
+          "lon": 106.5398314,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "小吃"
+          ],
+          "source_field": "cuisine",
+          "raw": "小吃"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1560
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "02:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 146.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:chongqing:11",
+        "kind": "restaurant",
+        "name": "在渝里·重庆火锅(解放碑好吃街店)",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "At Yuli Chongqing Hot Pot (Jiefangbei Delicious Street Branch)",
+            "source_id": "448",
+            "source_row_index": 448,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "在渝里·重庆火锅(解放碑好吃街店)",
+            "native_id": "11",
+            "source_zh_sha256": "f0f5cde31667a09adbd5145a8435eaedebb14410dc402f026348a4ea59d75ed3",
+            "source_en_sha256": "7e89fc9c446e902425e6344b17e9c76ac1383b57950dad400b5a763edcae34ef"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/chongqing/restaurants_chongqing.csv",
+          "sha256": "0f3dad8d302b48c68831b36c860a61fff547b7efce6107f3e8d8c7739f04a1d8",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 11,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.5555135,
+          "lon": 106.5771769,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "火锅"
+          ],
+          "source_field": "cuisine",
+          "raw": "火锅"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              600,
+              1500
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:00",
+            "close": "01:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 78.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      }
+    ],
+    "accommodation": [
+      {
+        "id": "accommodation:chongqing:0",
+        "kind": "accommodation",
+        "name": "重庆清阅·OneJasper精选酒店",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Qingyue OneJasper select Hotel",
+            "source_id": "373",
+            "source_row_index": 373,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "重庆清阅·OneJasper精选酒店",
+            "native_id": "0",
+            "source_zh_sha256": "a431fc16c2948fa84da5e741b9a62acd6b99cb317abd425f060e7b7959e21bf1",
+            "source_en_sha256": "8f8d967f459cd28d6aa0a5cef77c79f73201960c86307cab7732f5b16c62d352"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/chongqing/accommodations.csv",
+          "sha256": "8feeac72d8b11e16bc8d98b28224034ff240fb2fcaf17ba0ab8d3e9f2d2f0e4e",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.538263,
+          "lon": 106.51261,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "管家服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "管家服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 291.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:chongqing:1",
+        "kind": "accommodation",
+        "name": "重庆美利亚酒店",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Melia Chongqing",
+            "source_id": "374",
+            "source_row_index": 374,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "重庆美利亚酒店",
+            "native_id": "1",
+            "source_zh_sha256": "a431fc16c2948fa84da5e741b9a62acd6b99cb317abd425f060e7b7959e21bf1",
+            "source_en_sha256": "8f8d967f459cd28d6aa0a5cef77c79f73201960c86307cab7732f5b16c62d352"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/chongqing/accommodations.csv",
+          "sha256": "8feeac72d8b11e16bc8d98b28224034ff240fb2fcaf17ba0ab8d3e9f2d2f0e4e",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.600078,
+          "lon": 106.681531,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "泳池"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "泳池"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 566.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:chongqing:2",
+        "kind": "accommodation",
+        "name": "重庆雾都宾馆",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Wudu Hotel",
+            "source_id": "375",
+            "source_row_index": 375,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "重庆雾都宾馆",
+            "native_id": "2",
+            "source_zh_sha256": "a431fc16c2948fa84da5e741b9a62acd6b99cb317abd425f060e7b7959e21bf1",
+            "source_en_sha256": "8f8d967f459cd28d6aa0a5cef77c79f73201960c86307cab7732f5b16c62d352"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/chongqing/accommodations.csv",
+          "sha256": "8feeac72d8b11e16bc8d98b28224034ff240fb2fcaf17ba0ab8d3e9f2d2f0e4e",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.564909,
+          "lon": 106.551346,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "泳池"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "泳池"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 421.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:chongqing:3",
+        "kind": "accommodation",
+        "name": "重庆渝商国际大酒店",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Yushang International Hotel",
+            "source_id": "376",
+            "source_row_index": 376,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "重庆渝商国际大酒店",
+            "native_id": "3",
+            "source_zh_sha256": "a431fc16c2948fa84da5e741b9a62acd6b99cb317abd425f060e7b7959e21bf1",
+            "source_en_sha256": "8f8d967f459cd28d6aa0a5cef77c79f73201960c86307cab7732f5b16c62d352"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/chongqing/accommodations.csv",
+          "sha256": "8feeac72d8b11e16bc8d98b28224034ff240fb2fcaf17ba0ab8d3e9f2d2f0e4e",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.617377,
+          "lon": 106.519009,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 422.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:chongqing:4",
+        "kind": "accommodation",
+        "name": "重庆世纪金源大饭店",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Chongqing Empark Grand Hotel",
+            "source_id": "377",
+            "source_row_index": 377,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "重庆世纪金源大饭店",
+            "native_id": "4",
+            "source_zh_sha256": "a431fc16c2948fa84da5e741b9a62acd6b99cb317abd425f060e7b7959e21bf1",
+            "source_en_sha256": "8f8d967f459cd28d6aa0a5cef77c79f73201960c86307cab7732f5b16c62d352"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/chongqing/accommodations.csv",
+          "sha256": "8feeac72d8b11e16bc8d98b28224034ff240fb2fcaf17ba0ab8d3e9f2d2f0e4e",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.574811,
+          "lon": 106.529797,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 399.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:chongqing:5",
+        "kind": "accommodation",
+        "name": "重庆北站亚朵酒店",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Chongqing North Railway Station Atour Hotel",
+            "source_id": "378",
+            "source_row_index": 378,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "重庆北站亚朵酒店",
+            "native_id": "5",
+            "source_zh_sha256": "a431fc16c2948fa84da5e741b9a62acd6b99cb317abd425f060e7b7959e21bf1",
+            "source_en_sha256": "8f8d967f459cd28d6aa0a5cef77c79f73201960c86307cab7732f5b16c62d352"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/chongqing/accommodations.csv",
+          "sha256": "8feeac72d8b11e16bc8d98b28224034ff240fb2fcaf17ba0ab8d3e9f2d2f0e4e",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.603878,
+          "lon": 106.553201,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 332.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:chongqing:6",
+        "kind": "accommodation",
+        "name": "重庆君豪大饭店",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "King World Hotel",
+            "source_id": "379",
+            "source_row_index": 379,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "重庆君豪大饭店",
+            "native_id": "6",
+            "source_zh_sha256": "a431fc16c2948fa84da5e741b9a62acd6b99cb317abd425f060e7b7959e21bf1",
+            "source_en_sha256": "8f8d967f459cd28d6aa0a5cef77c79f73201960c86307cab7732f5b16c62d352"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/chongqing/accommodations.csv",
+          "sha256": "8feeac72d8b11e16bc8d98b28224034ff240fb2fcaf17ba0ab8d3e9f2d2f0e4e",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.559289,
+          "lon": 106.527161,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "泳池"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "泳池"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 357.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:chongqing:7",
+        "kind": "accommodation",
+        "name": "重庆沙磁公馆",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Such Mansion",
+            "source_id": "380",
+            "source_row_index": 380,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "重庆沙磁公馆",
+            "native_id": "7",
+            "source_zh_sha256": "a431fc16c2948fa84da5e741b9a62acd6b99cb317abd425f060e7b7959e21bf1",
+            "source_en_sha256": "8f8d967f459cd28d6aa0a5cef77c79f73201960c86307cab7732f5b16c62d352"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/chongqing/accommodations.csv",
+          "sha256": "8feeac72d8b11e16bc8d98b28224034ff240fb2fcaf17ba0ab8d3e9f2d2f0e4e",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.579584,
+          "lon": 106.454819,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "管家服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "管家服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 378.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:chongqing:8",
+        "kind": "accommodation",
+        "name": "重庆华辰国际大酒店",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "HC International Hotel",
+            "source_id": "381",
+            "source_row_index": 381,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "重庆华辰国际大酒店",
+            "native_id": "8",
+            "source_zh_sha256": "a431fc16c2948fa84da5e741b9a62acd6b99cb317abd425f060e7b7959e21bf1",
+            "source_en_sha256": "8f8d967f459cd28d6aa0a5cef77c79f73201960c86307cab7732f5b16c62d352"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/chongqing/accommodations.csv",
+          "sha256": "8feeac72d8b11e16bc8d98b28224034ff240fb2fcaf17ba0ab8d3e9f2d2f0e4e",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.705983,
+          "lon": 106.611381,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "湖景房"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "湖景房"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 336.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:chongqing:9",
+        "kind": "accommodation",
+        "name": "重庆两江假日酒店",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "River & Holiday  Hotel ChongQing",
+            "source_id": "382",
+            "source_row_index": 382,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "重庆两江假日酒店",
+            "native_id": "9",
+            "source_zh_sha256": "a431fc16c2948fa84da5e741b9a62acd6b99cb317abd425f060e7b7959e21bf1",
+            "source_en_sha256": "8f8d967f459cd28d6aa0a5cef77c79f73201960c86307cab7732f5b16c62d352"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/chongqing/accommodations.csv",
+          "sha256": "8feeac72d8b11e16bc8d98b28224034ff240fb2fcaf17ba0ab8d3e9f2d2f0e4e",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 9,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.583068,
+          "lon": 106.527963,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "管家服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "管家服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 441.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:chongqing:10",
+        "kind": "accommodation",
+        "name": "重庆解放碑洪崖洞江景亚朵S酒店",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Chongqing Jiefangbei Hongyadong  river view Atour s Hotel",
+            "source_id": "383",
+            "source_row_index": 383,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "重庆解放碑洪崖洞江景亚朵S酒店",
+            "native_id": "10",
+            "source_zh_sha256": "a431fc16c2948fa84da5e741b9a62acd6b99cb317abd425f060e7b7959e21bf1",
+            "source_en_sha256": "8f8d967f459cd28d6aa0a5cef77c79f73201960c86307cab7732f5b16c62d352"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/chongqing/accommodations.csv",
+          "sha256": "8feeac72d8b11e16bc8d98b28224034ff240fb2fcaf17ba0ab8d3e9f2d2f0e4e",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.561356,
+          "lon": 106.573953,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "动人夜景"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "动人夜景"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 429.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:chongqing:11",
+        "kind": "accommodation",
+        "name": "朗丽兹酒店(重庆南滨路圣地温泉店)",
+        "city": "重庆",
+        "aliases": [
+          {
+            "name": "Palace Hotels (Chongqing Nanbin Road Holy Land Hot Spring Branch)",
+            "source_id": "384",
+            "source_row_index": 384,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "朗丽兹酒店(重庆南滨路圣地温泉店)",
+            "native_id": "11",
+            "source_zh_sha256": "a431fc16c2948fa84da5e741b9a62acd6b99cb317abd425f060e7b7959e21bf1",
+            "source_en_sha256": "8f8d967f459cd28d6aa0a5cef77c79f73201960c86307cab7732f5b16c62d352"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/chongqing/accommodations.csv",
+          "sha256": "8feeac72d8b11e16bc8d98b28224034ff240fb2fcaf17ba0ab8d3e9f2d2f0e4e",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 11,
+          "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 29.539985,
+          "lon": 106.582452,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "温泉泡汤"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "温泉泡汤"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 382.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      }
+    ]
+  },
+  "coverage": {
+    "attraction": {
+      "discoverable": 347,
+      "planning_catalog": 347,
+      "matched": 347,
+      "returned": 12
+    },
+    "restaurant": {
+      "discoverable": 436,
+      "planning_catalog": 436,
+      "matched": 436,
+      "returned": 12
+    },
+    "accommodation": {
+      "discoverable": 373,
+      "planning_catalog": 373,
+      "matched": 373,
+      "returned": 12
+    }
+  },
+  "intercity": {
+    "outbound": [
+      {
+        "origin": "深圳",
+        "destination": "重庆",
+        "requested_date": "2026-11-25",
+        "status": "evidence_found",
+        "counts": {
+          "snapshot_records": 28,
+          "dated_observations": 0,
+          "conditional_records": 0,
+          "other_references": 0
+        },
+        "records": [
+          {
+            "id": "深圳:重庆:train:0:G2942",
+            "mode": "train",
+            "service": "G2942",
+            "train_type": "高铁",
+            "from": "深圳北站",
+            "to": "重庆西站",
+            "departure": "07:09",
+            "arrival": "13:25",
+            "source_duration_hours": 6.27,
+            "duration_minutes": 376,
+            "fare": {
+              "value": 703.15,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_深圳_to_重庆.json",
+              "sha256": "ef99cbfd965f9368fc790e15ae9688879079647a63a3adc91eb9d989cd34709e",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G2942",
+                "From": "深圳北站",
+                "To": "重庆西站",
+                "BeginTime": "07:09"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "深圳:重庆:train:1:G2944",
+            "mode": "train",
+            "service": "G2944",
+            "train_type": "高铁",
+            "from": "深圳北站",
+            "to": "重庆西站",
+            "departure": "08:29",
+            "arrival": "15:11",
+            "source_duration_hours": 6.7,
+            "duration_minutes": 402,
+            "fare": {
+              "value": 703.15,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_深圳_to_重庆.json",
+              "sha256": "ef99cbfd965f9368fc790e15ae9688879079647a63a3adc91eb9d989cd34709e",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G2944",
+                "From": "深圳北站",
+                "To": "重庆西站",
+                "BeginTime": "08:29"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "深圳:重庆:train:2:K487",
+            "mode": "train",
+            "service": "K487",
+            "train_type": "快速",
+            "from": "深圳站",
+            "to": "重庆北站",
+            "departure": "09:48",
+            "arrival": "09:15",
+            "source_duration_hours": 23.45,
+            "duration_minutes": 1407,
+            "fare": {
+              "value": 432.71,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_深圳_to_重庆.json",
+              "sha256": "ef99cbfd965f9368fc790e15ae9688879079647a63a3adc91eb9d989cd34709e",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "K487",
+                "From": "深圳站",
+                "To": "重庆北站",
+                "BeginTime": "09:48"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "深圳:重庆:train:3:K486",
+            "mode": "train",
+            "service": "K486",
+            "train_type": "快速",
+            "from": "深圳站",
+            "to": "重庆北站",
+            "departure": "09:48",
+            "arrival": "09:15",
+            "source_duration_hours": 23.45,
+            "duration_minutes": 1407,
+            "fare": {
+              "value": 432.71,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_深圳_to_重庆.json",
+              "sha256": "ef99cbfd965f9368fc790e15ae9688879079647a63a3adc91eb9d989cd34709e",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "K486",
+                "From": "深圳站",
+                "To": "重庆北站",
+                "BeginTime": "09:48"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "深圳:重庆:train:4:K356",
+            "mode": "train",
+            "service": "K356",
+            "train_type": "快速",
+            "from": "深圳东站",
+            "to": "重庆北站",
+            "departure": "11:38",
+            "arrival": "12:01",
+            "source_duration_hours": 24.38,
+            "duration_minutes": 1463,
+            "fare": {
+              "value": 432.71,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_深圳_to_重庆.json",
+              "sha256": "ef99cbfd965f9368fc790e15ae9688879079647a63a3adc91eb9d989cd34709e",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "K356",
+                "From": "深圳东站",
+                "To": "重庆北站",
+                "BeginTime": "11:38"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "深圳:重庆:train:5:G320",
+            "mode": "train",
+            "service": "G320",
+            "train_type": "高铁",
+            "from": "深圳北站",
+            "to": "重庆西站",
+            "departure": "12:17",
+            "arrival": "18:55",
+            "source_duration_hours": 6.7,
+            "duration_minutes": 402,
+            "fare": {
+              "value": 703.15,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_深圳_to_重庆.json",
+              "sha256": "ef99cbfd965f9368fc790e15ae9688879079647a63a3adc91eb9d989cd34709e",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G320",
+                "From": "深圳北站",
+                "To": "重庆西站",
+                "BeginTime": "12:17"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "深圳:重庆:train:6:G2930",
+            "mode": "train",
+            "service": "G2930",
+            "train_type": "高铁",
+            "from": "深圳北站",
+            "to": "重庆西站",
+            "departure": "14:44",
+            "arrival": "22:00",
+            "source_duration_hours": 7.27,
+            "duration_minutes": 436,
+            "fare": {
+              "value": 703.15,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_深圳_to_重庆.json",
+              "sha256": "ef99cbfd965f9368fc790e15ae9688879079647a63a3adc91eb9d989cd34709e",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G2930",
+                "From": "深圳北站",
+                "To": "重庆西站",
+                "BeginTime": "14:44"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "深圳:重庆:train:7:Z586",
+            "mode": "train",
+            "service": "Z586",
+            "train_type": "直达特快",
+            "from": "深圳东站",
+            "to": "重庆北站",
+            "departure": "20:58",
+            "arrival": "15:27",
+            "source_duration_hours": 18.48,
+            "duration_minutes": 1109,
+            "fare": {
+              "value": 540.88,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_深圳_to_重庆.json",
+              "sha256": "ef99cbfd965f9368fc790e15ae9688879079647a63a3adc91eb9d989cd34709e",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "Z586",
+                "From": "深圳东站",
+                "To": "重庆北站",
+                "BeginTime": "20:58"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "深圳:重庆:airplane:0:FL199",
+            "mode": "airplane",
+            "service": "FL199",
+            "train_type": null,
+            "from": "深圳宝安国际机场",
+            "to": "重庆江北国际机场",
+            "departure": "01:46",
+            "arrival": "03:07",
+            "source_duration_hours": 1.35,
+            "duration_minutes": 81,
+            "fare": {
+              "value": 498.12,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL199",
+                "From": "深圳宝安国际机场",
+                "To": "重庆江北国际机场",
+                "BeginTime": "01:46"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "深圳:重庆:airplane:1:FL199",
+            "mode": "airplane",
+            "service": "FL199",
+            "train_type": null,
+            "from": "深圳宝安国际机场",
+            "to": "重庆江北国际机场",
+            "departure": "01:46",
+            "arrival": "03:07",
+            "source_duration_hours": 1.35,
+            "duration_minutes": 81,
+            "fare": {
+              "value": 498.12,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL199",
+                "From": "深圳宝安国际机场",
+                "To": "重庆江北国际机场",
+                "BeginTime": "01:46"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "深圳:重庆:airplane:2:FL192",
+            "mode": "airplane",
+            "service": "FL192",
+            "train_type": null,
+            "from": "深圳宝安国际机场",
+            "to": "重庆江北国际机场",
+            "departure": "03:15",
+            "arrival": "04:36",
+            "source_duration_hours": 1.35,
+            "duration_minutes": 81,
+            "fare": {
+              "value": 532.97,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL192",
+                "From": "深圳宝安国际机场",
+                "To": "重庆江北国际机场",
+                "BeginTime": "03:15"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "深圳:重庆:airplane:3:FL192",
+            "mode": "airplane",
+            "service": "FL192",
+            "train_type": null,
+            "from": "深圳宝安国际机场",
+            "to": "重庆江北国际机场",
+            "departure": "03:15",
+            "arrival": "04:36",
+            "source_duration_hours": 1.35,
+            "duration_minutes": 81,
+            "fare": {
+              "value": 532.97,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL192",
+                "From": "深圳宝安国际机场",
+                "To": "重庆江北国际机场",
+                "BeginTime": "03:15"
+              }
+            },
+            "extra_evidence": {}
+          }
+        ],
+        "dated_observations": [],
+        "conditional_records": [],
+        "other_references": [],
+        "errors": [],
+        "current_availability": "unknown"
+      }
+    ],
+    "return": [
+      {
+        "origin": "重庆",
+        "destination": "深圳",
+        "requested_date": "2026-11-29",
+        "status": "evidence_found",
+        "counts": {
+          "snapshot_records": 28,
+          "dated_observations": 0,
+          "conditional_records": 0,
+          "other_references": 0
+        },
+        "records": [
+          {
+            "id": "重庆:深圳:train:0:G2929",
+            "mode": "train",
+            "service": "G2929",
+            "train_type": "高铁",
+            "from": "重庆西站",
+            "to": "深圳北站",
+            "departure": "07:00",
+            "arrival": "14:03",
+            "source_duration_hours": 7.05,
+            "duration_minutes": 423,
+            "fare": {
+              "value": 703.15,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_重庆_to_深圳.json",
+              "sha256": "61e6bc3c11f8739c94bded11d7d744ff34bcbc527ef8ff141f17706fec9bde52",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G2929",
+                "From": "重庆西站",
+                "To": "深圳北站",
+                "BeginTime": "07:00"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "重庆:深圳:train:1:G319",
+            "mode": "train",
+            "service": "G319",
+            "train_type": "高铁",
+            "from": "重庆西站",
+            "to": "深圳北站",
+            "departure": "08:49",
+            "arrival": "15:36",
+            "source_duration_hours": 6.78,
+            "duration_minutes": 407,
+            "fare": {
+              "value": 703.15,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_重庆_to_深圳.json",
+              "sha256": "61e6bc3c11f8739c94bded11d7d744ff34bcbc527ef8ff141f17706fec9bde52",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G319",
+                "From": "重庆西站",
+                "To": "深圳北站",
+                "BeginTime": "08:49"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "重庆:深圳:train:2:K355",
+            "mode": "train",
+            "service": "K355",
+            "train_type": "快速",
+            "from": "重庆北站",
+            "to": "深圳东站",
+            "departure": "11:00",
+            "arrival": "10:12",
+            "source_duration_hours": 23.2,
+            "duration_minutes": 1392,
+            "fare": {
+              "value": 432.71,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_重庆_to_深圳.json",
+              "sha256": "61e6bc3c11f8739c94bded11d7d744ff34bcbc527ef8ff141f17706fec9bde52",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "K355",
+                "From": "重庆北站",
+                "To": "深圳东站",
+                "BeginTime": "11:00"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "重庆:深圳:train:3:G2943",
+            "mode": "train",
+            "service": "G2943",
+            "train_type": "高铁",
+            "from": "重庆西站",
+            "to": "深圳北站",
+            "departure": "15:32",
+            "arrival": "21:58",
+            "source_duration_hours": 6.43,
+            "duration_minutes": 386,
+            "fare": {
+              "value": 703.15,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_重庆_to_深圳.json",
+              "sha256": "61e6bc3c11f8739c94bded11d7d744ff34bcbc527ef8ff141f17706fec9bde52",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G2943",
+                "From": "重庆西站",
+                "To": "深圳北站",
+                "BeginTime": "15:32"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "重庆:深圳:train:4:G2941",
+            "mode": "train",
+            "service": "G2941",
+            "train_type": "高铁",
+            "from": "重庆西站",
+            "to": "深圳北站",
+            "departure": "16:33",
+            "arrival": "23:00",
+            "source_duration_hours": 6.52,
+            "duration_minutes": 391,
+            "fare": {
+              "value": 703.15,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_重庆_to_深圳.json",
+              "sha256": "61e6bc3c11f8739c94bded11d7d744ff34bcbc527ef8ff141f17706fec9bde52",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G2941",
+                "From": "重庆西站",
+                "To": "深圳北站",
+                "BeginTime": "16:33"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "重庆:深圳:train:5:K485",
+            "mode": "train",
+            "service": "K485",
+            "train_type": "快速",
+            "from": "重庆北站",
+            "to": "深圳站",
+            "departure": "18:30",
+            "arrival": "18:30",
+            "source_duration_hours": 24.0,
+            "duration_minutes": 1440,
+            "fare": {
+              "value": 432.71,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_重庆_to_深圳.json",
+              "sha256": "61e6bc3c11f8739c94bded11d7d744ff34bcbc527ef8ff141f17706fec9bde52",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "K485",
+                "From": "重庆北站",
+                "To": "深圳站",
+                "BeginTime": "18:30"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "重庆:深圳:train:6:K488",
+            "mode": "train",
+            "service": "K488",
+            "train_type": "快速",
+            "from": "重庆北站",
+            "to": "深圳站",
+            "departure": "18:30",
+            "arrival": "18:30",
+            "source_duration_hours": 24.0,
+            "duration_minutes": 1440,
+            "fare": {
+              "value": 432.71,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_重庆_to_深圳.json",
+              "sha256": "61e6bc3c11f8739c94bded11d7d744ff34bcbc527ef8ff141f17706fec9bde52",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "K488",
+                "From": "重庆北站",
+                "To": "深圳站",
+                "BeginTime": "18:30"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "重庆:深圳:train:7:Z588",
+            "mode": "train",
+            "service": "Z588",
+            "train_type": "直达特快",
+            "from": "重庆北站",
+            "to": "深圳东站",
+            "departure": "23:58",
+            "arrival": "19:03",
+            "source_duration_hours": 19.52,
+            "duration_minutes": 1171,
+            "fare": {
+              "value": 540.88,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_重庆_to_深圳.json",
+              "sha256": "61e6bc3c11f8739c94bded11d7d744ff34bcbc527ef8ff141f17706fec9bde52",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "Z588",
+                "From": "重庆北站",
+                "To": "深圳东站",
+                "BeginTime": "23:58"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "重庆:深圳:airplane:0:FL344",
+            "mode": "airplane",
+            "service": "FL344",
+            "train_type": null,
+            "from": "重庆江北国际机场",
+            "to": "深圳宝安国际机场",
+            "departure": "01:04",
+            "arrival": "02:25",
+            "source_duration_hours": 1.35,
+            "duration_minutes": 81,
+            "fare": {
+              "value": 541.8,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL344",
+                "From": "重庆江北国际机场",
+                "To": "深圳宝安国际机场",
+                "BeginTime": "01:04"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "重庆:深圳:airplane:1:FL344",
+            "mode": "airplane",
+            "service": "FL344",
+            "train_type": null,
+            "from": "重庆江北国际机场",
+            "to": "深圳宝安国际机场",
+            "departure": "01:04",
+            "arrival": "02:25",
+            "source_duration_hours": 1.35,
+            "duration_minutes": 81,
+            "fare": {
+              "value": 541.8,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL344",
+                "From": "重庆江北国际机场",
+                "To": "深圳宝安国际机场",
+                "BeginTime": "01:04"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "重庆:深圳:airplane:2:FL342",
+            "mode": "airplane",
+            "service": "FL342",
+            "train_type": null,
+            "from": "重庆江北国际机场",
+            "to": "深圳宝安国际机场",
+            "departure": "07:29",
+            "arrival": "08:50",
+            "source_duration_hours": 1.35,
+            "duration_minutes": 81,
+            "fare": {
+              "value": 574.54,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL342",
+                "From": "重庆江北国际机场",
+                "To": "深圳宝安国际机场",
+                "BeginTime": "07:29"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "重庆:深圳:airplane:3:FL342",
+            "mode": "airplane",
+            "service": "FL342",
+            "train_type": null,
+            "from": "重庆江北国际机场",
+            "to": "深圳宝安国际机场",
+            "departure": "07:29",
+            "arrival": "08:50",
+            "source_duration_hours": 1.35,
+            "duration_minutes": 81,
+            "fare": {
+              "value": 574.54,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL342",
+                "From": "重庆江北国际机场",
+                "To": "深圳宝安国际机场",
+                "BeginTime": "07:29"
+              }
+            },
+            "extra_evidence": {}
+          }
+        ],
+        "dated_observations": [],
+        "conditional_records": [],
+        "other_references": [],
+        "errors": [],
+        "current_availability": "unknown"
+      }
+    ]
+  },
+  "unapplied_fact_filters": [],
+  "verification_scope": {
+    "kind": "snapshot_reference",
+    "current_inventory": "unknown",
+    "actual_room_type_and_occupancy_verified": false,
+    "room_type_policy": "booking_note"
+  },
+  "snapshot_id": "0e9b96963c32ddd93e4f69c8e84978b3e7a2bfeb9af9f6cef1dadaa0b5ecae44"
+}

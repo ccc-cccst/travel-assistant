@@ -1,0 +1,152 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "当前位置武汉。我们四个人想去成都玩2天，想吃成都富力丽思卡尔顿酒店·厅Dining Room，请给我们一个旅行规划。",
+  "form": {
+    "start_city": "武汉",
+    "target_city": "成都",
+    "days": 2,
+    "people_number": 4,
+    "start_date": "2026-11-22"
+  },
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "武汉",
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "当前位置武汉",
+          "start": 0,
+          "end": 6
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "成都",
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "去成都",
+          "start": 13,
+          "end": 16
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "form",
+        "path": "days"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "玩2天",
+          "start": 16,
+          "end": 19
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 4,
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "四个人",
+          "start": 9,
+          "end": 12
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "start_date",
+      "label": "出发日期",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "2026-11-22",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "restaurant",
+      "label": "餐馆",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "成都富力丽思卡尔顿酒店·厅Dining Room",
+      "source": {
+        "type": "original_text",
+        "text": "想吃成都富力丽思卡尔顿酒店·厅Dining Room",
+        "start": 20,
+        "end": 46
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.92233,
+    "usage": {
+      "prompt_tokens": 1555,
+      "completion_tokens": 271,
+      "total_tokens": 1826,
+      "prompt_cache_hit_tokens": 1408,
+      "prompt_cache_miss_tokens": 147
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "model_provider": "deepseek",
+  "request_id": "2c6f0b7801aa408ebc927fe897e0364b"
+}

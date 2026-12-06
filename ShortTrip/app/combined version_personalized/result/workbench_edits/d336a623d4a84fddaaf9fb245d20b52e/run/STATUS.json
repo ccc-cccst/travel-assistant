@@ -1,0 +1,38 @@
+{
+  "protocol": "integrated_planning_v1",
+  "stage": "itinerary_edit",
+  "request_id": "a5b6e4375687492f833c8a50e89dd204",
+  "request_revision": 1,
+  "state": "edit_conflict",
+  "message": "请选择另一家酒店。",
+  "reason_code": "edit_conflict",
+  "evidence": {},
+  "diagnostic": {
+    "schema_version": "trip_error_v1",
+    "incident_id": "03f4e76d8a824ac58e677bedcf24e125",
+    "incident_file": "result/incidents/03f4e76d8a824ac58e677bedcf24e125.json",
+    "occurred_at": "2026-11-24T02:16:56.031831+00:00",
+    "error_code": "TRIP-RUNTIME-001",
+    "reason_code": "edit_conflict",
+    "stage": "itinerary_edit",
+    "category": "runtime",
+    "message": "请选择另一家酒店。",
+    "diagnosis_status": "undetermined",
+    "evidence": {
+      "evidence": {}
+    },
+    "request": {
+      "id": "a5b6e4375687492f833c8a50e89dd204",
+      "trip": {},
+      "money_budget": null
+    },
+    "lesson_ids": [],
+    "signature": "26b88d983ee7a47589a8",
+    "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\ShortTrip-Fusion-Dev\\combined version_personalized\\result\\workbench_edits\\d336a623d4a84fddaaf9fb245d20b52e\\run",
+    "review_status": "needs_review",
+    "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+  },
+  "error_code": "TRIP-RUNTIME-001",
+  "incident_id": "03f4e76d8a824ac58e677bedcf24e125",
+  "lesson_ids": []
+}

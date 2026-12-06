@@ -1,0 +1,266 @@
+{
+  "schema_version": "trip_sketch_v1",
+  "snapshot_id": "40ea30a84b050d3a2ae9c43f6488dd0a6439b83b5ae1a605429c3d7b49622f7b",
+  "request_id": "7da5a24f45534bc0b89bd0f5e897a0ca",
+  "request_revision": 1,
+  "state": "ready_for_trial",
+  "fixed_appointments": [],
+  "issues": [],
+  "sketches": [
+    {
+      "id": "034e26b230e37fa38c382419",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:nanjing:0",
+            "attraction:nanjing:10"
+          ],
+          "alternative_ids": [
+            "attraction:nanjing:2",
+            "attraction:nanjing:8"
+          ],
+          "restaurant_ids": [
+            "restaurant:nanjing:6",
+            "restaurant:nanjing:0"
+          ],
+          "lodging_ids": [
+            "accommodation:nanjing:10",
+            "accommodation:nanjing:0"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:nanjing:1"
+          ],
+          "alternative_ids": [
+            "attraction:nanjing:2",
+            "attraction:nanjing:8"
+          ],
+          "restaurant_ids": [
+            "restaurant:nanjing:104",
+            "restaurant:nanjing:0"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "named_goals_and_geographic_proximity",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-8",
+          "status": "proposed",
+          "places": [
+            {
+              "id": "restaurant:nanjing:104",
+              "days": [
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "593b5fee3d767bbc7d346099",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:nanjing:1",
+            "attraction:nanjing:2"
+          ],
+          "alternative_ids": [
+            "attraction:nanjing:8",
+            "attraction:nanjing:10"
+          ],
+          "restaurant_ids": [
+            "restaurant:nanjing:104",
+            "restaurant:nanjing:0"
+          ],
+          "lodging_ids": [
+            "accommodation:nanjing:3",
+            "accommodation:nanjing:6"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:nanjing:3"
+          ],
+          "alternative_ids": [
+            "attraction:nanjing:7",
+            "attraction:nanjing:4"
+          ],
+          "restaurant_ids": [
+            "restaurant:nanjing:3",
+            "restaurant:nanjing:61"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "named_goals_and_geographic_proximity",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-8",
+          "status": "proposed",
+          "places": [
+            {
+              "id": "restaurant:nanjing:104",
+              "days": [
+                1
+              ]
+            },
+            {
+              "id": "restaurant:nanjing:61",
+              "days": [
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.62673,
+    "usage": {
+      "prompt_tokens": 1686,
+      "completion_tokens": 247,
+      "total_tokens": 1933,
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 150
+    },
+    "error": null,
+    "name": "deepseek-flash",
+    "draft": {
+      "layouts": [
+        [
+          {
+            "day": 1,
+            "core_ids": [
+              "attraction:1",
+              "attraction:2",
+              "attraction:8"
+            ],
+            "alternative_ids": [
+              "attraction:10"
+            ],
+            "restaurant_ids": [
+              "restaurant:104",
+              "restaurant:47"
+            ],
+            "lodging_ids": [
+              "accommodation:2",
+              "accommodation:6"
+            ]
+          },
+          {
+            "day": 2,
+            "core_ids": [
+              "attraction:6",
+              "attraction:7"
+            ],
+            "alternative_ids": [
+              "attraction:4",
+              "attraction:5"
+            ],
+            "restaurant_ids": [
+              "restaurant:61",
+              "restaurant:38"
+            ],
+            "lodging_ids": []
+          }
+        ],
+        [
+          {
+            "day": 1,
+            "core_ids": [
+              "attraction:4",
+              "attraction:5",
+              "attraction:9"
+            ],
+            "alternative_ids": [
+              "attraction:11"
+            ],
+            "restaurant_ids": [
+              "restaurant:5",
+              "restaurant:3"
+            ],
+            "lodging_ids": [
+              "accommodation:1",
+              "accommodation:9"
+            ]
+          },
+          {
+            "day": 2,
+            "core_ids": [
+              "attraction:0"
+            ],
+            "alternative_ids": [
+              "attraction:10"
+            ],
+            "restaurant_ids": [
+              "restaurant:2",
+              "restaurant:76"
+            ],
+            "lodging_ids": []
+          }
+        ]
+      ]
+    },
+    "rejected": [
+      {
+        "proposal": 1,
+        "reason": "unknown_or_wrong_place_type"
+      },
+      {
+        "proposal": 2,
+        "reason": "unknown_or_wrong_place_type"
+      }
+    ]
+  },
+  "regional_alternative": {
+    "id": "6a58b10a2247826d414c64ff",
+    "source": "nearby_regions",
+    "days": [
+      {
+        "day": 1,
+        "core_ids": [
+          "attraction:nanjing:6"
+        ],
+        "alternative_ids": [
+          "attraction:nanjing:4",
+          "attraction:nanjing:11"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:nanjing:3"
+        ]
+      },
+      {
+        "day": 2,
+        "core_ids": [
+          "attraction:nanjing:4"
+        ],
+        "alternative_ids": [
+          "attraction:nanjing:11",
+          "attraction:nanjing:9"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": []
+      }
+    ],
+    "basis": "daily_visit_clusters_and_shared_lodging",
+    "goal_evidence": [
+      {
+        "requirement_id": "requirement-8",
+        "status": "not_proposed",
+        "places": []
+      }
+    ]
+  }
+}

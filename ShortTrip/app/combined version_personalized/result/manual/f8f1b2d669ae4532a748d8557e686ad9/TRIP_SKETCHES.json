@@ -1,0 +1,473 @@
+{
+  "schema_version": "trip_sketch_v1",
+  "snapshot_id": "ede5441383ae12177bcd35b493e5964f236590c7c593acdec9b2df6db63760d8",
+  "request_id": "978706efd5aa46fabaaf54eefc965fd0",
+  "request_revision": 1,
+  "state": "ready_for_trial",
+  "fixed_appointments": [],
+  "issues": [],
+  "sketches": [
+    {
+      "id": "fb213506cceb82ad23d7b3bd",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:beijing:0",
+            "attraction:beijing:6"
+          ],
+          "alternative_ids": [
+            "attraction:beijing:3",
+            "attraction:beijing:1"
+          ],
+          "restaurant_ids": [
+            "restaurant:beijing:0",
+            "restaurant:beijing:7"
+          ],
+          "lodging_ids": [
+            "accommodation:beijing:2",
+            "accommodation:beijing:5"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:beijing:1",
+            "attraction:beijing:3"
+          ],
+          "alternative_ids": [
+            "attraction:beijing:5",
+            "attraction:beijing:9"
+          ],
+          "restaurant_ids": [
+            "restaurant:beijing:10",
+            "restaurant:beijing:3"
+          ],
+          "lodging_ids": [
+            "accommodation:beijing:0",
+            "accommodation:beijing:3"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [
+            "attraction:beijing:2"
+          ],
+          "alternative_ids": [
+            "attraction:beijing:4",
+            "attraction:beijing:7"
+          ],
+          "restaurant_ids": [
+            "restaurant:beijing:3",
+            "restaurant:beijing:10"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "named_goals_and_geographic_proximity",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-6",
+          "status": "not_proposed",
+          "places": []
+        },
+        {
+          "requirement_id": "requirement-7",
+          "status": "not_proposed",
+          "places": []
+        }
+      ]
+    },
+    {
+      "id": "4da9bf980bcbfabbb7f9e008",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:beijing:1",
+            "attraction:beijing:3"
+          ],
+          "alternative_ids": [
+            "attraction:beijing:5",
+            "attraction:beijing:6"
+          ],
+          "restaurant_ids": [
+            "restaurant:beijing:10",
+            "restaurant:beijing:3"
+          ],
+          "lodging_ids": [
+            "accommodation:beijing:0",
+            "accommodation:beijing:3"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:beijing:2",
+            "attraction:beijing:4"
+          ],
+          "alternative_ids": [
+            "attraction:beijing:7",
+            "attraction:beijing:11"
+          ],
+          "restaurant_ids": [
+            "restaurant:beijing:3",
+            "restaurant:beijing:10"
+          ],
+          "lodging_ids": [
+            "accommodation:beijing:10",
+            "accommodation:beijing:1"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [
+            "attraction:beijing:5"
+          ],
+          "alternative_ids": [
+            "attraction:beijing:9",
+            "attraction:beijing:6"
+          ],
+          "restaurant_ids": [
+            "restaurant:beijing:3",
+            "restaurant:beijing:10"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "named_goals_and_geographic_proximity",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-6",
+          "status": "not_proposed",
+          "places": []
+        },
+        {
+          "requirement_id": "requirement-7",
+          "status": "not_proposed",
+          "places": []
+        }
+      ]
+    },
+    {
+      "id": "07734ff9f1ff10044d73dd1a",
+      "source": "model",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:beijing:1",
+            "attraction:beijing:5"
+          ],
+          "alternative_ids": [
+            "attraction:beijing:3"
+          ],
+          "restaurant_ids": [
+            "restaurant:beijing:6",
+            "restaurant:beijing:1"
+          ],
+          "lodging_ids": [
+            "accommodation:beijing:0",
+            "accommodation:beijing:3"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:beijing:6",
+            "attraction:beijing:4"
+          ],
+          "alternative_ids": [
+            "attraction:beijing:7"
+          ],
+          "restaurant_ids": [
+            "restaurant:beijing:4",
+            "restaurant:beijing:5"
+          ],
+          "lodging_ids": [
+            "accommodation:beijing:10",
+            "accommodation:beijing:8"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [
+            "attraction:beijing:2"
+          ],
+          "alternative_ids": [
+            "attraction:beijing:8"
+          ],
+          "restaurant_ids": [
+            "restaurant:beijing:2"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "model_proposal",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-6",
+          "status": "not_proposed",
+          "places": []
+        },
+        {
+          "requirement_id": "requirement-7",
+          "status": "not_proposed",
+          "places": []
+        }
+      ]
+    },
+    {
+      "id": "73e11d5af65308d03f7d2ff6",
+      "source": "model",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:beijing:3",
+            "attraction:beijing:6"
+          ],
+          "alternative_ids": [
+            "attraction:beijing:1"
+          ],
+          "restaurant_ids": [
+            "restaurant:beijing:1",
+            "restaurant:beijing:4"
+          ],
+          "lodging_ids": [
+            "accommodation:beijing:0",
+            "accommodation:beijing:3"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:beijing:4",
+            "attraction:beijing:7"
+          ],
+          "alternative_ids": [
+            "attraction:beijing:5"
+          ],
+          "restaurant_ids": [
+            "restaurant:beijing:5",
+            "restaurant:beijing:6"
+          ],
+          "lodging_ids": [
+            "accommodation:beijing:10",
+            "accommodation:beijing:8"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [
+            "attraction:beijing:8"
+          ],
+          "alternative_ids": [
+            "attraction:beijing:2"
+          ],
+          "restaurant_ids": [
+            "restaurant:beijing:2"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "model_proposal",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-6",
+          "status": "not_proposed",
+          "places": []
+        },
+        {
+          "requirement_id": "requirement-7",
+          "status": "not_proposed",
+          "places": []
+        }
+      ]
+    }
+  ],
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 2.46803,
+    "usage": {
+      "prompt_tokens": 1683,
+      "completion_tokens": 445,
+      "total_tokens": 2128,
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 147
+    },
+    "error": null,
+    "name": "deepseek-flash",
+    "draft": {
+      "layouts": [
+        [
+          {
+            "day": 1,
+            "core_ids": [
+              "attraction:beijing:1",
+              "attraction:beijing:5"
+            ],
+            "alternative_ids": [
+              "attraction:beijing:3"
+            ],
+            "restaurant_ids": [
+              "restaurant:beijing:6",
+              "restaurant:beijing:1"
+            ],
+            "lodging_ids": [
+              "accommodation:beijing:0",
+              "accommodation:beijing:3"
+            ]
+          },
+          {
+            "day": 2,
+            "core_ids": [
+              "attraction:beijing:6",
+              "attraction:beijing:4"
+            ],
+            "alternative_ids": [
+              "attraction:beijing:7"
+            ],
+            "restaurant_ids": [
+              "restaurant:beijing:4",
+              "restaurant:beijing:5"
+            ],
+            "lodging_ids": [
+              "accommodation:beijing:10",
+              "accommodation:beijing:8"
+            ]
+          },
+          {
+            "day": 3,
+            "core_ids": [
+              "attraction:beijing:2"
+            ],
+            "alternative_ids": [
+              "attraction:beijing:8"
+            ],
+            "restaurant_ids": [
+              "restaurant:beijing:2"
+            ],
+            "lodging_ids": []
+          }
+        ],
+        [
+          {
+            "day": 1,
+            "core_ids": [
+              "attraction:beijing:3",
+              "attraction:beijing:6"
+            ],
+            "alternative_ids": [
+              "attraction:beijing:1"
+            ],
+            "restaurant_ids": [
+              "restaurant:beijing:1",
+              "restaurant:beijing:4"
+            ],
+            "lodging_ids": [
+              "accommodation:beijing:0",
+              "accommodation:beijing:3"
+            ]
+          },
+          {
+            "day": 2,
+            "core_ids": [
+              "attraction:beijing:4",
+              "attraction:beijing:7"
+            ],
+            "alternative_ids": [
+              "attraction:beijing:5"
+            ],
+            "restaurant_ids": [
+              "restaurant:beijing:5",
+              "restaurant:beijing:6"
+            ],
+            "lodging_ids": [
+              "accommodation:beijing:10",
+              "accommodation:beijing:8"
+            ]
+          },
+          {
+            "day": 3,
+            "core_ids": [
+              "attraction:beijing:8"
+            ],
+            "alternative_ids": [
+              "attraction:beijing:2"
+            ],
+            "restaurant_ids": [
+              "restaurant:beijing:2"
+            ],
+            "lodging_ids": []
+          }
+        ]
+      ]
+    },
+    "rejected": []
+  },
+  "regional_alternative": {
+    "id": "a682bde080fade673b8a0e5f",
+    "source": "nearby_regions",
+    "days": [
+      {
+        "day": 1,
+        "core_ids": [
+          "attraction:beijing:3"
+        ],
+        "alternative_ids": [
+          "attraction:beijing:1",
+          "attraction:beijing:6"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:beijing:0",
+          "accommodation:beijing:4"
+        ]
+      },
+      {
+        "day": 2,
+        "core_ids": [
+          "attraction:beijing:1",
+          "attraction:beijing:5"
+        ],
+        "alternative_ids": [
+          "attraction:beijing:6",
+          "attraction:beijing:9"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:beijing:0",
+          "accommodation:beijing:4"
+        ]
+      },
+      {
+        "day": 3,
+        "core_ids": [
+          "attraction:beijing:6"
+        ],
+        "alternative_ids": [
+          "attraction:beijing:9",
+          "attraction:beijing:11"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": []
+      }
+    ],
+    "basis": "daily_visit_clusters_and_shared_lodging",
+    "goal_evidence": [
+      {
+        "requirement_id": "requirement-6",
+        "status": "not_proposed",
+        "places": []
+      },
+      {
+        "requirement_id": "requirement-7",
+        "status": "not_proposed",
+        "places": []
+      }
+    ]
+  }
+}

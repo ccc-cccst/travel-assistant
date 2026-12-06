@@ -1,0 +1,61 @@
+{
+  "checks": [
+    "四种出行方式分别核对耗时、切换高德原生地图和外链（地铁原图为公交）",
+    "地点编辑菜单与时间修改表单",
+    "更换景点入口",
+    "每日添加地点入口",
+    "方案比较面板",
+    "预订管理",
+    "AI 修改对话入口",
+    "地图的景点酒店美食筛选入口",
+    "出发前核对面板"
+  ],
+  "modes": [
+    {
+      "mode": "walk",
+      "summary": "高德预计（本次查询）· 步行约 280 分钟 · 21公里 · 16:44:18 查询。比原计划接驳多 254 分钟，请核对下一站到达时间。",
+      "mapStatus": "正在加载高德地图…",
+      "nativeFrame": "https://www.amap.com/ssr/embed/dir?from=120.294218,30.17282,%E6%9D%AD%E5%B7%9E%E5%8D%97%E7%AB%99&to=120.108693,30.167064,%E6%B5%99%E6%B1%9F%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%28%E4%B9%8B%E6%B1%9F%E9%A6%86%E5%8C%BA%29&type=walk&platform=pc&src=ShortTrip",
+      "geometry": [],
+      "nav": "https://uri.amap.com/navigation?from=120.294218%2C30.17282%2C%E6%9D%AD%E5%B7%9E%E5%8D%97%E7%AB%99&to=120.108693%2C30.167064%2C%E6%B5%99%E6%B1%9F%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%28%E4%B9%8B%E6%B1%9F%E9%A6%86%E5%8C%BA%29&mode=walk&coordinate=gaode&callnative=0&src=ShortTrip"
+    },
+    {
+      "mode": "car",
+      "summary": "高德预计（本次查询）· 驾车约 30 分钟 · 21.4公里 · 16:48:54 查询。比原计划接驳多 4 分钟，请核对下一站到达时间。",
+      "mapStatus": "正在加载高德地图…",
+      "nativeFrame": "https://www.amap.com/ssr/embed/dir?from=120.294218,30.17282,%E6%9D%AD%E5%B7%9E%E5%8D%97%E7%AB%99&to=120.108693,30.167064,%E6%B5%99%E6%B1%9F%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%28%E4%B9%8B%E6%B1%9F%E9%A6%86%E5%8C%BA%29&type=car&platform=pc&src=ShortTrip",
+      "geometry": [],
+      "nav": "https://uri.amap.com/navigation?from=120.294218%2C30.17282%2C%E6%9D%AD%E5%B7%9E%E5%8D%97%E7%AB%99&to=120.108693%2C30.167064%2C%E6%B5%99%E6%B1%9F%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%28%E4%B9%8B%E6%B1%9F%E9%A6%86%E5%8C%BA%29&mode=car&coordinate=gaode&callnative=0&src=ShortTrip"
+    },
+    {
+      "mode": "transit",
+      "summary": "高德预计（未指定接驳日期）· 公共交通约 87 分钟 · 24.1公里 · 16:48:55 查询。比原计划接驳多 61 分钟，请核对下一站到达时间。",
+      "mapStatus": "高德公交原图，可在「更多选项」查看方案。指定日期和地铁优先的接驳以上方核对为准。",
+      "nativeFrame": "https://www.amap.com/ssr/embed/dir?from=120.294218,30.17282,%E6%9D%AD%E5%B7%9E%E5%8D%97%E7%AB%99&to=120.108693,30.167064,%E6%B5%99%E6%B1%9F%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%28%E4%B9%8B%E6%B1%9F%E9%A6%86%E5%8C%BA%29&type=bus&platform=pc&src=ShortTrip",
+      "geometry": [],
+      "nav": "https://uri.amap.com/navigation?from=120.294218%2C30.17282%2C%E6%9D%AD%E5%B7%9E%E5%8D%97%E7%AB%99&to=120.108693%2C30.167064%2C%E6%B5%99%E6%B1%9F%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%28%E4%B9%8B%E6%B1%9F%E9%A6%86%E5%8C%BA%29&mode=bus&coordinate=gaode&callnative=0&src=ShortTrip"
+    },
+    {
+      "mode": "subway",
+      "summary": "高德预计（未指定接驳日期）· 地铁优先约 87 分钟 · 24.1公里 · 16:48:55 查询。比原计划接驳多 61 分钟，请核对下一站到达时间。",
+      "mapStatus": "高德公交原图，可在「更多选项」查看方案。指定日期和地铁优先的接驳以上方核对为准。",
+      "nativeFrame": "https://www.amap.com/ssr/embed/dir?from=120.294218,30.17282,%E6%9D%AD%E5%B7%9E%E5%8D%97%E7%AB%99&to=120.108693,30.167064,%E6%B5%99%E6%B1%9F%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%28%E4%B9%8B%E6%B1%9F%E9%A6%86%E5%8C%BA%29&type=bus&platform=pc&src=ShortTrip",
+      "geometry": [],
+      "nav": "https://uri.amap.com/navigation?from=120.294218%2C30.17282%2C%E6%9D%AD%E5%B7%9E%E5%8D%97%E7%AB%99&to=120.108693%2C30.167064%2C%E6%B5%99%E6%B1%9F%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%28%E4%B9%8B%E6%B1%9F%E9%A6%86%E5%8C%BA%29&mode=bus&coordinate=gaode&callnative=0&src=ShortTrip"
+    }
+  ],
+  "pageErrors": [],
+  "localResourceFailures": [
+    {
+      "url": "http://127.0.0.1:8895/api/route?from=30.17282%2C120.294218&to=30.167064%2C120.108693&mode=car&city=%E6%9D%AD%E5%B7%9E&reference=1",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8895/api/route?from=30.17282%2C120.294218&to=30.167064%2C120.108693&mode=transit&city=%E6%9D%AD%E5%B7%9E&reference=1&departure=2026-12-12T09%3A38",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "addPlaceText": "第 1 天 · 添加地点\n搜索景点或商业街\n选择地点\n\n正在读取行程的地点目录…\n\n安排日期\n第 1 天\n第 2 天\n游览时段\n上午 08–12 时\n下午 12–18 时\n晚上 18–22 时\n停留分钟\n\n系统会在所选时段找可用空档，核对门票、开放时间和前后接驳。\n\n取消\n试排并核验",
+  "compareText": "比较行程方案\n对比方案\n推荐方案\n预算优先\n备选 2\n整团参考费用\n少¥26\n¥2,493 → ¥2,467\n市内接驳\n少10 分钟\n58 分钟 → 48 分钟\n\n推荐方案 相比 首份可用\n\n优势\n参考总价少 ¥26.38，主要因为市内交通少 ¥26.38\n市内接驳少 10 分钟\n代价\n游览时间少 60 分钟\n\n适合优先省钱、想少花时间在路上的旅行者。\n\n查看完整数据\n费用分项变化\n逐日查看地点与路线变化\n出发前需核实\n关闭\n查看对比方案",
+  "bookingText": "预订核对\n上海南站 → 杭州南站\n2026-12-12 · K833 · 07:10 · 2 人\n快照参考 ¥65.95 / 人\n班次与余量待核实\n12306 核对 ↗\n 我已预订\n白也民宿(西湖店)\n2026-12-12 至 2026-12-13 · 1 晚 · 2 人 · 1 间 · 1 床/间\n整段住宿参考 ¥149\n房型与余房待核实\n 我已预订\n杭州站 → 上海南站\n2026-12-13 · K5838 · 19:02 · 2 人\n快照参考 ¥65.95 / 人\n班次与余量待核实\n12306 核对 ↗\n 我已预订"
+}

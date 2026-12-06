@@ -1,0 +1,81 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "6bacff8a26864fa4b0ae3445b173f5c9",
+  "incident_file": "result/incidents/6bacff8a26864fa4b0ae3445b173f5c9.json",
+  "occurred_at": "2026-11-20T13:38:56.974692+00:00",
+  "error_code": "TRIP-SEARCH-002",
+  "reason_code": "search_exhausted",
+  "stage": "search",
+  "category": "search_result",
+  "message": "本轮试排没有得到通过核验的候选。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "stop_reason": "trial_completed",
+    "evidence": {
+      "search_diagnostics": [
+        {
+          "sketch_id": "10ff82bd486b647c7a2f6787",
+          "source": "program",
+          "slice_seconds": 6.0,
+          "metrics": {
+            "seconds": 0.04171630000200821,
+            "route_calls": 0,
+            "attempts": 54,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "no_attractions": 12,
+            "fixed_budget": 42
+          }
+        },
+        {
+          "sketch_id": "a5cad3cc6ca34f2bf54f362c",
+          "source": "program",
+          "slice_seconds": 6.0,
+          "metrics": {
+            "seconds": 0.04101510000327835,
+            "route_calls": 0,
+            "attempts": 54,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "no_attractions": 12,
+            "fixed_budget": 42
+          }
+        },
+        {
+          "sketch_id": null,
+          "source": "fallback",
+          "slice_seconds": 23.9169,
+          "metrics": {
+            "seconds": 0.04247849999956088,
+            "route_calls": 0,
+            "attempts": 54,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "no_attractions": 12,
+            "fixed_budget": 42
+          }
+        }
+      ],
+      "issues": []
+    }
+  },
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L001",
+    "L007"
+  ],
+  "signature": "04fc5f9fbc484f32471a",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P014_integrated_planning\\frozen30_01\\easy_13",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "4470818adec645819f608a2bc55a7158",
+  "incident_file": "result/incidents/4470818adec645819f608a2bc55a7158.json",
+  "occurred_at": "2026-11-21T04:21:18.042811+00:00",
+  "error_code": "TRIP-RUNTIME-001",
+  "reason_code": "no_hotel_change",
+  "stage": "hotel_change",
+  "category": "runtime",
+  "message": "当前要求指定了住宿或仍有待核实条件，请先调整需求。",
+  "diagnosis_status": "undetermined",
+  "evidence": {},
+  "request": {
+    "id": "56415c46d8a949f6bc816457be964e6a",
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [],
+  "signature": "92c92f7e887417dc68ae",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\manual\\0c25d4fa8b47472cb08dce5133a45308",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

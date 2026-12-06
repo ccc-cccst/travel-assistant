@@ -1,0 +1,50 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "6534184095e64614bad76c502941680f",
+  "incident_file": "result/incidents/6534184095e64614bad76c502941680f.json",
+  "occurred_at": "2026-11-19T14:45:24.094353+00:00",
+  "error_code": "TRIP-TRANSPORT-001",
+  "reason_code": "no_eligible_intercity_transport",
+  "stage": "transport_precheck",
+  "category": "data_capability",
+  "message": "当前数据中未找到符合“只坐飞机”条件的成都往返苏州交通，无法开始行程搜索。可以将城际交通改为“不限”或“只坐火车”后重试。",
+  "diagnosis_status": "confirmed",
+  "evidence": {
+    "transport_availability": {
+      "outbound": {
+        "train": 9,
+        "airplane": 0
+      },
+      "return": {
+        "train": 15,
+        "airplane": 0
+      }
+    },
+    "missing_directions": [
+      "outbound",
+      "return"
+    ],
+    "scope": "local_snapshot_direct_city_pairs",
+    "note": "当前规划器尚未自动拼接飞往邻近城市再转车的城际路线。"
+  },
+  "request": {
+    "id": "d556a346a89a4c74",
+    "trip": {
+      "origin_city": "成都",
+      "destination_city": "苏州",
+      "days": 4,
+      "people": 2,
+      "start_date": null
+    },
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L001",
+    "L002",
+    "L003"
+  ],
+  "signature": "1f955caa791b41abfc45",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\manual\\3d60110bd4884b749e485a342c505abc",
+  "review_status": "known_lesson",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

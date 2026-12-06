@@ -1,0 +1,33 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "9bdd10a4880e43a3b0fb7c90019c2cfc",
+  "incident_file": "result/incidents/9bdd10a4880e43a3b0fb7c90019c2cfc.json",
+  "occurred_at": "2026-11-21T03:57:43.269441+00:00",
+  "error_code": "TRIP-SEARCH-001",
+  "reason_code": "search_timeout",
+  "stage": "search",
+  "category": "search_limit",
+  "message": "试排达到搜索时限，未找到通过核验的行程。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "stop_reason": "deadline",
+    "evidence": {
+      "search_diagnostics": [],
+      "issues": [],
+      "verification_rejections": {}
+    }
+  },
+  "request": {
+    "id": "15eec76d23ad48028d36fe20e762d78f",
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L001",
+    "L007"
+  ],
+  "signature": "f283a60dcb37b0145d81",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\manual\\0381178c1ac14c95af04733bc8337592\\attempt_1",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

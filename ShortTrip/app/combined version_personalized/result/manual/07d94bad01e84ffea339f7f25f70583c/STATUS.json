@@ -1,0 +1,38 @@
+{
+  "state": "complete",
+  "message": "行程已根据旅行快照核验。",
+  "stage": "extended_search",
+  "protocol": "integrated_planning_v1",
+  "timings": {
+    "world_facts": 1.402531600000657,
+    "trip_sketch": 4.194576699999743,
+    "search": 6.363255999996909,
+    "assessment": 0.25303830000120797,
+    "meal_refinement": 0.1659548999996332,
+    "visit_refinement": 0.5382530000024417,
+    "extended_search": 3.921312800001033
+  },
+  "elapsed_seconds": 16.972560400001385,
+  "request_id": "e8c542a5a37a4d73a0543c1eb06c50d9",
+  "request_revision": 1,
+  "model_provider": "deepseek",
+  "candidate_limit": 15,
+  "model": {
+    "requests": 1,
+    "source": "live",
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1955,
+      "completion_tokens": 679,
+      "total_tokens": 2634,
+      "prompt_cache_hit_tokens": 1792,
+      "prompt_cache_miss_tokens": 163
+    },
+    "name": "deepseek-flash",
+    "accepted_layouts": 0
+  },
+  "delivery_status": "complete",
+  "stop_reason": "candidate_limit",
+  "candidate_count": 15,
+  "first_visible_seconds": 10.904392200001894
+}

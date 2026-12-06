@@ -1,0 +1,180 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "[当前位置南京,目标位置重庆,旅行人数2,旅行天数1] 要和对象去成都玩，中间会在重庆待一天，请推荐重庆最值得去的地方",
+  "form": {
+    "start_city": "南京",
+    "target_city": "重庆",
+    "days": 1,
+    "people_number": 2,
+    "start_date": "2026-11-22"
+  },
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "当前位置南京",
+          "start": 1,
+          "end": 7
+        },
+        {
+          "type": "original_text",
+          "text": "[当前位置南京",
+          "start": 0,
+          "end": 7
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 1,
+      "source": {
+        "type": "form",
+        "path": "days"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "旅行天数1",
+          "start": 21,
+          "end": 26
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "旅行人数2",
+          "start": 15,
+          "end": 20
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "start_date",
+      "label": "出发日期",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "2026-11-22",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [
+    {
+      "code": "conflicting_values",
+      "field": "destination_city",
+      "message": "请确认目的地采用哪一项。",
+      "blocking": true,
+      "choices": [
+        {
+          "field": "destination_city",
+          "label": "目的地",
+          "operator": "eq",
+          "unit": null,
+          "scope": "total_trip",
+          "strength": "fact",
+          "value": "重庆",
+          "source": {
+            "type": "form",
+            "path": "target_city"
+          },
+          "additional_sources": [
+            {
+              "type": "original_text",
+              "text": "目标位置重庆",
+              "start": 8,
+              "end": 14
+            }
+          ],
+          "expected_action": "record"
+        },
+        {
+          "field": "destination_city",
+          "label": "目的地",
+          "operator": "eq",
+          "unit": null,
+          "scope": "total_trip",
+          "strength": "fact",
+          "value": "成都",
+          "source": {
+            "type": "original_text",
+            "text": "去成都",
+            "start": 32,
+            "end": 35
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        }
+      ],
+      "id": "q1"
+    },
+    {
+      "code": "clarification",
+      "field": "attraction",
+      "message": "确认主要目标是重庆最值得去的景点吗？",
+      "blocking": true,
+      "id": "q2"
+    },
+    {
+      "code": "clarification",
+      "field": "intercity_mode",
+      "message": "确认行程包含从南京到重庆的城际交通及在重庆的停留吗？",
+      "blocking": true,
+      "id": "q3"
+    }
+  ],
+  "state": "needs_confirmation",
+  "ready": false,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 5.19727,
+    "usage": {
+      "completion_tokens": 206,
+      "prompt_tokens": 1339,
+      "total_tokens": 1545
+    },
+    "error": null,
+    "name": "qwen3.5-4b-q8"
+  },
+  "model_provider": "qwen",
+  "request_id": "844def2fc9fc4d03822637266872b1a8"
+}

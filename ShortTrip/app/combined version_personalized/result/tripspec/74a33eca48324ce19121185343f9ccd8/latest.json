@@ -1,0 +1,168 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "我从南京去上海玩两天，一个人，喜欢逛博物馆。",
+  "form": {
+    "start_city": "南京",
+    "target_city": "上海",
+    "days": 2,
+    "people_number": 1,
+    "start_date": "2026-11-24"
+  },
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "从南京",
+          "start": 1,
+          "end": 4
+        },
+        {
+          "type": "original_text",
+          "text": "我从南京去上海玩两天",
+          "start": 0,
+          "end": 10
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "上海",
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "去上海",
+          "start": 4,
+          "end": 7
+        },
+        {
+          "type": "original_text",
+          "text": "我从南京去上海玩两天",
+          "start": 0,
+          "end": 10
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "form",
+        "path": "days"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "玩两天",
+          "start": 7,
+          "end": 10
+        },
+        {
+          "type": "original_text",
+          "text": "我从南京去上海玩两天",
+          "start": 0,
+          "end": 10
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 1,
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "一个人",
+          "start": 11,
+          "end": 14
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "start_date",
+      "label": "出发日期",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "2026-11-24",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "experience_theme",
+      "label": "体验主题",
+      "operator": "include",
+      "unit": "attraction",
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "博物馆",
+      "source": {
+        "type": "original_text",
+        "text": "喜欢逛博物馆",
+        "start": 15,
+        "end": 21
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 6.01521,
+    "usage": {
+      "completion_tokens": 234,
+      "prompt_tokens": 1317,
+      "total_tokens": 1551
+    },
+    "error": null,
+    "name": "qwen3.5-4b-q8"
+  },
+  "model_provider": "qwen",
+  "request_id": "74a33eca48324ce19121185343f9ccd8"
+}

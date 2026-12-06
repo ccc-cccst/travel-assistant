@@ -1,0 +1,116 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "从广州出发去杭州玩3天，要求要去西湖",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "广州",
+      "source": {
+        "type": "original_text",
+        "text": "从广州",
+        "start": 0,
+        "end": 3
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "从广州出发",
+          "start": 0,
+          "end": 5
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "杭州",
+      "source": {
+        "type": "original_text",
+        "text": "去杭州",
+        "start": 5,
+        "end": 8
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "去杭州玩",
+          "start": 5,
+          "end": 9
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "玩3天",
+        "start": 8,
+        "end": 11
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "attraction",
+      "label": "景点",
+      "operator": "include",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "hard",
+      "value": "西湖",
+      "source": {
+        "type": "original_text",
+        "text": "要求要去西湖",
+        "start": 12,
+        "end": 18
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [
+    {
+      "code": "missing_required_field",
+      "field": "people",
+      "message": "这次一共几个人出行？",
+      "blocking": true,
+      "id": "q1",
+      "input_type": "number"
+    }
+  ],
+  "state": "needs_confirmation",
+  "ready": false,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 0.89424,
+    "usage": {
+      "prompt_tokens": 1495,
+      "completion_tokens": 145,
+      "total_tokens": 1640,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 215
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "fb0bb3f7382744bd8c3b1c0cde042a9d"
+}

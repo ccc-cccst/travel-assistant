@@ -1,0 +1,78 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "877264e1782a45c788671e6c11a2cf78",
+  "incident_file": "result/incidents/877264e1782a45c788671e6c11a2cf78.json",
+  "occurred_at": "2026-11-21T02:39:51.252552+00:00",
+  "error_code": "TRIP-INPUT-001",
+  "reason_code": "needs_confirmation",
+  "stage": "input",
+  "category": "input",
+  "message": "请先确认需求中的待处理事项。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "issues": [
+      {
+        "code": "conflicting_values",
+        "field": "days",
+        "message": "请确认旅行天数采用哪一项。",
+        "blocking": true,
+        "choices": [
+          {
+            "field": "days",
+            "label": "旅行天数",
+            "operator": "eq",
+            "unit": "day",
+            "scope": "total_trip",
+            "strength": "fact",
+            "value": 5,
+            "source": {
+              "type": "original_text",
+              "text": "旅行天数5",
+              "start": 21,
+              "end": 26
+            },
+            "additional_sources": [],
+            "expected_action": "record"
+          },
+          {
+            "field": "days",
+            "label": "旅行天数",
+            "operator": "eq",
+            "unit": "day",
+            "scope": "total_trip",
+            "strength": "fact",
+            "value": 7,
+            "source": {
+              "type": "original_text",
+              "text": "旅游一周",
+              "start": 38,
+              "end": 42
+            },
+            "additional_sources": [
+              {
+                "type": "original_text",
+                "text": "想去成都旅游一周",
+                "start": 34,
+                "end": 42
+              }
+            ],
+            "expected_action": "record"
+          }
+        ],
+        "id": "q1"
+      }
+    ]
+  },
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L006"
+  ],
+  "signature": "88eac6b493d89cf5856f",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P031_first_plan\\regression_02\\human_9",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

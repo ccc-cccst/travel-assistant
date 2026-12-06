@@ -1,0 +1,34 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "9fc65ce71dca4e77a04862cb92590804",
+  "incident_file": "result/incidents/9fc65ce71dca4e77a04862cb92590804.json",
+  "occurred_at": "2026-11-21T17:32:19.726992+00:00",
+  "error_code": "TRIP-LODGING-002",
+  "reason_code": "no_hotel_change",
+  "stage": "hotel_change",
+  "category": "search_result",
+  "message": "本次未找到满足原要求且接驳更短的酒店，可继续使用原方案。",
+  "diagnosis_status": "confirmed",
+  "evidence": {
+    "evidence": {
+      "hotels_tried": 48,
+      "rebuilt": 45,
+      "failed_days": {
+        "2": 3
+      },
+      "rejections": {}
+    }
+  },
+  "request": {
+    "id": "8e13f61cbdcb4519b0d92efa34923c4e",
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L050"
+  ],
+  "signature": "283e6218a9989d7b6554",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\workbench_edits\\978fc31284cd4a1cabfd491ded3857cc\\run",
+  "review_status": "known_lesson",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

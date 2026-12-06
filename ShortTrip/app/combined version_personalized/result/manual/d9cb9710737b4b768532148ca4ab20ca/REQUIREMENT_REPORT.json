@@ -1,0 +1,220 @@
+{
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "origin_city",
+      "value": "北京",
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-2",
+      "field": "destination_city",
+      "value": "西安",
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-3",
+      "field": "days",
+      "value": 3,
+      "source": {
+        "type": "form",
+        "path": "days"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-4",
+      "field": "people",
+      "value": 2,
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-5",
+      "field": "start_date",
+      "value": "2026-11-28",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-6",
+      "field": "budget",
+      "value": 9000,
+      "source": {
+        "type": "form",
+        "path": "budget"
+      },
+      "strength": "hard",
+      "treatment": "required",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-7",
+      "field": "intercity_mode",
+      "value": "火车",
+      "source": {
+        "type": "form",
+        "path": "intercity_modes"
+      },
+      "strength": "hard",
+      "treatment": "required",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    }
+  ],
+  "issues": [],
+  "hard_pins": {},
+  "candidate_id": "9f3fe8f14eeb1de45c114ec3",
+  "hard_checks": [
+    {
+      "requirement_id": "requirement-6",
+      "field": "budget",
+      "label": "整团参考总费用",
+      "status": "passed",
+      "reason": null,
+      "expected": 9000,
+      "observed": {
+        "cny_per_group": 2054.9,
+        "limit": 9000
+      },
+      "unit": "CNY/group",
+      "scope": "total_trip",
+      "source": {
+        "type": "form",
+        "path": "budget"
+      }
+    },
+    {
+      "requirement_id": "requirement-7",
+      "field": "intercity_mode",
+      "label": "往返班次类型",
+      "status": "passed",
+      "reason": null,
+      "expected": "火车",
+      "observed": {
+        "outbound": [
+          {
+            "id": "北京:西安:train:1:G321",
+            "mode": "train",
+            "service": "G321",
+            "train_type": "高铁",
+            "from": "北京西",
+            "to": "西安北",
+            "departure": "07:00",
+            "arrival": "11:20",
+            "source_duration_hours": 4.33,
+            "duration_minutes": 260,
+            "fare": {
+              "value": 618.0,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G321",
+                "From": "北京西",
+                "To": "西安北",
+                "BeginTime": "07:00"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "O"
+            }
+          }
+        ],
+        "return": [
+          {
+            "id": "西安:北京:train:3:K508",
+            "mode": "train",
+            "service": "K508",
+            "train_type": "普速",
+            "from": "西安东",
+            "to": "北京西",
+            "departure": "06:05",
+            "arrival": "21:38",
+            "source_duration_hours": 15.55,
+            "duration_minutes": 933,
+            "fare": {
+              "value": 152.5,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "K508",
+                "From": "西安东",
+                "To": "北京西",
+                "BeginTime": "06:05"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "1"
+            }
+          }
+        ]
+      },
+      "unit": null,
+      "scope": "round_trip",
+      "source": {
+        "type": "form",
+        "path": "intercity_modes"
+      }
+    }
+  ],
+  "goals": []
+}

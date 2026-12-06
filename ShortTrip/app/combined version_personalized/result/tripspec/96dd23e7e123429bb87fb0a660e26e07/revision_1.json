@@ -1,0 +1,182 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "当前位置上海。我们两个人计划去杭州玩两天，开两间双床房，预算3000元，市内交通主要使用出租车。请给我一个旅行规划。",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "上海",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置上海",
+        "start": 0,
+        "end": 6
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "杭州",
+      "source": {
+        "type": "original_text",
+        "text": "去杭州",
+        "start": 14,
+        "end": 17
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "计划去杭州玩两天",
+          "start": 12,
+          "end": 20
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "两个人",
+        "start": 9,
+        "end": 12
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我们两个人",
+          "start": 7,
+          "end": 12
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "玩两天",
+        "start": 17,
+        "end": 20
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "计划去杭州玩两天",
+          "start": 12,
+          "end": 20
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "budget",
+      "label": "预算上限",
+      "operator": "lte",
+      "unit": "CNY/group",
+      "scope": "total_trip",
+      "strength": "hard",
+      "value": 3000,
+      "source": {
+        "type": "original_text",
+        "text": "预算3000元",
+        "start": 28,
+        "end": 35
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "room_count",
+      "label": "房间数量",
+      "operator": "eq",
+      "unit": "room",
+      "scope": "lodging",
+      "strength": "hard",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "开两间双床房",
+        "start": 21,
+        "end": 27
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "room_type",
+      "label": "房型意向",
+      "operator": "record",
+      "unit": null,
+      "scope": "lodging",
+      "strength": "fact",
+      "value": "双床房",
+      "source": {
+        "type": "original_text",
+        "text": "开两间双床房",
+        "start": 21,
+        "end": 27
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "local_mode",
+      "label": "市内交通方式",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "local_travel",
+      "strength": "soft",
+      "value": "出租车",
+      "source": {
+        "type": "original_text",
+        "text": "市内交通主要使用出租车",
+        "start": 36,
+        "end": 47
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.29298,
+    "usage": {
+      "prompt_tokens": 1518,
+      "completion_tokens": 298,
+      "total_tokens": 1816,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 238
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "96dd23e7e123429bb87fb0a660e26e07"
+}

@@ -1,0 +1,152 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "当前位置上海。我一个人想去武汉玩3天，想去汉口新四军军部旧址，请给我一个旅行规划。",
+  "form": {
+    "start_city": "上海",
+    "target_city": "武汉",
+    "days": 3,
+    "people_number": 1,
+    "start_date": "2026-11-22"
+  },
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "上海",
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "当前位置上海",
+          "start": 0,
+          "end": 6
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "武汉",
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "去武汉",
+          "start": 12,
+          "end": 15
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "form",
+        "path": "days"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "玩3天",
+          "start": 15,
+          "end": 18
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 1,
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "一个人",
+          "start": 8,
+          "end": 11
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "start_date",
+      "label": "出发日期",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "2026-11-22",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "attraction",
+      "label": "景点",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "汉口新四军军部旧址",
+      "source": {
+        "type": "original_text",
+        "text": "想去汉口新四军军部旧址",
+        "start": 19,
+        "end": 30
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 2.58045,
+    "usage": {
+      "prompt_tokens": 1547,
+      "completion_tokens": 261,
+      "total_tokens": 1808,
+      "prompt_cache_hit_tokens": 1408,
+      "prompt_cache_miss_tokens": 139
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "model_provider": "deepseek",
+  "request_id": "fb8ccc54c88740fc8780c5fba6624977"
+}

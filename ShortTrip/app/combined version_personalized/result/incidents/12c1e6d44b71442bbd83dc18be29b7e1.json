@@ -1,0 +1,35 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "12c1e6d44b71442bbd83dc18be29b7e1",
+  "incident_file": "result/incidents/12c1e6d44b71442bbd83dc18be29b7e1.json",
+  "occurred_at": "2026-11-20T09:40:48.993172+00:00",
+  "error_code": "TRIP-CITY-001",
+  "reason_code": "planning_city_frozen",
+  "stage": "planning_scope",
+  "category": "product_scope",
+  "message": "厦门暂不开放行程规划，请选择当前开放的城市。",
+  "diagnosis_status": "confirmed",
+  "evidence": {
+    "evidence": {
+      "frozen_city_fields": {
+        "destination_city": "厦门"
+      }
+    }
+  },
+  "request": {
+    "id": "59639cbe8208e471",
+    "trip": {
+      "origin_city": "南京",
+      "destination_city": "厦门",
+      "days": 2,
+      "people": 2,
+      "start_date": null
+    },
+    "money_budget": null
+  },
+  "lesson_ids": [],
+  "signature": "ac9021b255fa3193ed46",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\api_errors\\e17addb45b9a45e982de459f5bb1581a",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

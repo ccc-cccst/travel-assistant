@@ -1,0 +1,195 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "[当前位置武汉,目标位置重庆,旅行人数4,旅行天数4] 过阵子我们宿舍四人想去重庆参加valse会议，提供四天，想去热门景点逛一逛想吃一些重庆小吃，另外就是希望交通尽量方便，因为我们有一个同学前阵子打球脚崴了",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "武汉",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置武汉",
+        "start": 1,
+        "end": 7
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "重庆",
+      "source": {
+        "type": "original_text",
+        "text": "目标位置重庆",
+        "start": 8,
+        "end": 14
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 4,
+      "source": {
+        "type": "original_text",
+        "text": "旅行人数4",
+        "start": 15,
+        "end": 20
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 4,
+      "source": {
+        "type": "original_text",
+        "text": "旅行天数4",
+        "start": 21,
+        "end": 26
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "access_walk_limit",
+      "label": "接驳步行上限",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "减少步行",
+      "source": {
+        "type": "original_text",
+        "text": "因为我们有一个同学前阵子打球脚崴了",
+        "start": 87,
+        "end": 104
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "party_context",
+      "label": "同行情况",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "宿舍四人",
+      "source": {
+        "type": "original_text",
+        "text": "我们宿舍四人",
+        "start": 31,
+        "end": 37
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "trip_context",
+      "label": "旅行背景",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "参加valse会议",
+      "source": {
+        "type": "original_text",
+        "text": "想去重庆参加valse会议",
+        "start": 37,
+        "end": 50
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "attraction",
+      "label": "景点",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "热门景点",
+      "source": {
+        "type": "original_text",
+        "text": "想去热门景点逛一逛",
+        "start": 56,
+        "end": 65
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "cuisine",
+      "label": "菜系",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "重庆小吃",
+      "source": {
+        "type": "original_text",
+        "text": "想吃一些重庆小吃",
+        "start": 65,
+        "end": 73
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "transport_accessibility",
+      "label": "交通便利",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": true,
+      "source": {
+        "type": "original_text",
+        "text": "希望交通尽量方便",
+        "start": 78,
+        "end": 86
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.74569,
+    "usage": {
+      "prompt_tokens": 1435,
+      "completion_tokens": 376,
+      "total_tokens": 1811,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 155
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "6b8a92a30fd6499fb5ec7add54fba486"
+}

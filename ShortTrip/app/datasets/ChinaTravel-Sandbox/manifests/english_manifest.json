@@ -1,0 +1,326 @@
+{
+  "schema_version": 1,
+  "release_name": "ChinaTravel_sandbox_en_fixed_final",
+  "language": "en",
+  "created_at_utc": "2026-08-13T15:25:15.168765+00:00",
+  "source_database": "chinatravel/environment/database_en",
+  "output_database": "database_en",
+  "rewritten_files": {
+    "attraction": 10,
+    "restaurant": 10,
+    "accommodation": 10
+  },
+  "changed_rows": 1119,
+  "fixes": [
+    {
+      "kind": "attraction",
+      "source": "Art Museum",
+      "canonical": "Art museum",
+      "changed_rows": 101,
+      "cities": [
+        "beijing",
+        "chengdu",
+        "chongqing",
+        "guangzhou",
+        "hangzhou",
+        "nanjing",
+        "shenzhen",
+        "suzhou",
+        "wuhan"
+      ]
+    },
+    {
+      "kind": "attraction",
+      "source": "Cultural Attractions",
+      "canonical": "Cultural Landscape",
+      "changed_rows": 153,
+      "cities": [
+        "chongqing",
+        "hangzhou",
+        "suzhou"
+      ]
+    },
+    {
+      "kind": "attraction",
+      "source": "Historical Site",
+      "canonical": "historical site",
+      "changed_rows": 98,
+      "cities": [
+        "chengdu",
+        "suzhou"
+      ]
+    },
+    {
+      "kind": "attraction",
+      "source": "Natural Scenery",
+      "canonical": "natural scenery",
+      "changed_rows": 66,
+      "cities": [
+        "chongqing"
+      ]
+    },
+    {
+      "kind": "attraction",
+      "source": "Park",
+      "canonical": "park",
+      "changed_rows": 113,
+      "cities": [
+        "guangzhou",
+        "nanjing"
+      ]
+    },
+    {
+      "kind": "attraction",
+      "source": "red tourism sites",
+      "canonical": "Red tourism sites",
+      "changed_rows": 2,
+      "cities": [
+        "beijing"
+      ]
+    },
+    {
+      "kind": "attraction",
+      "source": "university campus",
+      "canonical": "University campus",
+      "changed_rows": 17,
+      "cities": [
+        "beijing",
+        "chengdu",
+        "guangzhou",
+        "hangzhou",
+        "nanjing",
+        "shenzhen",
+        "wuhan"
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "source": "Bread and Desserts",
+      "canonical": "Bakery and Desserts",
+      "changed_rows": 38,
+      "cities": [
+        "chengdu",
+        "suzhou"
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "source": "cafe",
+      "canonical": "coffee shop",
+      "changed_rows": 16,
+      "cities": [
+        "beijing"
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "source": "Fast food and simple meals",
+      "canonical": "Fast food and casual dining",
+      "changed_rows": 11,
+      "cities": [
+        "guangzhou",
+        "wuhan"
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "source": "hot pot",
+      "canonical": "Hot pot",
+      "changed_rows": 269,
+      "cities": [
+        "chengdu",
+        "hangzhou",
+        "nanjing",
+        "shenzhen",
+        "wuhan"
+      ]
+    },
+    {
+      "kind": "accommodation",
+      "source": "Air Purifier",
+      "canonical": "Air purifier",
+      "changed_rows": 2,
+      "cities": [
+        "nanjing"
+      ]
+    },
+    {
+      "kind": "accommodation",
+      "source": "Bed and Breakfast",
+      "canonical": "homestay",
+      "changed_rows": 2,
+      "cities": [
+        "chengdu"
+      ]
+    },
+    {
+      "kind": "accommodation",
+      "source": "Bed and breakfast",
+      "canonical": "homestay",
+      "changed_rows": 13,
+      "cities": [
+        "hangzhou"
+      ]
+    },
+    {
+      "kind": "accommodation",
+      "source": "Designer Hotel",
+      "canonical": "Designer hotel",
+      "changed_rows": 12,
+      "cities": [
+        "beijing",
+        "chongqing",
+        "guangzhou",
+        "hangzhou",
+        "shenzhen"
+      ]
+    },
+    {
+      "kind": "accommodation",
+      "source": "Family Theme Room",
+      "canonical": "Family-themed room",
+      "changed_rows": 1,
+      "cities": [
+        "suzhou"
+      ]
+    },
+    {
+      "kind": "accommodation",
+      "source": "Family-themed Room",
+      "canonical": "Family-themed room",
+      "changed_rows": 6,
+      "cities": [
+        "beijing",
+        "hangzhou",
+        "nanjing"
+      ]
+    },
+    {
+      "kind": "accommodation",
+      "source": "Great View from the Window",
+      "canonical": "Great view from the window",
+      "changed_rows": 22,
+      "cities": [
+        "guangzhou",
+        "suzhou"
+      ]
+    },
+    {
+      "kind": "accommodation",
+      "source": "Scenic Window View",
+      "canonical": "Great view from the window",
+      "changed_rows": 5,
+      "cities": [
+        "hangzhou"
+      ]
+    },
+    {
+      "kind": "accommodation",
+      "source": "Instagrammable swimming pool",
+      "canonical": "Instagrammable pool",
+      "changed_rows": 39,
+      "cities": [
+        "beijing",
+        "guangzhou",
+        "hangzhou",
+        "shenzhen",
+        "wuhan"
+      ]
+    },
+    {
+      "kind": "accommodation",
+      "source": "Chess and Card Room",
+      "canonical": "Mahjong and Card Game Room",
+      "changed_rows": 7,
+      "cities": [
+        "chengdu",
+        "nanjing",
+        "shenzhen"
+      ]
+    },
+    {
+      "kind": "accommodation",
+      "source": "Mahjong and Card Room",
+      "canonical": "Mahjong and Card Game Room",
+      "changed_rows": 10,
+      "cities": [
+        "chongqing"
+      ]
+    },
+    {
+      "kind": "accommodation",
+      "source": "Serviced Apartment",
+      "canonical": "Hotel Apartment",
+      "changed_rows": 11,
+      "cities": [
+        "guangzhou",
+        "shanghai",
+        "wuhan"
+      ]
+    },
+    {
+      "kind": "accommodation",
+      "source": "small but beautiful",
+      "canonical": "small and beautiful",
+      "changed_rows": 2,
+      "cities": [
+        "hangzhou",
+        "wuhan"
+      ]
+    },
+    {
+      "kind": "accommodation",
+      "source": "SPA",
+      "canonical": "Spa",
+      "changed_rows": 0,
+      "cities": []
+    },
+    {
+      "kind": "accommodation",
+      "source": "Stunning night views",
+      "canonical": "Stunning Night Views",
+      "changed_rows": 2,
+      "cities": [
+        "hangzhou"
+      ]
+    },
+    {
+      "kind": "accommodation",
+      "source": "Swimming pool",
+      "canonical": "Swimming Pool",
+      "changed_rows": 99,
+      "cities": [
+        "beijing",
+        "guangzhou",
+        "suzhou"
+      ]
+    },
+    {
+      "kind": "accommodation",
+      "source": "viral swimming pool",
+      "canonical": "Instagrammable pool",
+      "changed_rows": 2,
+      "cities": [
+        "chengdu"
+      ]
+    }
+  ],
+  "compatibility_only_poi_aliases": {
+    "Bistro Sola": "Sola Bistro"
+  },
+  "validation": {
+    "status": "passed",
+    "database_file_count": 132,
+    "row_counts": {
+      "attraction": 3413,
+      "restaurant": 4655,
+      "accommodation": 3866
+    },
+    "residual_aliases": {
+      "attraction": [],
+      "restaurant": [],
+      "accommodation": []
+    },
+    "non_target_files_byte_identical": true
+  }
+}

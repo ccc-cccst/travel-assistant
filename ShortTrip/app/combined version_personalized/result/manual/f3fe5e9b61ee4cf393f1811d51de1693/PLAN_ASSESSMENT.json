@@ -1,0 +1,2830 @@
+{
+  "schema_version": "plan_assessment_v1",
+  "snapshot_id": "ce6c02af1a9c32b5e2a52ad54e55cc030da7cb5bf10b680563e17bd2599e7464",
+  "state": "complete",
+  "candidate_count": 6,
+  "verified_count": 6,
+  "candidates": [
+    {
+      "id": "3971f3169342afb41f9f34cc",
+      "source": "program",
+      "validation_report": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 6373.38,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "FL297",
+              "records": [
+                {
+                  "id": "广州:杭州:airplane:4:FL297",
+                  "mode": "airplane",
+                  "service": "FL297",
+                  "train_type": null,
+                  "from": "广州白云国际机场",
+                  "to": "杭州萧山国际机场",
+                  "departure": "08:18",
+                  "arrival": "09:36",
+                  "source_duration_hours": 1.31,
+                  "duration_minutes": 79,
+                  "fare": {
+                    "value": 488.94,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL297",
+                      "From": "广州白云国际机场",
+                      "To": "杭州萧山国际机场",
+                      "BeginTime": "08:18"
+                    }
+                  },
+                  "extra_evidence": {}
+                },
+                {
+                  "id": "广州:杭州:airplane:5:FL297",
+                  "mode": "airplane",
+                  "service": "FL297",
+                  "train_type": null,
+                  "from": "广州白云国际机场",
+                  "to": "杭州萧山国际机场",
+                  "departure": "08:18",
+                  "arrival": "09:36",
+                  "source_duration_hours": 1.31,
+                  "duration_minutes": 79,
+                  "fare": {
+                    "value": 488.94,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL297",
+                      "From": "广州白云国际机场",
+                      "To": "杭州萧山国际机场",
+                      "BeginTime": "08:18"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "FL512",
+              "records": [
+                {
+                  "id": "杭州:广州:airplane:18:FL512",
+                  "mode": "airplane",
+                  "service": "FL512",
+                  "train_type": null,
+                  "from": "杭州萧山国际机场",
+                  "to": "广州白云国际机场",
+                  "departure": "17:12",
+                  "arrival": "18:30",
+                  "source_duration_hours": 1.31,
+                  "duration_minutes": 79,
+                  "fare": {
+                    "value": 491.36,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL512",
+                      "From": "杭州萧山国际机场",
+                      "To": "广州白云国际机场",
+                      "BeginTime": "17:12"
+                    }
+                  },
+                  "extra_evidence": {}
+                },
+                {
+                  "id": "杭州:广州:airplane:19:FL512",
+                  "mode": "airplane",
+                  "service": "FL512",
+                  "train_type": null,
+                  "from": "杭州萧山国际机场",
+                  "to": "广州白云国际机场",
+                  "departure": "17:12",
+                  "arrival": "18:30",
+                  "source_duration_hours": 1.31,
+                  "duration_minutes": 79,
+                  "fare": {
+                    "value": 491.36,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL512",
+                      "From": "杭州萧山国际机场",
+                      "To": "广州白云国际机场",
+                      "BeginTime": "17:12"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:hangzhou:377",
+              "name": "白也民宿(西湖店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+                "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 377,
+                "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+              },
+              "features": {
+                "values": [
+                  "影音房"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "影音房"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            },
+            {
+              "day": 2,
+              "id": "accommodation:hangzhou:377",
+              "name": "白也民宿(西湖店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+                "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 377,
+                "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+              },
+              "features": {
+                "values": [
+                  "影音房"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "影音房"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:hangzhou:0",
+            "attraction:hangzhou:1",
+            "attraction:hangzhou:2",
+            "attraction:hangzhou:3",
+            "attraction:hangzhou:6"
+          ]
+        },
+        "hard_requirements": []
+      },
+      "quality_vector": {
+        "total_cost_cny": 6373.38,
+        "city_transit_minutes": 199,
+        "access_walk_minutes": 27,
+        "visit_minutes": 390,
+        "distinct_attractions": 5,
+        "cost_breakdown_cny": {
+          "intercity": 1960.6,
+          "admission": 800.0,
+          "meals": 3126.0,
+          "lodging": 298.0,
+          "city_transit": 188.78
+        },
+        "meal_cost_cny": 3126.0,
+        "lodging_cost_cny": 298.0,
+        "meal_share": 0.4905,
+        "meal_access_minutes": 1.6,
+        "highest_cost_meal": {
+          "day": 1,
+          "name": "兰轩村庄食坊",
+          "cost_cny": 1488.0,
+          "pax_cny": 744.0,
+          "approach_minutes": 2
+        },
+        "peak_daily_city_transit_minutes": 110,
+        "terminal_access_minutes": 162,
+        "other_city_transit_minutes": 37,
+        "longest_transfer_minutes": 98,
+        "full_visit_days": 2,
+        "days": [
+          {
+            "day": 1,
+            "visit_minutes": 120,
+            "city_transit_minutes": 110,
+            "access_walk_minutes": 26,
+            "attractions": 2,
+            "longest_transfer_minutes": 98,
+            "terminal_access_minutes": 98,
+            "other_city_transit_minutes": 12
+          },
+          {
+            "day": 2,
+            "visit_minutes": 150,
+            "city_transit_minutes": 18,
+            "access_walk_minutes": 0,
+            "attractions": 2,
+            "longest_transfer_minutes": 8,
+            "terminal_access_minutes": 0,
+            "other_city_transit_minutes": 18
+          },
+          {
+            "day": 3,
+            "visit_minutes": 120,
+            "city_transit_minutes": 71,
+            "access_walk_minutes": 1,
+            "attractions": 1,
+            "longest_transfer_minutes": 64,
+            "terminal_access_minutes": 64,
+            "other_city_transit_minutes": 7
+          }
+        ]
+      },
+      "goals": [],
+      "places": [
+        {
+          "day": 1,
+          "name": "灵隐寺",
+          "id": "attraction:hangzhou:0",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 0,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "历史古迹"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "杭州西子湖四季酒店·WL BISTRO西湖餐厅",
+          "id": "restaurant:hangzhou:5",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 5,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "西餐"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "灵隐飞来峰景区",
+          "id": "attraction:hangzhou:6",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 6,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "文化旅游区"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "兰轩村庄食坊",
+          "id": "restaurant:hangzhou:7",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 7,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "白也民宿(西湖店)",
+          "id": "accommodation:hangzhou:377",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+            "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 377,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "影音房"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "西湖风景名胜区",
+          "id": "attraction:hangzhou:2",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "自然风光"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "茶人村·只此江南",
+          "id": "restaurant:hangzhou:2",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "杭州宋城",
+          "id": "attraction:hangzhou:1",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 1,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "游乐园/体育娱乐"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "千禧度假酒店酒店茗吧",
+          "id": "restaurant:hangzhou:415",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 415,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "咖啡店"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "白也民宿(西湖店)",
+          "id": "accommodation:hangzhou:377",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+            "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 377,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "影音房"
+          ]
+        },
+        {
+          "day": 3,
+          "name": "西湖游船",
+          "id": "attraction:hangzhou:3",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 3,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "自然风光"
+          ]
+        },
+        {
+          "day": 3,
+          "name": "江浙荟(西湖湖滨in77B区店)",
+          "id": "restaurant:hangzhou:8",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 8,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        }
+      ],
+      "pending_verifications": [
+        "current_ticket_and_room_availability",
+        "date_specific_prices_and_opening",
+        "inside_attraction_walking",
+        "actual_room_type_and_occupancy"
+      ]
+    },
+    {
+      "id": "43c93d175eba1df282059592",
+      "source": "program",
+      "validation_report": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 6328.71,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "FL297",
+              "records": [
+                {
+                  "id": "广州:杭州:airplane:4:FL297",
+                  "mode": "airplane",
+                  "service": "FL297",
+                  "train_type": null,
+                  "from": "广州白云国际机场",
+                  "to": "杭州萧山国际机场",
+                  "departure": "08:18",
+                  "arrival": "09:36",
+                  "source_duration_hours": 1.31,
+                  "duration_minutes": 79,
+                  "fare": {
+                    "value": 488.94,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL297",
+                      "From": "广州白云国际机场",
+                      "To": "杭州萧山国际机场",
+                      "BeginTime": "08:18"
+                    }
+                  },
+                  "extra_evidence": {}
+                },
+                {
+                  "id": "广州:杭州:airplane:5:FL297",
+                  "mode": "airplane",
+                  "service": "FL297",
+                  "train_type": null,
+                  "from": "广州白云国际机场",
+                  "to": "杭州萧山国际机场",
+                  "departure": "08:18",
+                  "arrival": "09:36",
+                  "source_duration_hours": 1.31,
+                  "duration_minutes": 79,
+                  "fare": {
+                    "value": 488.94,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL297",
+                      "From": "广州白云国际机场",
+                      "To": "杭州萧山国际机场",
+                      "BeginTime": "08:18"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "FL513",
+              "records": [
+                {
+                  "id": "杭州:广州:airplane:14:FL513",
+                  "mode": "airplane",
+                  "service": "FL513",
+                  "train_type": null,
+                  "from": "杭州萧山国际机场",
+                  "to": "广州白云国际机场",
+                  "departure": "12:29",
+                  "arrival": "13:47",
+                  "source_duration_hours": 1.31,
+                  "duration_minutes": 79,
+                  "fare": {
+                    "value": 526.34,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL513",
+                      "From": "杭州萧山国际机场",
+                      "To": "广州白云国际机场",
+                      "BeginTime": "12:29"
+                    }
+                  },
+                  "extra_evidence": {}
+                },
+                {
+                  "id": "杭州:广州:airplane:15:FL513",
+                  "mode": "airplane",
+                  "service": "FL513",
+                  "train_type": null,
+                  "from": "杭州萧山国际机场",
+                  "to": "广州白云国际机场",
+                  "departure": "12:29",
+                  "arrival": "13:47",
+                  "source_duration_hours": 1.31,
+                  "duration_minutes": 79,
+                  "fare": {
+                    "value": 526.34,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL513",
+                      "From": "杭州萧山国际机场",
+                      "To": "广州白云国际机场",
+                      "BeginTime": "12:29"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:hangzhou:377",
+              "name": "白也民宿(西湖店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+                "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 377,
+                "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+              },
+              "features": {
+                "values": [
+                  "影音房"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "影音房"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            },
+            {
+              "day": 2,
+              "id": "accommodation:hangzhou:377",
+              "name": "白也民宿(西湖店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+                "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 377,
+                "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+              },
+              "features": {
+                "values": [
+                  "影音房"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "影音房"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:hangzhou:1",
+            "attraction:hangzhou:2",
+            "attraction:hangzhou:3",
+            "attraction:hangzhou:363",
+            "attraction:hangzhou:9"
+          ]
+        },
+        "hard_requirements": []
+      },
+      "quality_vector": {
+        "total_cost_cny": 6328.71,
+        "city_transit_minutes": 238,
+        "access_walk_minutes": 89,
+        "visit_minutes": 390,
+        "distinct_attractions": 5,
+        "cost_breakdown_cny": {
+          "intercity": 2030.56,
+          "admission": 710.0,
+          "meals": 3038.0,
+          "lodging": 298.0,
+          "city_transit": 252.15
+        },
+        "meal_cost_cny": 3038.0,
+        "lodging_cost_cny": 298.0,
+        "meal_share": 0.48,
+        "meal_access_minutes": 10.5,
+        "highest_cost_meal": {
+          "day": 1,
+          "name": "兰轩村庄食坊",
+          "cost_cny": 1488.0,
+          "pax_cny": 744.0,
+          "approach_minutes": 9
+        },
+        "peak_daily_city_transit_minutes": 141,
+        "terminal_access_minutes": 151,
+        "other_city_transit_minutes": 87,
+        "longest_transfer_minutes": 109,
+        "full_visit_days": 2,
+        "days": [
+          {
+            "day": 1,
+            "visit_minutes": 150,
+            "city_transit_minutes": 141,
+            "access_walk_minutes": 53,
+            "attractions": 2,
+            "longest_transfer_minutes": 109,
+            "terminal_access_minutes": 109,
+            "other_city_transit_minutes": 32
+          },
+          {
+            "day": 2,
+            "visit_minutes": 180,
+            "city_transit_minutes": 44,
+            "access_walk_minutes": 25,
+            "attractions": 2,
+            "longest_transfer_minutes": 17,
+            "terminal_access_minutes": 0,
+            "other_city_transit_minutes": 44
+          },
+          {
+            "day": 3,
+            "visit_minutes": 60,
+            "city_transit_minutes": 53,
+            "access_walk_minutes": 11,
+            "attractions": 1,
+            "longest_transfer_minutes": 42,
+            "terminal_access_minutes": 42,
+            "other_city_transit_minutes": 11
+          }
+        ]
+      },
+      "goals": [],
+      "places": [
+        {
+          "day": 1,
+          "name": "西湖风景名胜区",
+          "id": "attraction:hangzhou:2",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "自然风光"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "茶人村·只此江南",
+          "id": "restaurant:hangzhou:2",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "杭州宋城",
+          "id": "attraction:hangzhou:1",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 1,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "游乐园/体育娱乐"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "兰轩村庄食坊",
+          "id": "restaurant:hangzhou:7",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 7,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "白也民宿(西湖店)",
+          "id": "accommodation:hangzhou:377",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+            "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 377,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "影音房"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "雷峰塔",
+          "id": "attraction:hangzhou:9",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 9,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "历史古迹"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "江浙荟(西湖湖滨in77B区店)",
+          "id": "restaurant:hangzhou:8",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 8,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "西湖游船",
+          "id": "attraction:hangzhou:3",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 3,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "自然风光"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "杭州君悦酒店·湖滨28中餐厅",
+          "id": "restaurant:hangzhou:4",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 4,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "白也民宿(西湖店)",
+          "id": "accommodation:hangzhou:377",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+            "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 377,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "影音房"
+          ]
+        },
+        {
+          "day": 3,
+          "name": "石屋洞",
+          "id": "attraction:hangzhou:363",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 363,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        }
+      ],
+      "pending_verifications": [
+        "current_ticket_and_room_availability",
+        "date_specific_prices_and_opening",
+        "inside_attraction_walking",
+        "actual_room_type_and_occupancy"
+      ]
+    },
+    {
+      "id": "0757010a9bb38c686575b049",
+      "source": "model",
+      "validation_report": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 5676.43,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "FL297",
+              "records": [
+                {
+                  "id": "广州:杭州:airplane:4:FL297",
+                  "mode": "airplane",
+                  "service": "FL297",
+                  "train_type": null,
+                  "from": "广州白云国际机场",
+                  "to": "杭州萧山国际机场",
+                  "departure": "08:18",
+                  "arrival": "09:36",
+                  "source_duration_hours": 1.31,
+                  "duration_minutes": 79,
+                  "fare": {
+                    "value": 488.94,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL297",
+                      "From": "广州白云国际机场",
+                      "To": "杭州萧山国际机场",
+                      "BeginTime": "08:18"
+                    }
+                  },
+                  "extra_evidence": {}
+                },
+                {
+                  "id": "广州:杭州:airplane:5:FL297",
+                  "mode": "airplane",
+                  "service": "FL297",
+                  "train_type": null,
+                  "from": "广州白云国际机场",
+                  "to": "杭州萧山国际机场",
+                  "departure": "08:18",
+                  "arrival": "09:36",
+                  "source_duration_hours": 1.31,
+                  "duration_minutes": 79,
+                  "fare": {
+                    "value": 488.94,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL297",
+                      "From": "广州白云国际机场",
+                      "To": "杭州萧山国际机场",
+                      "BeginTime": "08:18"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "FL512",
+              "records": [
+                {
+                  "id": "杭州:广州:airplane:18:FL512",
+                  "mode": "airplane",
+                  "service": "FL512",
+                  "train_type": null,
+                  "from": "杭州萧山国际机场",
+                  "to": "广州白云国际机场",
+                  "departure": "17:12",
+                  "arrival": "18:30",
+                  "source_duration_hours": 1.31,
+                  "duration_minutes": 79,
+                  "fare": {
+                    "value": 491.36,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL512",
+                      "From": "杭州萧山国际机场",
+                      "To": "广州白云国际机场",
+                      "BeginTime": "17:12"
+                    }
+                  },
+                  "extra_evidence": {}
+                },
+                {
+                  "id": "杭州:广州:airplane:19:FL512",
+                  "mode": "airplane",
+                  "service": "FL512",
+                  "train_type": null,
+                  "from": "杭州萧山国际机场",
+                  "to": "广州白云国际机场",
+                  "departure": "17:12",
+                  "arrival": "18:30",
+                  "source_duration_hours": 1.31,
+                  "duration_minutes": 79,
+                  "fare": {
+                    "value": 491.36,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL512",
+                      "From": "杭州萧山国际机场",
+                      "To": "广州白云国际机场",
+                      "BeginTime": "17:12"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:hangzhou:377",
+              "name": "白也民宿(西湖店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+                "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 377,
+                "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+              },
+              "features": {
+                "values": [
+                  "影音房"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "影音房"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            },
+            {
+              "day": 2,
+              "id": "accommodation:hangzhou:377",
+              "name": "白也民宿(西湖店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+                "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 377,
+                "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+              },
+              "features": {
+                "values": [
+                  "影音房"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "影音房"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:hangzhou:0",
+            "attraction:hangzhou:2",
+            "attraction:hangzhou:3",
+            "attraction:hangzhou:5",
+            "attraction:hangzhou:6"
+          ]
+        },
+        "hard_requirements": []
+      },
+      "quality_vector": {
+        "total_cost_cny": 5676.43,
+        "city_transit_minutes": 197,
+        "access_walk_minutes": 18,
+        "visit_minutes": 360,
+        "distinct_attractions": 5,
+        "cost_breakdown_cny": {
+          "intercity": 1960.6,
+          "admission": 340.0,
+          "meals": 2880.0,
+          "lodging": 298.0,
+          "city_transit": 197.83
+        },
+        "meal_cost_cny": 2880.0,
+        "lodging_cost_cny": 298.0,
+        "meal_share": 0.5074,
+        "meal_access_minutes": 2.0,
+        "highest_cost_meal": {
+          "day": 2,
+          "name": "兰轩村庄食坊",
+          "cost_cny": 1488.0,
+          "pax_cny": 744.0,
+          "approach_minutes": 2
+        },
+        "peak_daily_city_transit_minutes": 96,
+        "terminal_access_minutes": 155,
+        "other_city_transit_minutes": 42,
+        "longest_transfer_minutes": 82,
+        "full_visit_days": 2,
+        "days": [
+          {
+            "day": 1,
+            "visit_minutes": 180,
+            "city_transit_minutes": 81,
+            "access_walk_minutes": 10,
+            "attractions": 2,
+            "longest_transfer_minutes": 73,
+            "terminal_access_minutes": 73,
+            "other_city_transit_minutes": 8
+          },
+          {
+            "day": 2,
+            "visit_minutes": 120,
+            "city_transit_minutes": 20,
+            "access_walk_minutes": 0,
+            "attractions": 2,
+            "longest_transfer_minutes": 6,
+            "terminal_access_minutes": 0,
+            "other_city_transit_minutes": 20
+          },
+          {
+            "day": 3,
+            "visit_minutes": 60,
+            "city_transit_minutes": 96,
+            "access_walk_minutes": 8,
+            "attractions": 1,
+            "longest_transfer_minutes": 82,
+            "terminal_access_minutes": 82,
+            "other_city_transit_minutes": 14
+          }
+        ]
+      },
+      "goals": [],
+      "places": [
+        {
+          "day": 1,
+          "name": "西湖游船",
+          "id": "attraction:hangzhou:3",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 3,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "自然风光"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "楼外楼(西湖景区孤山路店)",
+          "id": "restaurant:hangzhou:9",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 9,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "西湖风景名胜区",
+          "id": "attraction:hangzhou:2",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "自然风光"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "知味观·味庄(杨公堤店)",
+          "id": "restaurant:hangzhou:10",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 10,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "白也民宿(西湖店)",
+          "id": "accommodation:hangzhou:377",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+            "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 377,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "影音房"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "灵隐寺",
+          "id": "attraction:hangzhou:0",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 0,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "历史古迹"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "茶人村·只此江南",
+          "id": "restaurant:hangzhou:2",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "灵隐飞来峰景区",
+          "id": "attraction:hangzhou:6",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 6,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "文化旅游区"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "兰轩村庄食坊",
+          "id": "restaurant:hangzhou:7",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 7,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "白也民宿(西湖店)",
+          "id": "accommodation:hangzhou:377",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+            "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 377,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "影音房"
+          ]
+        },
+        {
+          "day": 3,
+          "name": "西溪国家湿地公园",
+          "id": "attraction:hangzhou:5",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 5,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "公园"
+          ]
+        },
+        {
+          "day": 3,
+          "name": "杭州西溪喜来登度假大酒店·采悦轩中餐厅",
+          "id": "restaurant:hangzhou:3",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 3,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        }
+      ],
+      "pending_verifications": [
+        "current_ticket_and_room_availability",
+        "date_specific_prices_and_opening",
+        "inside_attraction_walking",
+        "actual_room_type_and_occupancy"
+      ]
+    },
+    {
+      "id": "1ece68c69a04b92adc2e8f7f",
+      "source": "model",
+      "validation_report": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 8335.12,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "FL297",
+              "records": [
+                {
+                  "id": "广州:杭州:airplane:4:FL297",
+                  "mode": "airplane",
+                  "service": "FL297",
+                  "train_type": null,
+                  "from": "广州白云国际机场",
+                  "to": "杭州萧山国际机场",
+                  "departure": "08:18",
+                  "arrival": "09:36",
+                  "source_duration_hours": 1.31,
+                  "duration_minutes": 79,
+                  "fare": {
+                    "value": 488.94,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL297",
+                      "From": "广州白云国际机场",
+                      "To": "杭州萧山国际机场",
+                      "BeginTime": "08:18"
+                    }
+                  },
+                  "extra_evidence": {}
+                },
+                {
+                  "id": "广州:杭州:airplane:5:FL297",
+                  "mode": "airplane",
+                  "service": "FL297",
+                  "train_type": null,
+                  "from": "广州白云国际机场",
+                  "to": "杭州萧山国际机场",
+                  "departure": "08:18",
+                  "arrival": "09:36",
+                  "source_duration_hours": 1.31,
+                  "duration_minutes": 79,
+                  "fare": {
+                    "value": 488.94,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL297",
+                      "From": "广州白云国际机场",
+                      "To": "杭州萧山国际机场",
+                      "BeginTime": "08:18"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "FL512",
+              "records": [
+                {
+                  "id": "杭州:广州:airplane:18:FL512",
+                  "mode": "airplane",
+                  "service": "FL512",
+                  "train_type": null,
+                  "from": "杭州萧山国际机场",
+                  "to": "广州白云国际机场",
+                  "departure": "17:12",
+                  "arrival": "18:30",
+                  "source_duration_hours": 1.31,
+                  "duration_minutes": 79,
+                  "fare": {
+                    "value": 491.36,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL512",
+                      "From": "杭州萧山国际机场",
+                      "To": "广州白云国际机场",
+                      "BeginTime": "17:12"
+                    }
+                  },
+                  "extra_evidence": {}
+                },
+                {
+                  "id": "杭州:广州:airplane:19:FL512",
+                  "mode": "airplane",
+                  "service": "FL512",
+                  "train_type": null,
+                  "from": "杭州萧山国际机场",
+                  "to": "广州白云国际机场",
+                  "departure": "17:12",
+                  "arrival": "18:30",
+                  "source_duration_hours": 1.31,
+                  "duration_minutes": 79,
+                  "fare": {
+                    "value": 491.36,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL512",
+                      "From": "杭州萧山国际机场",
+                      "To": "广州白云国际机场",
+                      "BeginTime": "17:12"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:hangzhou:377",
+              "name": "白也民宿(西湖店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+                "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 377,
+                "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+              },
+              "features": {
+                "values": [
+                  "影音房"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "影音房"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            },
+            {
+              "day": 2,
+              "id": "accommodation:hangzhou:377",
+              "name": "白也民宿(西湖店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+                "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 377,
+                "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+              },
+              "features": {
+                "values": [
+                  "影音房"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "影音房"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:hangzhou:0",
+            "attraction:hangzhou:1",
+            "attraction:hangzhou:2",
+            "attraction:hangzhou:6",
+            "attraction:hangzhou:9"
+          ]
+        },
+        "hard_requirements": []
+      },
+      "quality_vector": {
+        "total_cost_cny": 8335.12,
+        "city_transit_minutes": 213,
+        "access_walk_minutes": 38,
+        "visit_minutes": 330,
+        "distinct_attractions": 5,
+        "cost_breakdown_cny": {
+          "intercity": 1960.6,
+          "admission": 690.0,
+          "meals": 5178.0,
+          "lodging": 298.0,
+          "city_transit": 208.52
+        },
+        "meal_cost_cny": 5178.0,
+        "lodging_cost_cny": 298.0,
+        "meal_share": 0.6212,
+        "meal_access_minutes": 4.0,
+        "highest_cost_meal": {
+          "day": 1,
+          "name": "杭州西子湖四季酒店·金沙厅",
+          "cost_cny": 1746.0,
+          "pax_cny": 873.0,
+          "approach_minutes": 3
+        },
+        "peak_daily_city_transit_minutes": 112,
+        "terminal_access_minutes": 167,
+        "other_city_transit_minutes": 46,
+        "longest_transfer_minutes": 100,
+        "full_visit_days": 2,
+        "days": [
+          {
+            "day": 1,
+            "visit_minutes": 120,
+            "city_transit_minutes": 82,
+            "access_walk_minutes": 10,
+            "attractions": 2,
+            "longest_transfer_minutes": 67,
+            "terminal_access_minutes": 67,
+            "other_city_transit_minutes": 15
+          },
+          {
+            "day": 2,
+            "visit_minutes": 90,
+            "city_transit_minutes": 19,
+            "access_walk_minutes": 0,
+            "attractions": 1,
+            "longest_transfer_minutes": 10,
+            "terminal_access_minutes": 0,
+            "other_city_transit_minutes": 19
+          },
+          {
+            "day": 3,
+            "visit_minutes": 120,
+            "city_transit_minutes": 112,
+            "access_walk_minutes": 28,
+            "attractions": 2,
+            "longest_transfer_minutes": 100,
+            "terminal_access_minutes": 100,
+            "other_city_transit_minutes": 12
+          }
+        ]
+      },
+      "goals": [],
+      "places": [
+        {
+          "day": 1,
+          "name": "雷峰塔",
+          "id": "attraction:hangzhou:9",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 9,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "历史古迹"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "杭州西子湖四季酒店·WL BISTRO西湖餐厅",
+          "id": "restaurant:hangzhou:5",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 5,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "西餐"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "西湖风景名胜区",
+          "id": "attraction:hangzhou:2",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "自然风光"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "杭州西子湖四季酒店·金沙厅",
+          "id": "restaurant:hangzhou:1",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 1,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "白也民宿(西湖店)",
+          "id": "accommodation:hangzhou:377",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+            "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 377,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "影音房"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "杭州宋城",
+          "id": "attraction:hangzhou:1",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 1,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "游乐园/体育娱乐"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "杭州西湖国宾馆·西湖第一名园·紫薇厅",
+          "id": "restaurant:hangzhou:0",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 0,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "罗莱夏朵·杭州紫萱度假村·解香楼(八盘岭路店)",
+          "id": "restaurant:hangzhou:6",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 6,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "创意菜"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "白也民宿(西湖店)",
+          "id": "accommodation:hangzhou:377",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+            "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 377,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "影音房"
+          ]
+        },
+        {
+          "day": 3,
+          "name": "灵隐寺",
+          "id": "attraction:hangzhou:0",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 0,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "历史古迹"
+          ]
+        },
+        {
+          "day": 3,
+          "name": "茶人村·只此江南",
+          "id": "restaurant:hangzhou:2",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        },
+        {
+          "day": 3,
+          "name": "灵隐飞来峰景区",
+          "id": "attraction:hangzhou:6",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 6,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "文化旅游区"
+          ]
+        }
+      ],
+      "pending_verifications": [
+        "current_ticket_and_room_availability",
+        "date_specific_prices_and_opening",
+        "inside_attraction_walking",
+        "actual_room_type_and_occupancy"
+      ]
+    },
+    {
+      "id": "b4680c29cf1b724cd6c06d07",
+      "source": "program",
+      "validation_report": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 3298.75,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "FL297",
+              "records": [
+                {
+                  "id": "广州:杭州:airplane:4:FL297",
+                  "mode": "airplane",
+                  "service": "FL297",
+                  "train_type": null,
+                  "from": "广州白云国际机场",
+                  "to": "杭州萧山国际机场",
+                  "departure": "08:18",
+                  "arrival": "09:36",
+                  "source_duration_hours": 1.31,
+                  "duration_minutes": 79,
+                  "fare": {
+                    "value": 488.94,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL297",
+                      "From": "广州白云国际机场",
+                      "To": "杭州萧山国际机场",
+                      "BeginTime": "08:18"
+                    }
+                  },
+                  "extra_evidence": {}
+                },
+                {
+                  "id": "广州:杭州:airplane:5:FL297",
+                  "mode": "airplane",
+                  "service": "FL297",
+                  "train_type": null,
+                  "from": "广州白云国际机场",
+                  "to": "杭州萧山国际机场",
+                  "departure": "08:18",
+                  "arrival": "09:36",
+                  "source_duration_hours": 1.31,
+                  "duration_minutes": 79,
+                  "fare": {
+                    "value": 488.94,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL297",
+                      "From": "广州白云国际机场",
+                      "To": "杭州萧山国际机场",
+                      "BeginTime": "08:18"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "FL512",
+              "records": [
+                {
+                  "id": "杭州:广州:airplane:18:FL512",
+                  "mode": "airplane",
+                  "service": "FL512",
+                  "train_type": null,
+                  "from": "杭州萧山国际机场",
+                  "to": "广州白云国际机场",
+                  "departure": "17:12",
+                  "arrival": "18:30",
+                  "source_duration_hours": 1.31,
+                  "duration_minutes": 79,
+                  "fare": {
+                    "value": 491.36,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL512",
+                      "From": "杭州萧山国际机场",
+                      "To": "广州白云国际机场",
+                      "BeginTime": "17:12"
+                    }
+                  },
+                  "extra_evidence": {}
+                },
+                {
+                  "id": "杭州:广州:airplane:19:FL512",
+                  "mode": "airplane",
+                  "service": "FL512",
+                  "train_type": null,
+                  "from": "杭州萧山国际机场",
+                  "to": "广州白云国际机场",
+                  "departure": "17:12",
+                  "arrival": "18:30",
+                  "source_duration_hours": 1.31,
+                  "duration_minutes": 79,
+                  "fare": {
+                    "value": 491.36,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL512",
+                      "From": "杭州萧山国际机场",
+                      "To": "广州白云国际机场",
+                      "BeginTime": "17:12"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:hangzhou:377",
+              "name": "白也民宿(西湖店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+                "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 377,
+                "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+              },
+              "features": {
+                "values": [
+                  "影音房"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "影音房"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            },
+            {
+              "day": 2,
+              "id": "accommodation:hangzhou:377",
+              "name": "白也民宿(西湖店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+                "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 377,
+                "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+              },
+              "features": {
+                "values": [
+                  "影音房"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "影音房"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:hangzhou:0",
+            "attraction:hangzhou:1",
+            "attraction:hangzhou:2",
+            "attraction:hangzhou:3",
+            "attraction:hangzhou:6"
+          ]
+        },
+        "hard_requirements": []
+      },
+      "quality_vector": {
+        "total_cost_cny": 3298.75,
+        "city_transit_minutes": 547,
+        "access_walk_minutes": 256,
+        "visit_minutes": 390,
+        "distinct_attractions": 5,
+        "cost_breakdown_cny": {
+          "intercity": 1960.6,
+          "admission": 800.0,
+          "meals": 104.0,
+          "lodging": 298.0,
+          "city_transit": 136.15
+        },
+        "meal_cost_cny": 104.0,
+        "lodging_cost_cny": 298.0,
+        "meal_share": 0.0315,
+        "meal_access_minutes": 37.6,
+        "highest_cost_meal": {
+          "day": 2,
+          "name": "周萍粽子店",
+          "cost_cny": 26.0,
+          "pax_cny": 13.0,
+          "approach_minutes": 58
+        },
+        "peak_daily_city_transit_minutes": 275,
+        "terminal_access_minutes": 181,
+        "other_city_transit_minutes": 366,
+        "longest_transfer_minutes": 98,
+        "full_visit_days": 2,
+        "days": [
+          {
+            "day": 1,
+            "visit_minutes": 120,
+            "city_transit_minutes": 275,
+            "access_walk_minutes": 145,
+            "attractions": 2,
+            "longest_transfer_minutes": 98,
+            "terminal_access_minutes": 98,
+            "other_city_transit_minutes": 177
+          },
+          {
+            "day": 2,
+            "visit_minutes": 150,
+            "city_transit_minutes": 144,
+            "access_walk_minutes": 83,
+            "attractions": 2,
+            "longest_transfer_minutes": 58,
+            "terminal_access_minutes": 0,
+            "other_city_transit_minutes": 144
+          },
+          {
+            "day": 3,
+            "visit_minutes": 120,
+            "city_transit_minutes": 128,
+            "access_walk_minutes": 28,
+            "attractions": 1,
+            "longest_transfer_minutes": 83,
+            "terminal_access_minutes": 83,
+            "other_city_transit_minutes": 45
+          }
+        ]
+      },
+      "goals": [],
+      "places": [
+        {
+          "day": 1,
+          "name": "灵隐寺",
+          "id": "attraction:hangzhou:0",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 0,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "历史古迹"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "南方迷宗大包(湖滨店)",
+          "id": "restaurant:hangzhou:211",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 211,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "小吃"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "灵隐飞来峰景区",
+          "id": "attraction:hangzhou:6",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 6,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "文化旅游区"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "建德大包(凤起路店)",
+          "id": "restaurant:hangzhou:446",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 446,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "小吃"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "白也民宿(西湖店)",
+          "id": "accommodation:hangzhou:377",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+            "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 377,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "影音房"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "西湖风景名胜区",
+          "id": "attraction:hangzhou:2",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "自然风光"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "孙奶奶葱包桧",
+          "id": "restaurant:hangzhou:223",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 223,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "小吃"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "杭州宋城",
+          "id": "attraction:hangzhou:1",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 1,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "游乐园/体育娱乐"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "周萍粽子店",
+          "id": "restaurant:hangzhou:222",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 222,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "快餐简餐"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "白也民宿(西湖店)",
+          "id": "accommodation:hangzhou:377",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+            "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 377,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "影音房"
+          ]
+        },
+        {
+          "day": 3,
+          "name": "西湖游船",
+          "id": "attraction:hangzhou:3",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 3,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "自然风光"
+          ]
+        },
+        {
+          "day": 3,
+          "name": "润和祥小砵头甜酒酿",
+          "id": "restaurant:hangzhou:92",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 92,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "面包甜点"
+          ]
+        }
+      ],
+      "pending_verifications": [
+        "current_ticket_and_room_availability",
+        "date_specific_prices_and_opening",
+        "inside_attraction_walking",
+        "actual_room_type_and_occupancy"
+      ]
+    },
+    {
+      "id": "ea832667449400333d52230d",
+      "source": "model",
+      "validation_report": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 3615.46,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "FL297",
+              "records": [
+                {
+                  "id": "广州:杭州:airplane:4:FL297",
+                  "mode": "airplane",
+                  "service": "FL297",
+                  "train_type": null,
+                  "from": "广州白云国际机场",
+                  "to": "杭州萧山国际机场",
+                  "departure": "08:18",
+                  "arrival": "09:36",
+                  "source_duration_hours": 1.31,
+                  "duration_minutes": 79,
+                  "fare": {
+                    "value": 488.94,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL297",
+                      "From": "广州白云国际机场",
+                      "To": "杭州萧山国际机场",
+                      "BeginTime": "08:18"
+                    }
+                  },
+                  "extra_evidence": {}
+                },
+                {
+                  "id": "广州:杭州:airplane:5:FL297",
+                  "mode": "airplane",
+                  "service": "FL297",
+                  "train_type": null,
+                  "from": "广州白云国际机场",
+                  "to": "杭州萧山国际机场",
+                  "departure": "08:18",
+                  "arrival": "09:36",
+                  "source_duration_hours": 1.31,
+                  "duration_minutes": 79,
+                  "fare": {
+                    "value": 488.94,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL297",
+                      "From": "广州白云国际机场",
+                      "To": "杭州萧山国际机场",
+                      "BeginTime": "08:18"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "FL512",
+              "records": [
+                {
+                  "id": "杭州:广州:airplane:18:FL512",
+                  "mode": "airplane",
+                  "service": "FL512",
+                  "train_type": null,
+                  "from": "杭州萧山国际机场",
+                  "to": "广州白云国际机场",
+                  "departure": "17:12",
+                  "arrival": "18:30",
+                  "source_duration_hours": 1.31,
+                  "duration_minutes": 79,
+                  "fare": {
+                    "value": 491.36,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL512",
+                      "From": "杭州萧山国际机场",
+                      "To": "广州白云国际机场",
+                      "BeginTime": "17:12"
+                    }
+                  },
+                  "extra_evidence": {}
+                },
+                {
+                  "id": "杭州:广州:airplane:19:FL512",
+                  "mode": "airplane",
+                  "service": "FL512",
+                  "train_type": null,
+                  "from": "杭州萧山国际机场",
+                  "to": "广州白云国际机场",
+                  "departure": "17:12",
+                  "arrival": "18:30",
+                  "source_duration_hours": 1.31,
+                  "duration_minutes": 79,
+                  "fare": {
+                    "value": 491.36,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL512",
+                      "From": "杭州萧山国际机场",
+                      "To": "广州白云国际机场",
+                      "BeginTime": "17:12"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:hangzhou:377",
+              "name": "白也民宿(西湖店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+                "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 377,
+                "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+              },
+              "features": {
+                "values": [
+                  "影音房"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "影音房"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            },
+            {
+              "day": 2,
+              "id": "accommodation:hangzhou:377",
+              "name": "白也民宿(西湖店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+                "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 377,
+                "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+              },
+              "features": {
+                "values": [
+                  "影音房"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "影音房"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:hangzhou:0",
+            "attraction:hangzhou:2",
+            "attraction:hangzhou:3",
+            "attraction:hangzhou:5",
+            "attraction:hangzhou:6"
+          ]
+        },
+        "hard_requirements": []
+      },
+      "quality_vector": {
+        "total_cost_cny": 3615.46,
+        "city_transit_minutes": 156,
+        "access_walk_minutes": 10,
+        "visit_minutes": 360,
+        "distinct_attractions": 5,
+        "cost_breakdown_cny": {
+          "intercity": 1960.6,
+          "admission": 340.0,
+          "meals": 714.0,
+          "lodging": 298.0,
+          "city_transit": 302.86
+        },
+        "meal_cost_cny": 714.0,
+        "lodging_cost_cny": 298.0,
+        "meal_share": 0.1975,
+        "meal_access_minutes": 5.0,
+        "highest_cost_meal": {
+          "day": 1,
+          "name": "绿茶餐厅(龙井路店)",
+          "cost_cny": 208.0,
+          "pax_cny": 104.0,
+          "approach_minutes": 5
+        },
+        "peak_daily_city_transit_minutes": 80,
+        "terminal_access_minutes": 109,
+        "other_city_transit_minutes": 47,
+        "longest_transfer_minutes": 73,
+        "full_visit_days": 2,
+        "days": [
+          {
+            "day": 1,
+            "visit_minutes": 180,
+            "city_transit_minutes": 80,
+            "access_walk_minutes": 10,
+            "attractions": 2,
+            "longest_transfer_minutes": 73,
+            "terminal_access_minutes": 73,
+            "other_city_transit_minutes": 7
+          },
+          {
+            "day": 2,
+            "visit_minutes": 120,
+            "city_transit_minutes": 13,
+            "access_walk_minutes": 0,
+            "attractions": 2,
+            "longest_transfer_minutes": 6,
+            "terminal_access_minutes": 0,
+            "other_city_transit_minutes": 13
+          },
+          {
+            "day": 3,
+            "visit_minutes": 60,
+            "city_transit_minutes": 63,
+            "access_walk_minutes": 0,
+            "attractions": 1,
+            "longest_transfer_minutes": 36,
+            "terminal_access_minutes": 36,
+            "other_city_transit_minutes": 27
+          }
+        ]
+      },
+      "goals": [],
+      "places": [
+        {
+          "day": 1,
+          "name": "西湖游船",
+          "id": "attraction:hangzhou:3",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 3,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "自然风光"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "绿茶餐厅(龙井路店)",
+          "id": "restaurant:hangzhou:391",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 391,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "西湖风景名胜区",
+          "id": "attraction:hangzhou:2",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "自然风光"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "兰桂坊·花园餐厅(西湖店)",
+          "id": "restaurant:hangzhou:229",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 229,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "白也民宿(西湖店)",
+          "id": "accommodation:hangzhou:377",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+            "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 377,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "影音房"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "灵隐寺",
+          "id": "attraction:hangzhou:0",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 0,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "历史古迹"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "知竹(天竺路店)",
+          "id": "restaurant:hangzhou:392",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 392,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "素食"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "灵隐飞来峰景区",
+          "id": "attraction:hangzhou:6",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 6,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "文化旅游区"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "弄堂里(西湖龙井店)",
+          "id": "restaurant:hangzhou:160",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 160,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "江浙菜"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "白也民宿(西湖店)",
+          "id": "accommodation:hangzhou:377",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+            "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 377,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "影音房"
+          ]
+        },
+        {
+          "day": 3,
+          "name": "西溪国家湿地公园",
+          "id": "attraction:hangzhou:5",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 5,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "公园"
+          ]
+        },
+        {
+          "day": 3,
+          "name": "素食堂(解放路店)",
+          "id": "restaurant:hangzhou:88",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 88,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "素食"
+          ]
+        }
+      ],
+      "pending_verifications": [
+        "current_ticket_and_room_availability",
+        "date_specific_prices_and_opening",
+        "inside_attraction_walking",
+        "actual_room_type_and_occupancy"
+      ]
+    }
+  ],
+  "selection": {
+    "recommended_id": "ea832667449400333d52230d",
+    "frontier_ids": [
+      "3971f3169342afb41f9f34cc",
+      "43c93d175eba1df282059592",
+      "b4680c29cf1b724cd6c06d07",
+      "ea832667449400333d52230d"
+    ],
+    "alternatives": [
+      {
+        "id": "3971f3169342afb41f9f34cc",
+        "delta_from_recommended": {
+          "total_cost_cny": 2757.92,
+          "city_transit_minutes": 43,
+          "access_walk_minutes": 17,
+          "visit_minutes": 30
+        },
+        "improvements": [
+          "visit_minutes"
+        ],
+        "matched_named_goal_delta": 0
+      },
+      {
+        "id": "43c93d175eba1df282059592",
+        "delta_from_recommended": {
+          "total_cost_cny": 2713.25,
+          "city_transit_minutes": 82,
+          "access_walk_minutes": 79,
+          "visit_minutes": 30
+        },
+        "improvements": [
+          "visit_minutes"
+        ],
+        "matched_named_goal_delta": 0
+      }
+    ],
+    "reason": "preference_then_travel_and_cost",
+    "default_transfer_tolerance_minutes": 15,
+    "reasons": {
+      "matched_goal_ids": [],
+      "prioritized_measures": [],
+      "observations": {
+        "total_cost_cny": 3615.46,
+        "city_transit_minutes": 156,
+        "access_walk_minutes": 10,
+        "visit_minutes": 360
+      }
+    }
+  },
+  "preparation_seconds": 0.0011474000057205558,
+  "assessment_seconds": 0.5509720999980345,
+  "model_calls": 0
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "5af478a38fba4d7091c447b063fd3757",
+  "incident_file": "result/incidents/5af478a38fba4d7091c447b063fd3757.json",
+  "occurred_at": "2026-11-24T11:39:45.134830+00:00",
+  "error_code": "TRIP-SEARCH-001",
+  "reason_code": "search_timeout",
+  "stage": "search",
+  "category": "search_limit",
+  "message": "试排达到搜索时限，未找到通过核验的行程。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "stop_reason": "deadline",
+    "evidence": {
+      "search_diagnostics": [
+        {
+          "sketch_id": "ef05a18f83169ae29734bf3c",
+          "source": "program",
+          "supplemented_for_pace": false,
+          "slice_seconds": 0.6061,
+          "metrics": {
+            "seconds": 0.6592382000017096,
+            "route_calls": 1,
+            "attempts": 0,
+            "candidates": 0,
+            "budget_exhausted": true
+          },
+          "reasons": {},
+          "meal_rejections": {},
+          "first_meal_failure": null
+        },
+        {
+          "sketch_id": "dd2712225828e8a2319ddd63",
+          "source": "program",
+          "supplemented_for_pace": false,
+          "slice_seconds": 0.5874,
+          "metrics": {
+            "seconds": 0.6441444999982195,
+            "route_calls": 3,
+            "attempts": 0,
+            "candidates": 0,
+            "budget_exhausted": true
+          },
+          "reasons": {},
+          "meal_rejections": {},
+          "first_meal_failure": null
+        },
+        {
+          "sketch_id": "95a9170cb4addbe1627672c9",
+          "source": "nearby_experiences",
+          "supplemented_for_pace": false,
+          "slice_seconds": 0.5585,
+          "metrics": {
+            "seconds": 0.5776045999991766,
+            "route_calls": 3,
+            "attempts": 0,
+            "candidates": 0,
+            "budget_exhausted": true
+          },
+          "reasons": {},
+          "meal_rejections": {},
+          "first_meal_failure": null
+        },
+        {
+          "sketch_id": null,
+          "source": "fallback",
+          "supplemented_for_pace": false,
+          "slice_seconds": 0.5386,
+          "metrics": {
+            "seconds": 0.6068275999969046,
+            "route_calls": 4,
+            "attempts": 0,
+            "candidates": 0,
+            "budget_exhausted": true
+          },
+          "reasons": {},
+          "meal_rejections": {},
+          "first_meal_failure": null
+        }
+      ],
+      "issues": [],
+      "verification_rejections": {}
+    }
+  },
+  "request": {
+    "id": "e8c542a5a37a4d73a0543c1eb06c50d9",
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L001",
+    "L007"
+  ],
+  "signature": "f283a60dcb37b0145d81",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\ShortTrip-Fusion-Dev\\combined version_personalized\\result\\manual\\db1e0f2a2a3f4f39b21a3b36417942ea",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

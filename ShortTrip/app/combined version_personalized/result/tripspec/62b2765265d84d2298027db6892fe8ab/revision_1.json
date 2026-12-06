@@ -1,0 +1,175 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "[当前位置南京,目标位置重庆,旅行人数2,旅行天数1] 要和对象去成都玩，中间会在重庆待一天，请推荐重庆最值得去的地方",
+  "form": {
+    "start_date": "2026-11-22"
+  },
+  "items": [
+    {
+      "field": "start_date",
+      "label": "出发日期",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "2026-11-22",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置南京",
+        "start": 1,
+        "end": 7
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "旅行人数2",
+        "start": 15,
+        "end": 20
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "要和对象去成都玩",
+          "start": 28,
+          "end": 36
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 1,
+      "source": {
+        "type": "original_text",
+        "text": "旅行天数1",
+        "start": 21,
+        "end": 26
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "中间会在重庆待一天",
+          "start": 37,
+          "end": 46
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "experience_theme",
+      "label": "体验主题",
+      "operator": "prioritize",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "最值得去的地方",
+      "source": {
+        "type": "original_text",
+        "text": "请推荐重庆最值得去的地方",
+        "start": 47,
+        "end": 59
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [
+    {
+      "code": "conflicting_values",
+      "field": "destination_city",
+      "message": "请确认目的地采用哪一项。",
+      "blocking": true,
+      "choices": [
+        {
+          "field": "destination_city",
+          "label": "目的地",
+          "operator": "eq",
+          "unit": null,
+          "scope": "total_trip",
+          "strength": "fact",
+          "value": "重庆",
+          "source": {
+            "type": "original_text",
+            "text": "目标位置重庆",
+            "start": 8,
+            "end": 14
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        },
+        {
+          "field": "destination_city",
+          "label": "目的地",
+          "operator": "eq",
+          "unit": null,
+          "scope": "total_trip",
+          "strength": "fact",
+          "value": "成都",
+          "source": {
+            "type": "original_text",
+            "text": "去成都",
+            "start": 32,
+            "end": 35
+          },
+          "additional_sources": [
+            {
+              "type": "original_text",
+              "text": "要和对象去成都玩",
+              "start": 28,
+              "end": 36
+            }
+          ],
+          "expected_action": "record"
+        }
+      ],
+      "id": "q1"
+    }
+  ],
+  "state": "needs_confirmation",
+  "ready": false,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 2.41347,
+    "usage": {
+      "prompt_tokens": 1529,
+      "completion_tokens": 383,
+      "total_tokens": 1912,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 249
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "62b2765265d84d2298027db6892fe8ab"
+}

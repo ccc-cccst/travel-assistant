@@ -5,3 +5,7 @@
 *.yml text eol=lf
 *.ps1 text eol=crlf
 *.png binary
+
+# Do not rewrite bytes in frozen data/profile inventories or packaged binaries.
+ShortTrip/** -text
+report/** -text

@@ -1,0 +1,25 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "7c31c3e6444b40c2b105de41f06ea568",
+  "incident_file": "result/incidents/7c31c3e6444b40c2b105de41f06ea568.json",
+  "occurred_at": "2026-11-23T09:54:15.064683+00:00",
+  "error_code": "TRIP-RUNTIME-001",
+  "reason_code": "edit_conflict",
+  "stage": "itinerary_edit",
+  "category": "runtime",
+  "message": "调整后与当前行程相同。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "evidence": {}
+  },
+  "request": {
+    "id": "bdb36a4b367c483b829eef0315f9b462",
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [],
+  "signature": "26b88d983ee7a47589a8",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\ShortTrip-Fusion-Dev\\combined version_personalized\\result\\workbench_edits\\f89a7cbc88664ae6bf840e24a28037c4\\run",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

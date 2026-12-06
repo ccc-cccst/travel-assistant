@@ -1,0 +1,141 @@
+{
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "origin_city",
+      "value": "上海",
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-2",
+      "field": "destination_city",
+      "value": "武汉",
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-3",
+      "field": "days",
+      "value": 3,
+      "source": {
+        "type": "form",
+        "path": "days"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-4",
+      "field": "people",
+      "value": 1,
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-5",
+      "field": "start_date",
+      "value": "2026-11-22",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-6",
+      "field": "attraction",
+      "value": "汉口新四军军部旧址",
+      "source": {
+        "type": "original_text",
+        "text": "想去汉口新四军军部旧址",
+        "start": 19,
+        "end": 30
+      },
+      "strength": "soft",
+      "treatment": "preference",
+      "target": null,
+      "primary": false,
+      "grounding": [
+        {
+          "status": "found",
+          "places": [
+            "汉口新四军军部旧址"
+          ]
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "hard_pins": {},
+  "candidate_id": "57d2632e538aec5551f68948",
+  "hard_checks": [],
+  "goals": [
+    {
+      "requirement_id": "requirement-6",
+      "field": "attraction",
+      "operator": "prefer",
+      "value": "汉口新四军军部旧址",
+      "source": {
+        "type": "original_text",
+        "text": "想去汉口新四军军部旧址",
+        "start": 19,
+        "end": 30
+      },
+      "status": "matched",
+      "reason": null,
+      "matched_places": [
+        {
+          "day": 1,
+          "name": "汉口新四军军部旧址",
+          "id": "attraction:wuhan:326",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+            "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 326,
+            "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+          },
+          "tags": [
+            "红色景点"
+          ],
+          "start_time": "14:02",
+          "end_time": "16:02"
+        }
+      ],
+      "metric": null,
+      "direction": null,
+      "observed": null,
+      "primary": false,
+      "maximize_matches": false
+    }
+  ]
+}

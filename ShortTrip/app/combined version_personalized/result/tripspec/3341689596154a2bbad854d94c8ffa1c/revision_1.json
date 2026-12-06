@@ -1,0 +1,143 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "[当前位置南京,目标位置重庆,旅行人数2,旅行天数1] 要和对象去成都玩，中间会在重庆待一天，请推荐重庆最值得去的地方",
+  "form": {
+    "start_date": "2026-11-22"
+  },
+  "items": [
+    {
+      "field": "start_date",
+      "label": "出发日期",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "2026-11-22",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置南京",
+        "start": 1,
+        "end": 7
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "[当前位置南京",
+          "start": 0,
+          "end": 7
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "旅行人数2",
+        "start": 15,
+        "end": 20
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 1,
+      "source": {
+        "type": "original_text",
+        "text": "旅行天数1",
+        "start": 21,
+        "end": 26
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [
+    {
+      "code": "conflicting_values",
+      "field": "destination_city",
+      "message": "请确认目的地采用哪一项。",
+      "blocking": true,
+      "choices": [
+        {
+          "field": "destination_city",
+          "label": "目的地",
+          "operator": "eq",
+          "unit": null,
+          "scope": "total_trip",
+          "strength": "fact",
+          "value": "重庆",
+          "source": {
+            "type": "original_text",
+            "text": "目标位置重庆",
+            "start": 8,
+            "end": 14
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        },
+        {
+          "field": "destination_city",
+          "label": "目的地",
+          "operator": "eq",
+          "unit": null,
+          "scope": "total_trip",
+          "strength": "fact",
+          "value": "成都",
+          "source": {
+            "type": "original_text",
+            "text": "去成都",
+            "start": 32,
+            "end": 35
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        }
+      ],
+      "id": "q1"
+    }
+  ],
+  "state": "needs_confirmation",
+  "ready": false,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 5.05072,
+    "usage": {
+      "completion_tokens": 204,
+      "prompt_tokens": 1320,
+      "total_tokens": 1524
+    },
+    "error": null,
+    "name": "qwen3.5-4b-q8"
+  },
+  "model_provider": "qwen",
+  "request_id": "3341689596154a2bbad854d94c8ffa1c"
+}

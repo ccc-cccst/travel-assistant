@@ -1,0 +1,3395 @@
+{
+  "created_utc": "2026-12-05T05:24:50.039005+00:00",
+  "seed": 20261205,
+  "protocol_version": 2,
+  "source_sha256": {
+    "easy": "cb0b7940defa8a9b260bac12bee3fb3254678883b40371c3ca8f33c5f37153e3",
+    "medium": "9cd49188a8f2a01b900abecc3f10263c257bcb761cf2635e5f0d4fb53d93f77b",
+    "human": "2f0d61e37665a345bd428732ace6e1ce9d6de2af8d292047bcf5cc1c4f9cfc78"
+  },
+  "cases": [
+    {
+      "case": "easy_7_r1",
+      "base": "easy_7",
+      "split": "easy",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "easy_7_r2",
+      "base": "easy_7",
+      "split": "easy",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "easy_7_r3",
+      "base": "easy_7",
+      "split": "easy",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "easy_210_r1",
+      "base": "easy_210",
+      "split": "easy",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "easy_210_r2",
+      "base": "easy_210",
+      "split": "easy",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "easy_210_r3",
+      "base": "easy_210",
+      "split": "easy",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "easy_11_r1",
+      "base": "easy_11",
+      "split": "easy",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "easy_11_r2",
+      "base": "easy_11",
+      "split": "easy",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "easy_11_r3",
+      "base": "easy_11",
+      "split": "easy",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "easy_9_r1",
+      "base": "easy_9",
+      "split": "easy",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "easy_9_r2",
+      "base": "easy_9",
+      "split": "easy",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "easy_9_r3",
+      "base": "easy_9",
+      "split": "easy",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "easy_203_r1",
+      "base": "easy_203",
+      "split": "easy",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "easy_203_r2",
+      "base": "easy_203",
+      "split": "easy",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "easy_203_r3",
+      "base": "easy_203",
+      "split": "easy",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "easy_228_r1",
+      "base": "easy_228",
+      "split": "easy",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "easy_228_r2",
+      "base": "easy_228",
+      "split": "easy",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "easy_228_r3",
+      "base": "easy_228",
+      "split": "easy",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "easy_294_r1",
+      "base": "easy_294",
+      "split": "easy",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "easy_294_r2",
+      "base": "easy_294",
+      "split": "easy",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "easy_294_r3",
+      "base": "easy_294",
+      "split": "easy",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "easy_94_r1",
+      "base": "easy_94",
+      "split": "easy",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "easy_94_r2",
+      "base": "easy_94",
+      "split": "easy",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "easy_94_r3",
+      "base": "easy_94",
+      "split": "easy",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "easy_54_r1",
+      "base": "easy_54",
+      "split": "easy",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "easy_54_r2",
+      "base": "easy_54",
+      "split": "easy",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "easy_54_r3",
+      "base": "easy_54",
+      "split": "easy",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "easy_271_r1",
+      "base": "easy_271",
+      "split": "easy",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "easy_271_r2",
+      "base": "easy_271",
+      "split": "easy",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "easy_271_r3",
+      "base": "easy_271",
+      "split": "easy",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "medium_17_r1",
+      "base": "medium_17",
+      "split": "medium",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "medium_17_r2",
+      "base": "medium_17",
+      "split": "medium",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "medium_17_r3",
+      "base": "medium_17",
+      "split": "medium",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "medium_71_r1",
+      "base": "medium_71",
+      "split": "medium",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "medium_71_r2",
+      "base": "medium_71",
+      "split": "medium",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "medium_71_r3",
+      "base": "medium_71",
+      "split": "medium",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "medium_83_r1",
+      "base": "medium_83",
+      "split": "medium",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "medium_83_r2",
+      "base": "medium_83",
+      "split": "medium",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "medium_83_r3",
+      "base": "medium_83",
+      "split": "medium",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "medium_142_r1",
+      "base": "medium_142",
+      "split": "medium",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "medium_142_r2",
+      "base": "medium_142",
+      "split": "medium",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "medium_142_r3",
+      "base": "medium_142",
+      "split": "medium",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "medium_91_r1",
+      "base": "medium_91",
+      "split": "medium",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "medium_91_r2",
+      "base": "medium_91",
+      "split": "medium",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "medium_91_r3",
+      "base": "medium_91",
+      "split": "medium",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "medium_101_r1",
+      "base": "medium_101",
+      "split": "medium",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "medium_101_r2",
+      "base": "medium_101",
+      "split": "medium",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "medium_101_r3",
+      "base": "medium_101",
+      "split": "medium",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "medium_64_r1",
+      "base": "medium_64",
+      "split": "medium",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "medium_64_r2",
+      "base": "medium_64",
+      "split": "medium",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "medium_64_r3",
+      "base": "medium_64",
+      "split": "medium",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "medium_5_r1",
+      "base": "medium_5",
+      "split": "medium",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "medium_5_r2",
+      "base": "medium_5",
+      "split": "medium",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "medium_5_r3",
+      "base": "medium_5",
+      "split": "medium",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "medium_118_r1",
+      "base": "medium_118",
+      "split": "medium",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "medium_118_r2",
+      "base": "medium_118",
+      "split": "medium",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "medium_118_r3",
+      "base": "medium_118",
+      "split": "medium",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "medium_80_r1",
+      "base": "medium_80",
+      "split": "medium",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "medium_80_r2",
+      "base": "medium_80",
+      "split": "medium",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "medium_80_r3",
+      "base": "medium_80",
+      "split": "medium",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "human_28_r1",
+      "base": "human_28",
+      "split": "human",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "human_28_r2",
+      "base": "human_28",
+      "split": "human",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "human_28_r3",
+      "base": "human_28",
+      "split": "human",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "human_129_r1",
+      "base": "human_129",
+      "split": "human",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "human_129_r2",
+      "base": "human_129",
+      "split": "human",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "human_129_r3",
+      "base": "human_129",
+      "split": "human",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "human_20_r1",
+      "base": "human_20",
+      "split": "human",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "human_20_r2",
+      "base": "human_20",
+      "split": "human",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "human_20_r3",
+      "base": "human_20",
+      "split": "human",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "human_113_r1",
+      "base": "human_113",
+      "split": "human",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "human_113_r2",
+      "base": "human_113",
+      "split": "human",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "human_113_r3",
+      "base": "human_113",
+      "split": "human",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "human_27_r1",
+      "base": "human_27",
+      "split": "human",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "human_27_r2",
+      "base": "human_27",
+      "split": "human",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "human_27_r3",
+      "base": "human_27",
+      "split": "human",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "human_103_r1",
+      "base": "human_103",
+      "split": "human",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "human_103_r2",
+      "base": "human_103",
+      "split": "human",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "human_103_r3",
+      "base": "human_103",
+      "split": "human",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": false,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel"
+      ]
+    },
+    {
+      "case": "human_55_r1",
+      "base": "human_55",
+      "split": "human",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "human_55_r2",
+      "base": "human_55",
+      "split": "human",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "human_55_r3",
+      "base": "human_55",
+      "split": "human",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "human_52_r1",
+      "base": "human_52",
+      "split": "human",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "human_52_r2",
+      "base": "human_52",
+      "split": "human",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "human_52_r3",
+      "base": "human_52",
+      "split": "human",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "human_51_r1",
+      "base": "human_51",
+      "split": "human",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "human_51_r2",
+      "base": "human_51",
+      "split": "human",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "human_51_r3",
+      "base": "human_51",
+      "split": "human",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "human_17_r1",
+      "base": "human_17",
+      "split": "human",
+      "repeat": 1,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "human_17_r2",
+      "base": "human_17",
+      "split": "human",
+      "repeat": 2,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "human_17_r3",
+      "base": "human_17",
+      "split": "human",
+      "repeat": 3,
+      "experiment": "main",
+      "ablation": true,
+      "arms": [
+        "ours",
+        "direct_model",
+        "chinatravel",
+        "no_model",
+        "no_extension",
+        "no_meal",
+        "no_visit"
+      ]
+    },
+    {
+      "case": "budget_00_1500_r1",
+      "base": "route_00",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "苏州",
+      "destination": "南京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_00_1500_r2",
+      "base": "route_00",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "苏州",
+      "destination": "南京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_00_1500_r3",
+      "base": "route_00",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "苏州",
+      "destination": "南京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_00_2500_r1",
+      "base": "route_00",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "苏州",
+      "destination": "南京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_00_2500_r2",
+      "base": "route_00",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "苏州",
+      "destination": "南京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_00_2500_r3",
+      "base": "route_00",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "苏州",
+      "destination": "南京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_00_4000_r1",
+      "base": "route_00",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "苏州",
+      "destination": "南京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_00_4000_r2",
+      "base": "route_00",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "苏州",
+      "destination": "南京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_00_4000_r3",
+      "base": "route_00",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "苏州",
+      "destination": "南京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_00_6000_r1",
+      "base": "route_00",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "苏州",
+      "destination": "南京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_00_6000_r2",
+      "base": "route_00",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "苏州",
+      "destination": "南京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_00_6000_r3",
+      "base": "route_00",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "苏州",
+      "destination": "南京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_01_1500_r1",
+      "base": "route_01",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "武汉",
+      "destination": "重庆",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_01_1500_r2",
+      "base": "route_01",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "武汉",
+      "destination": "重庆",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_01_1500_r3",
+      "base": "route_01",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "武汉",
+      "destination": "重庆",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_01_2500_r1",
+      "base": "route_01",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "武汉",
+      "destination": "重庆",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_01_2500_r2",
+      "base": "route_01",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "武汉",
+      "destination": "重庆",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_01_2500_r3",
+      "base": "route_01",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "武汉",
+      "destination": "重庆",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_01_4000_r1",
+      "base": "route_01",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "武汉",
+      "destination": "重庆",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_01_4000_r2",
+      "base": "route_01",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "武汉",
+      "destination": "重庆",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_01_4000_r3",
+      "base": "route_01",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "武汉",
+      "destination": "重庆",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_01_6000_r1",
+      "base": "route_01",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "武汉",
+      "destination": "重庆",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_01_6000_r2",
+      "base": "route_01",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "武汉",
+      "destination": "重庆",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_01_6000_r3",
+      "base": "route_01",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "武汉",
+      "destination": "重庆",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_02_1500_r1",
+      "base": "route_02",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "深圳",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_02_1500_r2",
+      "base": "route_02",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "深圳",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_02_1500_r3",
+      "base": "route_02",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "深圳",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_02_2500_r1",
+      "base": "route_02",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "深圳",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_02_2500_r2",
+      "base": "route_02",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "深圳",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_02_2500_r3",
+      "base": "route_02",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "深圳",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_02_4000_r1",
+      "base": "route_02",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "深圳",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_02_4000_r2",
+      "base": "route_02",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "深圳",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_02_4000_r3",
+      "base": "route_02",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "深圳",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_02_6000_r1",
+      "base": "route_02",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "深圳",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_02_6000_r2",
+      "base": "route_02",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "深圳",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_02_6000_r3",
+      "base": "route_02",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "深圳",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_03_1500_r1",
+      "base": "route_03",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "北京",
+      "destination": "上海",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_03_1500_r2",
+      "base": "route_03",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "北京",
+      "destination": "上海",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_03_1500_r3",
+      "base": "route_03",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "北京",
+      "destination": "上海",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_03_2500_r1",
+      "base": "route_03",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "北京",
+      "destination": "上海",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_03_2500_r2",
+      "base": "route_03",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "北京",
+      "destination": "上海",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_03_2500_r3",
+      "base": "route_03",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "北京",
+      "destination": "上海",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_03_4000_r1",
+      "base": "route_03",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "北京",
+      "destination": "上海",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_03_4000_r2",
+      "base": "route_03",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "北京",
+      "destination": "上海",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_03_4000_r3",
+      "base": "route_03",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "北京",
+      "destination": "上海",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_03_6000_r1",
+      "base": "route_03",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "北京",
+      "destination": "上海",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_03_6000_r2",
+      "base": "route_03",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "北京",
+      "destination": "上海",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_03_6000_r3",
+      "base": "route_03",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "北京",
+      "destination": "上海",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_04_1500_r1",
+      "base": "route_04",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "上海",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_04_1500_r2",
+      "base": "route_04",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "上海",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_04_1500_r3",
+      "base": "route_04",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "上海",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_04_2500_r1",
+      "base": "route_04",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "上海",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_04_2500_r2",
+      "base": "route_04",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "上海",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_04_2500_r3",
+      "base": "route_04",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "上海",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_04_4000_r1",
+      "base": "route_04",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "上海",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_04_4000_r2",
+      "base": "route_04",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "上海",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_04_4000_r3",
+      "base": "route_04",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "上海",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_04_6000_r1",
+      "base": "route_04",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "上海",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_04_6000_r2",
+      "base": "route_04",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "上海",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_04_6000_r3",
+      "base": "route_04",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "上海",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_05_1500_r1",
+      "base": "route_05",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "深圳",
+      "destination": "重庆",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_05_1500_r2",
+      "base": "route_05",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "深圳",
+      "destination": "重庆",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_05_1500_r3",
+      "base": "route_05",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "深圳",
+      "destination": "重庆",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_05_2500_r1",
+      "base": "route_05",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "深圳",
+      "destination": "重庆",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_05_2500_r2",
+      "base": "route_05",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "深圳",
+      "destination": "重庆",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_05_2500_r3",
+      "base": "route_05",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "深圳",
+      "destination": "重庆",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_05_4000_r1",
+      "base": "route_05",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "深圳",
+      "destination": "重庆",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_05_4000_r2",
+      "base": "route_05",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "深圳",
+      "destination": "重庆",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_05_4000_r3",
+      "base": "route_05",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "深圳",
+      "destination": "重庆",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_05_6000_r1",
+      "base": "route_05",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "深圳",
+      "destination": "重庆",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_05_6000_r2",
+      "base": "route_05",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "深圳",
+      "destination": "重庆",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_05_6000_r3",
+      "base": "route_05",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "深圳",
+      "destination": "重庆",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_06_1500_r1",
+      "base": "route_06",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "广州",
+      "destination": "上海",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_06_1500_r2",
+      "base": "route_06",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "广州",
+      "destination": "上海",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_06_1500_r3",
+      "base": "route_06",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "广州",
+      "destination": "上海",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_06_2500_r1",
+      "base": "route_06",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "广州",
+      "destination": "上海",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_06_2500_r2",
+      "base": "route_06",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "广州",
+      "destination": "上海",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_06_2500_r3",
+      "base": "route_06",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "广州",
+      "destination": "上海",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_06_4000_r1",
+      "base": "route_06",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "广州",
+      "destination": "上海",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_06_4000_r2",
+      "base": "route_06",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "广州",
+      "destination": "上海",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_06_4000_r3",
+      "base": "route_06",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "广州",
+      "destination": "上海",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_06_6000_r1",
+      "base": "route_06",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "广州",
+      "destination": "上海",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_06_6000_r2",
+      "base": "route_06",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "广州",
+      "destination": "上海",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_06_6000_r3",
+      "base": "route_06",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "广州",
+      "destination": "上海",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_07_1500_r1",
+      "base": "route_07",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "南京",
+      "destination": "北京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_07_1500_r2",
+      "base": "route_07",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "南京",
+      "destination": "北京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_07_1500_r3",
+      "base": "route_07",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "南京",
+      "destination": "北京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_07_2500_r1",
+      "base": "route_07",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "南京",
+      "destination": "北京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_07_2500_r2",
+      "base": "route_07",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "南京",
+      "destination": "北京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_07_2500_r3",
+      "base": "route_07",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "南京",
+      "destination": "北京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_07_4000_r1",
+      "base": "route_07",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "南京",
+      "destination": "北京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_07_4000_r2",
+      "base": "route_07",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "南京",
+      "destination": "北京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_07_4000_r3",
+      "base": "route_07",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "南京",
+      "destination": "北京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_07_6000_r1",
+      "base": "route_07",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "南京",
+      "destination": "北京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_07_6000_r2",
+      "base": "route_07",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "南京",
+      "destination": "北京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_07_6000_r3",
+      "base": "route_07",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "南京",
+      "destination": "北京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_08_1500_r1",
+      "base": "route_08",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "武汉",
+      "destination": "成都",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_08_1500_r2",
+      "base": "route_08",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "武汉",
+      "destination": "成都",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_08_1500_r3",
+      "base": "route_08",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "武汉",
+      "destination": "成都",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_08_2500_r1",
+      "base": "route_08",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "武汉",
+      "destination": "成都",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_08_2500_r2",
+      "base": "route_08",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "武汉",
+      "destination": "成都",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_08_2500_r3",
+      "base": "route_08",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "武汉",
+      "destination": "成都",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_08_4000_r1",
+      "base": "route_08",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "武汉",
+      "destination": "成都",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_08_4000_r2",
+      "base": "route_08",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "武汉",
+      "destination": "成都",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_08_4000_r3",
+      "base": "route_08",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "武汉",
+      "destination": "成都",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_08_6000_r1",
+      "base": "route_08",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "武汉",
+      "destination": "成都",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_08_6000_r2",
+      "base": "route_08",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "武汉",
+      "destination": "成都",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_08_6000_r3",
+      "base": "route_08",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "武汉",
+      "destination": "成都",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_09_1500_r1",
+      "base": "route_09",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "杭州",
+      "destination": "北京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_09_1500_r2",
+      "base": "route_09",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "杭州",
+      "destination": "北京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_09_1500_r3",
+      "base": "route_09",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "杭州",
+      "destination": "北京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_09_2500_r1",
+      "base": "route_09",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "杭州",
+      "destination": "北京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_09_2500_r2",
+      "base": "route_09",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "杭州",
+      "destination": "北京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_09_2500_r3",
+      "base": "route_09",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "杭州",
+      "destination": "北京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_09_4000_r1",
+      "base": "route_09",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "杭州",
+      "destination": "北京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_09_4000_r2",
+      "base": "route_09",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "杭州",
+      "destination": "北京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_09_4000_r3",
+      "base": "route_09",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "杭州",
+      "destination": "北京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_09_6000_r1",
+      "base": "route_09",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "杭州",
+      "destination": "北京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_09_6000_r2",
+      "base": "route_09",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "杭州",
+      "destination": "北京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_09_6000_r3",
+      "base": "route_09",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "杭州",
+      "destination": "北京",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_10_1500_r1",
+      "base": "route_10",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "广州",
+      "destination": "成都",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_10_1500_r2",
+      "base": "route_10",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "广州",
+      "destination": "成都",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_10_1500_r3",
+      "base": "route_10",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "广州",
+      "destination": "成都",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_10_2500_r1",
+      "base": "route_10",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "广州",
+      "destination": "成都",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_10_2500_r2",
+      "base": "route_10",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "广州",
+      "destination": "成都",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_10_2500_r3",
+      "base": "route_10",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "广州",
+      "destination": "成都",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_10_4000_r1",
+      "base": "route_10",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "广州",
+      "destination": "成都",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_10_4000_r2",
+      "base": "route_10",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "广州",
+      "destination": "成都",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_10_4000_r3",
+      "base": "route_10",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "广州",
+      "destination": "成都",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_10_6000_r1",
+      "base": "route_10",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "广州",
+      "destination": "成都",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_10_6000_r2",
+      "base": "route_10",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "广州",
+      "destination": "成都",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_10_6000_r3",
+      "base": "route_10",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "广州",
+      "destination": "成都",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_11_1500_r1",
+      "base": "route_11",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "武汉",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_11_1500_r2",
+      "base": "route_11",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "武汉",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_11_1500_r3",
+      "base": "route_11",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 1500,
+      "origin": "武汉",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_11_2500_r1",
+      "base": "route_11",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "武汉",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_11_2500_r2",
+      "base": "route_11",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "武汉",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_11_2500_r3",
+      "base": "route_11",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 2500,
+      "origin": "武汉",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_11_4000_r1",
+      "base": "route_11",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "武汉",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_11_4000_r2",
+      "base": "route_11",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "武汉",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_11_4000_r3",
+      "base": "route_11",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 4000,
+      "origin": "武汉",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_11_6000_r1",
+      "base": "route_11",
+      "split": "controlled",
+      "repeat": 1,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "武汉",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_11_6000_r2",
+      "base": "route_11",
+      "split": "controlled",
+      "repeat": 2,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "武汉",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    },
+    {
+      "case": "budget_11_6000_r3",
+      "base": "route_11",
+      "split": "controlled",
+      "repeat": 3,
+      "experiment": "difficulty",
+      "budget": 6000,
+      "origin": "武汉",
+      "destination": "杭州",
+      "arms": [
+        "ours",
+        "no_model"
+      ]
+    }
+  ],
+  "selection": "10 per official split; exclude previous 12; supported 10 cities; 1-4 days; no outcome filtering",
+  "repeats": 3,
+  "generation_jobs": 738,
+  "model": "deepseek-flash",
+  "temperature": 0,
+  "model_max_calls": 24,
+  "search_seconds": 60,
+  "generation_watchdog_seconds": 90,
+  "candidate_cap": 15,
+  "difficulty": "12 distinct ordered routes from frozen main sample; 2 days, 1 person; total budgets 1500/2500/4000/6000 CNY; identical confirmed typed inputs for full system and program-only sketches; no guarantee all budgets feasible",
+  "main": "30 requests outside the previous 12-case comparison x 3 methods x 3 fresh runs",
+  "ablation": "15 requests x 5 versions x 3 repeats; full-system runs reused from main; fixed extracted spec per request-repeat",
+  "timing": "End-to-end adds requirement extraction for ShortTrip; planning-only also retained. Concurrent batch latency is not isolated single-user latency.",
+  "baseline": "Retained ChinaTravel LLMNeSy and one-shot direct model with candidate facts; direct model has no interactive route tools",
+  "recovery": "Only restored plans under unchanged requirements may be delivered; relaxed suggestions are excluded",
+  "dataset": "LAMDA-NeSy/ChinaTravel",
+  "dataset_revision": "a7d893afb628af6ca181625b6c7cca2d60a6bccb"
+}

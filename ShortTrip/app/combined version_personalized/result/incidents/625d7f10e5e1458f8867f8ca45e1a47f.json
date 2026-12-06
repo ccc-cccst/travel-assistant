@@ -1,0 +1,78 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "625d7f10e5e1458f8867f8ca45e1a47f",
+  "incident_file": "result/incidents/625d7f10e5e1458f8867f8ca45e1a47f.json",
+  "occurred_at": "2026-11-21T03:05:43.450788+00:00",
+  "error_code": "TRIP-INPUT-001",
+  "reason_code": "needs_confirmation",
+  "stage": "input",
+  "category": "input",
+  "message": "请先确认需求中的待处理事项。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "issues": [
+      {
+        "code": "conflicting_values",
+        "field": "days",
+        "message": "请确认旅行天数采用哪一项。",
+        "blocking": true,
+        "choices": [
+          {
+            "field": "days",
+            "label": "旅行天数",
+            "operator": "eq",
+            "unit": "day",
+            "scope": "total_trip",
+            "strength": "fact",
+            "value": 5,
+            "source": {
+              "type": "original_text",
+              "text": "旅行天数5",
+              "start": 21,
+              "end": 26
+            },
+            "additional_sources": [],
+            "expected_action": "record"
+          },
+          {
+            "field": "days",
+            "label": "旅行天数",
+            "operator": "eq",
+            "unit": "day",
+            "scope": "total_trip",
+            "strength": "fact",
+            "value": 7,
+            "source": {
+              "type": "original_text",
+              "text": "旅游一周",
+              "start": 38,
+              "end": 42
+            },
+            "additional_sources": [
+              {
+                "type": "original_text",
+                "text": "想去成都旅游一周",
+                "start": 34,
+                "end": 42
+              }
+            ],
+            "expected_action": "record"
+          }
+        ],
+        "id": "q1"
+      }
+    ]
+  },
+  "request": {
+    "id": "ad43a7424e0e47c4b74b996b05fc7232",
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L006"
+  ],
+  "signature": "88eac6b493d89cf5856f",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\manual\\36c869c85c054a7191ba6889a9b1d714",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

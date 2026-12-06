@@ -1,0 +1,44 @@
+{
+  "modes": [
+    {
+      "mode": "car",
+      "nativeType": "car",
+      "frameUrl": "https://www.amap.com/ssr/embed/dir?from=114.302499,30.588406,%E5%92%B8%E5%AE%89%E5%9D%8A&to=114.363274,30.522751,%E8%B1%A1%E7%89%99%E5%9B%BD%E9%99%85%E9%9D%92%E5%B9%B4%E6%97%85%E8%88%8D%28%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E5%8D%8E%E4%B8%AD%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6%E5%BA%97%29&type=car&platform=pc&src=ShortTrip",
+      "text": "高德地图 — 在线地图查询与路线规划服务\n\n咸安坊\n象牙国际青年旅舍(武汉大学华中师范大学店)\n更多选项\n卫星\n❮",
+      "summary": "高德预计（本次查询）· 驾车约 35 分钟 · 13.6公里 · 16:48:54 查询。比原计划接驳多 1 分钟，请核对下一站到达时间。"
+    },
+    {
+      "mode": "walk",
+      "nativeType": "walk",
+      "frameUrl": "https://www.amap.com/ssr/embed/dir?from=114.302499,30.588406,%E5%92%B8%E5%AE%89%E5%9D%8A&to=114.363274,30.522751,%E8%B1%A1%E7%89%99%E5%9B%BD%E9%99%85%E9%9D%92%E5%B9%B4%E6%97%85%E8%88%8D%28%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E5%8D%8E%E4%B8%AD%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6%E5%BA%97%29&type=walk&platform=pc&src=ShortTrip",
+      "text": "高德地图 — 在线地图查询与路线规划服务\n\n咸安坊\n象牙国际青年旅舍(武汉大学华中师范大学店)\n更多选项\n卫星\n❮",
+      "summary": "高德预计（本次查询）· 步行约 220 分钟 · 16.5公里 · 15:57:23 查询。比原计划接驳多 186 分钟，请核对下一站到达时间。"
+    },
+    {
+      "mode": "transit",
+      "nativeType": "bus",
+      "frameUrl": "https://www.amap.com/ssr/embed/dir?from=114.302499,30.588406,%E5%92%B8%E5%AE%89%E5%9D%8A&to=114.363274,30.522751,%E8%B1%A1%E7%89%99%E5%9B%BD%E9%99%85%E9%9D%92%E5%B9%B4%E6%97%85%E8%88%8D%28%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E5%8D%8E%E4%B8%AD%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6%E5%BA%97%29&type=bus&platform=pc&src=ShortTrip",
+      "text": "高德地图 — 在线地图查询与路线规划服务\n\n咸安坊\n象牙国际青年旅舍(武汉大学华中师范大学店)\n更多选项\n卫星\n❮",
+      "summary": "高德预计（按 2026-12-06 19:32 出发）· 公共交通约 58 分钟 · 13.6公里 · 16:49:14 查询。比原计划接驳多 24 分钟，请核对下一站到达时间。"
+    },
+    {
+      "mode": "subway",
+      "nativeType": "bus",
+      "frameUrl": "https://www.amap.com/ssr/embed/dir?from=114.302499,30.588406,%E5%92%B8%E5%AE%89%E5%9D%8A&to=114.363274,30.522751,%E8%B1%A1%E7%89%99%E5%9B%BD%E9%99%85%E9%9D%92%E5%B9%B4%E6%97%85%E8%88%8D%28%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E5%8D%8E%E4%B8%AD%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6%E5%BA%97%29&type=bus&platform=pc&src=ShortTrip",
+      "text": "高德地图 — 在线地图查询与路线规划服务\n\n咸安坊\n象牙国际青年旅舍(武汉大学华中师范大学店)\n更多选项\n卫星\n❮\n©2026 高德 - GS(2025)5996号 - 甲测资字11112528 - 服务条款",
+      "summary": "高德预计（按 2026-12-06 19:32 出发）· 地铁优先约 58 分钟 · 13.6公里 · 16:49:24 查询。比原计划接驳多 24 分钟，请核对下一站到达时间。"
+    }
+  ],
+  "checks": [
+    "四种外部选择传入正确原生地图类型和起终点",
+    "真实高德页面含路线卡、更多选项和地图canvas",
+    "路线弹窗没有本地Leaflet绘图",
+    "390px手机弹窗无横向溢出且保留高德原生地图",
+    "关闭弹窗清理iframe"
+  ],
+  "localPageErrors": [],
+  "mobile": {
+    "width": 357,
+    "scrollWidth": 357
+  }
+}

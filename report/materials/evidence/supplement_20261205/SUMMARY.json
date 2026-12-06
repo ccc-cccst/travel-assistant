@@ -1,0 +1,1475 @@
+{
+  "scheduled": 738,
+  "evaluated": 738,
+  "main": {
+    "ours": {
+      "scheduled": 90,
+      "runs": 90,
+      "requests": 30,
+      "evaluated": 90,
+      "strict_success": 59,
+      "strict_rate": 0.6555555555555556,
+      "strict_ci95": [
+        0.4888888888888889,
+        0.8222222222222222
+      ],
+      "official_success": 59,
+      "qualified_success": 59,
+      "generation_median": 19.780167849967256,
+      "end_to_end_median": 30.89905199999339,
+      "valid_generation_median": 19.80131899996195,
+      "valid_end_to_end_median": 32.35036320000654,
+      "calls_mean": 1.8888888888888888,
+      "input_tokens_mean": 3057.7555555555555,
+      "output_tokens_mean": 719.7333333333333,
+      "valid_visit_mean": 270.50847457627117,
+      "valid_cost_mean": 2906.0730508474576,
+      "three_run_complete_requests": 30,
+      "three_run_stable_requests": 19,
+      "three_run_stability_wilson_ci95": [
+        0.4551356365479487,
+        0.7812607919389929
+      ],
+      "state_counts": {
+        "complete": 80,
+        "visit_evidence_unavailable": 2,
+        "planning_constraint_unsupported": 3,
+        "needs_confirmation": 5
+      },
+      "repeat_success_histogram": {
+        "3": 19,
+        "0": 10,
+        "2": 1
+      }
+    },
+    "direct_model": {
+      "scheduled": 90,
+      "runs": 90,
+      "requests": 30,
+      "evaluated": 90,
+      "strict_success": 0,
+      "strict_rate": 0,
+      "strict_ci95": [
+        0,
+        0
+      ],
+      "official_success": 2,
+      "qualified_success": 0,
+      "generation_median": 13.475722350005526,
+      "end_to_end_median": 13.475722350005526,
+      "valid_generation_median": null,
+      "valid_end_to_end_median": null,
+      "calls_mean": 1,
+      "input_tokens_mean": 17578.6,
+      "output_tokens_mean": 349.05555555555554,
+      "valid_visit_mean": null,
+      "valid_cost_mean": null,
+      "three_run_complete_requests": 30,
+      "three_run_stable_requests": 0,
+      "three_run_stability_wilson_ci95": [
+        0,
+        0.11351339317396876
+      ],
+      "state_counts": {
+        "error": 30,
+        "generated": 60
+      },
+      "repeat_success_histogram": {
+        "0": 30
+      }
+    },
+    "chinatravel": {
+      "scheduled": 90,
+      "runs": 90,
+      "requests": 30,
+      "evaluated": 90,
+      "strict_success": 9,
+      "strict_rate": 0.1,
+      "strict_ci95": [
+        0.01111111111111111,
+        0.2111111111111111
+      ],
+      "official_success": 44,
+      "qualified_success": 9,
+      "generation_median": 51.5691679000156,
+      "end_to_end_median": 51.5691679000156,
+      "valid_generation_median": 36.38377070002025,
+      "valid_end_to_end_median": 36.38377070002025,
+      "calls_mean": 18.6,
+      "input_tokens_mean": 22966.17777777778,
+      "output_tokens_mean": 3169.8444444444444,
+      "valid_visit_mean": 149,
+      "valid_cost_mean": 3979.227777777778,
+      "three_run_complete_requests": 30,
+      "three_run_stable_requests": 2,
+      "three_run_stability_wilson_ci95": [
+        0.018477023791270378,
+        0.2132345836261692
+      ],
+      "state_counts": {
+        "generated": 55,
+        "no_solution": 5,
+        "error": 30
+      },
+      "repeat_success_histogram": {
+        "0": 26,
+        "3": 2,
+        "2": 1,
+        "1": 1
+      }
+    }
+  },
+  "ablation": {
+    "arms": {
+      "ours": {
+        "scheduled": 45,
+        "runs": 45,
+        "requests": 15,
+        "evaluated": 45,
+        "strict_success": 29,
+        "strict_rate": 0.6444444444444445,
+        "strict_ci95": [
+          0.4,
+          0.8666666666666667
+        ],
+        "official_success": 29,
+        "qualified_success": 29,
+        "generation_median": 19.80131899996195,
+        "end_to_end_median": 30.857502800005022,
+        "valid_generation_median": 19.219965099997353,
+        "valid_end_to_end_median": 30.623756399960257,
+        "calls_mean": 1.9111111111111112,
+        "input_tokens_mean": 3070.511111111111,
+        "output_tokens_mean": 718.1111111111111,
+        "valid_visit_mean": 233.79310344827587,
+        "valid_cost_mean": 3101.385517241379,
+        "three_run_complete_requests": 15,
+        "three_run_stable_requests": 9,
+        "three_run_stability_wilson_ci95": [
+          0.357468301206246,
+          0.8017550385865841
+        ],
+        "state_counts": {
+          "complete": 41,
+          "needs_confirmation": 3,
+          "planning_constraint_unsupported": 1
+        },
+        "repeat_success_histogram": {
+          "3": 9,
+          "0": 5,
+          "2": 1
+        }
+      },
+      "no_model": {
+        "scheduled": 45,
+        "runs": 45,
+        "requests": 15,
+        "evaluated": 45,
+        "strict_success": 29,
+        "strict_rate": 0.6444444444444445,
+        "strict_ci95": [
+          0.4,
+          0.8666666666666667
+        ],
+        "official_success": 29,
+        "qualified_success": 29,
+        "generation_median": 12.763026100001298,
+        "end_to_end_median": 23.236398499982897,
+        "valid_generation_median": 11.853064399969298,
+        "valid_end_to_end_median": 23.236398499982897,
+        "calls_mean": 1,
+        "input_tokens_mean": 1541.4,
+        "output_tokens_mean": 380.1111111111111,
+        "valid_visit_mean": 273.1034482758621,
+        "valid_cost_mean": 3357.7400000000002,
+        "three_run_complete_requests": 15,
+        "three_run_stable_requests": 9,
+        "three_run_stability_wilson_ci95": [
+          0.357468301206246,
+          0.8017550385865841
+        ],
+        "state_counts": {
+          "complete": 41,
+          "needs_confirmation": 3,
+          "planning_constraint_unsupported": 1
+        },
+        "repeat_success_histogram": {
+          "3": 9,
+          "0": 5,
+          "2": 1
+        }
+      },
+      "no_extension": {
+        "scheduled": 45,
+        "runs": 45,
+        "requests": 15,
+        "evaluated": 45,
+        "strict_success": 29,
+        "strict_rate": 0.6444444444444445,
+        "strict_ci95": [
+          0.4,
+          0.8666666666666667
+        ],
+        "official_success": 29,
+        "qualified_success": 29,
+        "generation_median": 16.84537439997075,
+        "end_to_end_median": 27.379805899981875,
+        "valid_generation_median": 16.309461100026965,
+        "valid_end_to_end_median": 26.90788439998869,
+        "calls_mean": 1.9111111111111112,
+        "input_tokens_mean": 3070.511111111111,
+        "output_tokens_mean": 716.8,
+        "valid_visit_mean": 293.7931034482759,
+        "valid_cost_mean": 3057.7272413793103,
+        "three_run_complete_requests": 15,
+        "three_run_stable_requests": 9,
+        "three_run_stability_wilson_ci95": [
+          0.357468301206246,
+          0.8017550385865841
+        ],
+        "state_counts": {
+          "complete": 41,
+          "needs_confirmation": 3,
+          "planning_constraint_unsupported": 1
+        },
+        "repeat_success_histogram": {
+          "3": 9,
+          "0": 5,
+          "2": 1
+        }
+      },
+      "no_meal": {
+        "scheduled": 45,
+        "runs": 45,
+        "requests": 15,
+        "evaluated": 45,
+        "strict_success": 29,
+        "strict_rate": 0.6444444444444445,
+        "strict_ci95": [
+          0.4,
+          0.8666666666666667
+        ],
+        "official_success": 29,
+        "qualified_success": 29,
+        "generation_median": 19.889546999998856,
+        "end_to_end_median": 31.649083800031804,
+        "valid_generation_median": 20.544233900029212,
+        "valid_end_to_end_median": 31.95604879996972,
+        "calls_mean": 1.9111111111111112,
+        "input_tokens_mean": 3070.511111111111,
+        "output_tokens_mean": 717.4222222222222,
+        "valid_visit_mean": 205.86206896551724,
+        "valid_cost_mean": 2955.018620689655,
+        "three_run_complete_requests": 15,
+        "three_run_stable_requests": 9,
+        "three_run_stability_wilson_ci95": [
+          0.357468301206246,
+          0.8017550385865841
+        ],
+        "state_counts": {
+          "complete": 41,
+          "needs_confirmation": 3,
+          "planning_constraint_unsupported": 1
+        },
+        "repeat_success_histogram": {
+          "3": 9,
+          "0": 5,
+          "2": 1
+        }
+      },
+      "no_visit": {
+        "scheduled": 45,
+        "runs": 45,
+        "requests": 15,
+        "evaluated": 45,
+        "strict_success": 29,
+        "strict_rate": 0.6444444444444445,
+        "strict_ci95": [
+          0.4,
+          0.8666666666666667
+        ],
+        "official_success": 29,
+        "qualified_success": 29,
+        "generation_median": 19.48952330002794,
+        "end_to_end_median": 31.451191899948753,
+        "valid_generation_median": 19.351236999966204,
+        "valid_end_to_end_median": 32.03989699995145,
+        "calls_mean": 1.9111111111111112,
+        "input_tokens_mean": 3070.511111111111,
+        "output_tokens_mean": 717.1333333333333,
+        "valid_visit_mean": 204.82758620689654,
+        "valid_cost_mean": 3059.156206896552,
+        "three_run_complete_requests": 15,
+        "three_run_stable_requests": 9,
+        "three_run_stability_wilson_ci95": [
+          0.357468301206246,
+          0.8017550385865841
+        ],
+        "state_counts": {
+          "complete": 41,
+          "needs_confirmation": 3,
+          "planning_constraint_unsupported": 1
+        },
+        "repeat_success_histogram": {
+          "3": 9,
+          "0": 5,
+          "2": 1
+        }
+      }
+    },
+    "paired": {
+      "no_model": {
+        "paired_runs": 45,
+        "paired_requests": 15,
+        "success_delta_full_minus_removed": 0,
+        "success_delta_ci95": [
+          0,
+          0
+        ],
+        "joint_success_runs": 29,
+        "metrics": {
+          "total_cost_cny": {
+            "delta_full_minus_removed": -248.1760000000001,
+            "ci95": [
+              -1121.736,
+              315.90699999999987
+            ],
+            "paired_requests": 10
+          },
+          "city_transit_minutes": {
+            "delta_full_minus_removed": 3.033333333333333,
+            "ci95": [
+              -4.699999999999999,
+              13.766666666666667
+            ],
+            "paired_requests": 10
+          },
+          "access_walk_minutes": {
+            "delta_full_minus_removed": 2.3,
+            "ci95": [
+              -5.9,
+              13.8
+            ],
+            "paired_requests": 10
+          },
+          "visit_minutes": {
+            "delta_full_minus_removed": -44,
+            "ci95": [
+              -92,
+              -4
+            ],
+            "paired_requests": 10
+          },
+          "meal_cost_cny": {
+            "delta_full_minus_removed": -283.8666666666667,
+            "ci95": [
+              -1039.5,
+              151.06666666666666
+            ],
+            "paired_requests": 10
+          },
+          "generation_seconds": {
+            "delta_full_minus_removed": 7.974742751666539,
+            "ci95": [
+              6.458089433338803,
+              9.884277991664325
+            ],
+            "paired_requests": 10
+          },
+          "end_to_end_seconds": {
+            "delta_full_minus_removed": 7.974742751666539,
+            "ci95": [
+              6.458089433338803,
+              9.884277991664325
+            ],
+            "paired_requests": 10
+          },
+          "internally_valid_candidates": {
+            "delta_full_minus_removed": 2.2666666666666666,
+            "ci95": [
+              0.9,
+              3.7
+            ],
+            "paired_requests": 10
+          },
+          "distinct_visit_layouts": {
+            "delta_full_minus_removed": 2.2666666666666666,
+            "ci95": [
+              0.9,
+              3.6333333333333333
+            ],
+            "paired_requests": 10
+          }
+        }
+      },
+      "no_extension": {
+        "paired_runs": 45,
+        "paired_requests": 15,
+        "success_delta_full_minus_removed": 0,
+        "success_delta_ci95": [
+          0,
+          0
+        ],
+        "joint_success_runs": 29,
+        "metrics": {
+          "total_cost_cny": {
+            "delta_full_minus_removed": 39.6283333333333,
+            "ci95": [
+              -63.5126666666667,
+              210.67266666666663
+            ],
+            "paired_requests": 10
+          },
+          "city_transit_minutes": {
+            "delta_full_minus_removed": -31.78333333333333,
+            "ci95": [
+              -60.766666666666666,
+              -5.566666666666666
+            ],
+            "paired_requests": 10
+          },
+          "access_walk_minutes": {
+            "delta_full_minus_removed": -18.266666666666666,
+            "ci95": [
+              -38.93333333333333,
+              -2.6
+            ],
+            "paired_requests": 10
+          },
+          "visit_minutes": {
+            "delta_full_minus_removed": -62,
+            "ci95": [
+              -106,
+              -24
+            ],
+            "paired_requests": 10
+          },
+          "meal_cost_cny": {
+            "delta_full_minus_removed": 67.95,
+            "ci95": [
+              -41.983333333333334,
+              258.1166666666667
+            ],
+            "paired_requests": 10
+          },
+          "generation_seconds": {
+            "delta_full_minus_removed": 3.5094067916642717,
+            "ci95": [
+              1.255993031677402,
+              6.175873563328059
+            ],
+            "paired_requests": 10
+          },
+          "end_to_end_seconds": {
+            "delta_full_minus_removed": 3.5094067916642717,
+            "ci95": [
+              1.255993031677402,
+              6.175873563328059
+            ],
+            "paired_requests": 10
+          },
+          "internally_valid_candidates": {
+            "delta_full_minus_removed": 7.7,
+            "ci95": [
+              6.133333333333333,
+              9.1
+            ],
+            "paired_requests": 10
+          },
+          "distinct_visit_layouts": {
+            "delta_full_minus_removed": 6.533333333333333,
+            "ci95": [
+              4.866666666666667,
+              8.1
+            ],
+            "paired_requests": 10
+          }
+        }
+      },
+      "no_meal": {
+        "paired_runs": 45,
+        "paired_requests": 15,
+        "success_delta_full_minus_removed": 0,
+        "success_delta_ci95": [
+          0,
+          0
+        ],
+        "joint_success_runs": 29,
+        "metrics": {
+          "total_cost_cny": {
+            "delta_full_minus_removed": 141.48799999999997,
+            "ci95": [
+              0.0,
+              339.66999999999996
+            ],
+            "paired_requests": 10
+          },
+          "city_transit_minutes": {
+            "delta_full_minus_removed": -6.4,
+            "ci95": [
+              -15.2,
+              0
+            ],
+            "paired_requests": 10
+          },
+          "access_walk_minutes": {
+            "delta_full_minus_removed": -4.6,
+            "ci95": [
+              -11.6,
+              0
+            ],
+            "paired_requests": 10
+          },
+          "visit_minutes": {
+            "delta_full_minus_removed": 27,
+            "ci95": [
+              0,
+              63
+            ],
+            "paired_requests": 10
+          },
+          "meal_cost_cny": {
+            "delta_full_minus_removed": 124.86666666666667,
+            "ci95": [
+              0.0,
+              298.26666666666665
+            ],
+            "paired_requests": 10
+          },
+          "generation_seconds": {
+            "delta_full_minus_removed": -0.26002569666695,
+            "ci95": [
+              -1.0218346400070004,
+              0.520977169998029
+            ],
+            "paired_requests": 10
+          },
+          "end_to_end_seconds": {
+            "delta_full_minus_removed": -0.26002569666695,
+            "ci95": [
+              -1.0218346400070004,
+              0.520977169998029
+            ],
+            "paired_requests": 10
+          },
+          "internally_valid_candidates": {
+            "delta_full_minus_removed": -0.06666666666666667,
+            "ci95": [
+              -0.19999999999999998,
+              0
+            ],
+            "paired_requests": 10
+          },
+          "distinct_visit_layouts": {
+            "delta_full_minus_removed": -0.16666666666666666,
+            "ci95": [
+              -0.4666666666666667,
+              0.06666666666666667
+            ],
+            "paired_requests": 10
+          }
+        }
+      },
+      "no_visit": {
+        "paired_runs": 45,
+        "paired_requests": 15,
+        "success_delta_full_minus_removed": 0,
+        "success_delta_ci95": [
+          0,
+          0
+        ],
+        "joint_success_runs": 29,
+        "metrics": {
+          "total_cost_cny": {
+            "delta_full_minus_removed": 40.82166666666669,
+            "ci95": [
+              -14.577999999999975,
+              134.10400000000004
+            ],
+            "paired_requests": 10
+          },
+          "city_transit_minutes": {
+            "delta_full_minus_removed": -2.1,
+            "ci95": [
+              -8.2,
+              1.9
+            ],
+            "paired_requests": 10
+          },
+          "access_walk_minutes": {
+            "delta_full_minus_removed": -0.2666666666666666,
+            "ci95": [
+              -3.3,
+              2.5
+            ],
+            "paired_requests": 10
+          },
+          "visit_minutes": {
+            "delta_full_minus_removed": 28,
+            "ci95": [
+              -8,
+              71
+            ],
+            "paired_requests": 10
+          },
+          "meal_cost_cny": {
+            "delta_full_minus_removed": 32.1,
+            "ci95": [
+              -18.2,
+              114.5
+            ],
+            "paired_requests": 10
+          },
+          "generation_seconds": {
+            "delta_full_minus_removed": -0.7100587383407401,
+            "ci95": [
+              -1.8415134916770814,
+              0.3788186766575867
+            ],
+            "paired_requests": 10
+          },
+          "end_to_end_seconds": {
+            "delta_full_minus_removed": -0.7100587383407401,
+            "ci95": [
+              -1.8415134916770814,
+              0.3788186766575867
+            ],
+            "paired_requests": 10
+          },
+          "internally_valid_candidates": {
+            "delta_full_minus_removed": 0.3666666666666667,
+            "ci95": [
+              0,
+              0.7666666666666667
+            ],
+            "paired_requests": 10
+          },
+          "distinct_visit_layouts": {
+            "delta_full_minus_removed": 0.4666666666666667,
+            "ci95": [
+              0.16666666666666666,
+              0.7999999999999999
+            ],
+            "paired_requests": 10
+          }
+        }
+      }
+    },
+    "full_system_module_exposure": {
+      "model_sketch": 41,
+      "extended_search": 41,
+      "meal_refinement": 41,
+      "visit_refinement": 41
+    }
+  },
+  "difficulty": {
+    "ours": {
+      "1500": {
+        "scheduled": 36,
+        "runs": 36,
+        "requests": 12,
+        "evaluated": 36,
+        "strict_success": 33,
+        "strict_rate": 0.9166666666666666,
+        "strict_ci95": [
+          0.75,
+          1
+        ],
+        "official_success": 33,
+        "qualified_success": 33,
+        "generation_median": 22.85750645000371,
+        "end_to_end_median": 26.61745475002681,
+        "valid_generation_median": 22.848036500043236,
+        "valid_end_to_end_median": 26.462818500003777,
+        "calls_mean": 1,
+        "input_tokens_mean": 1674.5,
+        "output_tokens_mean": 311.19444444444446,
+        "valid_visit_mean": 281.8181818181818,
+        "valid_cost_mean": 1195.9754545454546,
+        "three_run_complete_requests": 12,
+        "three_run_stable_requests": 11,
+        "three_run_stability_wilson_ci95": [
+          0.646120088858883,
+          0.9851349055950829
+        ],
+        "state_counts": {
+          "complete": 31,
+          "no_verified_candidate": 5
+        },
+        "repeat_success_histogram": {
+          "3": 11,
+          "0": 1
+        }
+      },
+      "2500": {
+        "scheduled": 36,
+        "runs": 36,
+        "requests": 12,
+        "evaluated": 36,
+        "strict_success": 36,
+        "strict_rate": 1,
+        "strict_ci95": [
+          1,
+          1
+        ],
+        "official_success": 36,
+        "qualified_success": 36,
+        "generation_median": 23.08212469998398,
+        "end_to_end_median": 27.003436149971094,
+        "valid_generation_median": 23.08212469998398,
+        "valid_end_to_end_median": 27.003436149971094,
+        "calls_mean": 1,
+        "input_tokens_mean": 1674.5,
+        "output_tokens_mean": 308.5833333333333,
+        "valid_visit_mean": 269.1666666666667,
+        "valid_cost_mean": 1468.8430555555556,
+        "three_run_complete_requests": 12,
+        "three_run_stable_requests": 12,
+        "three_run_stability_wilson_ci95": [
+          0.7575059933447592,
+          1
+        ],
+        "state_counts": {
+          "complete": 36
+        },
+        "repeat_success_histogram": {
+          "3": 12
+        }
+      },
+      "4000": {
+        "scheduled": 36,
+        "runs": 36,
+        "requests": 12,
+        "evaluated": 36,
+        "strict_success": 36,
+        "strict_rate": 1,
+        "strict_ci95": [
+          1,
+          1
+        ],
+        "official_success": 36,
+        "qualified_success": 36,
+        "generation_median": 22.359644549986115,
+        "end_to_end_median": 26.519655400014017,
+        "valid_generation_median": 22.359644549986115,
+        "valid_end_to_end_median": 26.519655400014017,
+        "calls_mean": 1,
+        "input_tokens_mean": 1674.5,
+        "output_tokens_mean": 290.94444444444446,
+        "valid_visit_mean": 246.66666666666666,
+        "valid_cost_mean": 1426.3827777777778,
+        "three_run_complete_requests": 12,
+        "three_run_stable_requests": 12,
+        "three_run_stability_wilson_ci95": [
+          0.7575059933447592,
+          1
+        ],
+        "state_counts": {
+          "complete": 36
+        },
+        "repeat_success_histogram": {
+          "3": 12
+        }
+      },
+      "6000": {
+        "scheduled": 36,
+        "runs": 36,
+        "requests": 12,
+        "evaluated": 36,
+        "strict_success": 36,
+        "strict_rate": 1,
+        "strict_ci95": [
+          1,
+          1
+        ],
+        "official_success": 36,
+        "qualified_success": 36,
+        "generation_median": 21.836828950006748,
+        "end_to_end_median": 26.297602100035874,
+        "valid_generation_median": 21.836828950006748,
+        "valid_end_to_end_median": 26.297602100035874,
+        "calls_mean": 1,
+        "input_tokens_mean": 1674.5,
+        "output_tokens_mean": 311.5,
+        "valid_visit_mean": 262.5,
+        "valid_cost_mean": 1447.0341666666666,
+        "three_run_complete_requests": 12,
+        "three_run_stable_requests": 12,
+        "three_run_stability_wilson_ci95": [
+          0.7575059933447592,
+          1
+        ],
+        "state_counts": {
+          "complete": 36
+        },
+        "repeat_success_histogram": {
+          "3": 12
+        }
+      }
+    },
+    "no_model": {
+      "1500": {
+        "scheduled": 36,
+        "runs": 36,
+        "requests": 12,
+        "evaluated": 36,
+        "strict_success": 33,
+        "strict_rate": 0.9166666666666666,
+        "strict_ci95": [
+          0.75,
+          1
+        ],
+        "official_success": 33,
+        "qualified_success": 33,
+        "generation_median": 14.719319949974306,
+        "end_to_end_median": 18.477230199991027,
+        "valid_generation_median": 14.486167799972463,
+        "valid_end_to_end_median": 18.080413500021677,
+        "calls_mean": 0,
+        "input_tokens_mean": 0,
+        "output_tokens_mean": 0,
+        "valid_visit_mean": 253.63636363636363,
+        "valid_cost_mean": 1193.6363636363637,
+        "three_run_complete_requests": 12,
+        "three_run_stable_requests": 11,
+        "three_run_stability_wilson_ci95": [
+          0.646120088858883,
+          0.9851349055950829
+        ],
+        "state_counts": {
+          "complete": 30,
+          "no_verified_candidate": 6
+        },
+        "repeat_success_histogram": {
+          "3": 11,
+          "0": 1
+        }
+      },
+      "2500": {
+        "scheduled": 36,
+        "runs": 36,
+        "requests": 12,
+        "evaluated": 36,
+        "strict_success": 36,
+        "strict_rate": 1,
+        "strict_ci95": [
+          1,
+          1
+        ],
+        "official_success": 36,
+        "qualified_success": 36,
+        "generation_median": 14.722211799991783,
+        "end_to_end_median": 18.797360949974973,
+        "valid_generation_median": 14.722211799991783,
+        "valid_end_to_end_median": 18.797360949974973,
+        "calls_mean": 0,
+        "input_tokens_mean": 0,
+        "output_tokens_mean": 0,
+        "valid_visit_mean": 257.5,
+        "valid_cost_mean": 1408.0408333333335,
+        "three_run_complete_requests": 12,
+        "three_run_stable_requests": 12,
+        "three_run_stability_wilson_ci95": [
+          0.7575059933447592,
+          1
+        ],
+        "state_counts": {
+          "complete": 36
+        },
+        "repeat_success_histogram": {
+          "3": 12
+        }
+      },
+      "4000": {
+        "scheduled": 36,
+        "runs": 36,
+        "requests": 12,
+        "evaluated": 36,
+        "strict_success": 36,
+        "strict_rate": 1,
+        "strict_ci95": [
+          1,
+          1
+        ],
+        "official_success": 36,
+        "qualified_success": 36,
+        "generation_median": 14.385230099986074,
+        "end_to_end_median": 19.176476399996318,
+        "valid_generation_median": 14.385230099986074,
+        "valid_end_to_end_median": 19.176476399996318,
+        "calls_mean": 0,
+        "input_tokens_mean": 0,
+        "output_tokens_mean": 0,
+        "valid_visit_mean": 247.5,
+        "valid_cost_mean": 1408.455,
+        "three_run_complete_requests": 12,
+        "three_run_stable_requests": 12,
+        "three_run_stability_wilson_ci95": [
+          0.7575059933447592,
+          1
+        ],
+        "state_counts": {
+          "complete": 36
+        },
+        "repeat_success_histogram": {
+          "3": 12
+        }
+      },
+      "6000": {
+        "scheduled": 36,
+        "runs": 36,
+        "requests": 12,
+        "evaluated": 36,
+        "strict_success": 36,
+        "strict_rate": 1,
+        "strict_ci95": [
+          1,
+          1
+        ],
+        "official_success": 36,
+        "qualified_success": 36,
+        "generation_median": 15.04021735000424,
+        "end_to_end_median": 19.234587100014323,
+        "valid_generation_median": 15.04021735000424,
+        "valid_end_to_end_median": 19.234587100014323,
+        "calls_mean": 0,
+        "input_tokens_mean": 0,
+        "output_tokens_mean": 0,
+        "valid_visit_mean": 247.5,
+        "valid_cost_mean": 1408.455,
+        "three_run_complete_requests": 12,
+        "three_run_stable_requests": 12,
+        "three_run_stability_wilson_ci95": [
+          0.7575059933447592,
+          1
+        ],
+        "state_counts": {
+          "complete": 36
+        },
+        "repeat_success_histogram": {
+          "3": 12
+        }
+      }
+    }
+  },
+  "candidate_rows": 5911,
+  "main_by_split": {
+    "easy": {
+      "ours": {
+        "scheduled": 30,
+        "runs": 30,
+        "requests": 10,
+        "evaluated": 30,
+        "strict_success": 21,
+        "strict_rate": 0.7,
+        "strict_ci95": [
+          0.4,
+          0.9
+        ],
+        "official_success": 21,
+        "qualified_success": 21,
+        "generation_median": 19.624289450031938,
+        "end_to_end_median": 29.204331949935295,
+        "valid_generation_median": 18.180246699950658,
+        "valid_end_to_end_median": 26.799668499967083,
+        "calls_mean": 2,
+        "input_tokens_mean": 3222.8333333333335,
+        "output_tokens_mean": 631.2333333333333,
+        "valid_visit_mean": 171.42857142857142,
+        "valid_cost_mean": 1808.2642857142857,
+        "three_run_complete_requests": 10,
+        "three_run_stable_requests": 7,
+        "three_run_stability_wilson_ci95": [
+          0.39677814746114537,
+          0.8922087325936989
+        ],
+        "state_counts": {
+          "complete": 30
+        },
+        "repeat_success_histogram": {
+          "3": 7,
+          "0": 3
+        }
+      },
+      "direct_model": {
+        "scheduled": 30,
+        "runs": 30,
+        "requests": 10,
+        "evaluated": 30,
+        "strict_success": 0,
+        "strict_rate": 0,
+        "strict_ci95": [
+          0,
+          0
+        ],
+        "official_success": 1,
+        "qualified_success": 0,
+        "generation_median": 12.8930919499835,
+        "end_to_end_median": 12.8930919499835,
+        "valid_generation_median": null,
+        "valid_end_to_end_median": null,
+        "calls_mean": 1,
+        "input_tokens_mean": 17655.7,
+        "output_tokens_mean": 276.1333333333333,
+        "valid_visit_mean": null,
+        "valid_cost_mean": null,
+        "three_run_complete_requests": 10,
+        "three_run_stable_requests": 0,
+        "three_run_stability_wilson_ci95": [
+          0,
+          0.2775327998628892
+        ],
+        "state_counts": {
+          "error": 15,
+          "generated": 15
+        },
+        "repeat_success_histogram": {
+          "0": 10
+        }
+      },
+      "chinatravel": {
+        "scheduled": 30,
+        "runs": 30,
+        "requests": 10,
+        "evaluated": 30,
+        "strict_success": 5,
+        "strict_rate": 0.16666666666666666,
+        "strict_ci95": [
+          0,
+          0.39999999999999997
+        ],
+        "official_success": 19,
+        "qualified_success": 5,
+        "generation_median": 35.84152575000189,
+        "end_to_end_median": 35.84152575000189,
+        "valid_generation_median": 32.76837930001784,
+        "valid_end_to_end_median": 32.76837930001784,
+        "calls_mean": 15.066666666666666,
+        "input_tokens_mean": 18070.833333333332,
+        "output_tokens_mean": 2577.366666666667,
+        "valid_visit_mean": 188.4,
+        "valid_cost_mean": 3994.924,
+        "three_run_complete_requests": 10,
+        "three_run_stable_requests": 1,
+        "three_run_stability_wilson_ci95": [
+          0.017876213095072896,
+          0.4041500267952385
+        ],
+        "state_counts": {
+          "generated": 24,
+          "no_solution": 5,
+          "error": 1
+        },
+        "repeat_success_histogram": {
+          "0": 8,
+          "3": 1,
+          "2": 1
+        }
+      }
+    },
+    "medium": {
+      "ours": {
+        "scheduled": 30,
+        "runs": 30,
+        "requests": 10,
+        "evaluated": 30,
+        "strict_success": 21,
+        "strict_rate": 0.7,
+        "strict_ci95": [
+          0.4,
+          1
+        ],
+        "official_success": 21,
+        "qualified_success": 21,
+        "generation_median": 20.20596124997246,
+        "end_to_end_median": 32.40904090000549,
+        "valid_generation_median": 20.328763999976218,
+        "valid_end_to_end_median": 33.12893429992255,
+        "calls_mean": 2,
+        "input_tokens_mean": 3252.766666666667,
+        "output_tokens_mean": 812.2333333333333,
+        "valid_visit_mean": 204.28571428571428,
+        "valid_cost_mean": 2937.808571428571,
+        "three_run_complete_requests": 10,
+        "three_run_stable_requests": 7,
+        "three_run_stability_wilson_ci95": [
+          0.39677814746114537,
+          0.8922087325936989
+        ],
+        "state_counts": {
+          "complete": 30
+        },
+        "repeat_success_histogram": {
+          "0": 3,
+          "3": 7
+        }
+      },
+      "direct_model": {
+        "scheduled": 30,
+        "runs": 30,
+        "requests": 10,
+        "evaluated": 30,
+        "strict_success": 0,
+        "strict_rate": 0,
+        "strict_ci95": [
+          0,
+          0
+        ],
+        "official_success": 0,
+        "qualified_success": 0,
+        "generation_median": 14.59018025000114,
+        "end_to_end_median": 14.59018025000114,
+        "valid_generation_median": null,
+        "valid_end_to_end_median": null,
+        "calls_mean": 1,
+        "input_tokens_mean": 17578.9,
+        "output_tokens_mean": 327.6666666666667,
+        "valid_visit_mean": null,
+        "valid_cost_mean": null,
+        "three_run_complete_requests": 10,
+        "three_run_stable_requests": 0,
+        "three_run_stability_wilson_ci95": [
+          0,
+          0.2775327998628892
+        ],
+        "state_counts": {
+          "generated": 23,
+          "error": 7
+        },
+        "repeat_success_histogram": {
+          "0": 10
+        }
+      },
+      "chinatravel": {
+        "scheduled": 30,
+        "runs": 30,
+        "requests": 10,
+        "evaluated": 30,
+        "strict_success": 4,
+        "strict_rate": 0.13333333333333333,
+        "strict_ci95": [
+          0,
+          0.3333333333333333
+        ],
+        "official_success": 16,
+        "qualified_success": 4,
+        "generation_median": 55.99597829999402,
+        "end_to_end_median": 55.99597829999402,
+        "valid_generation_median": 42.911648099980084,
+        "valid_end_to_end_median": 42.911648099980084,
+        "calls_mean": 18.7,
+        "input_tokens_mean": 23916.433333333334,
+        "output_tokens_mean": 3017.133333333333,
+        "valid_visit_mean": 99.75,
+        "valid_cost_mean": 3959.6075,
+        "three_run_complete_requests": 10,
+        "three_run_stable_requests": 1,
+        "three_run_stability_wilson_ci95": [
+          0.017876213095072896,
+          0.4041500267952385
+        ],
+        "state_counts": {
+          "error": 12,
+          "generated": 18
+        },
+        "repeat_success_histogram": {
+          "0": 8,
+          "3": 1,
+          "1": 1
+        }
+      }
+    },
+    "human": {
+      "ours": {
+        "scheduled": 30,
+        "runs": 30,
+        "requests": 10,
+        "evaluated": 30,
+        "strict_success": 17,
+        "strict_rate": 0.5666666666666667,
+        "strict_ci95": [
+          0.26666666666666666,
+          0.8666666666666667
+        ],
+        "official_success": 17,
+        "qualified_success": 17,
+        "generation_median": 19.125484050018713,
+        "end_to_end_median": 31.265377399977297,
+        "valid_generation_median": 23.20784609997645,
+        "valid_end_to_end_median": 34.520921999937855,
+        "calls_mean": 1.6666666666666667,
+        "input_tokens_mean": 2697.6666666666665,
+        "output_tokens_mean": 715.7333333333333,
+        "valid_visit_mean": 474.70588235294116,
+        "valid_cost_mean": 4222.98705882353,
+        "three_run_complete_requests": 10,
+        "three_run_stable_requests": 5,
+        "three_run_stability_wilson_ci95": [
+          0.236593090512564,
+          0.7634069094874361
+        ],
+        "state_counts": {
+          "visit_evidence_unavailable": 2,
+          "planning_constraint_unsupported": 3,
+          "complete": 20,
+          "needs_confirmation": 5
+        },
+        "repeat_success_histogram": {
+          "0": 4,
+          "3": 5,
+          "2": 1
+        }
+      },
+      "direct_model": {
+        "scheduled": 30,
+        "runs": 30,
+        "requests": 10,
+        "evaluated": 30,
+        "strict_success": 0,
+        "strict_rate": 0,
+        "strict_ci95": [
+          0,
+          0
+        ],
+        "official_success": 1,
+        "qualified_success": 0,
+        "generation_median": 13.020658850000473,
+        "end_to_end_median": 13.020658850000473,
+        "valid_generation_median": null,
+        "valid_end_to_end_median": null,
+        "calls_mean": 1,
+        "input_tokens_mean": 17501.2,
+        "output_tokens_mean": 443.3666666666667,
+        "valid_visit_mean": null,
+        "valid_cost_mean": null,
+        "three_run_complete_requests": 10,
+        "three_run_stable_requests": 0,
+        "three_run_stability_wilson_ci95": [
+          0,
+          0.2775327998628892
+        ],
+        "state_counts": {
+          "error": 8,
+          "generated": 22
+        },
+        "repeat_success_histogram": {
+          "0": 10
+        }
+      },
+      "chinatravel": {
+        "scheduled": 30,
+        "runs": 30,
+        "requests": 10,
+        "evaluated": 30,
+        "strict_success": 0,
+        "strict_rate": 0,
+        "strict_ci95": [
+          0,
+          0
+        ],
+        "official_success": 9,
+        "qualified_success": 0,
+        "generation_median": 56.70900314999744,
+        "end_to_end_median": 56.70900314999744,
+        "valid_generation_median": null,
+        "valid_end_to_end_median": null,
+        "calls_mean": 22.033333333333335,
+        "input_tokens_mean": 26911.266666666666,
+        "output_tokens_mean": 3915.0333333333333,
+        "valid_visit_mean": null,
+        "valid_cost_mean": null,
+        "three_run_complete_requests": 10,
+        "three_run_stable_requests": 0,
+        "three_run_stability_wilson_ci95": [
+          0,
+          0.2775327998628892
+        ],
+        "state_counts": {
+          "error": 17,
+          "generated": 13
+        },
+        "repeat_success_histogram": {
+          "0": 10
+        }
+      }
+    }
+  },
+  "main_paired": {
+    "direct_model": {
+      "paired_runs": 90,
+      "paired_requests": 30,
+      "success_delta_full_minus_removed": 0.6555555555555556,
+      "success_delta_ci95": [
+        0.4888888888888889,
+        0.8222222222222222
+      ],
+      "joint_success_runs": 0,
+      "metrics": {
+        "total_cost_cny": {
+          "delta_full_minus_removed": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "paired_requests": 0
+        },
+        "city_transit_minutes": {
+          "delta_full_minus_removed": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "paired_requests": 0
+        },
+        "access_walk_minutes": {
+          "delta_full_minus_removed": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "paired_requests": 0
+        },
+        "visit_minutes": {
+          "delta_full_minus_removed": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "paired_requests": 0
+        },
+        "meal_cost_cny": {
+          "delta_full_minus_removed": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "paired_requests": 0
+        },
+        "generation_seconds": {
+          "delta_full_minus_removed": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "paired_requests": 0
+        },
+        "end_to_end_seconds": {
+          "delta_full_minus_removed": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "paired_requests": 0
+        },
+        "internally_valid_candidates": {
+          "delta_full_minus_removed": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "paired_requests": 0
+        },
+        "distinct_visit_layouts": {
+          "delta_full_minus_removed": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "paired_requests": 0
+        }
+      }
+    },
+    "chinatravel": {
+      "paired_runs": 90,
+      "paired_requests": 30,
+      "success_delta_full_minus_removed": 0.5555555555555556,
+      "success_delta_ci95": [
+        0.36666666666666664,
+        0.7333333333333333
+      ],
+      "joint_success_runs": 7,
+      "metrics": {
+        "total_cost_cny": {
+          "delta_full_minus_removed": -310.7011111111113,
+          "ci95": [
+            -583.3600000000001,
+            79.81999999999971
+          ],
+          "paired_requests": 3
+        },
+        "city_transit_minutes": {
+          "delta_full_minus_removed": -114.22222222222221,
+          "ci95": [
+            -196,
+            -25.333333333333332
+          ],
+          "paired_requests": 3
+        },
+        "access_walk_minutes": {
+          "delta_full_minus_removed": -101.0,
+          "ci95": [
+            -196,
+            -46.333333333333336
+          ],
+          "paired_requests": 3
+        },
+        "visit_minutes": {
+          "delta_full_minus_removed": 112.33333333333333,
+          "ci95": [
+            7,
+            180
+          ],
+          "paired_requests": 3
+        },
+        "meal_cost_cny": {
+          "delta_full_minus_removed": -42.22222222222222,
+          "ci95": [
+            -724.0,
+            738.0
+          ],
+          "paired_requests": 3
+        },
+        "generation_seconds": {
+          "delta_full_minus_removed": -19.38953559998966,
+          "ci95": [
+            -27.320448166671365,
+            -13.972263399977237
+          ],
+          "paired_requests": 3
+        },
+        "end_to_end_seconds": {
+          "delta_full_minus_removed": -7.496284155537271,
+          "ci95": [
+            -15.063196833323067,
+            -0.580178199976217
+          ],
+          "paired_requests": 3
+        },
+        "internally_valid_candidates": {
+          "delta_full_minus_removed": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "paired_requests": 0
+        },
+        "distinct_visit_layouts": {
+          "delta_full_minus_removed": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "paired_requests": 0
+        }
+      }
+    }
+  },
+  "actual_api_calls": 2201,
+  "actual_api_error_calls": 1,
+  "actual_tokens": {
+    "prompt_tokens": 4371786,
+    "completion_tokens": 470973,
+    "total_tokens": 4842759
+  },
+  "state": "complete"
+}

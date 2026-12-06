@@ -1,0 +1,28 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "1e29f3a04f8e4c01a0a83207288427a6",
+  "incident_file": "result/incidents/1e29f3a04f8e4c01a0a83207288427a6.json",
+  "occurred_at": "2026-11-21T10:01:46.675371+00:00",
+  "error_code": "TRIP-INPUT-003",
+  "reason_code": "invalid_input",
+  "stage": "input",
+  "category": "input",
+  "message": "输入未能解析或编译，请检查需求格式和待确认项。",
+  "diagnosis_status": "confirmed",
+  "evidence": {
+    "evidence": {
+      "exception_type": "ValueError",
+      "exception_detail": "请选择已核验的候选与有效日序。"
+    }
+  },
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [],
+  "signature": "bea3d153beb3d2651431",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\api_errors\\c157f0dda8094bd0b67dbe9dff8fa9e9",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

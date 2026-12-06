@@ -1,0 +1,261 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "“我们两个人从南京坐高铁去上海玩四天，总预算控制在 6000 元以内。想去外滩、逛一次博物馆、尝尝本帮菜。每天不要安排太满，景点之间尽量少绕路，希望全程住同一家酒店，第四天晚上回到南京。”",
+  "form": {
+    "start_date": "2026-11-23"
+  },
+  "items": [
+    {
+      "field": "start_date",
+      "label": "出发日期",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "2026-11-23",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "两个人",
+        "start": 3,
+        "end": 6
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我们两个人",
+          "start": 1,
+          "end": 6
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 4,
+      "source": {
+        "type": "original_text",
+        "text": "玩四天",
+        "start": 15,
+        "end": 18
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "去上海玩四天",
+          "start": 12,
+          "end": 18
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "original_text",
+        "text": "从南京坐高铁去上海玩四天",
+        "start": 6,
+        "end": 18
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "intercity_mode",
+      "label": "城际交通方式",
+      "operator": "select",
+      "unit": null,
+      "scope": "outbound",
+      "strength": "hard",
+      "value": "高铁",
+      "source": {
+        "type": "original_text",
+        "text": "从南京坐高铁去上海玩四天",
+        "start": 6,
+        "end": 18
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "budget",
+      "label": "预算上限",
+      "operator": "lte",
+      "unit": "CNY/group",
+      "scope": "total_trip",
+      "strength": "hard",
+      "value": 6000,
+      "source": {
+        "type": "original_text",
+        "text": "总预算控制在 6000 元以内",
+        "start": 19,
+        "end": 34
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "pace",
+      "label": "节奏",
+      "operator": "avoid",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "太满",
+      "source": {
+        "type": "original_text",
+        "text": "每天不要安排太满",
+        "start": 53,
+        "end": 61
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "attraction",
+      "label": "景点",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "外滩",
+      "source": {
+        "type": "original_text",
+        "text": "想去外滩",
+        "start": 35,
+        "end": 39
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "experience_theme",
+      "label": "体验主题",
+      "operator": "include",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "博物馆",
+      "source": {
+        "type": "original_text",
+        "text": "逛一次博物馆",
+        "start": 40,
+        "end": 46
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "cuisine",
+      "label": "菜系",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "本帮菜",
+      "source": {
+        "type": "original_text",
+        "text": "尝尝本帮菜",
+        "start": 47,
+        "end": 52
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [
+    {
+      "code": "conflicting_values",
+      "field": "destination_city",
+      "message": "请确认目的地采用哪一项。",
+      "blocking": true,
+      "choices": [
+        {
+          "field": "destination_city",
+          "label": "目的地",
+          "operator": "eq",
+          "unit": null,
+          "scope": "total_trip",
+          "strength": "fact",
+          "value": "上海",
+          "source": {
+            "type": "original_text",
+            "text": "去上海",
+            "start": 12,
+            "end": 15
+          },
+          "additional_sources": [
+            {
+              "type": "original_text",
+              "text": "从南京坐高铁去上海玩四天",
+              "start": 6,
+              "end": 18
+            }
+          ],
+          "expected_action": "record"
+        },
+        {
+          "field": "destination_city",
+          "label": "目的地",
+          "operator": "eq",
+          "unit": null,
+          "scope": "total_trip",
+          "strength": "fact",
+          "value": "南京",
+          "source": {
+            "type": "original_text",
+            "text": "到南京",
+            "start": 89,
+            "end": 92
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        }
+      ],
+      "id": "q1"
+    }
+  ],
+  "state": "needs_confirmation",
+  "ready": false,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 2.72074,
+    "usage": {
+      "prompt_tokens": 1556,
+      "completion_tokens": 546,
+      "total_tokens": 2102,
+      "prompt_cache_hit_tokens": 1408,
+      "prompt_cache_miss_tokens": 148
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "model_provider": "deepseek",
+  "request_id": "9704f455f64047838d0fd72a6c9244b7"
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "3006db6e4a6c452dbfd47d52ec077863",
+  "incident_file": "result/incidents/3006db6e4a6c452dbfd47d52ec077863.json",
+  "occurred_at": "2026-11-24T02:59:47.826648+00:00",
+  "error_code": "TRIP-SEARCH-002",
+  "reason_code": "search_exhausted",
+  "stage": "search",
+  "category": "search_result",
+  "message": "本轮试排没有得到通过核验的候选。试排的多数组合在车票和住宿阶段已超出金额预算。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "stop_reason": "trial_completed",
+    "evidence": {
+      "search_diagnostics": [
+        {
+          "sketch_id": "2ae869a9017a0065469d6d5c",
+          "source": "program",
+          "supplemented_for_pace": false,
+          "slice_seconds": 4.202,
+          "metrics": {
+            "seconds": 0.2026616999937687,
+            "route_calls": 0,
+            "attempts": 54,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "fixed_budget": 54
+          },
+          "meal_rejections": {},
+          "first_meal_failure": null
+        },
+        {
+          "sketch_id": "edeb18d7b00bdc18e4e12ab4",
+          "source": "program",
+          "supplemented_for_pace": false,
+          "slice_seconds": 6.0,
+          "metrics": {
+            "seconds": 0.18828620002022944,
+            "route_calls": 0,
+            "attempts": 54,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "fixed_budget": 54
+          },
+          "meal_rejections": {},
+          "first_meal_failure": null
+        },
+        {
+          "sketch_id": null,
+          "source": "fallback",
+          "supplemented_for_pace": false,
+          "slice_seconds": 12.2141,
+          "metrics": {
+            "seconds": 0.14493879998917691,
+            "route_calls": 0,
+            "attempts": 54,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "fixed_budget": 54
+          },
+          "meal_rejections": {},
+          "first_meal_failure": null
+        }
+      ],
+      "issues": [],
+      "verification_rejections": {}
+    }
+  },
+  "request": {
+    "id": "c79ddc545e5548e6a06d46cfdc6f2def",
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L001",
+    "L007"
+  ],
+  "signature": "04fc5f9fbc484f32471a",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\ShortTrip-Fusion-Dev\\combined version_personalized\\result\\manual\\cd3be5b64d2d4ece9ac74d3da86fd7be",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

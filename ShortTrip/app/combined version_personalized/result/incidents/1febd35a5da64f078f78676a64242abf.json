@@ -1,0 +1,45 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "1febd35a5da64f078f78676a64242abf",
+  "incident_file": "result/incidents/1febd35a5da64f078f78676a64242abf.json",
+  "occurred_at": "2026-11-21T01:55:39.645355+00:00",
+  "error_code": "TRIP-INPUT-006",
+  "reason_code": "planning_constraint_unsupported",
+  "stage": "input",
+  "category": "product_scope",
+  "message": "当前规划器无法核验以下要求。",
+  "diagnosis_status": "confirmed",
+  "evidence": {
+    "evidence": {
+      "unsupported_requirements": [
+        {
+          "field": "dish",
+          "label": "菜品",
+          "operator": "accept",
+          "unit": null,
+          "scope": "food",
+          "strength": "fact",
+          "value": "辣",
+          "source": {
+            "type": "original_text",
+            "text": "可以吃辣",
+            "start": 75,
+            "end": 79
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        }
+      ]
+    }
+  },
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [],
+  "signature": "5d125faa5e2abae4ed20",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P029_generalization\\paired_01\\confirmed\\human1000_541\\off",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

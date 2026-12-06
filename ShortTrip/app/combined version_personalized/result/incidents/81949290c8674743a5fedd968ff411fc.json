@@ -1,0 +1,42 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "81949290c8674743a5fedd968ff411fc",
+  "incident_file": "result/incidents/81949290c8674743a5fedd968ff411fc.json",
+  "occurred_at": "2026-11-20T03:45:47.711248+00:00",
+  "error_code": "TRIP-SEARCH-002",
+  "reason_code": "search_exhausted",
+  "stage": "search",
+  "category": "search_result",
+  "message": "已尝试当前搜索范围，尚未找到通过核验的行程。可以调整交通、地点或其他要求后重试。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "stop_reason": "search_exhausted",
+    "worker_exit": 0,
+    "internal_candidates": 0,
+    "independent_legal_candidates": 0,
+    "evidence": {
+      "worker_error": null,
+      "worker_exit": 0,
+      "candidate_count": 0
+    }
+  },
+  "request": {
+    "id": "e20241028160342578788",
+    "trip": {
+      "origin_city": "深圳",
+      "destination_city": "苏州",
+      "days": 1,
+      "people": 1,
+      "start_date": null
+    },
+    "money_budget": 1600.0
+  },
+  "lesson_ids": [
+    "L001",
+    "L007"
+  ],
+  "signature": "01710338f50be9003197",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P006_existing_prompts\\easy_024__baseline",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

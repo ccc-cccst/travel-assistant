@@ -1,0 +1,165 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "当前位置北京。我们两个人计划去苏州玩三天，预算5000元，开一间双床房。请给我一个旅行规划。",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "北京",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置北京",
+        "start": 0,
+        "end": 6
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "苏州",
+      "source": {
+        "type": "original_text",
+        "text": "去苏州",
+        "start": 14,
+        "end": 17
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "计划去苏州玩三天",
+          "start": 12,
+          "end": 20
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "两个人",
+        "start": 9,
+        "end": 12
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我们两个人",
+          "start": 7,
+          "end": 12
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "玩三天",
+        "start": 17,
+        "end": 20
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "计划去苏州玩三天",
+          "start": 12,
+          "end": 20
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "budget",
+      "label": "预算上限",
+      "operator": "lte",
+      "unit": "CNY/group",
+      "scope": "total_trip",
+      "strength": "hard",
+      "value": 5000,
+      "source": {
+        "type": "original_text",
+        "text": "预算5000元",
+        "start": 21,
+        "end": 28
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "room_count",
+      "label": "房间数量",
+      "operator": "eq",
+      "unit": "room",
+      "scope": "lodging",
+      "strength": "hard",
+      "value": 1,
+      "source": {
+        "type": "original_text",
+        "text": "开一间双床房",
+        "start": 29,
+        "end": 35
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "room_type",
+      "label": "房型意向",
+      "operator": "record",
+      "unit": null,
+      "scope": "lodging",
+      "strength": "fact",
+      "value": "双床房",
+      "source": {
+        "type": "original_text",
+        "text": "开一间双床房",
+        "start": 29,
+        "end": 35
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.45185,
+    "usage": {
+      "prompt_tokens": 1401,
+      "completion_tokens": 260,
+      "total_tokens": 1661,
+      "prompt_cache_hit_tokens": 1152,
+      "prompt_cache_miss_tokens": 249
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "3e9053158f204514ba7b3577a46909c8"
+}

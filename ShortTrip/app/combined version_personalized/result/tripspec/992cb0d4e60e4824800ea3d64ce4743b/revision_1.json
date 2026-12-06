@@ -1,0 +1,134 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "[当前位置苏州,目标位置杭州,旅行人数4,旅行天数2] 我想4个人去杭州2天进行历史文化遗址的考察顺带玩一下",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "苏州",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置苏州",
+        "start": 1,
+        "end": 7
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "杭州",
+      "source": {
+        "type": "original_text",
+        "text": "目标位置杭州",
+        "start": 8,
+        "end": 14
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 4,
+      "source": {
+        "type": "original_text",
+        "text": "旅行人数4",
+        "start": 15,
+        "end": 20
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "4个人",
+          "start": 30,
+          "end": 33
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "旅行天数2",
+        "start": 21,
+        "end": 26
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "experience_theme",
+      "label": "体验主题",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "历史文化遗址",
+      "source": {
+        "type": "original_text",
+        "text": "进行历史文化遗址的考察",
+        "start": 38,
+        "end": 49
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "trip_context",
+      "label": "旅行背景",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "考察顺带玩",
+      "source": {
+        "type": "original_text",
+        "text": "进行历史文化遗址的考察顺带玩一下",
+        "start": 38,
+        "end": 54
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.39162,
+    "usage": {
+      "prompt_tokens": 1515,
+      "completion_tokens": 225,
+      "total_tokens": 1740,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 235
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "992cb0d4e60e4824800ea3d64ce4743b"
+}

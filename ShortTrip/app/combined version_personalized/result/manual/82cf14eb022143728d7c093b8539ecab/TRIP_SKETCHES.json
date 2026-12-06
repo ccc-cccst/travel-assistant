@@ -1,0 +1,397 @@
+{
+  "schema_version": "trip_sketch_v1",
+  "snapshot_id": "3c61357892b1df47697d4a4bc7c1e2e0d336fc9bbac33b35c1274bb824eff8f1",
+  "request_id": "6417f4f1fe864e9a9e29d4d41b2651bd",
+  "request_revision": 1,
+  "state": "ready_for_trial",
+  "fixed_appointments": [],
+  "issues": [],
+  "sketches": [
+    {
+      "id": "b753e69c3f0c19d1e7902356",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:suzhou:0",
+            "attraction:suzhou:7"
+          ],
+          "alternative_ids": [
+            "attraction:suzhou:4",
+            "attraction:suzhou:10"
+          ],
+          "restaurant_ids": [
+            "restaurant:suzhou:9",
+            "restaurant:suzhou:11"
+          ],
+          "lodging_ids": [
+            "accommodation:suzhou:4",
+            "accommodation:suzhou:6"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:suzhou:1",
+            "attraction:suzhou:2"
+          ],
+          "alternative_ids": [
+            "attraction:suzhou:6",
+            "attraction:suzhou:5"
+          ],
+          "restaurant_ids": [
+            "restaurant:suzhou:1",
+            "restaurant:suzhou:7"
+          ],
+          "lodging_ids": [
+            "accommodation:suzhou:1",
+            "accommodation:suzhou:3"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [
+            "attraction:suzhou:3",
+            "attraction:suzhou:8"
+          ],
+          "alternative_ids": [
+            "attraction:suzhou:11",
+            "attraction:suzhou:10"
+          ],
+          "restaurant_ids": [
+            "restaurant:suzhou:5",
+            "restaurant:suzhou:10"
+          ],
+          "lodging_ids": [
+            "accommodation:suzhou:0",
+            "accommodation:suzhou:8"
+          ]
+        },
+        {
+          "day": 4,
+          "core_ids": [
+            "attraction:suzhou:4",
+            "attraction:suzhou:10"
+          ],
+          "alternative_ids": [
+            "attraction:suzhou:9",
+            "attraction:suzhou:6"
+          ],
+          "restaurant_ids": [
+            "restaurant:suzhou:9",
+            "restaurant:suzhou:11"
+          ],
+          "lodging_ids": [
+            "accommodation:suzhou:4",
+            "accommodation:suzhou:6"
+          ]
+        },
+        {
+          "day": 5,
+          "core_ids": [
+            "attraction:suzhou:5"
+          ],
+          "alternative_ids": [
+            "attraction:suzhou:6",
+            "attraction:suzhou:9"
+          ],
+          "restaurant_ids": [
+            "restaurant:suzhou:7",
+            "restaurant:suzhou:6"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "named_goals_and_geographic_proximity",
+      "goal_evidence": []
+    },
+    {
+      "id": "fb96753820636cd196e4971a",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:suzhou:1",
+            "attraction:suzhou:2"
+          ],
+          "alternative_ids": [
+            "attraction:suzhou:6",
+            "attraction:suzhou:5"
+          ],
+          "restaurant_ids": [
+            "restaurant:suzhou:1",
+            "restaurant:suzhou:7"
+          ],
+          "lodging_ids": [
+            "accommodation:suzhou:1",
+            "accommodation:suzhou:3"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:suzhou:3",
+            "attraction:suzhou:8"
+          ],
+          "alternative_ids": [
+            "attraction:suzhou:11",
+            "attraction:suzhou:10"
+          ],
+          "restaurant_ids": [
+            "restaurant:suzhou:5",
+            "restaurant:suzhou:10"
+          ],
+          "lodging_ids": [
+            "accommodation:suzhou:0",
+            "accommodation:suzhou:8"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [
+            "attraction:suzhou:4",
+            "attraction:suzhou:7"
+          ],
+          "alternative_ids": [
+            "attraction:suzhou:0",
+            "attraction:suzhou:10"
+          ],
+          "restaurant_ids": [
+            "restaurant:suzhou:9",
+            "restaurant:suzhou:11"
+          ],
+          "lodging_ids": [
+            "accommodation:suzhou:4",
+            "accommodation:suzhou:6"
+          ]
+        },
+        {
+          "day": 4,
+          "core_ids": [
+            "attraction:suzhou:5",
+            "attraction:suzhou:6"
+          ],
+          "alternative_ids": [
+            "attraction:suzhou:9",
+            "attraction:suzhou:0"
+          ],
+          "restaurant_ids": [
+            "restaurant:suzhou:7",
+            "restaurant:suzhou:6"
+          ],
+          "lodging_ids": [
+            "accommodation:suzhou:2",
+            "accommodation:suzhou:1"
+          ]
+        },
+        {
+          "day": 5,
+          "core_ids": [
+            "attraction:suzhou:9"
+          ],
+          "alternative_ids": [
+            "attraction:suzhou:0",
+            "attraction:suzhou:10"
+          ],
+          "restaurant_ids": [
+            "restaurant:suzhou:7",
+            "restaurant:suzhou:6"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "named_goals_and_geographic_proximity",
+      "goal_evidence": []
+    }
+  ],
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 11.71365,
+    "usage": {
+      "completion_tokens": 483,
+      "prompt_tokens": 1543,
+      "total_tokens": 2026
+    },
+    "error": null,
+    "name": "qwen3.5-4b-q8",
+    "draft": {
+      "layouts": [
+        [
+          {
+            "day": 1,
+            "core_ids": [
+              "attraction:suzhou:0",
+              "attraction:suzhou:7"
+            ],
+            "alternative_ids": [
+              "attraction:suzhou:4"
+            ],
+            "restaurant_ids": [
+              "restaurant:suzhou:6",
+              "restaurant:suzhou:9"
+            ],
+            "lodging_ids": [
+              "accommodation:suzhou:0"
+            ]
+          },
+          {
+            "day": 2,
+            "core_ids": [
+              "attraction:suzhou:9",
+              "attraction:suzhou:10"
+            ],
+            "alternative_ids": [
+              "restaurant:suzhou:7"
+            ],
+            "restaurant_ids": [
+              "restaurant:suzhou:8",
+              "restaurant:suzhou:11"
+            ],
+            "lodging_ids": [
+              "accommodation:suzhou:0"
+            ]
+          },
+          {
+            "day": 3,
+            "core_ids": [
+              "attraction:suzhou:11",
+              "restaurant:suzhou:0"
+            ],
+            "alternative_ids": [
+              "restaurant:suzhou:10"
+            ],
+            "restaurant_ids": [
+              "restaurant:suzhou:3",
+              "restaurant:suzhou:5"
+            ],
+            "lodging_ids": [
+              "accommodation:suzhou:0"
+            ]
+          },
+          {
+            "day": 4,
+            "core_ids": [
+              "attraction:suzhou:1",
+              "attraction:suzhou:2"
+            ],
+            "alternative_ids": [
+              "attraction:suzhou:5"
+            ],
+            "restaurant_ids": [
+              "restaurant:suzhou:1",
+              "restaurant:suzhou:2"
+            ],
+            "lodging_ids": [
+              "accommodation:suzhou:0"
+            ]
+          },
+          {
+            "day": 5,
+            "core_ids": [
+              "attraction:suzhou:3"
+            ],
+            "alternative_ids": [
+              "attraction:suzhou:8"
+            ],
+            "restaurant_ids": [
+              "restaurant:suzhou:4",
+              "restaurant:suzhou:10"
+            ],
+            "lodging_ids": []
+          }
+        ]
+      ]
+    },
+    "rejected": [
+      {
+        "proposal": 1,
+        "reason": "unknown_or_wrong_place_type"
+      }
+    ]
+  },
+  "regional_alternative": {
+    "id": "4845f0a6ea01e9bc183285f8",
+    "source": "nearby_regions",
+    "days": [
+      {
+        "day": 1,
+        "core_ids": [
+          "attraction:suzhou:10"
+        ],
+        "alternative_ids": [
+          "attraction:suzhou:4",
+          "attraction:suzhou:7"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:suzhou:4",
+          "accommodation:suzhou:5"
+        ]
+      },
+      {
+        "day": 2,
+        "core_ids": [
+          "attraction:suzhou:4",
+          "attraction:suzhou:7"
+        ],
+        "alternative_ids": [
+          "attraction:suzhou:0",
+          "attraction:suzhou:9"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:suzhou:4",
+          "accommodation:suzhou:5"
+        ]
+      },
+      {
+        "day": 3,
+        "core_ids": [
+          "attraction:suzhou:0",
+          "attraction:suzhou:9"
+        ],
+        "alternative_ids": [
+          "attraction:suzhou:6",
+          "attraction:suzhou:5"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:suzhou:4",
+          "accommodation:suzhou:5"
+        ]
+      },
+      {
+        "day": 4,
+        "core_ids": [
+          "attraction:suzhou:6",
+          "attraction:suzhou:5"
+        ],
+        "alternative_ids": [
+          "attraction:suzhou:1",
+          "attraction:suzhou:2"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:suzhou:4",
+          "accommodation:suzhou:5"
+        ]
+      },
+      {
+        "day": 5,
+        "core_ids": [
+          "attraction:suzhou:1"
+        ],
+        "alternative_ids": [
+          "attraction:suzhou:2",
+          "attraction:suzhou:11"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": []
+      }
+    ],
+    "basis": "daily_visit_clusters_and_shared_lodging",
+    "goal_evidence": []
+  }
+}

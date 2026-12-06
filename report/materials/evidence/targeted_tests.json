@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-01",
+  "environment": "ShortTrip-P042 local Python 3.12 virtual environment",
+  "new_end_to_end_runs": false,
+  "modules": [
+    {
+      "command": "python -B -X utf8 -m unittest discover -s tests -p test_search_budget.py",
+      "run": 3,
+      "passed": 3,
+      "errors": 0,
+      "failures": 0,
+      "runner_seconds": 0.021
+    },
+    {
+      "command": "python -B -X utf8 -m unittest discover -s tests -p test_plan_assessment.py",
+      "run": 13,
+      "passed": 11,
+      "errors": 2,
+      "failures": 0,
+      "runner_seconds": 0.005,
+      "errored_tests": [
+        {"test": "test_disney_town_does_not_count_as_the_exact_resort", "exception": "FileNotFoundError", "missing_fixture": "result/experiments/P010_trip_world_snapshot/run_02/human_69/WORLD_FACTS.json"},
+        {"test": "test_relaxed_pace_uses_transfer_burden", "exception": "FileNotFoundError", "missing_fixture": "result/experiments/P010_trip_world_snapshot/run_02/four_day_appointment/WORLD_FACTS.json"}
+      ]
+    }
+  ]
+}

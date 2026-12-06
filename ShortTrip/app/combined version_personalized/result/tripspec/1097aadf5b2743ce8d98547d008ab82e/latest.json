@@ -1,0 +1,151 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "[当前位置苏州,目标位置南京,旅行人数1,旅行天数2] 我想去苏州旅行两天，能不能给我一个舒适游的规划",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "苏州",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置苏州",
+        "start": 1,
+        "end": 7
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 1,
+      "source": {
+        "type": "original_text",
+        "text": "旅行人数1",
+        "start": 15,
+        "end": 20
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "旅行天数2",
+        "start": 21,
+        "end": 26
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我想去苏州旅行两天",
+          "start": 28,
+          "end": 37
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "pace",
+      "label": "节奏",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "舒适游",
+      "source": {
+        "type": "original_text",
+        "text": "能不能给我一个舒适游的规划",
+        "start": 38,
+        "end": 51
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [
+    {
+      "code": "conflicting_values",
+      "field": "destination_city",
+      "message": "请确认目的地采用哪一项。",
+      "blocking": true,
+      "choices": [
+        {
+          "field": "destination_city",
+          "label": "目的地",
+          "operator": "eq",
+          "unit": null,
+          "scope": "total_trip",
+          "strength": "fact",
+          "value": "南京",
+          "source": {
+            "type": "original_text",
+            "text": "目标位置南京",
+            "start": 8,
+            "end": 14
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        },
+        {
+          "field": "destination_city",
+          "label": "目的地",
+          "operator": "eq",
+          "unit": null,
+          "scope": "total_trip",
+          "strength": "fact",
+          "value": "苏州",
+          "source": {
+            "type": "original_text",
+            "text": "去苏州",
+            "start": 30,
+            "end": 33
+          },
+          "additional_sources": [
+            {
+              "type": "original_text",
+              "text": "我想去苏州旅行两天",
+              "start": 28,
+              "end": 37
+            }
+          ],
+          "expected_action": "record"
+        }
+      ],
+      "id": "q1"
+    }
+  ],
+  "state": "needs_confirmation",
+  "ready": false,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.33182,
+    "usage": {
+      "prompt_tokens": 1402,
+      "completion_tokens": 282,
+      "total_tokens": 1684,
+      "prompt_cache_hit_tokens": 1152,
+      "prompt_cache_miss_tokens": 250
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "1097aadf5b2743ce8d98547d008ab82e"
+}

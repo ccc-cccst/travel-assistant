@@ -1,0 +1,124 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "当前位置北京。我和朋友两个人想去深圳玩3天，想吃嘉里的利宝阁，请给我们一个旅行规划。",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "北京",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置北京",
+        "start": 0,
+        "end": 6
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "深圳",
+      "source": {
+        "type": "original_text",
+        "text": "去深圳",
+        "start": 15,
+        "end": 18
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "想去深圳玩",
+          "start": 14,
+          "end": 19
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "两个人",
+        "start": 11,
+        "end": 14
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我和朋友两个人",
+          "start": 7,
+          "end": 14
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "玩3天",
+        "start": 18,
+        "end": 21
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "restaurant",
+      "label": "餐馆",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "嘉里的利宝阁",
+      "source": {
+        "type": "original_text",
+        "text": "想吃嘉里的利宝阁",
+        "start": 22,
+        "end": 30
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.07661,
+    "usage": {
+      "prompt_tokens": 1508,
+      "completion_tokens": 184,
+      "total_tokens": 1692,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 228
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "d56890c7ad7e44dea21f6dbde39e86de"
+}

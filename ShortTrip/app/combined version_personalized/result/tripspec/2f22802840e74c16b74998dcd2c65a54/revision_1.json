@@ -1,0 +1,172 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "当前位置成都。我们三个人想去北京玩2天，想去参观一些红色景点，请给我们一个旅行规划。",
+  "form": {
+    "start_date": "2026-11-22"
+  },
+  "items": [
+    {
+      "field": "start_date",
+      "label": "出发日期",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "2026-11-22",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "成都",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置成都",
+        "start": 0,
+        "end": 6
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "北京",
+      "source": {
+        "type": "original_text",
+        "text": "去北京",
+        "start": 13,
+        "end": 16
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "想去北京玩",
+          "start": 12,
+          "end": 17
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "三个人",
+        "start": 9,
+        "end": 12
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我们三个人",
+          "start": 7,
+          "end": 12
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "玩2天",
+        "start": 16,
+        "end": 19
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "experience_theme",
+      "label": "体验主题",
+      "operator": "include",
+      "unit": "attraction",
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "红色景点",
+      "source": {
+        "type": "original_text",
+        "text": "想去参观一些红色景点",
+        "start": 20,
+        "end": 30
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "unmapped",
+      "label": "待核实要求",
+      "operator": "unspecified",
+      "unit": "attraction",
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "红色景点",
+      "source": {
+        "type": "original_text",
+        "text": "想去参观一些红色景点",
+        "start": 20,
+        "end": 30
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [
+    {
+      "code": "unverified_requirement",
+      "field": "start_date",
+      "message": "请检查出发日期的来源或值。",
+      "blocking": true,
+      "id": "q1"
+    },
+    {
+      "code": "clarification",
+      "field": "budget",
+      "message": "未提及预算，需确认预算上限或倾向",
+      "blocking": true,
+      "id": "q2"
+    }
+  ],
+  "state": "needs_confirmation",
+  "ready": false,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 8.15004,
+    "usage": {
+      "completion_tokens": 341,
+      "prompt_tokens": 1308,
+      "total_tokens": 1649
+    },
+    "error": null,
+    "name": "qwen3.5-4b-q8"
+  },
+  "model_provider": "qwen",
+  "request_id": "2f22802840e74c16b74998dcd2c65a54"
+}

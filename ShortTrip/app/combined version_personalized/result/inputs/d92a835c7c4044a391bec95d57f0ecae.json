@@ -1,0 +1,204 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "我希望两个人从成都坐飞机到苏州，计划旅行5天。到苏州后主要交通以地铁为主，偏好苏州园林和当地美食，最好时间安排不要太紧凑, 期望入住大床房。预算10000元。",
+  "form": {
+    "budget": 10000,
+    "room_type": "大床房",
+    "profile": {
+      "pace": "舒缓",
+      "interests": [
+        "园林"
+      ],
+      "cuisines": [
+        "当地美食"
+      ]
+    },
+    "start_city": "成都",
+    "target_city": "苏州",
+    "days": 5,
+    "people_number": 2
+  },
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "成都",
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "苏州",
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 5,
+      "source": {
+        "type": "form",
+        "path": "days"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "budget",
+      "label": "预算上限",
+      "operator": "lte",
+      "unit": "CNY/group",
+      "scope": "total_trip",
+      "strength": "hard",
+      "value": 10000,
+      "source": {
+        "type": "form",
+        "path": "budget"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "room_type",
+      "label": "房型意向",
+      "operator": "record",
+      "unit": null,
+      "scope": "lodging",
+      "strength": "fact",
+      "value": "大床房",
+      "source": {
+        "type": "form",
+        "path": "room_type"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "pace",
+      "label": "节奏",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "local_experience",
+      "strength": "soft",
+      "value": "舒缓",
+      "source": {
+        "type": "form",
+        "path": "profile.pace"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "experience_theme",
+      "label": "体验主题",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "local_experience",
+      "strength": "soft",
+      "value": "园林",
+      "source": {
+        "type": "form",
+        "path": "profile.interests"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "cuisine",
+      "label": "菜系",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "food",
+      "strength": "soft",
+      "value": "当地美食",
+      "source": {
+        "type": "form",
+        "path": "profile.cuisines"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "intercity_mode",
+      "label": "城际交通方式",
+      "operator": "select",
+      "unit": null,
+      "scope": "outbound",
+      "strength": "hard",
+      "value": "飞机",
+      "source": {
+        "type": "original_text",
+        "text": "从成都坐飞机到苏州",
+        "start": 6,
+        "end": 15
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "local_mode",
+      "label": "市内交通方式",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "local_travel",
+      "strength": "soft",
+      "value": "地铁",
+      "source": {
+        "type": "original_text",
+        "text": "主要交通以地铁为主",
+        "start": 27,
+        "end": 36
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 0,
+    "elapsed_seconds": 0,
+    "usage": {},
+    "error": null,
+    "name": null
+  },
+  "request_id": "e561b74acf714ceeb2050dd5d74586df"
+}

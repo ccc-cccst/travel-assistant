@@ -1,0 +1,47 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "d7160f303f604e5d950a087d76e4aa47",
+  "incident_file": "result/incidents/d7160f303f604e5d950a087d76e4aa47.json",
+  "occurred_at": "2026-11-20T16:06:34.730939+00:00",
+  "error_code": "TRIP-INPUT-001",
+  "reason_code": "needs_confirmation",
+  "stage": "input",
+  "category": "input",
+  "message": "当前规划器还无法核验部分要求。请查看具体条目。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "evidence": {
+      "unsupported_requirements": [
+        {
+          "field": "trip_context",
+          "label": "旅行背景",
+          "operator": "eq",
+          "unit": null,
+          "scope": "total_trip",
+          "strength": "fact",
+          "value": "期间可能要开会",
+          "source": {
+            "type": "original_text",
+            "text": "期间可能要开会",
+            "start": 29,
+            "end": 36
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        }
+      ]
+    }
+  },
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L006"
+  ],
+  "signature": "88eac6b493d89cf5856f",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P024_sealed_planning_acceptance\\live_02\\easy_124\\program",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

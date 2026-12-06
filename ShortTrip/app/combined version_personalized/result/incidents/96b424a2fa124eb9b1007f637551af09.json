@@ -1,0 +1,30 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "96b424a2fa124eb9b1007f637551af09",
+  "incident_file": "result/incidents/96b424a2fa124eb9b1007f637551af09.json",
+  "occurred_at": "2026-11-19T14:35:21.538811+00:00",
+  "error_code": "TRIP-DATA-001",
+  "reason_code": "data_snapshot_unavailable",
+  "stage": "data_setup",
+  "category": "configuration",
+  "message": "旅行数据快照未能加载，暂时无法规划。请检查数据安装与路径。",
+  "diagnosis_status": "confirmed",
+  "evidence": {
+    "evidence": {
+      "exception_type": "ValueError",
+      "exception_detail": "Missing or unsafe profile file: data_integration\\dynamic_snapshot_v2.json"
+    }
+  },
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L004"
+  ],
+  "signature": "d940fd05c66361168001",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P003_missing_snapshot",
+  "review_status": "known_lesson",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

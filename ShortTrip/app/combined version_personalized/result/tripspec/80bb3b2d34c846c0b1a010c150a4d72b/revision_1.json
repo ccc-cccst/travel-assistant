@@ -1,0 +1,117 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "我目前在重庆，计划和我的朋友一起去成都旅行3天。并且希望住在璞丽精品酒店(成都中铁产业园凤凰山体育公园店)。请为我们制定一个旅行计划。",
+  "form": {},
+  "items": [
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "成都",
+      "source": {
+        "type": "original_text",
+        "text": "去成都",
+        "start": 16,
+        "end": 19
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "一起去成都旅行3天",
+          "start": 14,
+          "end": 23
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "重庆",
+      "source": {
+        "type": "original_text",
+        "text": "我目前在重庆",
+        "start": 0,
+        "end": 6
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "计划和我的朋友一起去成都旅行",
+        "start": 7,
+        "end": 21
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "一起去成都旅行3天",
+        "start": 14,
+        "end": 23
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "hotel",
+      "label": "酒店",
+      "operator": "select",
+      "unit": null,
+      "scope": "lodging",
+      "strength": "hard",
+      "value": "璞丽精品酒店(成都中铁产业园凤凰山体育公园店)",
+      "source": {
+        "type": "original_text",
+        "text": "希望住在璞丽精品酒店(成都中铁产业园凤凰山体育公园店)",
+        "start": 26,
+        "end": 53
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.37461,
+    "usage": {
+      "prompt_tokens": 1409,
+      "completion_tokens": 210,
+      "total_tokens": 1619,
+      "prompt_cache_hit_tokens": 1152,
+      "prompt_cache_miss_tokens": 257
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "80bb3b2d34c846c0b1a010c150a4d72b"
+}

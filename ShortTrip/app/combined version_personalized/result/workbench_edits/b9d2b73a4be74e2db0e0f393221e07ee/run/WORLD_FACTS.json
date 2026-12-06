@@ -1,0 +1,4840 @@
+{
+  "schema_version": "world_snapshot_v1",
+  "selection_policy": "confirmed_trip_v1",
+  "data": {
+    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+    "profile": "xiamen12_historical_v20_completion",
+    "source": "installed_snapshot",
+    "live_lookup": false
+  },
+  "request_id": "e8c542a5a37a4d73a0543c1eb06c50d9",
+  "request_revision": 1,
+  "origin": "南京",
+  "destination": "上海",
+  "days": 4,
+  "people": 2,
+  "requested_start_date": "2026-11-27",
+  "requested_return_date": "2026-11-30",
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "start_date",
+      "value": "2026-11-27",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      }
+    },
+    {
+      "id": "requirement-2",
+      "field": "people",
+      "value": 2,
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": "person",
+      "source": {
+        "type": "original_text",
+        "text": "两个人",
+        "start": 2,
+        "end": 5
+      }
+    },
+    {
+      "id": "requirement-3",
+      "field": "days",
+      "value": 4,
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": "day",
+      "source": {
+        "type": "original_text",
+        "text": "玩四天",
+        "start": 16,
+        "end": 19
+      }
+    },
+    {
+      "id": "requirement-4",
+      "field": "budget",
+      "value": 8000,
+      "strength": "hard",
+      "operator": "lte",
+      "scope": "total_trip",
+      "unit": "CNY/group",
+      "source": {
+        "type": "original_text",
+        "text": "总预算不超过8000元",
+        "start": 22,
+        "end": 33
+      }
+    },
+    {
+      "id": "requirement-5",
+      "field": "origin_city",
+      "value": "南京",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "original_text",
+        "text": "从南京坐高铁往返上海",
+        "start": 5,
+        "end": 15
+      }
+    },
+    {
+      "id": "requirement-6",
+      "field": "destination_city",
+      "value": "上海",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "original_text",
+        "text": "从南京坐高铁往返上海",
+        "start": 5,
+        "end": 15
+      }
+    },
+    {
+      "id": "requirement-7",
+      "field": "intercity_mode",
+      "value": "高铁",
+      "strength": "hard",
+      "operator": "select",
+      "scope": "round_trip",
+      "unit": null,
+      "source": {
+        "type": "original_text",
+        "text": "从南京坐高铁往返上海",
+        "start": 5,
+        "end": 15
+      }
+    },
+    {
+      "id": "requirement-8",
+      "field": "experience_theme",
+      "value": "博物馆",
+      "strength": "soft",
+      "operator": "prefer",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "original_text",
+        "text": "想逛博物馆",
+        "start": 34,
+        "end": 39
+      },
+      "open_experience": true,
+      "primary": false,
+      "maximize_matches": false
+    },
+    {
+      "id": "requirement-9",
+      "field": "cuisine",
+      "value": "本帮菜",
+      "strength": "soft",
+      "operator": "prefer",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "original_text",
+        "text": "品尝本帮菜",
+        "start": 40,
+        "end": 45
+      }
+    },
+    {
+      "id": "requirement-10",
+      "field": "appointment",
+      "value": {
+        "name": "上海博物馆",
+        "start_time": "15:00",
+        "duration_minutes": 60,
+        "day": 2
+      },
+      "strength": "hard",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "original_text",
+        "text": "第二天15:00到16:00预约参观上海博物馆，这个时段必须保留",
+        "start": 54,
+        "end": 86
+      }
+    }
+  ],
+  "place_groundings": [
+    {
+      "requirement_id": "requirement-10",
+      "status": "found",
+      "query": "上海博物馆",
+      "records": [
+        {
+          "id": "attraction:shanghai:9",
+          "kind": "attraction",
+          "name": "上海博物馆",
+          "city": "上海",
+          "aliases": [
+            {
+              "name": "Shanghai Museum",
+              "source_id": "369",
+              "source_row_index": 369,
+              "evidence": "same_native_source_id_and_selected_fields",
+              "native_name": "上海博物馆",
+              "native_id": "9",
+              "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+              "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+            }
+          ],
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 9,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "supplemental_sources": {},
+          "location": {
+            "lat": 31.234149,
+            "lon": 121.482358,
+            "basis": "snapshot_reference"
+          },
+          "routable_in_snapshot": true,
+          "planning_catalog": true,
+          "tags": {
+            "values": [
+              "博物馆/纪念馆"
+            ],
+            "source_field": "type",
+            "raw": "博物馆/纪念馆"
+          },
+          "opening": {
+            "status": "snapshot_reference",
+            "windows_minutes": [
+              [
+                540,
+                1020
+              ]
+            ],
+            "verified_for_date": false,
+            "reported_clock": {
+              "open": "09:00",
+              "close": "17:00"
+            },
+            "source_fields": [
+              "opentime",
+              "endtime"
+            ],
+            "observed_at": null,
+            "source_sha256": null
+          },
+          "price": {
+            "value": 0.0,
+            "currency": "CNY",
+            "unit": "per_person",
+            "status": "snapshot_reference",
+            "unit_basis": "benchmark_convention",
+            "source_status": "not_exposed_by_frozen_csv",
+            "source_context": null,
+            "usable_for_snapshot_budget": true,
+            "verified_for_date": false,
+            "inventory": "unknown"
+          },
+          "recommended_stay_hours": [
+            0.5,
+            1.0
+          ],
+          "benchmark_bed_count": null,
+          "missing_fields": []
+        }
+      ],
+      "visit": {
+        "day": 2,
+        "date": "2026-11-28",
+        "window_minutes": [
+          900,
+          960
+        ],
+        "window_status": "within_reference",
+        "verified_for_date": false
+      }
+    }
+  ],
+  "candidates": {
+    "attraction": [
+      {
+        "id": "attraction:shanghai:9",
+        "kind": "attraction",
+        "name": "上海博物馆",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Shanghai Museum",
+            "source_id": "369",
+            "source_row_index": 369,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "上海博物馆",
+            "native_id": "9",
+            "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+            "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+          "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 9,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.234149,
+          "lon": 121.482358,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "博物馆/纪念馆"
+          ],
+          "source_field": "type",
+          "raw": "博物馆/纪念馆"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              540,
+              1020
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:00",
+            "close": "17:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          1.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:shanghai:8",
+        "kind": "attraction",
+        "name": "上海天文馆",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Shanghai Planetarium",
+            "source_id": "368",
+            "source_row_index": 368,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "上海天文馆",
+            "native_id": "8",
+            "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+            "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+          "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.918563,
+          "lon": 121.932414,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "博物馆/纪念馆"
+          ],
+          "source_field": "type",
+          "raw": "博物馆/纪念馆"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              570,
+              960
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:30",
+            "close": "16:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.5,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:shanghai:22",
+        "kind": "attraction",
+        "name": "上海自然博物馆",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Shanghai Natural History Museum",
+            "source_id": "382",
+            "source_row_index": 382,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "上海自然博物馆",
+            "native_id": "22",
+            "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+            "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+          "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 22,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.241221,
+          "lon": 121.469143,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "博物馆/纪念馆"
+          ],
+          "source_field": "type",
+          "raw": "博物馆/纪念馆"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              540,
+              1020
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:00",
+            "close": "17:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          1.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:shanghai:36",
+        "kind": "attraction",
+        "name": "上海汽车博物馆",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Shanghai Auto Museum",
+            "source_id": "396",
+            "source_row_index": 396,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "上海汽车博物馆",
+            "native_id": "36",
+            "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+            "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+          "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 36,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.284695,
+          "lon": 121.1767,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "博物馆/纪念馆"
+          ],
+          "source_field": "type",
+          "raw": "博物馆/纪念馆"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              570,
+              990
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:30",
+            "close": "16:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 55.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.0,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:shanghai:38",
+        "kind": "attraction",
+        "name": "中国航海博物馆",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "China Maritime Museum",
+            "source_id": "398",
+            "source_row_index": 398,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "中国航海博物馆",
+            "native_id": "38",
+            "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+            "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+          "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 38,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.902445,
+          "lon": 121.926006,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "博物馆/纪念馆"
+          ],
+          "source_field": "type",
+          "raw": "博物馆/纪念馆"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              570,
+              960
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:30",
+            "close": "16:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 27.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.5,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:shanghai:45",
+        "kind": "attraction",
+        "name": "上海电影博物馆",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Shanghai Film Museum",
+            "source_id": "405",
+            "source_row_index": 405,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "上海电影博物馆",
+            "native_id": "45",
+            "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+            "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+          "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 45,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.192501,
+          "lon": 121.444536,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "博物馆/纪念馆"
+          ],
+          "source_field": "type",
+          "raw": "博物馆/纪念馆"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              570,
+              990
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:30",
+            "close": "16:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 60.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.5,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:shanghai:47",
+        "kind": "attraction",
+        "name": "世博会博物馆",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "World Expo Museum",
+            "source_id": "407",
+            "source_row_index": 407,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "世博会博物馆",
+            "native_id": "47",
+            "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+            "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+          "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 47,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.200189,
+          "lon": 121.488325,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "博物馆/纪念馆"
+          ],
+          "source_field": "type",
+          "raw": "博物馆/纪念馆"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              540,
+              1020
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:00",
+            "close": "17:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.5,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:shanghai:54",
+        "kind": "attraction",
+        "name": "震旦博物馆",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Aurora Museum",
+            "source_id": "414",
+            "source_row_index": 414,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "震旦博物馆",
+            "native_id": "54",
+            "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+            "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+          "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 54,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.240324,
+          "lon": 121.506166,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "博物馆/纪念馆"
+          ],
+          "source_field": "type",
+          "raw": "博物馆/纪念馆"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              600,
+              1020
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:00",
+            "close": "17:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 60.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:shanghai:57",
+        "kind": "attraction",
+        "name": "上海玻璃博物馆",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Shanghai Glass Museum",
+            "source_id": "417",
+            "source_row_index": 417,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "上海玻璃博物馆",
+            "native_id": "57",
+            "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+            "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+          "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 57,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.349786,
+          "lon": 121.478542,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "博物馆/纪念馆"
+          ],
+          "source_field": "type",
+          "raw": "博物馆/纪念馆"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              600,
+              1020
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:00",
+            "close": "17:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 80.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.5,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:shanghai:58",
+        "kind": "attraction",
+        "name": "上海四行仓库抗战纪念馆",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Shanghai Sihang Warehouse Anti-Japanese War Memorial Hall",
+            "source_id": "418",
+            "source_row_index": 418,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "上海四行仓库抗战纪念馆",
+            "native_id": "58",
+            "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+            "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+          "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 58,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.246263,
+          "lon": 121.477852,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "博物馆/纪念馆"
+          ],
+          "source_field": "type",
+          "raw": "博物馆/纪念馆"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              540,
+              720
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:00",
+            "close": "12:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:shanghai:59",
+        "kind": "attraction",
+        "name": "上海博物馆(东馆)",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Shanghai Museum (East Hall)",
+            "source_id": "419",
+            "source_row_index": 419,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "上海博物馆(东馆)",
+            "native_id": "59",
+            "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+            "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+          "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 59,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.225454,
+          "lon": 121.544678,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "博物馆/纪念馆"
+          ],
+          "source_field": "type",
+          "raw": "博物馆/纪念馆"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              600,
+              1080
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:00",
+            "close": "18:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:shanghai:63",
+        "kind": "attraction",
+        "name": "上海观复博物馆",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Shanghai Guanfu Museum",
+            "source_id": "423",
+            "source_row_index": 423,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "上海观复博物馆",
+            "native_id": "63",
+            "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+            "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+          "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 63,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.23925,
+          "lon": 121.512312,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "博物馆/纪念馆"
+          ],
+          "source_field": "type",
+          "raw": "博物馆/纪念馆"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              600,
+              1020
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:00",
+            "close": "17:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 88.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.5,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      }
+    ],
+    "restaurant": [
+      {
+        "id": "restaurant:shanghai:4",
+        "kind": "restaurant",
+        "name": "上海王宝和大酒店·上海餐厅",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Shanghai Wang Bao He Grand Hotel · Shanghai Restaurant",
+            "source_id": "488",
+            "source_row_index": 488,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "上海王宝和大酒店·上海餐厅",
+            "native_id": "4",
+            "source_zh_sha256": "a9ef7c3dcd791f9c679928f5db055cc1472ca6e7c6419f3d539768361d57cc2a",
+            "source_en_sha256": "598e68485e7ad1f202f56083f9094b9215c19b5f30ed6954068b0580e49b5e8e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+          "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.2346516,
+          "lon": 121.4804362,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "本帮菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "本帮菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 290.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:shanghai:5",
+        "kind": "restaurant",
+        "name": "人和馆(肇嘉浜路店)",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Renhe Hall (Zhaojiabang Road Branch)",
+            "source_id": "489",
+            "source_row_index": 489,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "人和馆(肇嘉浜路店)",
+            "native_id": "5",
+            "source_zh_sha256": "a9ef7c3dcd791f9c679928f5db055cc1472ca6e7c6419f3d539768361d57cc2a",
+            "source_en_sha256": "598e68485e7ad1f202f56083f9094b9215c19b5f30ed6954068b0580e49b5e8e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+          "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.2017634,
+          "lon": 121.45806,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "本帮菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "本帮菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 203.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:shanghai:15",
+        "kind": "restaurant",
+        "name": "爱玲EILEEN(环球金融中心店)",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "EILEEN (Global Financial Center Branch)",
+            "source_id": "499",
+            "source_row_index": 499,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "爱玲EILEEN(环球金融中心店)",
+            "native_id": "15",
+            "source_zh_sha256": "a9ef7c3dcd791f9c679928f5db055cc1472ca6e7c6419f3d539768361d57cc2a",
+            "source_en_sha256": "598e68485e7ad1f202f56083f9094b9215c19b5f30ed6954068b0580e49b5e8e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+          "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 15,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.2350756,
+          "lon": 121.5079698,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "本帮菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "本帮菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 298.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:shanghai:20",
+        "kind": "restaurant",
+        "name": "福1039",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Fu 1039",
+            "source_id": "504",
+            "source_row_index": 504,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "福1039",
+            "native_id": "20",
+            "source_zh_sha256": "a9ef7c3dcd791f9c679928f5db055cc1472ca6e7c6419f3d539768361d57cc2a",
+            "source_en_sha256": "598e68485e7ad1f202f56083f9094b9215c19b5f30ed6954068b0580e49b5e8e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+          "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 20,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.2185044,
+          "lon": 121.4296479,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "本帮菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "本帮菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1380
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "23:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 431.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:shanghai:28",
+        "kind": "restaurant",
+        "name": "上海老饭店(豫园店)",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Shanghai Old Restaurant (Yuyuan Branch)",
+            "source_id": "512",
+            "source_row_index": 512,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "上海老饭店(豫园店)",
+            "native_id": "28",
+            "source_zh_sha256": "a9ef7c3dcd791f9c679928f5db055cc1472ca6e7c6419f3d539768361d57cc2a",
+            "source_en_sha256": "598e68485e7ad1f202f56083f9094b9215c19b5f30ed6954068b0580e49b5e8e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+          "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 28,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.2276406,
+          "lon": 121.4906449,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "本帮菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "本帮菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1230
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "20:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 234.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:shanghai:30",
+        "kind": "restaurant",
+        "name": "福1015(愚园路店)",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Fu 1015 (Yuyuan Road Branch)",
+            "source_id": "514",
+            "source_row_index": 514,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "福1015(愚园路店)",
+            "native_id": "30",
+            "source_zh_sha256": "a9ef7c3dcd791f9c679928f5db055cc1472ca6e7c6419f3d539768361d57cc2a",
+            "source_en_sha256": "598e68485e7ad1f202f56083f9094b9215c19b5f30ed6954068b0580e49b5e8e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+          "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 30,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.2187486,
+          "lon": 121.4300398,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "本帮菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "本帮菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 1200.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:shanghai:31",
+        "kind": "restaurant",
+        "name": "上海松江广富林宰相府酒店·怡园",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Shanghai Songjiang Guangfulin Prime Minister's Mansion Hotel · Yiyuan Garden",
+            "source_id": "515",
+            "source_row_index": 515,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "上海松江广富林宰相府酒店·怡园",
+            "native_id": "31",
+            "source_zh_sha256": "a9ef7c3dcd791f9c679928f5db055cc1472ca6e7c6419f3d539768361d57cc2a",
+            "source_en_sha256": "598e68485e7ad1f202f56083f9094b9215c19b5f30ed6954068b0580e49b5e8e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+          "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 31,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.0592732,
+          "lon": 121.197122,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "本帮菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "本帮菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1230
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "20:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 192.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:shanghai:36",
+        "kind": "restaurant",
+        "name": "上海和平饭店·龙凤厅",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Shanghai Peace Hotel Dragon and Phoenix Hall",
+            "source_id": "519",
+            "source_row_index": 519,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "上海和平饭店·龙凤厅",
+            "native_id": "36",
+            "source_zh_sha256": "a9ef7c3dcd791f9c679928f5db055cc1472ca6e7c6419f3d539768361d57cc2a",
+            "source_en_sha256": "598e68485e7ad1f202f56083f9094b9215c19b5f30ed6954068b0580e49b5e8e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+          "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 36,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.2390168,
+          "lon": 121.4894556,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "本帮菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "本帮菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 674.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:shanghai:37",
+        "kind": "restaurant",
+        "name": "舜记餐厅(陕西南路店)",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Shun Ji Restaurant (Shaanxi South Road Branch)",
+            "source_id": "520",
+            "source_row_index": 520,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "舜记餐厅(陕西南路店)",
+            "native_id": "37",
+            "source_zh_sha256": "a9ef7c3dcd791f9c679928f5db055cc1472ca6e7c6419f3d539768361d57cc2a",
+            "source_en_sha256": "598e68485e7ad1f202f56083f9094b9215c19b5f30ed6954068b0580e49b5e8e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+          "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 37,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.2228426,
+          "lon": 121.4571434,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "本帮菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "本帮菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 256.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:shanghai:44",
+        "kind": "restaurant",
+        "name": "上海金茂君悦大酒店·金茂俱乐部Club Jin Mao",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Shanghai Jinmao Grand Hyatt Hotel - Club Jin Mao",
+            "source_id": "527",
+            "source_row_index": 527,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "上海金茂君悦大酒店·金茂俱乐部Club Jin Mao",
+            "native_id": "44",
+            "source_zh_sha256": "a9ef7c3dcd791f9c679928f5db055cc1472ca6e7c6419f3d539768361d57cc2a",
+            "source_en_sha256": "598e68485e7ad1f202f56083f9094b9215c19b5f30ed6954068b0580e49b5e8e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+          "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 44,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.2351878,
+          "lon": 121.5059001,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "本帮菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "本帮菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 777.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:shanghai:46",
+        "kind": "restaurant",
+        "name": "福1088",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Fu 1088",
+            "source_id": "529",
+            "source_row_index": 529,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "福1088",
+            "native_id": "46",
+            "source_zh_sha256": "a9ef7c3dcd791f9c679928f5db055cc1472ca6e7c6419f3d539768361d57cc2a",
+            "source_en_sha256": "598e68485e7ad1f202f56083f9094b9215c19b5f30ed6954068b0580e49b5e8e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+          "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 46,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.221592,
+          "lon": 121.4358607,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "本帮菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "本帮菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1380
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "23:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 647.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:shanghai:61",
+        "kind": "restaurant",
+        "name": "御延公馆·上海菜(南京东路店)",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Imperial Residence · Shanghai Cuisine (Nanjing East Road Branch)",
+            "source_id": "543",
+            "source_row_index": 543,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "御延公馆·上海菜(南京东路店)",
+            "native_id": "61",
+            "source_zh_sha256": "a9ef7c3dcd791f9c679928f5db055cc1472ca6e7c6419f3d539768361d57cc2a",
+            "source_en_sha256": "598e68485e7ad1f202f56083f9094b9215c19b5f30ed6954068b0580e49b5e8e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+          "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 61,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.237148,
+          "lon": 121.4844762,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "本帮菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "本帮菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 145.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      }
+    ],
+    "accommodation": [
+      {
+        "id": "accommodation:shanghai:0",
+        "kind": "accommodation",
+        "name": "上海静安昆仑大酒店",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "The Kunlun Jing An",
+            "source_id": "403",
+            "source_row_index": 403,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "上海静安昆仑大酒店",
+            "native_id": "0",
+            "source_zh_sha256": "14ebeffe075efb2d0ba060837a73ddde997bf8afad7e79d9cf0ed4a9be47df6f",
+            "source_en_sha256": "d5a3113586955947461ed5581d017412a3ea3c4d37640431a15fa0961143354c"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+          "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.219309,
+          "lon": 121.445302,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "桑拿"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "桑拿"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 939.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:shanghai:1",
+        "kind": "accommodation",
+        "name": "上海陆家嘴世博中心亚朵S酒店",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Atour S Hotel  Expo Center Lujiazui Shanghai",
+            "source_id": "404",
+            "source_row_index": 404,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "上海陆家嘴世博中心亚朵S酒店",
+            "native_id": "1",
+            "source_zh_sha256": "14ebeffe075efb2d0ba060837a73ddde997bf8afad7e79d9cf0ed4a9be47df6f",
+            "source_en_sha256": "d5a3113586955947461ed5581d017412a3ea3c4d37640431a15fa0961143354c"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+          "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.195052,
+          "lon": 121.506961,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 737.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:shanghai:2",
+        "kind": "accommodation",
+        "name": "上海国际旅游度假区荷逸唐酒店",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Heyitang Hotel Shanghai International Tourism Resort",
+            "source_id": "405",
+            "source_row_index": 405,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "上海国际旅游度假区荷逸唐酒店",
+            "native_id": "2",
+            "source_zh_sha256": "14ebeffe075efb2d0ba060837a73ddde997bf8afad7e79d9cf0ed4a9be47df6f",
+            "source_en_sha256": "d5a3113586955947461ed5581d017412a3ea3c4d37640431a15fa0961143354c"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+          "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.053546,
+          "lon": 121.764439,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 437.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:shanghai:3",
+        "kind": "accommodation",
+        "name": "美豪丽致酒店(上海徐家汇衡山路店)",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Lestie Hotel  Hengshan Road, Xujiahui, Shanghai",
+            "source_id": "406",
+            "source_row_index": 406,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "美豪丽致酒店(上海徐家汇衡山路店)",
+            "native_id": "3",
+            "source_zh_sha256": "14ebeffe075efb2d0ba060837a73ddde997bf8afad7e79d9cf0ed4a9be47df6f",
+            "source_en_sha256": "d5a3113586955947461ed5581d017412a3ea3c4d37640431a15fa0961143354c"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+          "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.200012,
+          "lon": 121.444359,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "管家服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "管家服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 615.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:shanghai:4",
+        "kind": "accommodation",
+        "name": "上海南郊宾馆",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Nanjiao Hotel Shanghai",
+            "source_id": "407",
+            "source_row_index": 407,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "上海南郊宾馆",
+            "native_id": "4",
+            "source_zh_sha256": "14ebeffe075efb2d0ba060837a73ddde997bf8afad7e79d9cf0ed4a9be47df6f",
+            "source_en_sha256": "d5a3113586955947461ed5581d017412a3ea3c4d37640431a15fa0961143354c"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+          "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.925194,
+          "lon": 121.483624,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "泳池"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "泳池"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 522.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:shanghai:5",
+        "kind": "accommodation",
+        "name": "上海柏思特酒店",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Shanghai Best Boutique Hotel",
+            "source_id": "408",
+            "source_row_index": 408,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "上海柏思特酒店",
+            "native_id": "5",
+            "source_zh_sha256": "14ebeffe075efb2d0ba060837a73ddde997bf8afad7e79d9cf0ed4a9be47df6f",
+            "source_en_sha256": "d5a3113586955947461ed5581d017412a3ea3c4d37640431a15fa0961143354c"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+          "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.096668,
+          "lon": 121.709423,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 382.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:shanghai:6",
+        "kind": "accommodation",
+        "name": "桔子水晶上海虹桥枢纽国展中心酒店",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Crystal Orange Hotel (Shanghai Hongqiao Hub International Exhibition Center)",
+            "source_id": "409",
+            "source_row_index": 409,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "桔子水晶上海虹桥枢纽国展中心酒店",
+            "native_id": "6",
+            "source_zh_sha256": "14ebeffe075efb2d0ba060837a73ddde997bf8afad7e79d9cf0ed4a9be47df6f",
+            "source_en_sha256": "d5a3113586955947461ed5581d017412a3ea3c4d37640431a15fa0961143354c"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+          "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.207133,
+          "lon": 121.297587,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 567.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:shanghai:7",
+        "kind": "accommodation",
+        "name": "麦新格国际酒店(上海国际旅游度假区店周浦地铁站店)",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Maixinge International Hotel (Shanghai International Tourism Resort, Zhoupu Metro Station )",
+            "source_id": "410",
+            "source_row_index": 410,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "麦新格国际酒店(上海国际旅游度假区店周浦地铁站店)",
+            "native_id": "7",
+            "source_zh_sha256": "14ebeffe075efb2d0ba060837a73ddde997bf8afad7e79d9cf0ed4a9be47df6f",
+            "source_en_sha256": "d5a3113586955947461ed5581d017412a3ea3c4d37640431a15fa0961143354c"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+          "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.118551,
+          "lon": 121.571871,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 508.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:shanghai:8",
+        "kind": "accommodation",
+        "name": "上海蓝天宾馆",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Lantian Hotel",
+            "source_id": "411",
+            "source_row_index": 411,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "上海蓝天宾馆",
+            "native_id": "8",
+            "source_zh_sha256": "14ebeffe075efb2d0ba060837a73ddde997bf8afad7e79d9cf0ed4a9be47df6f",
+            "source_en_sha256": "d5a3113586955947461ed5581d017412a3ea3c4d37640431a15fa0961143354c"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+          "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.298842,
+          "lon": 121.516814,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "行政酒廊"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "行政酒廊"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 613.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:shanghai:9",
+        "kind": "accommodation",
+        "name": "桔子水晶上海外滩豫园酒店",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Crystal Orange Hotel",
+            "source_id": "412",
+            "source_row_index": 412,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "桔子水晶上海外滩豫园酒店",
+            "native_id": "9",
+            "source_zh_sha256": "14ebeffe075efb2d0ba060837a73ddde997bf8afad7e79d9cf0ed4a9be47df6f",
+            "source_en_sha256": "d5a3113586955947461ed5581d017412a3ea3c4d37640431a15fa0961143354c"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+          "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 9,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.229024,
+          "lon": 121.49172,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "SPA"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "SPA"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 660.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:shanghai:10",
+        "kind": "accommodation",
+        "name": "桔子酒店(上海浦东国际旅游度假区崇溪路店)",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Orange Hotel (Chongxi Road Branch, Pudong International Tourism Resort, Shanghai)",
+            "source_id": "413",
+            "source_row_index": 413,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "桔子酒店(上海浦东国际旅游度假区崇溪路店)",
+            "native_id": "10",
+            "source_zh_sha256": "14ebeffe075efb2d0ba060837a73ddde997bf8afad7e79d9cf0ed4a9be47df6f",
+            "source_en_sha256": "d5a3113586955947461ed5581d017412a3ea3c4d37640431a15fa0961143354c"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+          "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.108818,
+          "lon": 121.712545,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "家庭房"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "家庭房"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 462.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:shanghai:11",
+        "kind": "accommodation",
+        "name": "上海浦东主题乐园万信酒店",
+        "city": "上海",
+        "aliases": [
+          {
+            "name": "Wassim Hotel (Shanghai Pudong Theme Park)",
+            "source_id": "414",
+            "source_row_index": 414,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "上海浦东主题乐园万信酒店",
+            "native_id": "11",
+            "source_zh_sha256": "14ebeffe075efb2d0ba060837a73ddde997bf8afad7e79d9cf0ed4a9be47df6f",
+            "source_en_sha256": "d5a3113586955947461ed5581d017412a3ea3c4d37640431a15fa0961143354c"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+          "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 11,
+          "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.169345,
+          "lon": 121.686398,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "泳池"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "泳池"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 469.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      }
+    ]
+  },
+  "coverage": {
+    "attraction": {
+      "discoverable": 360,
+      "planning_catalog": 360,
+      "matched": 360,
+      "returned": 12
+    },
+    "restaurant": {
+      "discoverable": 484,
+      "planning_catalog": 484,
+      "matched": 484,
+      "returned": 12
+    },
+    "accommodation": {
+      "discoverable": 403,
+      "planning_catalog": 403,
+      "matched": 403,
+      "returned": 12
+    }
+  },
+  "intercity": {
+    "outbound": [
+      {
+        "origin": "南京",
+        "destination": "上海",
+        "requested_date": "2026-11-27",
+        "status": "evidence_found",
+        "counts": {
+          "snapshot_records": 286,
+          "dated_observations": 0,
+          "conditional_records": 3,
+          "other_references": 3,
+          "snapshot_records_before_restrictions": 417
+        },
+        "records": [
+          {
+            "id": "南京:上海:train:29:G7029",
+            "mode": "train",
+            "service": "G7029",
+            "train_type": "高铁",
+            "from": "南京站",
+            "to": "上海站",
+            "departure": "05:36",
+            "arrival": "07:30",
+            "source_duration_hours": 1.9,
+            "duration_minutes": 114,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_上海.json",
+              "sha256": "7e49a3755e3f4b76542583737e2339d4c877c3d1ef2790894ff2906ab09f2bf1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G7029",
+                "From": "南京站",
+                "To": "上海站",
+                "BeginTime": "05:36"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:上海:train:32:G7031",
+            "mode": "train",
+            "service": "G7031",
+            "train_type": "高铁",
+            "from": "南京站",
+            "to": "上海西站",
+            "departure": "06:00",
+            "arrival": "07:50",
+            "source_duration_hours": 1.83,
+            "duration_minutes": 110,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_上海.json",
+              "sha256": "7e49a3755e3f4b76542583737e2339d4c877c3d1ef2790894ff2906ab09f2bf1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G7031",
+                "From": "南京站",
+                "To": "上海西站",
+                "BeginTime": "06:00"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:上海:train:33:G7101",
+            "mode": "train",
+            "service": "G7101",
+            "train_type": "高铁",
+            "from": "南京站",
+            "to": "上海虹桥站",
+            "departure": "06:09",
+            "arrival": "08:19",
+            "source_duration_hours": 2.17,
+            "duration_minutes": 130,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_上海.json",
+              "sha256": "7e49a3755e3f4b76542583737e2339d4c877c3d1ef2790894ff2906ab09f2bf1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G7101",
+                "From": "南京站",
+                "To": "上海虹桥站",
+                "BeginTime": "06:09"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:上海:train:34:G7073",
+            "mode": "train",
+            "service": "G7073",
+            "train_type": "高铁",
+            "from": "南京南站",
+            "to": "上海站",
+            "departure": "06:19",
+            "arrival": "08:55",
+            "source_duration_hours": 2.6,
+            "duration_minutes": 156,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_上海.json",
+              "sha256": "7e49a3755e3f4b76542583737e2339d4c877c3d1ef2790894ff2906ab09f2bf1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G7073",
+                "From": "南京南站",
+                "To": "上海站",
+                "BeginTime": "06:19"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:上海:train:35:G7179",
+            "mode": "train",
+            "service": "G7179",
+            "train_type": "高铁",
+            "from": "南京南站",
+            "to": "上海虹桥站",
+            "departure": "06:20",
+            "arrival": "07:58",
+            "source_duration_hours": 1.63,
+            "duration_minutes": 98,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_上海.json",
+              "sha256": "7e49a3755e3f4b76542583737e2339d4c877c3d1ef2790894ff2906ab09f2bf1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G7179",
+                "From": "南京南站",
+                "To": "上海虹桥站",
+                "BeginTime": "06:20"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:上海:train:36:G7035",
+            "mode": "train",
+            "service": "G7035",
+            "train_type": "高铁",
+            "from": "南京站",
+            "to": "上海站",
+            "departure": "06:31",
+            "arrival": "08:35",
+            "source_duration_hours": 2.07,
+            "duration_minutes": 124,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_上海.json",
+              "sha256": "7e49a3755e3f4b76542583737e2339d4c877c3d1ef2790894ff2906ab09f2bf1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G7035",
+                "From": "南京站",
+                "To": "上海站",
+                "BeginTime": "06:31"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:上海:train:38:G7037",
+            "mode": "train",
+            "service": "G7037",
+            "train_type": "高铁",
+            "from": "南京南站",
+            "to": "上海站",
+            "departure": "06:42",
+            "arrival": "08:59",
+            "source_duration_hours": 2.2800000000000002,
+            "duration_minutes": 137,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_上海.json",
+              "sha256": "7e49a3755e3f4b76542583737e2339d4c877c3d1ef2790894ff2906ab09f2bf1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G7037",
+                "From": "南京南站",
+                "To": "上海站",
+                "BeginTime": "06:42"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:上海:train:40:G7001",
+            "mode": "train",
+            "service": "G7001",
+            "train_type": "高铁",
+            "from": "南京站",
+            "to": "上海站",
+            "departure": "07:00",
+            "arrival": "08:39",
+            "source_duration_hours": 1.65,
+            "duration_minutes": 99,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_上海.json",
+              "sha256": "7e49a3755e3f4b76542583737e2339d4c877c3d1ef2790894ff2906ab09f2bf1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G7001",
+                "From": "南京站",
+                "To": "上海站",
+                "BeginTime": "07:00"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:上海:train:41:G1509",
+            "mode": "train",
+            "service": "G1509",
+            "train_type": "高铁",
+            "from": "南京南站",
+            "to": "上海虹桥站",
+            "departure": "07:00",
+            "arrival": "08:35",
+            "source_duration_hours": 1.58,
+            "duration_minutes": 95,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_上海.json",
+              "sha256": "7e49a3755e3f4b76542583737e2339d4c877c3d1ef2790894ff2906ab09f2bf1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1509",
+                "From": "南京南站",
+                "To": "上海虹桥站",
+                "BeginTime": "07:00"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:上海:train:42:G7135",
+            "mode": "train",
+            "service": "G7135",
+            "train_type": "高铁",
+            "from": "南京南站",
+            "to": "上海虹桥站",
+            "departure": "07:08",
+            "arrival": "09:20",
+            "source_duration_hours": 2.2,
+            "duration_minutes": 132,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_上海.json",
+              "sha256": "7e49a3755e3f4b76542583737e2339d4c877c3d1ef2790894ff2906ab09f2bf1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G7135",
+                "From": "南京南站",
+                "To": "上海虹桥站",
+                "BeginTime": "07:08"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:上海:train:43:G7043",
+            "mode": "train",
+            "service": "G7043",
+            "train_type": "高铁",
+            "from": "南京南站",
+            "to": "上海站",
+            "departure": "07:09",
+            "arrival": "09:36",
+            "source_duration_hours": 2.45,
+            "duration_minutes": 147,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_上海.json",
+              "sha256": "7e49a3755e3f4b76542583737e2339d4c877c3d1ef2790894ff2906ab09f2bf1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G7043",
+                "From": "南京南站",
+                "To": "上海站",
+                "BeginTime": "07:09"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:上海:train:44:G7039",
+            "mode": "train",
+            "service": "G7039",
+            "train_type": "高铁",
+            "from": "南京站",
+            "to": "上海站",
+            "departure": "07:10",
+            "arrival": "09:15",
+            "source_duration_hours": 2.08,
+            "duration_minutes": 125,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_上海.json",
+              "sha256": "7e49a3755e3f4b76542583737e2339d4c877c3d1ef2790894ff2906ab09f2bf1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G7039",
+                "From": "南京站",
+                "To": "上海站",
+                "BeginTime": "07:10"
+              }
+            },
+            "extra_evidence": {}
+          }
+        ],
+        "dated_observations": [],
+        "conditional_records": [
+          {
+            "mode": "train",
+            "name": "1461",
+            "data": {
+              "TrainID": "1461",
+              "TrainType": "快速",
+              "From": "南京站",
+              "To": "上海站",
+              "BeginTime": "03:04",
+              "EndTime": "06:45",
+              "Duration": 3.8200000000000003,
+              "Cost": null
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_上海.json",
+              "sha256": "7e49a3755e3f4b76542583737e2339d4c877c3d1ef2790894ff2906ab09f2bf1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "Y464",
+            "data": {
+              "TrainID": "Y464",
+              "TrainType": "旅游列车",
+              "From": "南京站",
+              "To": "上海南站",
+              "BeginTime": "05:42",
+              "EndTime": "11:14",
+              "Duration": 5.82,
+              "Cost": null
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_上海.json",
+              "sha256": "7e49a3755e3f4b76542583737e2339d4c877c3d1ef2790894ff2906ab09f2bf1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "Y31",
+            "data": {
+              "TrainID": "Y31",
+              "TrainType": "旅游列车",
+              "From": "南京站",
+              "To": "上海站",
+              "BeginTime": "08:28",
+              "EndTime": "14:20",
+              "Duration": 5.87,
+              "Cost": null
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_上海.json",
+              "sha256": "7e49a3755e3f4b76542583737e2339d4c877c3d1ef2790894ff2906ab09f2bf1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          }
+        ],
+        "other_references": [
+          {
+            "mode": "train",
+            "name": "1461",
+            "from": "南京站",
+            "to": "上海站",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "Y464",
+            "from": "南京站",
+            "to": "上海南站",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "Y31",
+            "from": "南京站",
+            "to": "上海站",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          }
+        ],
+        "errors": [],
+        "current_availability": "unknown"
+      }
+    ],
+    "return": [
+      {
+        "origin": "上海",
+        "destination": "南京",
+        "requested_date": "2026-11-30",
+        "status": "evidence_found",
+        "counts": {
+          "snapshot_records": 273,
+          "dated_observations": 0,
+          "conditional_records": 2,
+          "other_references": 2,
+          "snapshot_records_before_restrictions": 399
+        },
+        "records": [
+          {
+            "id": "上海:南京:train:0:G7032",
+            "mode": "train",
+            "service": "G7032",
+            "train_type": "高铁",
+            "from": "上海站",
+            "to": "南京站",
+            "departure": "05:46",
+            "arrival": "07:39",
+            "source_duration_hours": 1.88,
+            "duration_minutes": 113,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_南京.json",
+              "sha256": "8faab5437587973646c6d8499b37431326ba9b1f519651e3387cded3113dd8fe",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G7032",
+                "From": "上海站",
+                "To": "南京站",
+                "BeginTime": "05:46"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:南京:train:1:G1786",
+            "mode": "train",
+            "service": "G1786",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "南京南站",
+            "departure": "06:00",
+            "arrival": "07:29",
+            "source_duration_hours": 1.48,
+            "duration_minutes": 89,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_南京.json",
+              "sha256": "8faab5437587973646c6d8499b37431326ba9b1f519651e3387cded3113dd8fe",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1786",
+                "From": "上海虹桥站",
+                "To": "南京南站",
+                "BeginTime": "06:00"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:南京:train:2:G1787",
+            "mode": "train",
+            "service": "G1787",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "南京南站",
+            "departure": "06:00",
+            "arrival": "07:29",
+            "source_duration_hours": 1.48,
+            "duration_minutes": 89,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_南京.json",
+              "sha256": "8faab5437587973646c6d8499b37431326ba9b1f519651e3387cded3113dd8fe",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1787",
+                "From": "上海虹桥站",
+                "To": "南京南站",
+                "BeginTime": "06:00"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:南京:train:3:G3124",
+            "mode": "train",
+            "service": "G3124",
+            "train_type": "高铁",
+            "from": "上海站",
+            "to": "南京南站",
+            "departure": "06:06",
+            "arrival": "08:13",
+            "source_duration_hours": 2.12,
+            "duration_minutes": 127,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_南京.json",
+              "sha256": "8faab5437587973646c6d8499b37431326ba9b1f519651e3387cded3113dd8fe",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G3124",
+                "From": "上海站",
+                "To": "南京南站",
+                "BeginTime": "06:06"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:南京:train:4:G3125",
+            "mode": "train",
+            "service": "G3125",
+            "train_type": "高铁",
+            "from": "上海站",
+            "to": "南京南站",
+            "departure": "06:06",
+            "arrival": "08:13",
+            "source_duration_hours": 2.12,
+            "duration_minutes": 127,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_南京.json",
+              "sha256": "8faab5437587973646c6d8499b37431326ba9b1f519651e3387cded3113dd8fe",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G3125",
+                "From": "上海站",
+                "To": "南京南站",
+                "BeginTime": "06:06"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:南京:train:5:G1970",
+            "mode": "train",
+            "service": "G1970",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "南京南站",
+            "departure": "06:10",
+            "arrival": "07:38",
+            "source_duration_hours": 1.47,
+            "duration_minutes": 88,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_南京.json",
+              "sha256": "8faab5437587973646c6d8499b37431326ba9b1f519651e3387cded3113dd8fe",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1970",
+                "From": "上海虹桥站",
+                "To": "南京南站",
+                "BeginTime": "06:10"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:南京:train:6:G1971",
+            "mode": "train",
+            "service": "G1971",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "南京南站",
+            "departure": "06:10",
+            "arrival": "07:38",
+            "source_duration_hours": 1.47,
+            "duration_minutes": 88,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_南京.json",
+              "sha256": "8faab5437587973646c6d8499b37431326ba9b1f519651e3387cded3113dd8fe",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1971",
+                "From": "上海虹桥站",
+                "To": "南京南站",
+                "BeginTime": "06:10"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:南京:train:9:G1802",
+            "mode": "train",
+            "service": "G1802",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "南京南站",
+            "departure": "06:15",
+            "arrival": "07:42",
+            "source_duration_hours": 1.45,
+            "duration_minutes": 87,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_南京.json",
+              "sha256": "8faab5437587973646c6d8499b37431326ba9b1f519651e3387cded3113dd8fe",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1802",
+                "From": "上海虹桥站",
+                "To": "南京南站",
+                "BeginTime": "06:15"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:南京:train:10:G7080",
+            "mode": "train",
+            "service": "G7080",
+            "train_type": "高铁",
+            "from": "上海站",
+            "to": "南京南站",
+            "departure": "06:19",
+            "arrival": "08:33",
+            "source_duration_hours": 2.23,
+            "duration_minutes": 134,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_南京.json",
+              "sha256": "8faab5437587973646c6d8499b37431326ba9b1f519651e3387cded3113dd8fe",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G7080",
+                "From": "上海站",
+                "To": "南京南站",
+                "BeginTime": "06:19"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:南京:train:11:G7081",
+            "mode": "train",
+            "service": "G7081",
+            "train_type": "高铁",
+            "from": "上海站",
+            "to": "南京南站",
+            "departure": "06:19",
+            "arrival": "08:33",
+            "source_duration_hours": 2.23,
+            "duration_minutes": 134,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_南京.json",
+              "sha256": "8faab5437587973646c6d8499b37431326ba9b1f519651e3387cded3113dd8fe",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G7081",
+                "From": "上海站",
+                "To": "南京南站",
+                "BeginTime": "06:19"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:南京:train:12:G7784",
+            "mode": "train",
+            "service": "G7784",
+            "train_type": "高铁",
+            "from": "上海站",
+            "to": "南京南站",
+            "departure": "06:24",
+            "arrival": "08:38",
+            "source_duration_hours": 2.23,
+            "duration_minutes": 134,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_南京.json",
+              "sha256": "8faab5437587973646c6d8499b37431326ba9b1f519651e3387cded3113dd8fe",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G7784",
+                "From": "上海站",
+                "To": "南京南站",
+                "BeginTime": "06:24"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:南京:train:13:G104",
+            "mode": "train",
+            "service": "G104",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "南京南站",
+            "departure": "06:27",
+            "arrival": "08:30",
+            "source_duration_hours": 2.05,
+            "duration_minutes": 123,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_南京.json",
+              "sha256": "8faab5437587973646c6d8499b37431326ba9b1f519651e3387cded3113dd8fe",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G104",
+                "From": "上海虹桥站",
+                "To": "南京南站",
+                "BeginTime": "06:27"
+              }
+            },
+            "extra_evidence": {}
+          }
+        ],
+        "dated_observations": [],
+        "conditional_records": [
+          {
+            "mode": "train",
+            "name": "1462",
+            "data": {
+              "TrainID": "1462",
+              "TrainType": "快速",
+              "From": "上海站",
+              "To": "南京站",
+              "BeginTime": "12:15",
+              "EndTime": "15:58",
+              "Duration": 3.7199999999999998,
+              "Cost": null
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_南京.json",
+              "sha256": "8faab5437587973646c6d8499b37431326ba9b1f519651e3387cded3113dd8fe",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "Y46",
+            "data": {
+              "TrainID": "Y46",
+              "TrainType": "旅游列车",
+              "From": "上海站",
+              "To": "南京站",
+              "BeginTime": "23:00",
+              "EndTime": "03:17",
+              "Duration": 4.28,
+              "Cost": null
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_南京.json",
+              "sha256": "8faab5437587973646c6d8499b37431326ba9b1f519651e3387cded3113dd8fe",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          }
+        ],
+        "other_references": [
+          {
+            "mode": "train",
+            "name": "1462",
+            "from": "上海站",
+            "to": "南京站",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "Y46",
+            "from": "上海站",
+            "to": "南京站",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          }
+        ],
+        "errors": [],
+        "current_availability": "unknown"
+      }
+    ]
+  },
+  "unapplied_fact_filters": [],
+  "verification_scope": {
+    "kind": "snapshot_reference",
+    "current_inventory": "unknown",
+    "actual_room_type_and_occupancy_verified": false,
+    "room_type_policy": "booking_note"
+  },
+  "experience_matches": {
+    "requirement-8": {
+      "matched_count": 61,
+      "records": [
+        {
+          "id": "attraction:shanghai:8",
+          "kind": "attraction",
+          "name": "上海天文馆",
+          "city": "上海",
+          "aliases": [
+            {
+              "name": "Shanghai Planetarium",
+              "source_id": "368",
+              "source_row_index": 368,
+              "evidence": "same_native_source_id_and_selected_fields",
+              "native_name": "上海天文馆",
+              "native_id": "8",
+              "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+              "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+            }
+          ],
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 8,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "supplemental_sources": {},
+          "location": {
+            "lat": 30.918563,
+            "lon": 121.932414,
+            "basis": "snapshot_reference"
+          },
+          "routable_in_snapshot": true,
+          "planning_catalog": true,
+          "tags": {
+            "values": [
+              "博物馆/纪念馆"
+            ],
+            "source_field": "type",
+            "raw": "博物馆/纪念馆"
+          },
+          "opening": {
+            "status": "snapshot_reference",
+            "windows_minutes": [
+              [
+                570,
+                960
+              ]
+            ],
+            "verified_for_date": false,
+            "reported_clock": {
+              "open": "09:30",
+              "close": "16:00"
+            },
+            "source_fields": [
+              "opentime",
+              "endtime"
+            ],
+            "observed_at": null,
+            "source_sha256": null
+          },
+          "price": {
+            "value": 0.0,
+            "currency": "CNY",
+            "unit": "per_person",
+            "status": "snapshot_reference",
+            "unit_basis": "benchmark_convention",
+            "source_status": "not_exposed_by_frozen_csv",
+            "source_context": null,
+            "usable_for_snapshot_budget": true,
+            "verified_for_date": false,
+            "inventory": "unknown"
+          },
+          "recommended_stay_hours": [
+            1.5,
+            2.0
+          ],
+          "benchmark_bed_count": null,
+          "missing_fields": []
+        },
+        {
+          "id": "attraction:shanghai:9",
+          "kind": "attraction",
+          "name": "上海博物馆",
+          "city": "上海",
+          "aliases": [
+            {
+              "name": "Shanghai Museum",
+              "source_id": "369",
+              "source_row_index": 369,
+              "evidence": "same_native_source_id_and_selected_fields",
+              "native_name": "上海博物馆",
+              "native_id": "9",
+              "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+              "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+            }
+          ],
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 9,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "supplemental_sources": {},
+          "location": {
+            "lat": 31.234149,
+            "lon": 121.482358,
+            "basis": "snapshot_reference"
+          },
+          "routable_in_snapshot": true,
+          "planning_catalog": true,
+          "tags": {
+            "values": [
+              "博物馆/纪念馆"
+            ],
+            "source_field": "type",
+            "raw": "博物馆/纪念馆"
+          },
+          "opening": {
+            "status": "snapshot_reference",
+            "windows_minutes": [
+              [
+                540,
+                1020
+              ]
+            ],
+            "verified_for_date": false,
+            "reported_clock": {
+              "open": "09:00",
+              "close": "17:00"
+            },
+            "source_fields": [
+              "opentime",
+              "endtime"
+            ],
+            "observed_at": null,
+            "source_sha256": null
+          },
+          "price": {
+            "value": 0.0,
+            "currency": "CNY",
+            "unit": "per_person",
+            "status": "snapshot_reference",
+            "unit_basis": "benchmark_convention",
+            "source_status": "not_exposed_by_frozen_csv",
+            "source_context": null,
+            "usable_for_snapshot_budget": true,
+            "verified_for_date": false,
+            "inventory": "unknown"
+          },
+          "recommended_stay_hours": [
+            0.5,
+            1.0
+          ],
+          "benchmark_bed_count": null,
+          "missing_fields": []
+        },
+        {
+          "id": "attraction:shanghai:22",
+          "kind": "attraction",
+          "name": "上海自然博物馆",
+          "city": "上海",
+          "aliases": [
+            {
+              "name": "Shanghai Natural History Museum",
+              "source_id": "382",
+              "source_row_index": 382,
+              "evidence": "same_native_source_id_and_selected_fields",
+              "native_name": "上海自然博物馆",
+              "native_id": "22",
+              "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+              "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+            }
+          ],
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 22,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "supplemental_sources": {},
+          "location": {
+            "lat": 31.241221,
+            "lon": 121.469143,
+            "basis": "snapshot_reference"
+          },
+          "routable_in_snapshot": true,
+          "planning_catalog": true,
+          "tags": {
+            "values": [
+              "博物馆/纪念馆"
+            ],
+            "source_field": "type",
+            "raw": "博物馆/纪念馆"
+          },
+          "opening": {
+            "status": "snapshot_reference",
+            "windows_minutes": [
+              [
+                540,
+                1020
+              ]
+            ],
+            "verified_for_date": false,
+            "reported_clock": {
+              "open": "09:00",
+              "close": "17:00"
+            },
+            "source_fields": [
+              "opentime",
+              "endtime"
+            ],
+            "observed_at": null,
+            "source_sha256": null
+          },
+          "price": {
+            "value": 0.0,
+            "currency": "CNY",
+            "unit": "per_person",
+            "status": "snapshot_reference",
+            "unit_basis": "benchmark_convention",
+            "source_status": "not_exposed_by_frozen_csv",
+            "source_context": null,
+            "usable_for_snapshot_budget": true,
+            "verified_for_date": false,
+            "inventory": "unknown"
+          },
+          "recommended_stay_hours": [
+            0.5,
+            1.0
+          ],
+          "benchmark_bed_count": null,
+          "missing_fields": []
+        },
+        {
+          "id": "attraction:shanghai:36",
+          "kind": "attraction",
+          "name": "上海汽车博物馆",
+          "city": "上海",
+          "aliases": [
+            {
+              "name": "Shanghai Auto Museum",
+              "source_id": "396",
+              "source_row_index": 396,
+              "evidence": "same_native_source_id_and_selected_fields",
+              "native_name": "上海汽车博物馆",
+              "native_id": "36",
+              "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+              "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+            }
+          ],
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 36,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "supplemental_sources": {},
+          "location": {
+            "lat": 31.284695,
+            "lon": 121.1767,
+            "basis": "snapshot_reference"
+          },
+          "routable_in_snapshot": true,
+          "planning_catalog": true,
+          "tags": {
+            "values": [
+              "博物馆/纪念馆"
+            ],
+            "source_field": "type",
+            "raw": "博物馆/纪念馆"
+          },
+          "opening": {
+            "status": "snapshot_reference",
+            "windows_minutes": [
+              [
+                570,
+                990
+              ]
+            ],
+            "verified_for_date": false,
+            "reported_clock": {
+              "open": "09:30",
+              "close": "16:30"
+            },
+            "source_fields": [
+              "opentime",
+              "endtime"
+            ],
+            "observed_at": null,
+            "source_sha256": null
+          },
+          "price": {
+            "value": 55.0,
+            "currency": "CNY",
+            "unit": "per_person",
+            "status": "snapshot_reference",
+            "unit_basis": "benchmark_convention",
+            "source_status": "not_exposed_by_frozen_csv",
+            "source_context": null,
+            "usable_for_snapshot_budget": true,
+            "verified_for_date": false,
+            "inventory": "unknown"
+          },
+          "recommended_stay_hours": [
+            1.0,
+            2.0
+          ],
+          "benchmark_bed_count": null,
+          "missing_fields": []
+        },
+        {
+          "id": "attraction:shanghai:38",
+          "kind": "attraction",
+          "name": "中国航海博物馆",
+          "city": "上海",
+          "aliases": [
+            {
+              "name": "China Maritime Museum",
+              "source_id": "398",
+              "source_row_index": 398,
+              "evidence": "same_native_source_id_and_selected_fields",
+              "native_name": "中国航海博物馆",
+              "native_id": "38",
+              "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+              "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+            }
+          ],
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 38,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "supplemental_sources": {},
+          "location": {
+            "lat": 30.902445,
+            "lon": 121.926006,
+            "basis": "snapshot_reference"
+          },
+          "routable_in_snapshot": true,
+          "planning_catalog": true,
+          "tags": {
+            "values": [
+              "博物馆/纪念馆"
+            ],
+            "source_field": "type",
+            "raw": "博物馆/纪念馆"
+          },
+          "opening": {
+            "status": "snapshot_reference",
+            "windows_minutes": [
+              [
+                570,
+                960
+              ]
+            ],
+            "verified_for_date": false,
+            "reported_clock": {
+              "open": "09:30",
+              "close": "16:00"
+            },
+            "source_fields": [
+              "opentime",
+              "endtime"
+            ],
+            "observed_at": null,
+            "source_sha256": null
+          },
+          "price": {
+            "value": 27.0,
+            "currency": "CNY",
+            "unit": "per_person",
+            "status": "snapshot_reference",
+            "unit_basis": "benchmark_convention",
+            "source_status": "not_exposed_by_frozen_csv",
+            "source_context": null,
+            "usable_for_snapshot_budget": true,
+            "verified_for_date": false,
+            "inventory": "unknown"
+          },
+          "recommended_stay_hours": [
+            2.5,
+            3.0
+          ],
+          "benchmark_bed_count": null,
+          "missing_fields": []
+        },
+        {
+          "id": "attraction:shanghai:45",
+          "kind": "attraction",
+          "name": "上海电影博物馆",
+          "city": "上海",
+          "aliases": [
+            {
+              "name": "Shanghai Film Museum",
+              "source_id": "405",
+              "source_row_index": 405,
+              "evidence": "same_native_source_id_and_selected_fields",
+              "native_name": "上海电影博物馆",
+              "native_id": "45",
+              "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+              "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+            }
+          ],
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 45,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "supplemental_sources": {},
+          "location": {
+            "lat": 31.192501,
+            "lon": 121.444536,
+            "basis": "snapshot_reference"
+          },
+          "routable_in_snapshot": true,
+          "planning_catalog": true,
+          "tags": {
+            "values": [
+              "博物馆/纪念馆"
+            ],
+            "source_field": "type",
+            "raw": "博物馆/纪念馆"
+          },
+          "opening": {
+            "status": "snapshot_reference",
+            "windows_minutes": [
+              [
+                570,
+                990
+              ]
+            ],
+            "verified_for_date": false,
+            "reported_clock": {
+              "open": "09:30",
+              "close": "16:30"
+            },
+            "source_fields": [
+              "opentime",
+              "endtime"
+            ],
+            "observed_at": null,
+            "source_sha256": null
+          },
+          "price": {
+            "value": 60.0,
+            "currency": "CNY",
+            "unit": "per_person",
+            "status": "snapshot_reference",
+            "unit_basis": "benchmark_convention",
+            "source_status": "not_exposed_by_frozen_csv",
+            "source_context": null,
+            "usable_for_snapshot_budget": true,
+            "verified_for_date": false,
+            "inventory": "unknown"
+          },
+          "recommended_stay_hours": [
+            2.5,
+            3.0
+          ],
+          "benchmark_bed_count": null,
+          "missing_fields": []
+        },
+        {
+          "id": "attraction:shanghai:47",
+          "kind": "attraction",
+          "name": "世博会博物馆",
+          "city": "上海",
+          "aliases": [
+            {
+              "name": "World Expo Museum",
+              "source_id": "407",
+              "source_row_index": 407,
+              "evidence": "same_native_source_id_and_selected_fields",
+              "native_name": "世博会博物馆",
+              "native_id": "47",
+              "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+              "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+            }
+          ],
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 47,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "supplemental_sources": {},
+          "location": {
+            "lat": 31.200189,
+            "lon": 121.488325,
+            "basis": "snapshot_reference"
+          },
+          "routable_in_snapshot": true,
+          "planning_catalog": true,
+          "tags": {
+            "values": [
+              "博物馆/纪念馆"
+            ],
+            "source_field": "type",
+            "raw": "博物馆/纪念馆"
+          },
+          "opening": {
+            "status": "snapshot_reference",
+            "windows_minutes": [
+              [
+                540,
+                1020
+              ]
+            ],
+            "verified_for_date": false,
+            "reported_clock": {
+              "open": "09:00",
+              "close": "17:00"
+            },
+            "source_fields": [
+              "opentime",
+              "endtime"
+            ],
+            "observed_at": null,
+            "source_sha256": null
+          },
+          "price": {
+            "value": 0.0,
+            "currency": "CNY",
+            "unit": "per_person",
+            "status": "snapshot_reference",
+            "unit_basis": "benchmark_convention",
+            "source_status": "not_exposed_by_frozen_csv",
+            "source_context": null,
+            "usable_for_snapshot_budget": true,
+            "verified_for_date": false,
+            "inventory": "unknown"
+          },
+          "recommended_stay_hours": [
+            1.5,
+            2.0
+          ],
+          "benchmark_bed_count": null,
+          "missing_fields": []
+        },
+        {
+          "id": "attraction:shanghai:54",
+          "kind": "attraction",
+          "name": "震旦博物馆",
+          "city": "上海",
+          "aliases": [
+            {
+              "name": "Aurora Museum",
+              "source_id": "414",
+              "source_row_index": 414,
+              "evidence": "same_native_source_id_and_selected_fields",
+              "native_name": "震旦博物馆",
+              "native_id": "54",
+              "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+              "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+            }
+          ],
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 54,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "supplemental_sources": {},
+          "location": {
+            "lat": 31.240324,
+            "lon": 121.506166,
+            "basis": "snapshot_reference"
+          },
+          "routable_in_snapshot": true,
+          "planning_catalog": true,
+          "tags": {
+            "values": [
+              "博物馆/纪念馆"
+            ],
+            "source_field": "type",
+            "raw": "博物馆/纪念馆"
+          },
+          "opening": {
+            "status": "snapshot_reference",
+            "windows_minutes": [
+              [
+                600,
+                1020
+              ]
+            ],
+            "verified_for_date": false,
+            "reported_clock": {
+              "open": "10:00",
+              "close": "17:00"
+            },
+            "source_fields": [
+              "opentime",
+              "endtime"
+            ],
+            "observed_at": null,
+            "source_sha256": null
+          },
+          "price": {
+            "value": 60.0,
+            "currency": "CNY",
+            "unit": "per_person",
+            "status": "snapshot_reference",
+            "unit_basis": "benchmark_convention",
+            "source_status": "not_exposed_by_frozen_csv",
+            "source_context": null,
+            "usable_for_snapshot_budget": true,
+            "verified_for_date": false,
+            "inventory": "unknown"
+          },
+          "recommended_stay_hours": [
+            0.5,
+            2.0
+          ],
+          "benchmark_bed_count": null,
+          "missing_fields": []
+        },
+        {
+          "id": "attraction:shanghai:57",
+          "kind": "attraction",
+          "name": "上海玻璃博物馆",
+          "city": "上海",
+          "aliases": [
+            {
+              "name": "Shanghai Glass Museum",
+              "source_id": "417",
+              "source_row_index": 417,
+              "evidence": "same_native_source_id_and_selected_fields",
+              "native_name": "上海玻璃博物馆",
+              "native_id": "57",
+              "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+              "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+            }
+          ],
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 57,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "supplemental_sources": {},
+          "location": {
+            "lat": 31.349786,
+            "lon": 121.478542,
+            "basis": "snapshot_reference"
+          },
+          "routable_in_snapshot": true,
+          "planning_catalog": true,
+          "tags": {
+            "values": [
+              "博物馆/纪念馆"
+            ],
+            "source_field": "type",
+            "raw": "博物馆/纪念馆"
+          },
+          "opening": {
+            "status": "snapshot_reference",
+            "windows_minutes": [
+              [
+                600,
+                1020
+              ]
+            ],
+            "verified_for_date": false,
+            "reported_clock": {
+              "open": "10:00",
+              "close": "17:00"
+            },
+            "source_fields": [
+              "opentime",
+              "endtime"
+            ],
+            "observed_at": null,
+            "source_sha256": null
+          },
+          "price": {
+            "value": 80.0,
+            "currency": "CNY",
+            "unit": "per_person",
+            "status": "snapshot_reference",
+            "unit_basis": "benchmark_convention",
+            "source_status": "not_exposed_by_frozen_csv",
+            "source_context": null,
+            "usable_for_snapshot_budget": true,
+            "verified_for_date": false,
+            "inventory": "unknown"
+          },
+          "recommended_stay_hours": [
+            1.5,
+            2.0
+          ],
+          "benchmark_bed_count": null,
+          "missing_fields": []
+        },
+        {
+          "id": "attraction:shanghai:58",
+          "kind": "attraction",
+          "name": "上海四行仓库抗战纪念馆",
+          "city": "上海",
+          "aliases": [
+            {
+              "name": "Shanghai Sihang Warehouse Anti-Japanese War Memorial Hall",
+              "source_id": "418",
+              "source_row_index": 418,
+              "evidence": "same_native_source_id_and_selected_fields",
+              "native_name": "上海四行仓库抗战纪念馆",
+              "native_id": "58",
+              "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+              "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+            }
+          ],
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 58,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "supplemental_sources": {},
+          "location": {
+            "lat": 31.246263,
+            "lon": 121.477852,
+            "basis": "snapshot_reference"
+          },
+          "routable_in_snapshot": true,
+          "planning_catalog": true,
+          "tags": {
+            "values": [
+              "博物馆/纪念馆"
+            ],
+            "source_field": "type",
+            "raw": "博物馆/纪念馆"
+          },
+          "opening": {
+            "status": "snapshot_reference",
+            "windows_minutes": [
+              [
+                540,
+                720
+              ]
+            ],
+            "verified_for_date": false,
+            "reported_clock": {
+              "open": "09:00",
+              "close": "12:00"
+            },
+            "source_fields": [
+              "opentime",
+              "endtime"
+            ],
+            "observed_at": null,
+            "source_sha256": null
+          },
+          "price": {
+            "value": 0.0,
+            "currency": "CNY",
+            "unit": "per_person",
+            "status": "snapshot_reference",
+            "unit_basis": "benchmark_convention",
+            "source_status": "not_exposed_by_frozen_csv",
+            "source_context": null,
+            "usable_for_snapshot_budget": true,
+            "verified_for_date": false,
+            "inventory": "unknown"
+          },
+          "recommended_stay_hours": [
+            2.0,
+            3.0
+          ],
+          "benchmark_bed_count": null,
+          "missing_fields": []
+        },
+        {
+          "id": "attraction:shanghai:59",
+          "kind": "attraction",
+          "name": "上海博物馆(东馆)",
+          "city": "上海",
+          "aliases": [
+            {
+              "name": "Shanghai Museum (East Hall)",
+              "source_id": "419",
+              "source_row_index": 419,
+              "evidence": "same_native_source_id_and_selected_fields",
+              "native_name": "上海博物馆(东馆)",
+              "native_id": "59",
+              "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+              "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+            }
+          ],
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 59,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "supplemental_sources": {},
+          "location": {
+            "lat": 31.225454,
+            "lon": 121.544678,
+            "basis": "snapshot_reference"
+          },
+          "routable_in_snapshot": true,
+          "planning_catalog": true,
+          "tags": {
+            "values": [
+              "博物馆/纪念馆"
+            ],
+            "source_field": "type",
+            "raw": "博物馆/纪念馆"
+          },
+          "opening": {
+            "status": "snapshot_reference",
+            "windows_minutes": [
+              [
+                600,
+                1080
+              ]
+            ],
+            "verified_for_date": false,
+            "reported_clock": {
+              "open": "10:00",
+              "close": "18:00"
+            },
+            "source_fields": [
+              "opentime",
+              "endtime"
+            ],
+            "observed_at": null,
+            "source_sha256": null
+          },
+          "price": {
+            "value": 0.0,
+            "currency": "CNY",
+            "unit": "per_person",
+            "status": "snapshot_reference",
+            "unit_basis": "benchmark_convention",
+            "source_status": "not_exposed_by_frozen_csv",
+            "source_context": null,
+            "usable_for_snapshot_budget": true,
+            "verified_for_date": false,
+            "inventory": "unknown"
+          },
+          "recommended_stay_hours": [
+            2.0,
+            3.0
+          ],
+          "benchmark_bed_count": null,
+          "missing_fields": []
+        },
+        {
+          "id": "attraction:shanghai:63",
+          "kind": "attraction",
+          "name": "上海观复博物馆",
+          "city": "上海",
+          "aliases": [
+            {
+              "name": "Shanghai Guanfu Museum",
+              "source_id": "423",
+              "source_row_index": 423,
+              "evidence": "same_native_source_id_and_selected_fields",
+              "native_name": "上海观复博物馆",
+              "native_id": "63",
+              "source_zh_sha256": "323ea61d9422edb0e935ca819c8660be017fc14d031f2c462d456b0034b61d7b",
+              "source_en_sha256": "971da537c38e45e4f4fef8266b02378a7a680bafeead8399da7a27cf064fda88"
+            }
+          ],
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 63,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "supplemental_sources": {},
+          "location": {
+            "lat": 31.23925,
+            "lon": 121.512312,
+            "basis": "snapshot_reference"
+          },
+          "routable_in_snapshot": true,
+          "planning_catalog": true,
+          "tags": {
+            "values": [
+              "博物馆/纪念馆"
+            ],
+            "source_field": "type",
+            "raw": "博物馆/纪念馆"
+          },
+          "opening": {
+            "status": "snapshot_reference",
+            "windows_minutes": [
+              [
+                600,
+                1020
+              ]
+            ],
+            "verified_for_date": false,
+            "reported_clock": {
+              "open": "10:00",
+              "close": "17:00"
+            },
+            "source_fields": [
+              "opentime",
+              "endtime"
+            ],
+            "observed_at": null,
+            "source_sha256": null
+          },
+          "price": {
+            "value": 88.0,
+            "currency": "CNY",
+            "unit": "per_person",
+            "status": "snapshot_reference",
+            "unit_basis": "benchmark_convention",
+            "source_status": "not_exposed_by_frozen_csv",
+            "source_context": null,
+            "usable_for_snapshot_budget": true,
+            "verified_for_date": false,
+            "inventory": "unknown"
+          },
+          "recommended_stay_hours": [
+            1.5,
+            2.0
+          ],
+          "benchmark_bed_count": null,
+          "missing_fields": []
+        }
+      ]
+    }
+  },
+  "snapshot_id": "fd8ba6b200c5f2882c9738375570b25c0431ea3b9f8933229b4530d057e6205e"
+}

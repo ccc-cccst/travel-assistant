@@ -1,0 +1,43 @@
+{
+  "name": "ShortTrip 8795 最终版",
+  "packaged_on": "2026-11-24",
+  "source_commit": "d39ea82cf8c2df8124b8c0376fb225ed3f3e76a0",
+  "source_checkout": "ccc-cccst/travel-assistant",
+  "default_view": "atlas.html",
+  "workbench_port": 8795,
+  "planner_port": 8781,
+  "travel_snapshot": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+  "compatible_snapshot": "5e0ee8a",
+  "local_model": {
+    "id": "qwen3.5-4b-q8",
+    "weights": "app/ShortTrip/artifacts/local/Qwen3.5-4B-Q8_0.gguf",
+    "port": 18080,
+    "runtime": "llama.cpp b12211 Windows CUDA 12.4",
+    "bundled": false,
+    "download_manifest": "app/ShortTrip/artifacts/local/runtime_manifest.json"
+  },
+  "handover": {
+    "date": "2026-12-06",
+    "workspace_independent": true,
+    "canonical_port": 8795,
+    "models": [
+      "deepseek-flash",
+      "qwen3.5-4b-q8"
+    ],
+    "config": "Configure.cmd / environment / config/config.env",
+    "archive_library": "archive-library.html",
+    "curated_archives": 18,
+    "displayable_versions": 69,
+    "layout": "app + config + docs + tools + vendor; runtime generated on start"
+  },
+  "submission": {
+    "prepared_on": "2026-12-06",
+    "originals_preserved": true,
+    "zip_generated": false,
+    "video": "English, external MP4",
+    "report": "included in 04_项目报告",
+    "machine_environment_included": false,
+    "distribution": "slim; external model downloads; lossless catalog restoration",
+    "historical_experiments": "default P042 runtime archive only; originals retained in author workspace"
+  }
+}

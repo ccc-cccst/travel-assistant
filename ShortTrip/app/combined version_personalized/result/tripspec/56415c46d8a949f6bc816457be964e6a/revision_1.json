@@ -1,0 +1,117 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "我目前在南京，计划和两个朋友一起去上海玩两天，选择原舍·在水一方度假酒店，请帮我们规划一个旅行方案。",
+  "form": {},
+  "items": [
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "上海",
+      "source": {
+        "type": "original_text",
+        "text": "去上海",
+        "start": 16,
+        "end": 19
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "一起去上海玩两天",
+          "start": 14,
+          "end": 22
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "玩两天",
+        "start": 19,
+        "end": 22
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "original_text",
+        "text": "我目前在南京",
+        "start": 0,
+        "end": 6
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "计划和两个朋友一起去",
+        "start": 7,
+        "end": 17
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "hotel",
+      "label": "酒店",
+      "operator": "select",
+      "unit": null,
+      "scope": "lodging",
+      "strength": "hard",
+      "value": "原舍·在水一方度假酒店",
+      "source": {
+        "type": "original_text",
+        "text": "选择原舍·在水一方度假酒店",
+        "start": 23,
+        "end": 36
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.49788,
+    "usage": {
+      "prompt_tokens": 1402,
+      "completion_tokens": 190,
+      "total_tokens": 1592,
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 1018
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "56415c46d8a949f6bc816457be964e6a"
+}

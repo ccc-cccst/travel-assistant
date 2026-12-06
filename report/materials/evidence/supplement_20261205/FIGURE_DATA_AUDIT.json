@@ -1,0 +1,1086 @@
+{
+  "style": {
+    "repository": "https://github.com/mikubaka88/CCFA-Skills",
+    "commit": "1789695887b62e2a04226e26ff5e127ec6212625",
+    "palette": [
+      "#1F6F8B",
+      "#D2673D",
+      "#6657A8"
+    ],
+    "heatmap": [
+      "#F7FBFF",
+      "#C6DBEF",
+      "#6BAED6",
+      "#08519C"
+    ],
+    "font": "Times New Roman",
+    "renderers": [
+      "grouped_dot",
+      "pareto_scatter",
+      "matrix_heatmap",
+      "forest_intervals",
+      "line_band"
+    ]
+  },
+  "system": {
+    "request_order": [
+      "easy_7",
+      "easy_9",
+      "easy_11",
+      "easy_54",
+      "easy_94",
+      "easy_203",
+      "easy_210",
+      "easy_228",
+      "easy_271",
+      "easy_294",
+      "medium_5",
+      "medium_17",
+      "medium_64",
+      "medium_71",
+      "medium_80",
+      "medium_83",
+      "medium_91",
+      "medium_101",
+      "medium_118",
+      "medium_142",
+      "human_17",
+      "human_20",
+      "human_27",
+      "human_28",
+      "human_51",
+      "human_52",
+      "human_55",
+      "human_103",
+      "human_113",
+      "human_129"
+    ],
+    "strict_repeat_counts": [
+      [
+        3,
+        3,
+        3,
+        3,
+        0,
+        3,
+        3,
+        0,
+        0,
+        3,
+        3,
+        0,
+        3,
+        3,
+        3,
+        3,
+        3,
+        0,
+        0,
+        3,
+        0,
+        3,
+        0,
+        0,
+        3,
+        2,
+        0,
+        3,
+        3,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "summary": {
+      "ours": {
+        "scheduled": 90,
+        "runs": 90,
+        "requests": 30,
+        "evaluated": 90,
+        "strict_success": 59,
+        "strict_rate": 0.6555555555555556,
+        "strict_ci95": [
+          0.4888888888888889,
+          0.8222222222222222
+        ],
+        "official_success": 59,
+        "qualified_success": 59,
+        "generation_median": 19.780167849967256,
+        "end_to_end_median": 30.89905199999339,
+        "valid_generation_median": 19.80131899996195,
+        "valid_end_to_end_median": 32.35036320000654,
+        "calls_mean": 1.8888888888888888,
+        "input_tokens_mean": 3057.7555555555555,
+        "output_tokens_mean": 719.7333333333333,
+        "valid_visit_mean": 270.50847457627117,
+        "valid_cost_mean": 2906.0730508474576,
+        "three_run_complete_requests": 30,
+        "three_run_stable_requests": 19,
+        "three_run_stability_wilson_ci95": [
+          0.4551356365479487,
+          0.7812607919389929
+        ],
+        "state_counts": {
+          "complete": 80,
+          "visit_evidence_unavailable": 2,
+          "planning_constraint_unsupported": 3,
+          "needs_confirmation": 5
+        },
+        "repeat_success_histogram": {
+          "3": 19,
+          "0": 10,
+          "2": 1
+        }
+      },
+      "direct_model": {
+        "scheduled": 90,
+        "runs": 90,
+        "requests": 30,
+        "evaluated": 90,
+        "strict_success": 0,
+        "strict_rate": 0,
+        "strict_ci95": [
+          0,
+          0
+        ],
+        "official_success": 2,
+        "qualified_success": 0,
+        "generation_median": 13.475722350005526,
+        "end_to_end_median": 13.475722350005526,
+        "valid_generation_median": null,
+        "valid_end_to_end_median": null,
+        "calls_mean": 1,
+        "input_tokens_mean": 17578.6,
+        "output_tokens_mean": 349.05555555555554,
+        "valid_visit_mean": null,
+        "valid_cost_mean": null,
+        "three_run_complete_requests": 30,
+        "three_run_stable_requests": 0,
+        "three_run_stability_wilson_ci95": [
+          0,
+          0.11351339317396876
+        ],
+        "state_counts": {
+          "error": 30,
+          "generated": 60
+        },
+        "repeat_success_histogram": {
+          "0": 30
+        }
+      },
+      "chinatravel": {
+        "scheduled": 90,
+        "runs": 90,
+        "requests": 30,
+        "evaluated": 90,
+        "strict_success": 9,
+        "strict_rate": 0.1,
+        "strict_ci95": [
+          0.01111111111111111,
+          0.2111111111111111
+        ],
+        "official_success": 44,
+        "qualified_success": 9,
+        "generation_median": 51.5691679000156,
+        "end_to_end_median": 51.5691679000156,
+        "valid_generation_median": 36.38377070002025,
+        "valid_end_to_end_median": 36.38377070002025,
+        "calls_mean": 18.6,
+        "input_tokens_mean": 22966.17777777778,
+        "output_tokens_mean": 3169.8444444444444,
+        "valid_visit_mean": 149,
+        "valid_cost_mean": 3979.227777777778,
+        "three_run_complete_requests": 30,
+        "three_run_stable_requests": 2,
+        "three_run_stability_wilson_ci95": [
+          0.018477023791270378,
+          0.2132345836261692
+        ],
+        "state_counts": {
+          "generated": 55,
+          "no_solution": 5,
+          "error": 30
+        },
+        "repeat_success_histogram": {
+          "0": 26,
+          "3": 2,
+          "2": 1,
+          "1": 1
+        }
+      }
+    },
+    "request_resource_points": {
+      "ours": [
+        [
+          3.168,
+          20.466655100055505
+        ],
+        [
+          3.243,
+          24.454085800040048
+        ],
+        [
+          3.192,
+          26.799668499967083
+        ],
+        [
+          3.227,
+          28.863905099919066
+        ],
+        [
+          3.287,
+          30.940601199981757
+        ],
+        [
+          3.2153333333333336,
+          32.88226600002963
+        ],
+        [
+          3.244,
+          25.88916090002749
+        ],
+        [
+          3.243,
+          30.949723500059918
+        ],
+        [
+          3.17,
+          32.430829599965364
+        ],
+        [
+          3.239,
+          35.235674700001255
+        ],
+        [
+          3.258,
+          34.67145259998506
+        ],
+        [
+          3.3066666666666666,
+          34.72867690003477
+        ],
+        [
+          3.225,
+          38.283585000026505
+        ],
+        [
+          3.253,
+          36.589993999979924
+        ],
+        [
+          3.304,
+          38.63674299995182
+        ],
+        [
+          3.23,
+          29.904009899997618
+        ],
+        [
+          3.288,
+          30.383750100038014
+        ],
+        [
+          3.304,
+          31.554680600005668
+        ],
+        [
+          3.316,
+          29.46323279995704
+        ],
+        [
+          3.043,
+          30.857502800005022
+        ],
+        [
+          3.194,
+          36.96285899996292
+        ],
+        [
+          3.278,
+          39.206346500024665
+        ],
+        [
+          1.57,
+          15.572693400026765
+        ],
+        [
+          1.549,
+          23.67589960002806
+        ],
+        [
+          3.25,
+          29.841661699989345
+        ],
+        [
+          2.6586666666666665,
+          32.68909309996525
+        ],
+        [
+          1.539,
+          11.955765799968503
+        ],
+        [
+          3.198,
+          34.520921999937855
+        ],
+        [
+          3.566,
+          24.744437100016512
+        ],
+        [
+          3.174,
+          41.28146910003852
+        ]
+      ],
+      "chinatravel": [
+        [
+          17.28666666666667,
+          34.68895599996904
+        ],
+        [
+          18.71,
+          37.10316259996034
+        ],
+        [
+          9.093,
+          27.43384589999914
+        ],
+        [
+          12.199333333333334,
+          35.079416699998546
+        ],
+        [
+          24.503,
+          36.547611200017855
+        ],
+        [
+          26.4,
+          54.84849440003745
+        ],
+        [
+          17.31533333333333,
+          32.01681350002764
+        ],
+        [
+          22.92866666666667,
+          57.68658659997163
+        ],
+        [
+          18.281666666666666,
+          36.0916374999797
+        ],
+        [
+          13.990666666666666,
+          22.637406900001224
+        ],
+        [
+          26.98333333333333,
+          62.377235600026324
+        ],
+        [
+          30.33066666666667,
+          70.90154930000426
+        ],
+        [
+          16.083333333333336,
+          36.89276369998697
+        ],
+        [
+          30.355666666666668,
+          58.64380640001036
+        ],
+        [
+          25.10666666666667,
+          72.0824658999918
+        ],
+        [
+          12.093333333333334,
+          31.38601670000935
+        ],
+        [
+          16.302,
+          46.959532999957446
+        ],
+        [
+          26.084333333333333,
+          57.65912570001092
+        ],
+        [
+          24.47733333333333,
+          48.26290699996753
+        ],
+        [
+          31.34766666666667,
+          66.54850800003624
+        ],
+        [
+          26.712333333333333,
+          56.480333400017116
+        ],
+        [
+          28.499,
+          61.265490200021304
+        ],
+        [
+          28.700666666666667,
+          56.63255049998406
+        ],
+        [
+          31.694,
+          60.12611499999184
+        ],
+        [
+          17.800666666666668,
+          37.3032851999742
+        ],
+        [
+          23.416,
+          56.62520760000916
+        ],
+        [
+          19.320666666666668,
+          40.889408999995794
+        ],
+        [
+          37.671,
+          69.78970739996294
+        ],
+        [
+          28.005666666666666,
+          62.55051289999392
+        ],
+        [
+          27.29266666666667,
+          53.55542190000415
+        ]
+      ],
+      "direct_model": [
+        [
+          17.282,
+          11.73377699998673
+        ],
+        [
+          17.928,
+          10.163357100042049
+        ],
+        [
+          17.518,
+          12.84096140001202
+        ],
+        [
+          17.888,
+          13.31167149997782
+        ],
+        [
+          17.464,
+          13.62057139998069
+        ],
+        [
+          17.439,
+          14.64390700001968
+        ],
+        [
+          17.811,
+          10.908258900046349
+        ],
+        [
+          17.833,
+          10.955777499999385
+        ],
+        [
+          17.458,
+          13.347650300012901
+        ],
+        [
+          17.936,
+          13.277992999996059
+        ],
+        [
+          17.868,
+          15.453196200018283
+        ],
+        [
+          17.902,
+          13.952807900030166
+        ],
+        [
+          17.627,
+          14.955829999991693
+        ],
+        [
+          17.505,
+          15.112209599989
+        ],
+        [
+          17.944,
+          13.205559099966194
+        ],
+        [
+          17.247,
+          14.212930699985009
+        ],
+        [
+          17.904,
+          15.611418900021818
+        ],
+        [
+          17.261,
+          11.752266399969812
+        ],
+        [
+          17.261,
+          14.410594700020738
+        ],
+        [
+          17.27,
+          12.87724000000162
+        ],
+        [
+          17.259,
+          14.209273000014946
+        ],
+        [
+          17.4,
+          12.26647650002269
+        ],
+        [
+          17.498,
+          12.309039699961431
+        ],
+        [
+          17.876,
+          10.989108900015708
+        ],
+        [
+          17.442,
+          14.5373544000322
+        ],
+        [
+          17.817,
+          10.59130460000597
+        ],
+        [
+          17.292,
+          14.251641499984544
+        ],
+        [
+          17.336,
+          13.816074300033506
+        ],
+        [
+          17.266,
+          11.78460160002578
+        ],
+        [
+          17.826,
+          12.396508000034373
+        ]
+      ]
+    }
+  },
+  "ablation": {
+    "no_model": {
+      "paired_runs": 45,
+      "paired_requests": 15,
+      "success_delta_full_minus_removed": 0,
+      "success_delta_ci95": [
+        0,
+        0
+      ],
+      "joint_success_runs": 29,
+      "metrics": {
+        "total_cost_cny": {
+          "delta_full_minus_removed": -248.1760000000001,
+          "ci95": [
+            -1121.736,
+            315.90699999999987
+          ],
+          "paired_requests": 10
+        },
+        "city_transit_minutes": {
+          "delta_full_minus_removed": 3.033333333333333,
+          "ci95": [
+            -4.699999999999999,
+            13.766666666666667
+          ],
+          "paired_requests": 10
+        },
+        "access_walk_minutes": {
+          "delta_full_minus_removed": 2.3,
+          "ci95": [
+            -5.9,
+            13.8
+          ],
+          "paired_requests": 10
+        },
+        "visit_minutes": {
+          "delta_full_minus_removed": -44,
+          "ci95": [
+            -92,
+            -4
+          ],
+          "paired_requests": 10
+        },
+        "meal_cost_cny": {
+          "delta_full_minus_removed": -283.8666666666667,
+          "ci95": [
+            -1039.5,
+            151.06666666666666
+          ],
+          "paired_requests": 10
+        },
+        "generation_seconds": {
+          "delta_full_minus_removed": 7.974742751666539,
+          "ci95": [
+            6.458089433338803,
+            9.884277991664325
+          ],
+          "paired_requests": 10
+        },
+        "end_to_end_seconds": {
+          "delta_full_minus_removed": 7.974742751666539,
+          "ci95": [
+            6.458089433338803,
+            9.884277991664325
+          ],
+          "paired_requests": 10
+        },
+        "internally_valid_candidates": {
+          "delta_full_minus_removed": 2.2666666666666666,
+          "ci95": [
+            0.9,
+            3.7
+          ],
+          "paired_requests": 10
+        },
+        "distinct_visit_layouts": {
+          "delta_full_minus_removed": 2.2666666666666666,
+          "ci95": [
+            0.9,
+            3.6333333333333333
+          ],
+          "paired_requests": 10
+        }
+      }
+    },
+    "no_extension": {
+      "paired_runs": 45,
+      "paired_requests": 15,
+      "success_delta_full_minus_removed": 0,
+      "success_delta_ci95": [
+        0,
+        0
+      ],
+      "joint_success_runs": 29,
+      "metrics": {
+        "total_cost_cny": {
+          "delta_full_minus_removed": 39.6283333333333,
+          "ci95": [
+            -63.5126666666667,
+            210.67266666666663
+          ],
+          "paired_requests": 10
+        },
+        "city_transit_minutes": {
+          "delta_full_minus_removed": -31.78333333333333,
+          "ci95": [
+            -60.766666666666666,
+            -5.566666666666666
+          ],
+          "paired_requests": 10
+        },
+        "access_walk_minutes": {
+          "delta_full_minus_removed": -18.266666666666666,
+          "ci95": [
+            -38.93333333333333,
+            -2.6
+          ],
+          "paired_requests": 10
+        },
+        "visit_minutes": {
+          "delta_full_minus_removed": -62,
+          "ci95": [
+            -106,
+            -24
+          ],
+          "paired_requests": 10
+        },
+        "meal_cost_cny": {
+          "delta_full_minus_removed": 67.95,
+          "ci95": [
+            -41.983333333333334,
+            258.1166666666667
+          ],
+          "paired_requests": 10
+        },
+        "generation_seconds": {
+          "delta_full_minus_removed": 3.5094067916642717,
+          "ci95": [
+            1.255993031677402,
+            6.175873563328059
+          ],
+          "paired_requests": 10
+        },
+        "end_to_end_seconds": {
+          "delta_full_minus_removed": 3.5094067916642717,
+          "ci95": [
+            1.255993031677402,
+            6.175873563328059
+          ],
+          "paired_requests": 10
+        },
+        "internally_valid_candidates": {
+          "delta_full_minus_removed": 7.7,
+          "ci95": [
+            6.133333333333333,
+            9.1
+          ],
+          "paired_requests": 10
+        },
+        "distinct_visit_layouts": {
+          "delta_full_minus_removed": 6.533333333333333,
+          "ci95": [
+            4.866666666666667,
+            8.1
+          ],
+          "paired_requests": 10
+        }
+      }
+    },
+    "no_meal": {
+      "paired_runs": 45,
+      "paired_requests": 15,
+      "success_delta_full_minus_removed": 0,
+      "success_delta_ci95": [
+        0,
+        0
+      ],
+      "joint_success_runs": 29,
+      "metrics": {
+        "total_cost_cny": {
+          "delta_full_minus_removed": 141.48799999999997,
+          "ci95": [
+            0.0,
+            339.66999999999996
+          ],
+          "paired_requests": 10
+        },
+        "city_transit_minutes": {
+          "delta_full_minus_removed": -6.4,
+          "ci95": [
+            -15.2,
+            0
+          ],
+          "paired_requests": 10
+        },
+        "access_walk_minutes": {
+          "delta_full_minus_removed": -4.6,
+          "ci95": [
+            -11.6,
+            0
+          ],
+          "paired_requests": 10
+        },
+        "visit_minutes": {
+          "delta_full_minus_removed": 27,
+          "ci95": [
+            0,
+            63
+          ],
+          "paired_requests": 10
+        },
+        "meal_cost_cny": {
+          "delta_full_minus_removed": 124.86666666666667,
+          "ci95": [
+            0.0,
+            298.26666666666665
+          ],
+          "paired_requests": 10
+        },
+        "generation_seconds": {
+          "delta_full_minus_removed": -0.26002569666695,
+          "ci95": [
+            -1.0218346400070004,
+            0.520977169998029
+          ],
+          "paired_requests": 10
+        },
+        "end_to_end_seconds": {
+          "delta_full_minus_removed": -0.26002569666695,
+          "ci95": [
+            -1.0218346400070004,
+            0.520977169998029
+          ],
+          "paired_requests": 10
+        },
+        "internally_valid_candidates": {
+          "delta_full_minus_removed": -0.06666666666666667,
+          "ci95": [
+            -0.19999999999999998,
+            0
+          ],
+          "paired_requests": 10
+        },
+        "distinct_visit_layouts": {
+          "delta_full_minus_removed": -0.16666666666666666,
+          "ci95": [
+            -0.4666666666666667,
+            0.06666666666666667
+          ],
+          "paired_requests": 10
+        }
+      }
+    },
+    "no_visit": {
+      "paired_runs": 45,
+      "paired_requests": 15,
+      "success_delta_full_minus_removed": 0,
+      "success_delta_ci95": [
+        0,
+        0
+      ],
+      "joint_success_runs": 29,
+      "metrics": {
+        "total_cost_cny": {
+          "delta_full_minus_removed": 40.82166666666669,
+          "ci95": [
+            -14.577999999999975,
+            134.10400000000004
+          ],
+          "paired_requests": 10
+        },
+        "city_transit_minutes": {
+          "delta_full_minus_removed": -2.1,
+          "ci95": [
+            -8.2,
+            1.9
+          ],
+          "paired_requests": 10
+        },
+        "access_walk_minutes": {
+          "delta_full_minus_removed": -0.2666666666666666,
+          "ci95": [
+            -3.3,
+            2.5
+          ],
+          "paired_requests": 10
+        },
+        "visit_minutes": {
+          "delta_full_minus_removed": 28,
+          "ci95": [
+            -8,
+            71
+          ],
+          "paired_requests": 10
+        },
+        "meal_cost_cny": {
+          "delta_full_minus_removed": 32.1,
+          "ci95": [
+            -18.2,
+            114.5
+          ],
+          "paired_requests": 10
+        },
+        "generation_seconds": {
+          "delta_full_minus_removed": -0.7100587383407401,
+          "ci95": [
+            -1.8415134916770814,
+            0.3788186766575867
+          ],
+          "paired_requests": 10
+        },
+        "end_to_end_seconds": {
+          "delta_full_minus_removed": -0.7100587383407401,
+          "ci95": [
+            -1.8415134916770814,
+            0.3788186766575867
+          ],
+          "paired_requests": 10
+        },
+        "internally_valid_candidates": {
+          "delta_full_minus_removed": 0.3666666666666667,
+          "ci95": [
+            0,
+            0.7666666666666667
+          ],
+          "paired_requests": 10
+        },
+        "distinct_visit_layouts": {
+          "delta_full_minus_removed": 0.4666666666666667,
+          "ci95": [
+            0.16666666666666666,
+            0.7999999999999999
+          ],
+          "paired_requests": 10
+        }
+      }
+    }
+  },
+  "budget": {
+    "budgets": [
+      1500,
+      2500,
+      4000,
+      6000
+    ],
+    "stable_rates": [
+      0.9166666666666666,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "wilson95": [
+      [
+        0.646120088858883,
+        0.9851349055950829
+      ],
+      [
+        0.7575059933447592,
+        1.0
+      ],
+      [
+        0.7575059933447592,
+        1.0
+      ],
+      [
+        0.7575059933447592,
+        1.0
+      ]
+    ],
+    "route_order": [
+      "route_00",
+      "route_01",
+      "route_02",
+      "route_03",
+      "route_04",
+      "route_05",
+      "route_06",
+      "route_07",
+      "route_08",
+      "route_09",
+      "route_10",
+      "route_11"
+    ],
+    "repeat_counts": [
+      [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        0,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    ],
+    "two_arms_identical": true
+  }
+}

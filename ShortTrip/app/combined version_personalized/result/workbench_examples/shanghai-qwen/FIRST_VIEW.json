@@ -1,0 +1,274 @@
+{
+  "candidate": {
+    "id": "488aeb88fd133cb475555730",
+    "source": "program",
+    "days": [
+      {
+        "day": 1,
+        "activities": [
+          {
+            "name": "杭州南站 → 上海南站",
+            "kind": "train",
+            "service": "K73",
+            "time": "09:39–12:23",
+            "incoming_minutes": 0,
+            "incoming_modes": [],
+            "group_cost_cny": 65.95
+          },
+          {
+            "name": "上海浦东丽晶酒店·尚席中餐厅·粤菜",
+            "kind": "lunch",
+            "incoming_minutes": 36,
+            "incoming_modes": [
+              "walk",
+              "metro"
+            ],
+            "group_cost_cny": 460.0,
+            "stay_minutes": 60,
+            "tags": [
+              "粤菜"
+            ],
+            "location": {
+              "lat": 31.2341704,
+              "lon": 121.5100492,
+              "basis": "snapshot_reference"
+            },
+            "reference_dishes": [
+              "上海熏鱼",
+              "黑豚肥腩叉烧",
+              "酸奶桂花枸杞冻"
+            ],
+            "opening_windows": [
+              [
+                690,
+                1260
+              ]
+            ]
+          },
+          {
+            "name": "上海迪士尼度假区",
+            "kind": "attraction",
+            "incoming_minutes": 27,
+            "incoming_modes": [
+              "taxi"
+            ],
+            "group_cost_cny": 399.0,
+            "stay_minutes": 120,
+            "tags": [
+              "游乐园/体育娱乐"
+            ],
+            "location": {
+              "lat": 31.148267,
+              "lon": 121.671964,
+              "basis": "snapshot_reference"
+            },
+            "reference_stay_hours": [
+              2.0,
+              3.5
+            ],
+            "opening_windows": [
+              [
+                510,
+                1290
+              ]
+            ]
+          },
+          {
+            "name": "Kathleen's Waitan 凯圣琳K外滩西餐厅(外滩店)",
+            "kind": "dinner",
+            "incoming_minutes": 64,
+            "incoming_modes": [
+              "walk",
+              "metro"
+            ],
+            "group_cost_cny": 735.0,
+            "stay_minutes": 60,
+            "tags": [
+              "西餐"
+            ],
+            "location": {
+              "lat": 31.2191353,
+              "lon": 121.5066133,
+              "basis": "snapshot_reference"
+            },
+            "reference_dishes": [],
+            "opening_windows": [
+              [
+                660,
+                1470
+              ]
+            ]
+          },
+          {
+            "name": "上海野生动物园",
+            "kind": "attraction",
+            "incoming_minutes": 41,
+            "incoming_modes": [
+              "taxi"
+            ],
+            "group_cost_cny": 165.0,
+            "stay_minutes": 90,
+            "tags": [
+              "游乐园/体育娱乐"
+            ],
+            "location": {
+              "lat": 31.06138,
+              "lon": 121.727995,
+              "basis": "snapshot_reference"
+            },
+            "reference_stay_hours": [
+              1.5,
+              3.0
+            ],
+            "opening_windows": [
+              [
+                540,
+                1320
+              ]
+            ]
+          },
+          {
+            "name": "嘉虹酒店(上海浦东机场川沙地铁站店)",
+            "kind": "accommodation",
+            "rooms": 1,
+            "estimated_rooms": true,
+            "incoming_minutes": 20,
+            "incoming_modes": [
+              "taxi"
+            ],
+            "group_cost_cny": 303.0,
+            "tags": [
+              "免费停车"
+            ],
+            "location": {
+              "lat": 31.184526,
+              "lon": 121.700985,
+              "basis": "snapshot_reference"
+            }
+          }
+        ],
+        "ordered": true,
+        "visit_minutes": 210,
+        "transit_minutes": 188,
+        "group_cost_cny": 2390.55
+      },
+      {
+        "day": 2,
+        "activities": [
+          {
+            "name": "东方明珠",
+            "kind": "attraction",
+            "incoming_minutes": 29,
+            "incoming_modes": [
+              "taxi"
+            ],
+            "group_cost_cny": 199.0,
+            "stay_minutes": 60,
+            "tags": [
+              "人文景观"
+            ],
+            "location": {
+              "lat": 31.245417,
+              "lon": 121.50635,
+              "basis": "snapshot_reference"
+            },
+            "reference_stay_hours": [
+              0.5,
+              2.0
+            ],
+            "opening_windows": [
+              [
+                540,
+                1260
+              ]
+            ]
+          },
+          {
+            "name": "东方明珠·空中旋转餐厅",
+            "kind": "lunch",
+            "incoming_minutes": 1,
+            "incoming_modes": [
+              "taxi"
+            ],
+            "group_cost_cny": 375.0,
+            "stay_minutes": 60,
+            "tags": [
+              "自助餐"
+            ],
+            "location": {
+              "lat": 31.2398331,
+              "lon": 121.4998212,
+              "basis": "snapshot_reference"
+            },
+            "reference_dishes": [
+              "法式蜗牛",
+              "烤羊排",
+              "芝士焗小青龙"
+            ],
+            "opening_windows": [
+              [
+                660,
+                1260
+              ]
+            ]
+          },
+          {
+            "name": "上海南站 → 杭州南站",
+            "kind": "train",
+            "service": "K1127",
+            "time": "17:58–20:22",
+            "incoming_minutes": 31,
+            "incoming_modes": [
+              "walk",
+              "metro"
+            ],
+            "group_cost_cny": 65.95
+          }
+        ],
+        "ordered": true,
+        "visit_minutes": 60,
+        "transit_minutes": 61,
+        "group_cost_cny": 738.47
+      }
+    ],
+    "city": "上海",
+    "guide_version": 1,
+    "metrics": {
+      "total_cost_cny": 3129.02,
+      "city_transit_minutes": 249,
+      "access_walk_minutes": 32,
+      "visit_minutes": 270,
+      "cost_breakdown_cny": {
+        "intercity": 131.9,
+        "admission": 763.0,
+        "meals": 1570.0,
+        "lodging": 303.0,
+        "city_transit": 361.12
+      },
+      "longest_transfer_minutes": 64
+    },
+    "goals": [
+      {
+        "field": "cuisine",
+        "operator": "prefer",
+        "value": "当地特色菜",
+        "status": "unmet",
+        "reason": null,
+        "primary": false,
+        "preferred_start": null,
+        "full_visit_days": null,
+        "matched_count": null
+      }
+    ],
+    "delivery_status": "complete",
+    "room_notes": [],
+    "pending": [
+      "current_ticket_and_room_availability",
+      "date_specific_prices_and_opening",
+      "inside_attraction_walking",
+      "actual_room_type_and_occupancy"
+    ],
+    "budget_checks": []
+  },
+  "elapsed_seconds": 12.669979099999182
+}

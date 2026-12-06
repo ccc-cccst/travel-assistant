@@ -1,0 +1,56 @@
+{
+  "schema_version": 2,
+  "release_version": "2026.08.2",
+  "release_date": "2026-08-20",
+  "changes_since": "2026.08.1",
+  "changes": [
+    {
+      "language": "zh",
+      "path": "restaurants/shanghai/restaurants_shanghai.csv",
+      "selector": {
+        "cuisine": "上海菜"
+      },
+      "matched_rows": 66,
+      "updated_fields": {
+        "cuisine": "本帮菜"
+      },
+      "unchanged_fields": "all other restaurant fields"
+    }
+  ],
+  "retained_repairs": [
+    {
+      "language": "zh",
+      "path": "attractions/hangzhou/attractions.csv",
+      "selector": {
+        "id": "198",
+        "name": "富春山居号游船"
+      },
+      "updated_fields": {
+        "endtime": "18:00"
+      }
+    },
+    {
+      "language": "en",
+      "path": "attractions/hangzhou/attractions.csv",
+      "selector": {
+        "id": "198",
+        "name": "Fuchun Mountain Residence Cruise"
+      },
+      "updated_fields": {
+        "endtime": "18:00"
+      }
+    }
+  ],
+  "validation": {
+    "changed_files_since_2026_08_1": 1,
+    "changed_rows_since_2026_08_1": 66,
+    "changed_fields": [
+      "cuisine"
+    ],
+    "english_files_changed_since_2026_08_1": 0,
+    "parallel_source_layout": "passed",
+    "canonical_english_concepts": "passed",
+    "parquet_roundtrip": "passed",
+    "bilingual_row_counts": "passed"
+  }
+}

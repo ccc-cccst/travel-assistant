@@ -1,0 +1,23 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "0d3b52186989442f9d893c44cca553aa",
+  "incident_file": "result/incidents/0d3b52186989442f9d893c44cca553aa.json",
+  "occurred_at": "2026-11-25T05:08:55.485656+00:00",
+  "error_code": "TRIP-JOB-001",
+  "reason_code": "task_not_found",
+  "stage": "job_lookup",
+  "category": "request",
+  "message": "未找到这次规划任务。请重新规划。",
+  "diagnosis_status": "undetermined",
+  "evidence": {},
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [],
+  "signature": "a7a1f03e7a6fb465ec4b",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\ShortTrip-最终版\\combined version_personalized\\result\\api_errors\\9a4093f609bd4cb48b1ac269f759e3eb",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

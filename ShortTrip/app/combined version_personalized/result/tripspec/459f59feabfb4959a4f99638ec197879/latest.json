@@ -1,0 +1,158 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "[当前位置南京,目标位置成都,旅行人数2,旅行天数5] 我和闺蜜想去四川玩，计划5天，想要逛逛成都特色，感受当地风土人情，还有品尝成都美食，怎么规划行程",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置南京",
+        "start": 1,
+        "end": 7
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "成都",
+      "source": {
+        "type": "original_text",
+        "text": "目标位置成都",
+        "start": 8,
+        "end": 14
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "旅行人数2",
+        "start": 15,
+        "end": 20
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我和闺蜜想去四川玩",
+          "start": 28,
+          "end": 37
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 5,
+      "source": {
+        "type": "original_text",
+        "text": "旅行天数5",
+        "start": 21,
+        "end": 26
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "计划5天",
+          "start": 38,
+          "end": 42
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "experience_theme",
+      "label": "体验主题",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "成都特色",
+      "source": {
+        "type": "original_text",
+        "text": "想要逛逛成都特色",
+        "start": 43,
+        "end": 51
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "experience_theme",
+      "label": "体验主题",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "当地风土人情",
+      "source": {
+        "type": "original_text",
+        "text": "感受当地风土人情",
+        "start": 52,
+        "end": 60
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "cuisine",
+      "label": "菜系",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "成都美食",
+      "source": {
+        "type": "original_text",
+        "text": "品尝成都美食",
+        "start": 63,
+        "end": 69
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.22413,
+    "usage": {
+      "prompt_tokens": 1418,
+      "completion_tokens": 257,
+      "total_tokens": 1675,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 138
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "459f59feabfb4959a4f99638ec197879"
+}

@@ -1,0 +1,3639 @@
+{
+  "schema_version": "world_snapshot_v1",
+  "selection_policy": "confirmed_trip_v1",
+  "data": {
+    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+    "profile": "xiamen12_historical_v20_completion",
+    "source": "installed_snapshot",
+    "live_lookup": false
+  },
+  "request_id": "978706efd5aa46fabaaf54eefc965fd0",
+  "request_revision": 1,
+  "origin": "上海",
+  "destination": "北京",
+  "days": 3,
+  "people": 1,
+  "requested_start_date": "2026-11-22",
+  "requested_return_date": "2026-11-24",
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "origin_city",
+      "value": "上海",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      }
+    },
+    {
+      "id": "requirement-2",
+      "field": "destination_city",
+      "value": "北京",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      }
+    },
+    {
+      "id": "requirement-3",
+      "field": "days",
+      "value": 3,
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": "day",
+      "source": {
+        "type": "form",
+        "path": "days"
+      }
+    },
+    {
+      "id": "requirement-4",
+      "field": "people",
+      "value": 1,
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": "person",
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      }
+    },
+    {
+      "id": "requirement-5",
+      "field": "start_date",
+      "value": "2026-11-22",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      }
+    },
+    {
+      "id": "requirement-6",
+      "field": "experience_theme",
+      "value": "名胜古迹",
+      "strength": "soft",
+      "operator": "include",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "original_text",
+        "text": "希望看一些名胜古迹",
+        "start": 43,
+        "end": 52
+      }
+    },
+    {
+      "id": "requirement-7",
+      "field": "cuisine",
+      "value": "当地特色",
+      "strength": "soft",
+      "operator": "prefer",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "original_text",
+        "text": "吃一些当地特色",
+        "start": 53,
+        "end": 60
+      }
+    },
+    {
+      "id": "requirement-8",
+      "field": "budget_attitude",
+      "value": "预算充分",
+      "strength": "soft",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "original_text",
+        "text": "预算充分",
+        "start": 61,
+        "end": 65
+      }
+    }
+  ],
+  "place_groundings": [],
+  "candidates": {
+    "attraction": [
+      {
+        "id": "attraction:beijing:0",
+        "kind": "attraction",
+        "name": "北京环球度假区",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Universal Beijing Resort",
+            "source_id": "335",
+            "source_row_index": 335,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "北京环球度假区",
+            "native_id": "0",
+            "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+            "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+          "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.86099,
+          "lon": 116.68782,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "游乐园/体育娱乐"
+          ],
+          "source_field": "type",
+          "raw": "游乐园/体育娱乐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:00",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 503.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:beijing:1",
+        "kind": "attraction",
+        "name": "故宫博物院",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "The Palace Museum",
+            "source_id": "336",
+            "source_row_index": 336,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "故宫博物院",
+            "native_id": "1",
+            "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+            "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+          "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.924091,
+          "lon": 116.403414,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "历史古迹"
+          ],
+          "source_field": "type",
+          "raw": "历史古迹"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              510,
+              1020
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:30",
+            "close": "17:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          1.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:beijing:2",
+        "kind": "attraction",
+        "name": "八达岭长城",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Badaling Great Wall",
+            "source_id": "337",
+            "source_row_index": 337,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "八达岭长城",
+            "native_id": "2",
+            "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+            "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+          "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 40.362639,
+          "lon": 116.024067,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "历史古迹"
+          ],
+          "source_field": "type",
+          "raw": "历史古迹"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              390,
+              990
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "06:30",
+            "close": "16:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 40.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.0,
+          2.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:beijing:3",
+        "kind": "attraction",
+        "name": "中国国家博物馆",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "National Museum of China",
+            "source_id": "338",
+            "source_row_index": 338,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "中国国家博物馆",
+            "native_id": "3",
+            "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+            "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+          "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.911449,
+          "lon": 116.408018,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "博物馆/纪念馆"
+          ],
+          "source_field": "type",
+          "raw": "博物馆/纪念馆"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              540,
+              1020
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:00",
+            "close": "17:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          3.0,
+          3.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:beijing:4",
+        "kind": "attraction",
+        "name": "颐和园",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Summer Palace",
+            "source_id": "339",
+            "source_row_index": 339,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "颐和园",
+            "native_id": "4",
+            "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+            "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+          "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 40.008817,
+          "lon": 116.280234,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "文化旅游区"
+          ],
+          "source_field": "type",
+          "raw": "文化旅游区"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              360,
+              1200
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "06:00",
+            "close": "20:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 30.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          1.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:beijing:5",
+        "kind": "attraction",
+        "name": "恭王府",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Prince Gong's Mansion",
+            "source_id": "340",
+            "source_row_index": 340,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "恭王府",
+            "native_id": "5",
+            "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+            "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+          "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.943381,
+          "lon": 116.392599,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "历史古迹"
+          ],
+          "source_field": "type",
+          "raw": "历史古迹"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              510,
+              1020
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:30",
+            "close": "17:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 40.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.0,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:beijing:6",
+        "kind": "attraction",
+        "name": "天坛",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Temple of Heaven",
+            "source_id": "341",
+            "source_row_index": 341,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "天坛",
+            "native_id": "6",
+            "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+            "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+          "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.889918,
+          "lon": 116.419289,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "历史古迹"
+          ],
+          "source_field": "type",
+          "raw": "历史古迹"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              360,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "06:00",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 34.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.5,
+          4.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:beijing:7",
+        "kind": "attraction",
+        "name": "圆明园",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Old Summer Palace",
+            "source_id": "342",
+            "source_row_index": 342,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "圆明园",
+            "native_id": "7",
+            "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+            "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+          "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 40.016191,
+          "lon": 116.309736,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "历史古迹"
+          ],
+          "source_field": "type",
+          "raw": "历史古迹"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              420,
+              1140
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "07:00",
+            "close": "19:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:beijing:8",
+        "kind": "attraction",
+        "name": "慕田峪长城",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Mutianyu Great Wall",
+            "source_id": "343",
+            "source_row_index": 343,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "慕田峪长城",
+            "native_id": "8",
+            "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+            "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+          "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 40.440146,
+          "lon": 116.575896,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "历史古迹"
+          ],
+          "source_field": "type",
+          "raw": "历史古迹"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              450,
+              1080
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "07:30",
+            "close": "18:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 45.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          1.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:beijing:9",
+        "kind": "attraction",
+        "name": "北京动物园",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Beijing Zoo",
+            "source_id": "344",
+            "source_row_index": 344,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "北京动物园",
+            "native_id": "9",
+            "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+            "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+          "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 9,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.947726,
+          "lon": 116.342331,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "公园"
+          ],
+          "source_field": "type",
+          "raw": "公园"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              450,
+              1140
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "07:30",
+            "close": "19:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 15.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.0,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:beijing:10",
+        "kind": "attraction",
+        "name": "北京野生动物园",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Beijing Wildlife Park",
+            "source_id": "345",
+            "source_row_index": 345,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "北京野生动物园",
+            "native_id": "10",
+            "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+            "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+          "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.502139,
+          "lon": 116.340954,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "游乐园/体育娱乐"
+          ],
+          "source_field": "type",
+          "raw": "游乐园/体育娱乐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              510,
+              1050
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:30",
+            "close": "17:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 145.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.0,
+          2.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:beijing:11",
+        "kind": "attraction",
+        "name": "中国科学技术馆",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "China Science and Technology Museum",
+            "source_id": "346",
+            "source_row_index": 346,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "中国科学技术馆",
+            "native_id": "11",
+            "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+            "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+          "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 11,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 40.012333,
+          "lon": 116.404938,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "博物馆/纪念馆"
+          ],
+          "source_field": "type",
+          "raw": "博物馆/纪念馆"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              570,
+              1020
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:30",
+            "close": "17:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          2.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      }
+    ],
+    "restaurant": [
+      {
+        "id": "restaurant:beijing:0",
+        "kind": "restaurant",
+        "name": "珍宝海鲜JUMBO Seafood(北京SKP店)",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Jumbo Seafood (Beijing SKP Branch)",
+            "source_id": "470",
+            "source_row_index": 470,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "珍宝海鲜JUMBO Seafood(北京SKP店)",
+            "native_id": "0",
+            "source_zh_sha256": "264be9a32348d7f98a1b9ae4fe8f309b70f8f4f08b513c7a65d2ba28d589e413",
+            "source_en_sha256": "1f97c870f0adf4055ac971f4467b2178e45323647d611c59387ef2e614d0644e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/beijing/restaurants_beijing.csv",
+          "sha256": "397cb721678b64c83e6dfeff3eff5702a7e8f7cf0e379d12045630d4788b6f9a",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.9104413,
+          "lon": 116.4786338,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "东南亚菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "东南亚菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 401.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:beijing:1",
+        "kind": "restaurant",
+        "name": "提督·TIDU(北京坊店)",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Tidu (Beijing Fang Branch)",
+            "source_id": "471",
+            "source_row_index": 471,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "提督·TIDU(北京坊店)",
+            "native_id": "1",
+            "source_zh_sha256": "264be9a32348d7f98a1b9ae4fe8f309b70f8f4f08b513c7a65d2ba28d589e413",
+            "source_en_sha256": "1f97c870f0adf4055ac971f4467b2178e45323647d611c59387ef2e614d0644e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/beijing/restaurants_beijing.csv",
+          "sha256": "397cb721678b64c83e6dfeff3eff5702a7e8f7cf0e379d12045630d4788b6f9a",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.8975569,
+          "lon": 116.3949362,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "北京菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "北京菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 337.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:beijing:2",
+        "kind": "restaurant",
+        "name": "沃夫冈牛排馆Wolfgang’s Steakhouse(三里屯店)",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Wolfgang's Steakhouse (Sanlitun Branch)",
+            "source_id": "472",
+            "source_row_index": 472,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "沃夫冈牛排馆Wolfgang’s Steakhouse(三里屯店)",
+            "native_id": "2",
+            "source_zh_sha256": "264be9a32348d7f98a1b9ae4fe8f309b70f8f4f08b513c7a65d2ba28d589e413",
+            "source_en_sha256": "1f97c870f0adf4055ac971f4467b2178e45323647d611c59387ef2e614d0644e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/beijing/restaurants_beijing.csv",
+          "sha256": "397cb721678b64c83e6dfeff3eff5702a7e8f7cf0e379d12045630d4788b6f9a",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.9321798,
+          "lon": 116.4584324,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "西餐"
+          ],
+          "source_field": "cuisine",
+          "raw": "西餐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 1100.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:beijing:3",
+        "kind": "restaurant",
+        "name": "北京璞瑄酒店·左岸",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Beijing Puxuan Hotel · Left Bank",
+            "source_id": "473",
+            "source_row_index": 473,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "北京璞瑄酒店·左岸",
+            "native_id": "3",
+            "source_zh_sha256": "264be9a32348d7f98a1b9ae4fe8f309b70f8f4f08b513c7a65d2ba28d589e413",
+            "source_en_sha256": "1f97c870f0adf4055ac971f4467b2178e45323647d611c59387ef2e614d0644e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/beijing/restaurants_beijing.csv",
+          "sha256": "397cb721678b64c83e6dfeff3eff5702a7e8f7cf0e379d12045630d4788b6f9a",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.9237932,
+          "lon": 116.4101746,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "西餐"
+          ],
+          "source_field": "cuisine",
+          "raw": "西餐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              390,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "06:30",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 733.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:beijing:4",
+        "kind": "restaurant",
+        "name": "南门涮肉(天坛店)",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "South Gate Hot Pot (Temple of Heaven Branch)",
+            "source_id": "474",
+            "source_row_index": 474,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "南门涮肉(天坛店)",
+            "native_id": "4",
+            "source_zh_sha256": "264be9a32348d7f98a1b9ae4fe8f309b70f8f4f08b513c7a65d2ba28d589e413",
+            "source_en_sha256": "1f97c870f0adf4055ac971f4467b2178e45323647d611c59387ef2e614d0644e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/beijing/restaurants_beijing.csv",
+          "sha256": "397cb721678b64c83e6dfeff3eff5702a7e8f7cf0e379d12045630d4788b6f9a",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.8737951,
+          "lon": 116.4135705,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "清真菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "清真菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              390,
+              1350
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "06:30",
+            "close": "22:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 101.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:beijing:5",
+        "kind": "restaurant",
+        "name": "美·大董海参店(南新仓店)",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Mei·DaDong Sea Cucumber Restaurant (Nancang Store)",
+            "source_id": "475",
+            "source_row_index": 475,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "美·大董海参店(南新仓店)",
+            "native_id": "5",
+            "source_zh_sha256": "264be9a32348d7f98a1b9ae4fe8f309b70f8f4f08b513c7a65d2ba28d589e413",
+            "source_en_sha256": "1f97c870f0adf4055ac971f4467b2178e45323647d611c59387ef2e614d0644e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/beijing/restaurants_beijing.csv",
+          "sha256": "397cb721678b64c83e6dfeff3eff5702a7e8f7cf0e379d12045630d4788b6f9a",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.9323894,
+          "lon": 116.4310483,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "北京菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "北京菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 980.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:beijing:6",
+        "kind": "restaurant",
+        "name": "四季民福烤鸭店(故宫店)",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Four Seasons Minfu Roast Duck Restaurant (Forbidden City Branch)",
+            "source_id": "476",
+            "source_row_index": 476,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "四季民福烤鸭店(故宫店)",
+            "native_id": "6",
+            "source_zh_sha256": "264be9a32348d7f98a1b9ae4fe8f309b70f8f4f08b513c7a65d2ba28d589e413",
+            "source_en_sha256": "1f97c870f0adf4055ac971f4467b2178e45323647d611c59387ef2e614d0644e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/beijing/restaurants_beijing.csv",
+          "sha256": "397cb721678b64c83e6dfeff3eff5702a7e8f7cf0e379d12045630d4788b6f9a",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.9145249,
+          "lon": 116.4028728,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "北京菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "北京菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              630,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:30",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 180.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:beijing:7",
+        "kind": "restaurant",
+        "name": "北京中国大饭店·夏宫",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Summer Palace at China World Hotel, Beijing",
+            "source_id": "477",
+            "source_row_index": 477,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "北京中国大饭店·夏宫",
+            "native_id": "7",
+            "source_zh_sha256": "264be9a32348d7f98a1b9ae4fe8f309b70f8f4f08b513c7a65d2ba28d589e413",
+            "source_en_sha256": "1f97c870f0adf4055ac971f4467b2178e45323647d611c59387ef2e614d0644e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/beijing/restaurants_beijing.csv",
+          "sha256": "397cb721678b64c83e6dfeff3eff5702a7e8f7cf0e379d12045630d4788b6f9a",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.9104852,
+          "lon": 116.458885,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "粤菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "粤菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 454.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:beijing:8",
+        "kind": "restaurant",
+        "name": "北京宝格丽酒店·IL RISTORANTE NIKO ROMITO",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Beijing Bulgari Hotel · IL RISTORANTE NIKO ROMITO",
+            "source_id": "478",
+            "source_row_index": 478,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "北京宝格丽酒店·IL RISTORANTE NIKO ROMITO",
+            "native_id": "8",
+            "source_zh_sha256": "264be9a32348d7f98a1b9ae4fe8f309b70f8f4f08b513c7a65d2ba28d589e413",
+            "source_en_sha256": "1f97c870f0adf4055ac971f4467b2178e45323647d611c59387ef2e614d0644e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/beijing/restaurants_beijing.csv",
+          "sha256": "397cb721678b64c83e6dfeff3eff5702a7e8f7cf0e379d12045630d4788b6f9a",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.9477281,
+          "lon": 116.4577405,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "西餐"
+          ],
+          "source_field": "cuisine",
+          "raw": "西餐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 1076.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:beijing:9",
+        "kind": "restaurant",
+        "name": "北京王府半岛酒店·Jing餐厅",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Beijing Peninsula Palace Hotel · Jing Restaurant",
+            "source_id": "479",
+            "source_row_index": 479,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "北京王府半岛酒店·Jing餐厅",
+            "native_id": "9",
+            "source_zh_sha256": "264be9a32348d7f98a1b9ae4fe8f309b70f8f4f08b513c7a65d2ba28d589e413",
+            "source_en_sha256": "1f97c870f0adf4055ac971f4467b2178e45323647d611c59387ef2e614d0644e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/beijing/restaurants_beijing.csv",
+          "sha256": "397cb721678b64c83e6dfeff3eff5702a7e8f7cf0e379d12045630d4788b6f9a",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 9,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.9149462,
+          "lon": 116.4164071,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "西餐"
+          ],
+          "source_field": "cuisine",
+          "raw": "西餐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              720,
+              840
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "12:00",
+            "close": "14:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 1251.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:beijing:10",
+        "kind": "restaurant",
+        "name": "北京璞瑄酒店·富春居",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Beijing Puxuan Hotel · Fuchunju",
+            "source_id": "480",
+            "source_row_index": 480,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "北京璞瑄酒店·富春居",
+            "native_id": "10",
+            "source_zh_sha256": "264be9a32348d7f98a1b9ae4fe8f309b70f8f4f08b513c7a65d2ba28d589e413",
+            "source_en_sha256": "1f97c870f0adf4055ac971f4467b2178e45323647d611c59387ef2e614d0644e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/beijing/restaurants_beijing.csv",
+          "sha256": "397cb721678b64c83e6dfeff3eff5702a7e8f7cf0e379d12045630d4788b6f9a",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.9235286,
+          "lon": 116.41,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "粤菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "粤菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 482.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:beijing:11",
+        "kind": "restaurant",
+        "name": "北京瑞吉酒店·天宝阁中餐厅",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "The Astor Court Chinese Restaurant at The St. Regis Beijing",
+            "source_id": "481",
+            "source_row_index": 481,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "北京瑞吉酒店·天宝阁中餐厅",
+            "native_id": "11",
+            "source_zh_sha256": "264be9a32348d7f98a1b9ae4fe8f309b70f8f4f08b513c7a65d2ba28d589e413",
+            "source_en_sha256": "1f97c870f0adf4055ac971f4467b2178e45323647d611c59387ef2e614d0644e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/beijing/restaurants_beijing.csv",
+          "sha256": "397cb721678b64c83e6dfeff3eff5702a7e8f7cf0e379d12045630d4788b6f9a",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 11,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.911025,
+          "lon": 116.440194,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "粤菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "粤菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 352.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      }
+    ],
+    "accommodation": [
+      {
+        "id": "accommodation:beijing:0",
+        "kind": "accommodation",
+        "name": "北京天安门王府井漫心酒店",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Beijing Tiananmenwangfujing Manxin Hotel",
+            "source_id": "401",
+            "source_row_index": 401,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "北京天安门王府井漫心酒店",
+            "native_id": "0",
+            "source_zh_sha256": "b48f3d5576d60aac51071b3cb4435e5def18b2b00ed25a4a2b34d8543e123194",
+            "source_en_sha256": "785182e00c40422f43c196c18021c9f5d439b783da78b5a58d9048aa31d98dfb"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/beijing/accommodations.csv",
+          "sha256": "1851688acddafa5ffb9baec8e1d05277040ede418d657af903fc242c9e77e2c3",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.915718,
+          "lon": 116.408128,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "机器人服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "机器人服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 689.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:beijing:1",
+        "kind": "accommodation",
+        "name": "北京京都信苑饭店",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Beijing Xinyuan Hotel",
+            "source_id": "402",
+            "source_row_index": 402,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "北京京都信苑饭店",
+            "native_id": "1",
+            "source_zh_sha256": "b48f3d5576d60aac51071b3cb4435e5def18b2b00ed25a4a2b34d8543e123194",
+            "source_en_sha256": "785182e00c40422f43c196c18021c9f5d439b783da78b5a58d9048aa31d98dfb"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/beijing/accommodations.csv",
+          "sha256": "1851688acddafa5ffb9baec8e1d05277040ede418d657af903fc242c9e77e2c3",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.898089,
+          "lon": 116.31215,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "泳池"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "泳池"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 637.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:beijing:2",
+        "kind": "accommodation",
+        "name": "北京北投台湖演艺酒店",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Beijing Beitou Taihu Performing Arts Hotel",
+            "source_id": "403",
+            "source_row_index": 403,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "北京北投台湖演艺酒店",
+            "native_id": "2",
+            "source_zh_sha256": "b48f3d5576d60aac51071b3cb4435e5def18b2b00ed25a4a2b34d8543e123194",
+            "source_en_sha256": "785182e00c40422f43c196c18021c9f5d439b783da78b5a58d9048aa31d98dfb"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/beijing/accommodations.csv",
+          "sha256": "1851688acddafa5ffb9baec8e1d05277040ede418d657af903fc242c9e77e2c3",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.830898,
+          "lon": 116.62203,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 740.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:beijing:3",
+        "kind": "accommodation",
+        "name": "桔子水晶北京王府井大街酒店",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Crystal Orange Beijing Wangfujing Street Hotel",
+            "source_id": "404",
+            "source_row_index": 404,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "桔子水晶北京王府井大街酒店",
+            "native_id": "3",
+            "source_zh_sha256": "b48f3d5576d60aac51071b3cb4435e5def18b2b00ed25a4a2b34d8543e123194",
+            "source_en_sha256": "785182e00c40422f43c196c18021c9f5d439b783da78b5a58d9048aa31d98dfb"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/beijing/accommodations.csv",
+          "sha256": "1851688acddafa5ffb9baec8e1d05277040ede418d657af903fc242c9e77e2c3",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.91525,
+          "lon": 116.410422,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "机器人服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "机器人服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 679.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:beijing:4",
+        "kind": "accommodation",
+        "name": "赛特饭店",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Scitech Hotel",
+            "source_id": "405",
+            "source_row_index": 405,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "赛特饭店",
+            "native_id": "4",
+            "source_zh_sha256": "b48f3d5576d60aac51071b3cb4435e5def18b2b00ed25a4a2b34d8543e123194",
+            "source_en_sha256": "785182e00c40422f43c196c18021c9f5d439b783da78b5a58d9048aa31d98dfb"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/beijing/accommodations.csv",
+          "sha256": "1851688acddafa5ffb9baec8e1d05277040ede418d657af903fc242c9e77e2c3",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.906667,
+          "lon": 116.441675,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "泳池"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "泳池"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 678.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:beijing:5",
+        "kind": "accommodation",
+        "name": "嘉年华酒店(北京亦庄经济开发区店)",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Carnival Hotel (Beijing Yizhuang Economic Development Zone)",
+            "source_id": "406",
+            "source_row_index": 406,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "嘉年华酒店(北京亦庄经济开发区店)",
+            "native_id": "5",
+            "source_zh_sha256": "b48f3d5576d60aac51071b3cb4435e5def18b2b00ed25a4a2b34d8543e123194",
+            "source_en_sha256": "785182e00c40422f43c196c18021c9f5d439b783da78b5a58d9048aa31d98dfb"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/beijing/accommodations.csv",
+          "sha256": "1851688acddafa5ffb9baec8e1d05277040ede418d657af903fc242c9e77e2c3",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.807812,
+          "lon": 116.52796,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "亲子主题房"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "亲子主题房"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 335.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:beijing:6",
+        "kind": "accommodation",
+        "name": "北京大兴国际机场木棉花酒店",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Mumian Beijing Daxing International Airport",
+            "source_id": "407",
+            "source_row_index": 407,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "北京大兴国际机场木棉花酒店",
+            "native_id": "6",
+            "source_zh_sha256": "b48f3d5576d60aac51071b3cb4435e5def18b2b00ed25a4a2b34d8543e123194",
+            "source_en_sha256": "785182e00c40422f43c196c18021c9f5d439b783da78b5a58d9048aa31d98dfb"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/beijing/accommodations.csv",
+          "sha256": "1851688acddafa5ffb9baec8e1d05277040ede418d657af903fc242c9e77e2c3",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.516491,
+          "lon": 116.415634,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "泳池"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "泳池"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 729.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:beijing:7",
+        "kind": "accommodation",
+        "name": "北京龙熙维景国际会议中心",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Grand Metropark Longxi Conference Center Beijing",
+            "source_id": "408",
+            "source_row_index": 408,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "北京龙熙维景国际会议中心",
+            "native_id": "7",
+            "source_zh_sha256": "b48f3d5576d60aac51071b3cb4435e5def18b2b00ed25a4a2b34d8543e123194",
+            "source_en_sha256": "785182e00c40422f43c196c18021c9f5d439b783da78b5a58d9048aa31d98dfb"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/beijing/accommodations.csv",
+          "sha256": "1851688acddafa5ffb9baec8e1d05277040ede418d657af903fc242c9e77e2c3",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.624784,
+          "lon": 116.302285,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "温泉"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "温泉"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 639.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:beijing:8",
+        "kind": "accommodation",
+        "name": "北京三元桥CitiGO欢阁酒店",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "CitiGO Hotel Sanyuanqiao Beijing",
+            "source_id": "409",
+            "source_row_index": 409,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "北京三元桥CitiGO欢阁酒店",
+            "native_id": "8",
+            "source_zh_sha256": "b48f3d5576d60aac51071b3cb4435e5def18b2b00ed25a4a2b34d8543e123194",
+            "source_en_sha256": "785182e00c40422f43c196c18021c9f5d439b783da78b5a58d9048aa31d98dfb"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/beijing/accommodations.csv",
+          "sha256": "1851688acddafa5ffb9baec8e1d05277040ede418d657af903fc242c9e77e2c3",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.961257,
+          "lon": 116.454867,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "机器人服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "机器人服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 595.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:beijing:9",
+        "kind": "accommodation",
+        "name": "桔子水晶北京国贸合生汇酒店",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Crystal Orange Beijing Internatio管家服务nal Trade Heshenghui Hotel",
+            "source_id": "410",
+            "source_row_index": 410,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "桔子水晶北京国贸合生汇酒店",
+            "native_id": "9",
+            "source_zh_sha256": "b48f3d5576d60aac51071b3cb4435e5def18b2b00ed25a4a2b34d8543e123194",
+            "source_en_sha256": "785182e00c40422f43c196c18021c9f5d439b783da78b5a58d9048aa31d98dfb"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/beijing/accommodations.csv",
+          "sha256": "1851688acddafa5ffb9baec8e1d05277040ede418d657af903fc242c9e77e2c3",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 9,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.894652,
+          "lon": 116.47704,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "机器人服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "机器人服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 523.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:beijing:10",
+        "kind": "accommodation",
+        "name": "北京德胜门华宇假日酒店",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Holiday Inn Beijing Deshengmen",
+            "source_id": "411",
+            "source_row_index": 411,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "北京德胜门华宇假日酒店",
+            "native_id": "10",
+            "source_zh_sha256": "b48f3d5576d60aac51071b3cb4435e5def18b2b00ed25a4a2b34d8543e123194",
+            "source_en_sha256": "785182e00c40422f43c196c18021c9f5d439b783da78b5a58d9048aa31d98dfb"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/beijing/accommodations.csv",
+          "sha256": "1851688acddafa5ffb9baec8e1d05277040ede418d657af903fc242c9e77e2c3",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.957588,
+          "lon": 116.378635,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "健身室"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "健身室"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 718.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:beijing:11",
+        "kind": "accommodation",
+        "name": "北京中航泊悦酒店",
+        "city": "北京",
+        "aliases": [
+          {
+            "name": "Boyue Beijing Hotel",
+            "source_id": "412",
+            "source_row_index": 412,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "北京中航泊悦酒店",
+            "native_id": "11",
+            "source_zh_sha256": "b48f3d5576d60aac51071b3cb4435e5def18b2b00ed25a4a2b34d8543e123194",
+            "source_en_sha256": "785182e00c40422f43c196c18021c9f5d439b783da78b5a58d9048aa31d98dfb"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/beijing/accommodations.csv",
+          "sha256": "1851688acddafa5ffb9baec8e1d05277040ede418d657af903fc242c9e77e2c3",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 11,
+          "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 39.95719,
+          "lon": 116.463577,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "桑拿"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "桑拿"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 688.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      }
+    ]
+  },
+  "coverage": {
+    "attraction": {
+      "discoverable": 335,
+      "planning_catalog": 335,
+      "matched": 335,
+      "returned": 12
+    },
+    "restaurant": {
+      "discoverable": 470,
+      "planning_catalog": 470,
+      "matched": 470,
+      "returned": 12
+    },
+    "accommodation": {
+      "discoverable": 401,
+      "planning_catalog": 401,
+      "matched": 401,
+      "returned": 12
+    }
+  },
+  "intercity": {
+    "outbound": [
+      {
+        "origin": "上海",
+        "destination": "北京",
+        "requested_date": "2026-11-22",
+        "status": "evidence_found",
+        "counts": {
+          "snapshot_records": 68,
+          "dated_observations": 0,
+          "conditional_records": 1,
+          "other_references": 1
+        },
+        "records": [
+          {
+            "id": "上海:北京:train:0:G104",
+            "mode": "train",
+            "service": "G104",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "北京南站",
+            "departure": "06:27",
+            "arrival": "13:12",
+            "source_duration_hours": 6.75,
+            "duration_minutes": 405,
+            "fare": {
+              "value": 693.75,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_北京.json",
+              "sha256": "4b8238c84ec5b90a9e4a94725e7b3d9a57156797d27dc1970acbaa54a56e0c5d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G104",
+                "From": "上海虹桥站",
+                "To": "北京南站",
+                "BeginTime": "06:27"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:北京:train:1:G102",
+            "mode": "train",
+            "service": "G102",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "北京南站",
+            "departure": "06:37",
+            "arrival": "12:38",
+            "source_duration_hours": 6.02,
+            "duration_minutes": 361,
+            "fare": {
+              "value": 693.75,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_北京.json",
+              "sha256": "4b8238c84ec5b90a9e4a94725e7b3d9a57156797d27dc1970acbaa54a56e0c5d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G102",
+                "From": "上海虹桥站",
+                "To": "北京南站",
+                "BeginTime": "06:37"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:北京:train:2:G2",
+            "mode": "train",
+            "service": "G2",
+            "train_type": "高铁",
+            "from": "上海站",
+            "to": "北京南站",
+            "departure": "07:00",
+            "arrival": "11:36",
+            "source_duration_hours": 4.6,
+            "duration_minutes": 276,
+            "fare": {
+              "value": 693.75,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_北京.json",
+              "sha256": "4b8238c84ec5b90a9e4a94725e7b3d9a57156797d27dc1970acbaa54a56e0c5d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G2",
+                "From": "上海站",
+                "To": "北京南站",
+                "BeginTime": "07:00"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:北京:train:3:G106",
+            "mode": "train",
+            "service": "G106",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "北京南站",
+            "departure": "07:22",
+            "arrival": "13:22",
+            "source_duration_hours": 6.0,
+            "duration_minutes": 360,
+            "fare": {
+              "value": 693.75,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_北京.json",
+              "sha256": "4b8238c84ec5b90a9e4a94725e7b3d9a57156797d27dc1970acbaa54a56e0c5d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G106",
+                "From": "上海虹桥站",
+                "To": "北京南站",
+                "BeginTime": "07:22"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:北京:train:4:G108",
+            "mode": "train",
+            "service": "G108",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "北京南站",
+            "departure": "07:27",
+            "arrival": "13:36",
+            "source_duration_hours": 6.27,
+            "duration_minutes": 376,
+            "fare": {
+              "value": 693.75,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_北京.json",
+              "sha256": "4b8238c84ec5b90a9e4a94725e7b3d9a57156797d27dc1970acbaa54a56e0c5d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G108",
+                "From": "上海虹桥站",
+                "To": "北京南站",
+                "BeginTime": "07:27"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:北京:train:5:G110",
+            "mode": "train",
+            "service": "G110",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "北京南站",
+            "departure": "07:38",
+            "arrival": "13:32",
+            "source_duration_hours": 5.9,
+            "duration_minutes": 354,
+            "fare": {
+              "value": 693.75,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_北京.json",
+              "sha256": "4b8238c84ec5b90a9e4a94725e7b3d9a57156797d27dc1970acbaa54a56e0c5d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G110",
+                "From": "上海虹桥站",
+                "To": "北京南站",
+                "BeginTime": "07:38"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:北京:train:6:G6",
+            "mode": "train",
+            "service": "G6",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "北京南站",
+            "departure": "08:00",
+            "arrival": "12:24",
+            "source_duration_hours": 4.4,
+            "duration_minutes": 264,
+            "fare": {
+              "value": 693.75,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_北京.json",
+              "sha256": "4b8238c84ec5b90a9e4a94725e7b3d9a57156797d27dc1970acbaa54a56e0c5d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G6",
+                "From": "上海虹桥站",
+                "To": "北京南站",
+                "BeginTime": "08:00"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:北京:train:7:G112",
+            "mode": "train",
+            "service": "G112",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "北京南站",
+            "departure": "08:05",
+            "arrival": "14:07",
+            "source_duration_hours": 6.03,
+            "duration_minutes": 362,
+            "fare": {
+              "value": 693.75,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_北京.json",
+              "sha256": "4b8238c84ec5b90a9e4a94725e7b3d9a57156797d27dc1970acbaa54a56e0c5d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G112",
+                "From": "上海虹桥站",
+                "To": "北京南站",
+                "BeginTime": "08:05"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:北京:train:8:G114",
+            "mode": "train",
+            "service": "G114",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "北京南站",
+            "departure": "08:15",
+            "arrival": "14:12",
+            "source_duration_hours": 5.95,
+            "duration_minutes": 357,
+            "fare": {
+              "value": 693.75,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_北京.json",
+              "sha256": "4b8238c84ec5b90a9e4a94725e7b3d9a57156797d27dc1970acbaa54a56e0c5d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G114",
+                "From": "上海虹桥站",
+                "To": "北京南站",
+                "BeginTime": "08:15"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:北京:train:9:G8",
+            "mode": "train",
+            "service": "G8",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "北京南站",
+            "departure": "09:00",
+            "arrival": "13:27",
+            "source_duration_hours": 4.45,
+            "duration_minutes": 267,
+            "fare": {
+              "value": 693.75,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_北京.json",
+              "sha256": "4b8238c84ec5b90a9e4a94725e7b3d9a57156797d27dc1970acbaa54a56e0c5d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G8",
+                "From": "上海虹桥站",
+                "To": "北京南站",
+                "BeginTime": "09:00"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:北京:train:10:G116",
+            "mode": "train",
+            "service": "G116",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "北京南站",
+            "departure": "09:26",
+            "arrival": "15:22",
+            "source_duration_hours": 5.93,
+            "duration_minutes": 356,
+            "fare": {
+              "value": 693.75,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_北京.json",
+              "sha256": "4b8238c84ec5b90a9e4a94725e7b3d9a57156797d27dc1970acbaa54a56e0c5d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G116",
+                "From": "上海虹桥站",
+                "To": "北京南站",
+                "BeginTime": "09:26"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:北京:train:11:G118",
+            "mode": "train",
+            "service": "G118",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "北京南站",
+            "departure": "09:43",
+            "arrival": "15:47",
+            "source_duration_hours": 6.07,
+            "duration_minutes": 364,
+            "fare": {
+              "value": 693.75,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_北京.json",
+              "sha256": "4b8238c84ec5b90a9e4a94725e7b3d9a57156797d27dc1970acbaa54a56e0c5d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G118",
+                "From": "上海虹桥站",
+                "To": "北京南站",
+                "BeginTime": "09:43"
+              }
+            },
+            "extra_evidence": {}
+          }
+        ],
+        "dated_observations": [],
+        "conditional_records": [
+          {
+            "mode": "train",
+            "name": "1462",
+            "data": {
+              "TrainID": "1462",
+              "TrainType": "快速",
+              "From": "上海站",
+              "To": "北京站",
+              "BeginTime": "12:15",
+              "EndTime": "10:46",
+              "Duration": 22.52,
+              "Cost": null
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_北京.json",
+              "sha256": "4b8238c84ec5b90a9e4a94725e7b3d9a57156797d27dc1970acbaa54a56e0c5d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          }
+        ],
+        "other_references": [
+          {
+            "mode": "train",
+            "name": "1462",
+            "from": "上海站",
+            "to": "北京站",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          }
+        ],
+        "errors": [],
+        "current_availability": "unknown"
+      }
+    ],
+    "return": [
+      {
+        "origin": "北京",
+        "destination": "上海",
+        "requested_date": "2026-11-24",
+        "status": "evidence_found",
+        "counts": {
+          "snapshot_records": 70,
+          "dated_observations": 0,
+          "conditional_records": 1,
+          "other_references": 1
+        },
+        "records": [
+          {
+            "id": "北京:上海:train:0:G101",
+            "mode": "train",
+            "service": "G101",
+            "train_type": "高铁",
+            "from": "北京南站",
+            "to": "上海虹桥站",
+            "departure": "06:10",
+            "arrival": "12:09",
+            "source_duration_hours": 5.98,
+            "duration_minutes": 359,
+            "fare": {
+              "value": 693.75,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_上海.json",
+              "sha256": "f1bdd7530e29f3d2524fa109da3e8aa702b124c7f8fac916747b431930cf2d2d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G101",
+                "From": "北京南站",
+                "To": "上海虹桥站",
+                "BeginTime": "06:10"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:上海:train:1:G103",
+            "mode": "train",
+            "service": "G103",
+            "train_type": "高铁",
+            "from": "北京南站",
+            "to": "上海虹桥站",
+            "departure": "06:20",
+            "arrival": "11:58",
+            "source_duration_hours": 5.63,
+            "duration_minutes": 338,
+            "fare": {
+              "value": 693.75,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_上海.json",
+              "sha256": "f1bdd7530e29f3d2524fa109da3e8aa702b124c7f8fac916747b431930cf2d2d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G103",
+                "From": "北京南站",
+                "To": "上海虹桥站",
+                "BeginTime": "06:20"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:上海:train:2:G1",
+            "mode": "train",
+            "service": "G1",
+            "train_type": "高铁",
+            "from": "北京南站",
+            "to": "上海站",
+            "departure": "07:00",
+            "arrival": "11:29",
+            "source_duration_hours": 4.48,
+            "duration_minutes": 269,
+            "fare": {
+              "value": 693.75,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_上海.json",
+              "sha256": "f1bdd7530e29f3d2524fa109da3e8aa702b124c7f8fac916747b431930cf2d2d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1",
+                "From": "北京南站",
+                "To": "上海站",
+                "BeginTime": "07:00"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:上海:train:3:G105",
+            "mode": "train",
+            "service": "G105",
+            "train_type": "高铁",
+            "from": "北京南站",
+            "to": "上海虹桥站",
+            "departure": "07:17",
+            "arrival": "13:03",
+            "source_duration_hours": 5.77,
+            "duration_minutes": 346,
+            "fare": {
+              "value": 693.75,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_上海.json",
+              "sha256": "f1bdd7530e29f3d2524fa109da3e8aa702b124c7f8fac916747b431930cf2d2d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G105",
+                "From": "北京南站",
+                "To": "上海虹桥站",
+                "BeginTime": "07:17"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:上海:train:4:G107",
+            "mode": "train",
+            "service": "G107",
+            "train_type": "高铁",
+            "from": "北京南站",
+            "to": "上海虹桥站",
+            "departure": "07:25",
+            "arrival": "13:12",
+            "source_duration_hours": 5.78,
+            "duration_minutes": 347,
+            "fare": {
+              "value": 693.75,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_上海.json",
+              "sha256": "f1bdd7530e29f3d2524fa109da3e8aa702b124c7f8fac916747b431930cf2d2d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G107",
+                "From": "北京南站",
+                "To": "上海虹桥站",
+                "BeginTime": "07:25"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:上海:train:5:G109",
+            "mode": "train",
+            "service": "G109",
+            "train_type": "高铁",
+            "from": "北京南站",
+            "to": "上海虹桥站",
+            "departure": "07:45",
+            "arrival": "13:48",
+            "source_duration_hours": 6.05,
+            "duration_minutes": 363,
+            "fare": {
+              "value": 693.75,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_上海.json",
+              "sha256": "f1bdd7530e29f3d2524fa109da3e8aa702b124c7f8fac916747b431930cf2d2d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G109",
+                "From": "北京南站",
+                "To": "上海虹桥站",
+                "BeginTime": "07:45"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:上海:train:6:G3",
+            "mode": "train",
+            "service": "G3",
+            "train_type": "高铁",
+            "from": "北京南站",
+            "to": "上海站",
+            "departure": "08:00",
+            "arrival": "12:32",
+            "source_duration_hours": 4.53,
+            "duration_minutes": 272,
+            "fare": {
+              "value": 693.75,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_上海.json",
+              "sha256": "f1bdd7530e29f3d2524fa109da3e8aa702b124c7f8fac916747b431930cf2d2d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G3",
+                "From": "北京南站",
+                "To": "上海站",
+                "BeginTime": "08:00"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:上海:train:7:G111",
+            "mode": "train",
+            "service": "G111",
+            "train_type": "高铁",
+            "from": "北京南站",
+            "to": "上海虹桥站",
+            "departure": "08:16",
+            "arrival": "14:11",
+            "source_duration_hours": 5.92,
+            "duration_minutes": 355,
+            "fare": {
+              "value": 693.75,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_上海.json",
+              "sha256": "f1bdd7530e29f3d2524fa109da3e8aa702b124c7f8fac916747b431930cf2d2d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G111",
+                "From": "北京南站",
+                "To": "上海虹桥站",
+                "BeginTime": "08:16"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:上海:train:8:G113",
+            "mode": "train",
+            "service": "G113",
+            "train_type": "高铁",
+            "from": "北京南站",
+            "to": "上海虹桥站",
+            "departure": "08:39",
+            "arrival": "15:01",
+            "source_duration_hours": 6.37,
+            "duration_minutes": 382,
+            "fare": {
+              "value": 693.75,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_上海.json",
+              "sha256": "f1bdd7530e29f3d2524fa109da3e8aa702b124c7f8fac916747b431930cf2d2d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G113",
+                "From": "北京南站",
+                "To": "上海虹桥站",
+                "BeginTime": "08:39"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:上海:train:9:G5",
+            "mode": "train",
+            "service": "G5",
+            "train_type": "高铁",
+            "from": "北京南站",
+            "to": "上海虹桥站",
+            "departure": "09:00",
+            "arrival": "13:37",
+            "source_duration_hours": 4.62,
+            "duration_minutes": 277,
+            "fare": {
+              "value": 693.75,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_上海.json",
+              "sha256": "f1bdd7530e29f3d2524fa109da3e8aa702b124c7f8fac916747b431930cf2d2d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G5",
+                "From": "北京南站",
+                "To": "上海虹桥站",
+                "BeginTime": "09:00"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:上海:train:10:G115",
+            "mode": "train",
+            "service": "G115",
+            "train_type": "高铁",
+            "from": "北京南站",
+            "to": "上海虹桥站",
+            "departure": "09:10",
+            "arrival": "14:48",
+            "source_duration_hours": 5.63,
+            "duration_minutes": 338,
+            "fare": {
+              "value": 693.75,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_上海.json",
+              "sha256": "f1bdd7530e29f3d2524fa109da3e8aa702b124c7f8fac916747b431930cf2d2d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G115",
+                "From": "北京南站",
+                "To": "上海虹桥站",
+                "BeginTime": "09:10"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:上海:train:11:G117",
+            "mode": "train",
+            "service": "G117",
+            "train_type": "高铁",
+            "from": "北京南站",
+            "to": "上海虹桥站",
+            "departure": "09:20",
+            "arrival": "14:55",
+            "source_duration_hours": 5.58,
+            "duration_minutes": 335,
+            "fare": {
+              "value": 693.75,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_上海.json",
+              "sha256": "f1bdd7530e29f3d2524fa109da3e8aa702b124c7f8fac916747b431930cf2d2d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G117",
+                "From": "北京南站",
+                "To": "上海虹桥站",
+                "BeginTime": "09:20"
+              }
+            },
+            "extra_evidence": {}
+          }
+        ],
+        "dated_observations": [],
+        "conditional_records": [
+          {
+            "mode": "train",
+            "name": "1461",
+            "data": {
+              "TrainID": "1461",
+              "TrainType": "快速",
+              "From": "北京站",
+              "To": "上海站",
+              "BeginTime": "11:56",
+              "EndTime": "06:45",
+              "Duration": 18.82,
+              "Cost": null
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_上海.json",
+              "sha256": "f1bdd7530e29f3d2524fa109da3e8aa702b124c7f8fac916747b431930cf2d2d",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          }
+        ],
+        "other_references": [
+          {
+            "mode": "train",
+            "name": "1461",
+            "from": "北京站",
+            "to": "上海站",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          }
+        ],
+        "errors": [],
+        "current_availability": "unknown"
+      }
+    ]
+  },
+  "unapplied_fact_filters": [],
+  "verification_scope": {
+    "kind": "snapshot_reference",
+    "current_inventory": "unknown",
+    "actual_room_type_and_occupancy_verified": false,
+    "room_type_policy": "booking_note"
+  },
+  "snapshot_id": "ede5441383ae12177bcd35b493e5964f236590c7c593acdec9b2df6db63760d8"
+}

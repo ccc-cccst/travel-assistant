@@ -1,0 +1,45 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "65226b08ef5d4a77ad21149bc9043a0f",
+  "incident_file": "result/incidents/65226b08ef5d4a77ad21149bc9043a0f.json",
+  "occurred_at": "2026-11-21T04:30:14.253011+00:00",
+  "error_code": "TRIP-INPUT-006",
+  "reason_code": "planning_constraint_unsupported",
+  "stage": "input",
+  "category": "product_scope",
+  "message": "当前规划器无法核验以下要求。",
+  "diagnosis_status": "confirmed",
+  "evidence": {
+    "evidence": {
+      "unsupported_requirements": [
+        {
+          "field": "experience_example",
+          "label": "同类景点示例",
+          "operator": "eq",
+          "unit": null,
+          "scope": "total_trip",
+          "strength": "fact",
+          "value": "钢琴乐器店",
+          "source": {
+            "type": "original_text",
+            "text": "想要多逛一些钢琴乐器店",
+            "start": 56,
+            "end": 67
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        }
+      ]
+    }
+  },
+  "request": {
+    "id": "e39595d5e4124bf19c78a5af93538fff",
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [],
+  "signature": "5d125faa5e2abae4ed20",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\manual\\d70ace7d98f04680a94c5fe2874be639",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

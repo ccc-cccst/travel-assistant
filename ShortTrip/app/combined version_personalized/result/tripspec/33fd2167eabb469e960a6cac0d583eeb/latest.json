@@ -1,0 +1,150 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 2,
+  "raw_text": "从广州出发去杭州玩3天，要求要去西湖",
+  "form": {
+    "people_number": 2,
+    "profile": {
+      "pace": "full"
+    }
+  },
+  "items": [
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "pace",
+      "label": "节奏",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "local_experience",
+      "strength": "soft",
+      "value": "充实",
+      "source": {
+        "type": "form",
+        "path": "profile.pace"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "广州",
+      "source": {
+        "type": "original_text",
+        "text": "从广州",
+        "start": 0,
+        "end": 3
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "从广州出发",
+          "start": 0,
+          "end": 5
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "杭州",
+      "source": {
+        "type": "original_text",
+        "text": "去杭州",
+        "start": 5,
+        "end": 8
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "去杭州玩",
+          "start": 5,
+          "end": 9
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "玩3天",
+        "start": 8,
+        "end": 11
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "attraction",
+      "label": "景点",
+      "operator": "include",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "hard",
+      "value": "西湖风景名胜区",
+      "source": {
+        "type": "original_text",
+        "text": "要求要去西湖",
+        "start": 12,
+        "end": 18
+      },
+      "additional_sources": [
+        {
+          "type": "user_confirmation"
+        }
+      ],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.42723,
+    "usage": {
+      "prompt_tokens": 1510,
+      "completion_tokens": 224,
+      "total_tokens": 1734,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 230
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "33fd2167eabb469e960a6cac0d583eeb",
+  "recovery_adoption": {
+    "job_id": "adfd65172d464af5bb2dfecb82c6817f",
+    "attempt_id": "attempt_1"
+  }
+}

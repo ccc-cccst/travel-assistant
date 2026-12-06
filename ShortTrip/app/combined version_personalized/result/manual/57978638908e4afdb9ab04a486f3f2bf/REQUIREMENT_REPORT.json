@@ -1,0 +1,220 @@
+{
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "origin_city",
+      "value": "上海",
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-2",
+      "field": "destination_city",
+      "value": "厦门",
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-3",
+      "field": "days",
+      "value": 3,
+      "source": {
+        "type": "form",
+        "path": "days"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-4",
+      "field": "people",
+      "value": 2,
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-5",
+      "field": "start_date",
+      "value": "2026-11-28",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-6",
+      "field": "budget",
+      "value": 9000,
+      "source": {
+        "type": "form",
+        "path": "budget"
+      },
+      "strength": "hard",
+      "treatment": "required",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-7",
+      "field": "intercity_mode",
+      "value": "火车",
+      "source": {
+        "type": "form",
+        "path": "intercity_modes"
+      },
+      "strength": "hard",
+      "treatment": "required",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    }
+  ],
+  "issues": [],
+  "hard_pins": {},
+  "candidate_id": "6379d3e8bebba96d39d4e53e",
+  "hard_checks": [
+    {
+      "requirement_id": "requirement-6",
+      "field": "budget",
+      "label": "整团参考总费用",
+      "status": "passed",
+      "reason": null,
+      "expected": 9000,
+      "observed": {
+        "cny_per_group": 3008.56,
+        "limit": 9000
+      },
+      "unit": "CNY/group",
+      "scope": "total_trip",
+      "source": {
+        "type": "form",
+        "path": "budget"
+      }
+    },
+    {
+      "requirement_id": "requirement-7",
+      "field": "intercity_mode",
+      "label": "往返班次类型",
+      "status": "passed",
+      "reason": null,
+      "expected": "火车",
+      "observed": {
+        "outbound": [
+          {
+            "id": "上海:厦门:train:1:D2287",
+            "mode": "train",
+            "service": "D2287",
+            "train_type": "高铁",
+            "from": "上海南站",
+            "to": "厦门北站",
+            "departure": "06:52",
+            "arrival": "14:48",
+            "source_duration_hours": 7.93,
+            "duration_minutes": 476,
+            "fare": {
+              "value": 492.0,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_厦门.json",
+              "sha256": "f0b6f01dd795c889169c32450a168e6212e3b3dfaad15a92a4b4a7e617b1c18e",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D2287",
+                "From": "上海南站",
+                "To": "厦门北站",
+                "BeginTime": "06:52"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "O"
+            }
+          }
+        ],
+        "return": [
+          {
+            "id": "厦门:上海:train:19:G1316",
+            "mode": "train",
+            "service": "G1316",
+            "train_type": "高铁",
+            "from": "厦门北站",
+            "to": "上海南站",
+            "departure": "15:58",
+            "arrival": "22:04",
+            "source_duration_hours": 6.1,
+            "duration_minutes": 366,
+            "fare": {
+              "value": 630.5,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_厦门_to_上海.json",
+              "sha256": "feb504cac4423c1fa141a061a8d243b6428b034b2bd518480e404dd37a4533e9",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1316",
+                "From": "厦门北站",
+                "To": "上海南站",
+                "BeginTime": "15:58"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "O"
+            }
+          }
+        ]
+      },
+      "unit": null,
+      "scope": "round_trip",
+      "source": {
+        "type": "form",
+        "path": "intercity_modes"
+      }
+    }
+  ],
+  "goals": []
+}

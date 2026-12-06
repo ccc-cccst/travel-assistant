@@ -1,0 +1,470 @@
+\documentclass{article}
+\usepackage{iclr2026_conference,times}
+\usepackage{iftex}
+\ifXeTeX
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes-regular.otf}[Path=fonts/,BoldFont=texgyretermes-bold.otf,ItalicFont=texgyretermes-italic.otf,BoldItalicFont=texgyretermes-bolditalic.otf]
+  \setmonofont{texgyrecursor-regular.otf}[Path=fonts/,BoldFont=texgyrecursor-bold.otf,ItalicFont=texgyrecursor-italic.otf,BoldItalicFont=texgyrecursor-bolditalic.otf]
+  \newfontfamily\cjkfont{FandolSong-Regular.otf}[Path=fonts/,BoldFont=FandolSong-Bold.otf]
+  \newcommand{\zh}[1]{{\cjkfont #1}}
+\else
+  \usepackage{CJKutf8}
+  \newcommand{\zh}[1]{\begin{CJK}{UTF8}{gbsn}#1\end{CJK}}
+\fi
+\usepackage[table]{xcolor}
+\usepackage{amsmath,amssymb,graphicx,booktabs,array,multirow,enumitem,hyperref,url}
+\definecolor{oursbg}{HTML}{EAF2F8}
+\definecolor{subhdr}{HTML}{F4F8FB}
+\definecolor{citeink}{HTML}{1F5A78}
+\renewcommand{\topfraction}{0.94}
+\renewcommand{\bottomfraction}{0.94}
+\renewcommand{\textfraction}{0.05}
+\renewcommand{\floatpagefraction}{0.88}
+\setcounter{topnumber}{4}
+\setcounter{totalnumber}{5}
+\setlength{\textfloatsep}{6.0pt plus 1.5pt minus 1.5pt}
+\setlength{\floatsep}{4.5pt plus 1.5pt minus 1.5pt}
+\setlength{\intextsep}{4.5pt plus 1.5pt minus 1.5pt}
+\setlength{\abovecaptionskip}{3.5pt}
+\setlength{\belowcaptionskip}{1.5pt}
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{\z@}{-1.5ex plus -0.4ex minus -0.2ex}{0.7ex plus 0.2ex}{\large\sc\raggedright}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{\z@}{-1.1ex plus -0.3ex minus -0.2ex}{0.45ex plus 0.15ex}{\normalsize\sc\raggedright}}
+\makeatother
+\AtBeginDocument{%
+  \setlength{\parskip}{3.8pt plus 1pt minus 0.5pt}%
+  \setlength{\abovedisplayskip}{4.5pt plus 1.5pt minus 1.5pt}%
+  \setlength{\belowdisplayskip}{4.5pt plus 1.5pt minus 1.5pt}%
+  \setlength{\abovedisplayshortskip}{2.5pt plus 1pt minus 1pt}%
+  \setlength{\belowdisplayshortskip}{2.5pt plus 1pt minus 1pt}%
+}
+\hypersetup{colorlinks=true,citecolor=citeink,linkcolor=citeink,urlcolor=citeink,pdftitle={ShortTrip: Verifiable Travel Planning and Cross-Device Action with Single-Sketch Search and Booking-Safe Editing},pdfauthor={Cao Lingwei, Ji Yuxing, Xie Churui}}
+\iclrfinalcopy
+\title{\raggedright ShortTrip: Verifiable Travel Planning and\\Cross-Device Action with Single-Sketch\\Search and Booking-Safe Editing}
+\author{\zh{曹凌玮}\quad \normalfont 202464870027 \And \zh{季昱行}\quad \normalfont 202430380180 \And \zh{谢楚睿}\quad \normalfont 202464871131}
+\newcommand{\sys}{\textsc{ShortTrip}}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\begin{document}
+\maketitle
+\lhead{Course project manuscript | ShortTrip}
+
+\begin{abstract}
+Standalone language models write fluent travel itineraries, yet frequently miss train cutoffs, midday closures, and group budget limits. Conversely, querying a model at every step of symbolic search triggers slow, expensive backtracking cascades. We present \sys{}, an end-to-end travel assistant that separates intent understanding and coarse trip sketching from deterministic schedule construction, independent verification, and cross-device editing. Built on a cross-verified 12-city V20 dataset, \sys{} uses one batch sketch call with programmatic fallback to guide bounded search under a shared time and candidate budget, checks every initial or edited plan through an independent feasibility gate before Pareto ranking, and serves verified trips in a PC and mobile Atlas workbench with booking-safe edit previews and official Amap navigation. Across 270 repeated runs on 30 requests, \sys{} raises strict pass rates from 10.0\% (ChinaTravel LLMNeSy) and 0.0\% (Direct LLM) to 65.6\% while cutting input tokens by 86.7\% and median runtime by 40.1\%. Controlled tests further show that single-call batch sketches match 12/12 stepwise schedules at 72.1\% lower token cost, lift jointly valid trip comfort $Q$ from 75.2 to 93.0, return 7/12 verified plans within 30\,s, and match cloud quality ($Q=96.4$) on a paired multi-day case using a local \code{Qwen-4B} model.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+A travel itinerary can read smoothly in chat and still fail the moment a traveler tries to follow it. We call this gap the \emph{Fluency Illusion}: because hotel locations fix daily transit times and each added stop squeezes later dining and station windows, plausible single-stop suggestions rarely add up to a workable multi-day schedule \citep{xie2024travelplanner,shao2026chinatravel}. Building a dependable travel assistant therefore requires moving from open-loop text generation to closed-loop verification and interactive editing.
+
+Standalone language models break down when real place names, clock schedules, and group costs must hold at the same time. As shown in Table~\ref{tab:motivation}, frontier models pass only 28.0\% of text checks and 3.4\% of web visual checks on WorldTravel / TravelPlanner, while ReAct passes 2.59\% on ChinaTravel Human-154 and Direct LLM passes 0.0\% of strict checks in our repeated study. Concrete failure traces show why. Scheduling a 14:00--16:00 museum visit before a 40-minute station ride puts arrival at 16:40, missing the 16:15 boarding cutoff for a 16:30 train. In our Wuhan trace, a single-pass model writes a fluent two-day plan in 17.7\,s, yet reaches the station seven minutes after its 15:37 return train leaves and bills one CNY 452.80 ticket for three travelers, undercounting outbound rail alone by CNY 905.60.
+
+Combining language models with symbolic search improves validity \citep{shao2026chinatravel}, but querying the model at each search branch causes a \emph{Backtracking Call Cascade}. When early train or hotel choices leave no room for later meals or visits, depth-first search repeatedly re-prompts the model, reaching up to 123 calls and 132\,s of model wait inside a 180-second trial while causing compact local models to lose format consistency across turns. Moreover, travelers rarely accept a first draft unchanged: they need a practical workbench on both PC and phone to compare options, adjust stop times without breaking locked bookings, and open live navigation on the road.
+
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{4.5pt}
+\caption{Empirical motivation across travel benchmarks and project failure traces. Top: standalone language models collapse under coupled constraints compared with verified neuro-symbolic planning. Bottom: three structural failure modes addressed by \sys{}.}
+\label{tab:motivation}
+\begin{tabular}{@{}p{.245\linewidth}p{.315\linewidth}p{.38\linewidth}@{}}
+\toprule
+\rowcolor{subhdr}\textbf{Benchmark / Trace} & \textbf{Observed Empirical Outcome} & \textbf{Underlying Structural Failure}\\
+\midrule
+WorldTravel / TravelPlanner & GPT-5.2: 28.0\% text feasibility, 3.4\% with web visual checks ($n=150$) & Multi-day timetables, opening windows, and budgets compound across sequential stops.\\
+ChinaTravel Human-154 & DeepSeek-V3 ReAct: 2.59\% pass vs.\ 37.0\% under NeSy symbolic search & Unverified tool loops hallucinate catalog entities or violate compositional rules.\\
+\rowcolor{oursbg}\textbf{Repeated 30-request study} & Direct LLM: 2.2\% official, 0.0\% strict vs.\ \textbf{\sys{} (Ours): 65.6\% / 65.6\%} & Single-pass prose omits catalog grounding, station buffers, and party-size cost scaling.\\
+\midrule
+\emph{Timetable collision} & Museum 14:00--16:00 + 40\,min transit $\to$ 16:40 arrival for 16:30 train (due 16:15) & Local activity placement ignores boarding buffers (Wuhan trace arrives 15:44 for 15:37 train).\\
+\emph{Unscaled group arithmetic} & Three travelers billed CNY 452.80 total instead of $3\times 452.80$ (Wuhan trace) & Unchecked token arithmetic undercounts outbound rail by CNY 905.60 and hides budget overrun.\\
+\emph{Backtracking call cascade} & Up to 123 LLM calls (132\,s model wait in 180\,s trial) and fragile manual edits & Stepwise DFS re-queries the model at every dead end and breaks reservations upon user edits.\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\sys{} solves both problems by giving the language model and deterministic code clear, separate jobs (Figure~\ref{fig:architecture}). Instead of calling the model inside search loops, \sys{} uses it only to parse user requests and suggest one coarse trip sketch, while Python code assembles exact train, hotel, meal, and transit times, scales group expenses, and checks every constraint. If a local 4B model times out on sketching, rule-based fallback sketches keep planning running smoothly. Every generated, refined, or user-edited plan must pass the same independent feasibility gate before reaching the user.
+
+Our main contributions are fourfold:
+\begin{enumerate}[leftmargin=1.6em,itemsep=1.2pt,topsep=2pt,label=\arabic*)]
+\item \textbf{Cross-verified 12-city dataset and timestamped maintenance.} We expand ChinaTravel from 10 to 12 cities (V20) by building Xi'an (6,901 geolocated records) and Xiamen (8,221 records) catalogs, cross-checking Amap, Baidu, and Wikidata/OSM sources, rebuilding \code{poi.json} for 100\% venue lookup (36/36 round-trip preflight), and attaching split opening hours, SHA-256 hashes, timestamps, and TTL refresh rules.
+\item \textbf{Single-sketch bounded search with local 4B fallback.} We replace multi-turn search prompting with one whole-trip sketch call, shared-budget deterministic construction, and programmatic fallback, cutting input tokens by 86.7\%, lifting strict pass rates from 10.0\% to 65.6\%, and enabling a local \code{Qwen-4B} model to match cloud quality ($Q=96.4$) on a paired multi-day case without cloud API keys.
+\item \textbf{Independent verification gate and comfort-aware ranking.} We recompute every candidate from scratch before ranking non-dominated options by user preferences, cost, and transit, and evaluate plans with a five-part comfort score $Q$, returning 7/12 valid plans within 30\,s and lifting jointly valid $Q$ from 75.2 to 93.0.
+\item \textbf{Cross-device PC and mobile Atlas workbench.} We build a standalone desktop and mobile web system featuring 18 curated archives, weather-themed timelines, plain-language trade-off cards, pre-adoption edit verification that protects locked bookings, and four-mode route checks paired with official Amap navigation.
+\end{enumerate}
+
+\section{Related Work}
+\label{sec:related}
+\textbf{Grounded Travel Benchmarks.} TravelPlanner \citep{xie2024travelplanner} and ChinaTravel \citep{shao2026chinatravel} test multi-day trip planning against structured sandboxes and executable domain-specific language (DSL) rules, showing that free-form LLM plans fail rapidly as constraints accumulate. \sys{} builds on ChinaTravel's grounded evaluation while expanding the catalog to 12 cities with deduplicated aliases, split opening hours, and SHA-256 provenance so search, verification, and map views always read the same place records.
+
+\textbf{LLM-Modulo Planning and Interactive Systems.} Unconstrained ReAct tool loops \citep{yao2023react} often miscount budgets or miss timetable cutoffs, motivating LLM-Modulo designs that pair generative ideas with sound external verifiers \citep{kambhampati2024modulo}. Unlike ChinaTravel's step-by-step DFS prompting, \sys{} asks for a single $O(1)$ trip sketch backed by rule-based fallback for 4B local models, and extends static JSON planners into a PC and mobile workbench with verified edits and live Amap routing.
+
+\section{Method and Closed-Loop System Architecture}
+\label{sec:method}
+\sys{} runs as a closed loop around a confirmed user request $R$ and a frozen 12-city data snapshot $W$ (Figure~\ref{fig:architecture}). Online planning moves through four stages from request understanding and sketch-guided search to independent verification and multi-option delivery (top row), supported by our V20 city catalog and cross-device Atlas workbench (bottom row).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=1.0\linewidth]{figures/architecture.pdf}
+\caption{\sys{} architecture and closed-loop workflow. \textbf{Top:} User inputs map to confirmed hard constraints $R_H$ and soft preferences $R_S$, a single batch sketch with programmatic fallback guides bounded timetable construction under shared allowance $(B_t,B_c)$, and independent assessment $A(\pi;R,W)=1$ filters all candidates before preference-first Pareto selection delivers early previews and trade-off alternatives. \textbf{Bottom:} The 12-city V20 catalog grounds stages 1--3, while the PC and mobile Atlas workbench routes user/AI edit previews back for independent re-verification and launches official Amap route handoffs.}
+\label{fig:architecture}
+\end{figure}
+
+\subsection{Cross-Verified 12-City Catalog and Timestamped Maintenance}
+Adding new cities to a verifiable planner requires cross-checking records across multiple sources and aligning lookup indexes, rather than scraping raw web pages. Across 625 audited snapshot files, we expand ChinaTravel's 10-city sandbox into our 12-city V20 catalog $W$ (4,751 attractions, 7,181 restaurants, and 5,660 hotels) by building self-curated datasets for Xi'an (6,901 geolocated points) and Xiamen (8,221 points) alongside expanded Guangzhou coverage (3,986 points, Figure~\ref{fig:dataset}). Using an explicit source-capability matrix, we cross-check place names, coordinates, opening hours, and reference prices across Amap Web Service, Baidu Place API (\code{BD-09} converted to \code{GCJ-02}), and Wikidata / OpenStreetMap (\code{WGS-84}). Unverifiable or capped fields are quarantined (for example, Baidu's capped \code{comment\_num=200} is stored only as a coarse bucket), and split opening hours are kept intact (such as 11:00--14:00 and 17:00--21:30, preventing meals from being scheduled during a 15:00 midday break). Rebuilding Xi'an's \code{poi.json} index from 1,394 to 4,571 entries with station aliases raises exact-name attraction matches from 68/591 to 591/591 (zero misses across 4,004 venues), while V20's verified categories, cuisines, and dated rail/flight schedules raise round-trip timetable preflight on 36 Xi'an/Xiamen test queries from 30/36 to 36/36 (and in-budget transport preflight from 29/36 to 35/36).
+
+To make the catalog easy to audit and maintain over time, we grade every record by what breaks when a field is missing and attach field-level timestamps and expiration rules. Fields are grouped into \code{P0} coordinates and transit IDs, \code{P1} opening and departure times, \code{P2} categories, cuisines, and prices, and \code{P3} extra tags. Based on completeness, records receive four grades: \code{L1} (fully source-verified), \code{L2} (interval-midpoint estimates logged in \code{price\_provenance.csv}), \code{L3} (missing \code{P2}, kept with explicit \code{-1}/\code{unknown} markers instead of guessed values), and \code{L4} (missing \code{P0} or \code{P1}, moved to \code{reference\_only/} so incomplete rows never crash the scheduler). Each record also stores per-field \code{evidence\_id}, short source quotes, \code{raw\_sha256} hashes (without redistributing raw third-party web pages), timestamps (\code{observed\_at} and \code{source\_published\_at}), and refresh lifetimes (24\,h for prices and timetables, 90\,d for opening hours, and 2\,yr for metro lines). Expired or \code{L2}/\code{L3} fields trigger logged on-demand checks (\code{dynamic\_log.jsonl}) or display an explicit \code{unconfirmed} label.
+
+Requirement understanding translates free-form text or form inputs against $W$ into a confirmed specification $R=(o,d,D,n,R_H,R_S,r)$ covering origin $o$, destination $d$, trip days $D$, party size $n$, hard rules $R_H$, soft preferences $R_S$, and version ID $r$. If a place name is ambiguous or constraints conflict, \sys{} pauses and asks the user to confirm instead of silently ignoring rules. For a $D$-day plan $\pi=(\pi_1,\ldots,\pi_D)$ with stop times $[s_{di},e_{di}]$, transit time $\tau_W(a_{di},a_{d,i+1})$ (including station boarding buffers), opening hours $\mathcal O_W(a_{di})$, and party-scaled total cost $C_{\mathcal B}(\pi;W,n)$ under budget $B$, a valid plan must satisfy
+\begin{equation}
+\left\{\begin{aligned}
+e_{di}+\tau_W(a_{di},a_{d,i+1})&\leq s_{d,i+1},\\
+[s_{di},e_{di}]&\subseteq\mathcal O_W(a_{di}),\\
+C_{\mathcal B}(\pi;W,n)&\leq B,\\
+h_j(\pi;R,W)&=\mathrm{passed},\quad \forall j\in R_H.
+\end{aligned}\right.
+\label{eq:feasibility}
+\end{equation}
+Per-person and total budgets are scaled consistently by party size $n$ to avoid single-ticket billing mistakes, while locked bookings fix exact $(a,d,s,e)$ slots. Each rule returns \code{passed}, \code{violated}, or \code{insufficient\_evidence}, and only plans passing every check pass Gate $A(\pi;R,W)=1$ into the verified pool $\mathcal E=\{\pi\in\mathcal C:A(\pi;R,W)=1\}$.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=1.0\linewidth]{figures/dataset_distribution.pdf}
+\caption{Spatial distribution and entity breakdown of curated V20 city catalogs across \textbf{(a) Xi'an}, \textbf{(b) Xiamen}, and \textbf{(c) Guangzhou}, unifying attractions, restaurants, hotels, metro stations, and general POIs with split opening hours and SHA-256 source provenance.}
+\label{fig:dataset}
+\end{figure}
+
+\subsection{Sketch-Level Decoupling and Shared-Allowance Bounded Search}
+Instead of asking the language model to pick stops one branch at a time, which can trigger $O(b^d)$ calls during backtracking, \sys{} asks for a whole-trip sketch in a single $O(1)$ call. This separates \emph{what} places to visit each day from \emph{how} exact trains, hotels, meals, and transit legs fit onto the clock. One model prompt proposes candidate multi-day attraction layouts, keeping at most two layouts that pass catalog-ID, day-count, and locked-booking checks. In parallel, rule-based program sketches group named places, locked bookings, and preferred categories by neighborhood, ensuring that valid plans are still built even if a local 4B model times out or outputs broken JSON.
+
+One shared search budget $(B_t,B_c)$ manages schedule construction, extra exploration, local refinement, and recovery ($B_t=60$\,s and $B_c=15$ candidates in the web app). For each sketch, the bounded constructor pairs intercity transport, hotels, meals, and local transfers while pruning partial branches that break Eq.~\eqref{eq:feasibility} or repeat earlier choices. Starting at $t_0$ with deadline $t_{\max}=t_0+B_t$, remaining time and candidate slots follow
+\begin{equation}
+b_t=\max(0,t_{\max}-t),\qquad b_c=B_c-|\mathcal C|.
+\label{eq:budget}
+\end{equation}
+As soon as the first complete plan passes Gate $A$, \sys{} shows it to the user as an early preview while using remaining $(b_t,b_c)$ to find better alternatives. If no plan satisfies all constraints ($\mathcal E=\emptyset$, for example under an unrealistically tight budget), bounded recovery divides remaining slots $f_k$ and time across $r_k$ constraint-relaxation trials:
+\begin{equation}
+q_k=\left\lceil f_k/r_k\right\rceil,\qquad \delta_k=(t_{\max}-t_k-1.5)/r_k,
+\label{eq:recovery}
+\end{equation}
+presenting relaxed options clearly as previews without overwriting the user's original rules $R$.
+
+\subsection{Local Refinement, Preference-First Ranking, and Experience Rubric}
+Every automatic refinement or user edit must pass Gate $A$ again before it can replace the active plan. When $\mathcal E\neq\emptyset$ and budget remains, \sys{} tries meal-slot restaurant swaps, nearby attraction insertions or swaps (requiring at least 60 extra sightseeing minutes), and booking-safe route reordering or UI edits (Appendix Table~\ref{tab:operators}), keeping only re-verified neighbors:
+\begin{equation}
+\mathcal N_o^{\mathrm{valid}}(\pi)=\{\pi'\in\mathcal N_o(\pi):A(\pi';R,W)=1\}.
+\label{eq:neighborhood}
+\end{equation}
+Failed refinements or conflicting edits are rejected, leaving the previous valid plan intact.
+
+Among all verified plans in $\mathcal E$, \sys{} satisfies user preferences first and then balances cost against transit time. The assessor recomputes total cost $C$, city transit $T$, access walking $L$, sightseeing time $V$, and matched preference counts $\mathbf g=(-p,-q,-m,\mathbf u)$ (prioritized goals, named places, total soft matches, and continuous preference metrics). Non-dominated plans that differ by meaningful margins (Appendix~\ref{app:thresholds}) form the displayed comparison set $\mathcal F\subseteq\mathcal E$, and the default top plan minimizes
+\begin{equation}
+K(\pi)=\begin{cases}
+(\mathbf g,0,C,T,L,-V),&T-T_{\min}(\mathbf g)\leq15,\\
+(\mathbf g,1,T,C,L,-V),&\text{otherwise},
+\end{cases}
+\label{eq:ranking}
+\end{equation}
+picking the cheapest option whenever its transit time is within 15 minutes of the fastest preference-optimal plan $T_{\min}(\mathbf g)$ in $O(K^2m_z)$ time. To evaluate human-facing trip comfort independently of $K(\pi)$ in our experiments, we score verified plans with a five-part rubric $Q$ covering transit burden $S_T$, daily pacing $S_D$, daytime use $S_U$, hotel continuity $S_H$, and non-repeated attractions $S_R$:
+\begin{equation}
+Q = 0.25\,S_T + 0.25\,S_D + 0.15\,S_U + 0.15\,S_H + 0.20\,S_R \in [0,100].
+\label{eq:qscore}
+\end{equation}
+
+\subsection{Cross-Device Atlas Workbench and Real-World Navigation Handoff}
+The Atlas workbench turns verified schedules into an interactive tool across desktop ($1920\times1080$ timeline, AI chat, and Leaflet map) and mobile ($390$--$430$\,px timeline with a one-tap map switch) views sharing the same URL state. Users can generate new plans with cloud \code{deepseek-flash}, bundled local \code{Qwen3.5-4B-Q8\_0}, or form inputs with user-encrypted keys, or browse 18 curated archives (69 candidate versions and 6 saved edits across all 12 cities, see Appendix~\ref{app:implementation}) with zero API setup. The overview map stores real Amap road curves (250/250 daily legs) separately from live travel-time queries so routes still draw accurately along streets without a live API call. Daily headers show Amap weather themes for reference without altering the schedule, booking checklists separate snapshot reference prices from live pre-departure checks and \code{12306} train links, and route drawers combine four-mode travel-time checks and trial re-scheduling with official \code{amap.com/ssr/embed/dir} live traffic maps.
+
+\section{Experiments}
+\label{sec:experiments}
+Our experiments test four practical questions: (1) whether sketch-guided verification prevents constraint failures and backtracking token spikes, (2) whether one batch sketch matches step-by-step prompting at lower cost, (3) whether broader candidate pools and Pareto ranking improve trip comfort $Q$, and (4) whether rule-based fallback lets a local 4B model plan reliably without cloud APIs.
+
+\paragraph{Experimental setup.}
+Our main benchmark compares \textbf{Direct LLM} (single-pass generation given retrieved candidate facts), \textbf{ChinaTravel LLMNeSy} (stepwise neuro-symbolic DFS), and \textbf{\sys{}} across 30 stratified ChinaTravel requests (10 easy, 10 medium, 10 human, separate from development cases) repeated three times per method ($N=270$ runs). All methods use frozen V20/ChinaTravel data and \code{deepseek-flash} at temperature 0 under a 24-call cap, 60\,s / 15-candidate search budget, and 90\,s time limit. \textbf{Official pass} checks benchmark schema, common-sense, and hard constraints, whereas \textbf{strict pass} also enforces exact catalog IDs, station boarding buffers, complete meals and visits, and the 90\,s limit, with request-level bootstrap confidence intervals. Four controlled suites examine individual components: (i) single-module ablations over 15 requests $\times$ 3 repeats ($N=225$ rows), (ii) proposal granularity (E5, 12 requests under a 120\,s limit), (iii) 30\,s early delivery and comfort score $Q$ (E1/E6 across 12 requests and 5 jointly valid pairs), and (iv) cloud \code{deepseek-flash} versus local \code{Qwen3.5-4B-Q8\_0}.
+
+\subsection{Multi-Repeat Feasibility, Strict Compliance, and Token--Latency Frontier}
+\label{sec:overall}
+Independent verification ensures that plans passing benchmark rules also hold up under strict timetable and catalog checks. In Figure~\ref{fig:system-results}a and Appendix Table~\ref{tab:repeated}, \sys{} builds complete schedules on 80/90 runs (88.9\%) and passes official checks on 59/90 runs (65.6\%, 95\% CI 48.9--82.2\%), beating ChinaTravel LLMNeSy at 44/90 (48.9\%) and Direct LLM at 2/90 (2.2\%). Under strict project checks, \sys{} keeps all 59/90 passes (65.6\%, $6.6\times$ ChinaTravel), whereas ChinaTravel drops from 48.9\% to 10.0\% (9/90) mainly because of mismatched place IDs (25 runs) and missed station buffers (14 runs). Across three repeats per request (Figure~\ref{fig:system-results}c), \sys{} passes all three trials strictly on 19/30 requests compared with 2/30 for ChinaTravel and 0/30 for Direct LLM.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.97\linewidth]{figures/experiment_system.pdf}
+\caption{Repeated 30-request evaluation (90 runs per method). \textbf{(a) Pass rates.} \sys{} leads on official checks (65.6\%) and retains full strict compliance (65.6\% vs.\ 10.0\% for ChinaTravel). \textbf{(b) Token--latency cost.} Small markers show 3-run request summaries and large markers show 90-run aggregates, with \sys{} concentrated in the shaded low-token, fast-response region. \textbf{(c) Repeat stability.} Strict pass counts out of 3 repeats across stratified easy, medium, and human requests.}
+\label{fig:system-results}
+\end{figure}
+
+Asking the model for one trip sketch instead of step-by-step choices cuts token usage by nearly an order of magnitude while handling unclear requests safely. As shown in Figure~\ref{fig:system-results}b, ChinaTravel averages 18.60 model calls and 22,966 input tokens per run at a 51.6\,s median runtime, hitting the 24-call limit on 29 runs. \sys{} averages just 1.89 calls ($-89.8\%$) and 3,058 input tokens ($-86.7\%$ versus ChinaTravel and $-82.6\%$ versus Direct LLM) at a 30.9\,s median runtime ($-40.1\%$). Instead of outputting unchecked text when user inputs are ambiguous, \sys{}'s non-passing runs clearly report five requests needing user confirmation and three unsupported rule types.
+
+\subsection{Proposal Granularity, Experience Profile, and Module Contributions}
+\label{sec:ablation}
+Under identical search and verification code, a single batch sketch matches step-by-step prompting while running nearly twice as fast. Across 12 structured requests (Figure~\ref{fig:ablation-results}a and Table~\ref{tab:granularity-experience}a), replacing stepwise DFS prompts with \sys{} batch sketches keeps the 7/12 official pass count and produces the exact same final plans on all 12/12 requests, while cutting median input tokens by 72.1\% (from 52,073.0 to 14,535.5), first-valid time from 11.0\,s to 4.6\,s ($-58.2\%$), and paired total runtime by a median of 42.2\%. Rule-only sketching already solves 6/12 requests in 3.8\,s with zero tokens, serving as a reliable safety net.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.97\linewidth]{figures/experiment_mechanisms.pdf}
+\caption{Controlled mechanism, experience, and backend analyses. \textbf{(a) Batch cost.} Single-call batch sketches reproduce 12/12 stepwise schedules while cutting tokens by 72.1\% and paired runtime by 42.2\% ($^*$). \textbf{(b) Experience scores.} Five-component rubric showing \sys{} outperforming ChinaTravel on transport ($S_T$), density ($S_D$), daytime use ($S_U$), and overall $Q$ ($93.8$ vs.\ $80.5$). \textbf{(c) Archive gains.} Paired ablation deltas (95\% bootstrap CIs) for verified candidate coverage. \textbf{(d) Cloud vs.\ local 4B.} Local \code{Qwen-4B} matches cloud itinerary quality ($Q=96.4$) despite longer parsing and proposal latency.}
+\label{fig:ablation-results}
+\end{figure}
+
+\begin{table}[t]
+\centering\small
+\caption{Controlled proposal-granularity efficiency and jointly valid itinerary experience outcomes.}
+\label{tab:granularity-experience}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+\rowcolor{subhdr}\textbf{(a) Proposal Granularity (E5, $n=12$)} & \textbf{Official Pass} & \textbf{1st Valid (s)} & \textbf{Final (s)} & \textbf{Calls} & \textbf{In Tokens} & \textbf{Out Tokens}\\
+\midrule
+Program-only constructor & 6/12 & 1.2 & 3.8 & 0.0 & 0.0 & 0.0\\
+ChinaTravel Stepwise DFS & 7/12 & 11.0 & 12.3 & 3.5 & 52,073.0 & 21.0\\
+\rowcolor{oursbg}\textbf{\sys{} Batch Sketch (Ours)} & \textbf{7/12} & \textbf{4.6} & \textbf{7.2} & \textbf{1.0} & \textbf{14,535.5} & \textbf{16.5}\\
+\midrule
+\rowcolor{subhdr}\textbf{(b) Jointly Valid Plans (E6, $n=5$)} & \textbf{Group Cost (CNY)} & \textbf{Transfers (min)} & \textbf{Walking (min)} & \textbf{Visits (min)} & \textbf{$S_T$ / $S_D$} & \textbf{Experience $Q$}\\
+\midrule
+ChinaTravel LLMNeSy & 4,647.5 & 234.0 & 118.2 & 199.6 & 75.4 / 58.7 & 75.2 (80.5 all)\\
+\rowcolor{oursbg}\textbf{\sys{} (Ours)} & \textbf{3,764.5} & \textbf{197.0} & \textbf{25.4} & \textbf{342.0} & \textbf{84.1 / 91.1} & \textbf{93.0 (93.8 all)}\\
+\bottomrule
+\end{tabular}%
+}
+\par\vspace{2pt}{\footnotesize\raggedright E5 uses a 120\,s budget from identical structured inputs (12/12 batch runs finish faster, $-42.2\%$ paired median). E6 compares jointly valid plans on Eq.~\eqref{eq:qscore} (\code{all} denotes all 5 scored plans, where Single-pass LLM scores $Q=83.1$ on text yet passes 0/5 checks).\par}
+\end{table}
+
+Exploring a broader pool of verified plans before Pareto ranking produces much more comfortable trips. On jointly valid plans (Figure~\ref{fig:ablation-results}b and Table~\ref{tab:granularity-experience}b), \sys{} raises comfort score $Q$ from 75.2 to 93.0 (and from 80.5 to 93.8 across all scored plans), increasing mean sightseeing time by 71.3\% while cutting transfer walking by 78.5\% and saving CNY 883.0 per group. By contrast, Single-pass LLM text scores an apparent $Q=83.1$ while passing 0/5 validity checks, showing why Gate $A$ must come before comfort scoring.
+
+Removing one module at a time shows how \sys{}'s components share the work (Figure~\ref{fig:ablation-results}c and Appendix Table~\ref{tab:new-ablation}). Deterministic schedule construction guarantees baseline validity across all five variants (29/45 strict passes), while extended search contributes the largest candidate-pool increase (+7.7 verified plans, 95\% CI 6.1--9.1, and $-31.8$\,min transfers), model sketches add +2.3 distinct day layouts, and visit/meal swaps add +28.0 and +27.0 sightseeing minutes.
+
+\subsection{Sub-30-Second Early Delivery and Local 4B Model Viability}
+\label{sec:local}
+Showing the first plan as soon as it passes Gate $A$ gives users a valid schedule within 30 seconds while search continues in the background. Across 12 cloud requests (Table~\ref{tab:local-model}a), \sys{} returns common-sense-valid plans on 12/12 cases and delivers fully verified itineraries within 30\,s on 7/12 cases, whereas both Single-pass LLM and ChinaTravel LLMNeSy deliver 0/12 within 30\,s. Median first-valid wait drops $3.6\times$ from 43.5\,s to 12.2\,s while input tokens drop by 79.3\%.
+
+\begin{table}[t]
+\centering\small
+\caption{Sub-30\,s interactive delivery and cloud-versus-local 4B backend independence.}
+\label{tab:local-model}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lrrrr@{\quad}lrr@{}}
+\toprule
+\rowcolor{subhdr}\textbf{(a) Early Delivery ($n=12$)} & \textbf{Common-Sense} & \textbf{Valid $\leq30$\,s} & \textbf{1st Valid (s)} & \textbf{Calls / In Tok.} & \textbf{(b) Backend Parity (Nanjing--Shanghai)} & \textbf{Cloud API} & \textbf{Local 4B}\\
+\midrule
+Single-pass LLM & 0/12 & 0/12 & --- & 1 / 39,639 & Requirement parsing (s) & 3.1 & 10.8\\
+ChinaTravel LLMNeSy & 8/12 & 0/12 & 43.5 & 15 / 15,763 & Sketch proposal call (s) & 2.6 & $24.0^\dagger$\\
+\rowcolor{oursbg}\textbf{\sys{} (Ours, all 12)} & \textbf{12/12} & \textbf{7/12} & \textbf{12.2} & \textbf{2 / 3,268} & First / final valid plan (s) & 9.6 / 15.7 & 39.1 / 45.0\\
+ChinaTravel (paired $n=5$) & 5/5 & 0/5 & 47.1 & --- / 15,295 & Sightseeing / transfers (min) & 330 / 25 & 330 / 25\\
+\rowcolor{oursbg}\textbf{\sys{} (Ours, paired)} & \textbf{5/5} & \textbf{4/5} & \textbf{21.6} & \textbf{--- / 3,198} & \textbf{Walking (m) / CNY / $Q$} & \textbf{2 / 2,708.8 / 96.4} & \textbf{2 / 2,708.8 / 96.4}\\
+\bottomrule
+\end{tabular}%
+}
+\par\vspace{2pt}{\footnotesize\raggedright Cloud API: \code{deepseek-flash}. Local 4B: quantized \code{Qwen3.5-4B-Q8\_0} via local \code{llama.cpp}. $^\dagger$Local sketch call reaches the 24\,s timeout and triggers automatic programmatic sketch fallback, delivering the identical verified itinerary ($Q=96.4$).\par}
+\end{table}
+
+Because deterministic code handles exact scheduling and fallback sketches, a compact local 4B model can plan reliably without cloud APIs. On the paired Nanjing--Shanghai multi-day test (Figure~\ref{fig:ablation-results}d and Table~\ref{tab:local-model}b), switching from cloud \code{deepseek-flash} to quantized local \code{Qwen3.5-4B-Q8\_0} lengthens request parsing from 3.1\,s to 10.8\,s and pushes the optional 4B sketch call to its 24.0\,s timeout, yet rule-based fallback builds the exact same verified trip in 39.1\,s ($Q=96.4$, 330 visit minutes, 25 transfer minutes, and CNY 2,708.76 cost). In live Shanghai--Hangzhou browser testing on the standalone package, cloud \code{deepseek-flash} parses in 1.37\,s and produces 4 verified versions (8.90\,s planner first-valid), while local \code{Qwen3.5-4B} parses in 2.31\,s (1,476 tokens) and recovers 3 verified versions in a 17.26\,s programmatic recovery stage after initial sketch timeout, running without cloud LLM keys.
+
+\section{Case Studies and Cross-Device Atlas Workbench}
+\label{sec:cases}
+Concrete trip traces show how \sys{} keeps hard bookings intact while trading small price differences for much shorter transit. In the four-day Nanjing--Shanghai request (Table~\ref{tab:case-studies}a), five user clauses map to exact DSL rules and produce a CNY 3,856.14 verified plan (\code{G7001}/\code{G7114} trains, four museums, Renheguan lunch, and the locked Day~2 15:00--16:00 Shanghai Museum booking). In the three-person Chongqing--Wuhan trip at Manxin Hotel (Table~\ref{tab:case-studies}b), both neuro-symbolic planners pass official rules, but \sys{} cuts city transit by 103\,min and walking by 84\,min while keeping 180 visit minutes for +CNY 388.98, raising comfort $Q$ from 61.4 to 89.8.
+
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{4.5pt}
+\caption{Qualitative case studies demonstrating exact DSL grounding and interpretable comfort--cost trade-offs.}
+\label{tab:case-studies}
+\begin{tabular}{@{}p{.235\linewidth}p{.35\linewidth}p{.35\linewidth}@{}}
+\toprule
+\rowcolor{subhdr}\textbf{(a) Nanjing $\leftrightarrow$ Shanghai (4d)} & \textbf{Extracted Executable Predicate (DSL)} & \textbf{Verified Schedule Realization}\\
+\midrule
+2 travelers, budget $\leq$ CNY 8,000 & \code{traveler\_count==2}, \code{days==4}, \code{group\_cost<=8000} & 2 travelers, Nov 27--30, CNY 3,856.14 (720\,min visits, 97\,min transit).\\
+High-speed rail, Day 4 return & \code{outbound=='high-speed rail'}, \code{return\_day==4} & Outbound \code{G7001} and Day 4 return \code{G7114} with station buffers.\\
+Shanghai Museum Day 2 15--16h & \code{('Shanghai Museum', 2, '15:00', '16:00') in locked} & Pinned on Day 2 at 15:00--16:00 and guarded against conflicting edits.\\
+Museums \& Shanghainese food & Soft goals: \code{museum}, \code{Shanghainese cuisine} & 4 museums paired with Shanghainese dining (Renheguan on Day 3).\\
+\midrule
+\rowcolor{subhdr}\textbf{(b) Chongqing $\leftrightarrow$ Wuhan (3p, 2d)} & \textbf{ChinaTravel LLMNeSy (Official Pass)} & \textbf{\sys{} (Ours, Official Pass \& Trade-Off)}\\
+\midrule
+\rowcolor{oursbg}\textbf{Named Manxin Hotel trip} & 240\,min transfers, 132\,min walking, 180\,min visits, CNY 2,880.36 ($Q=61.4$) & \textbf{137\,min transfers ($-103$\,m), 48\,min walking ($-84$\,m)}, 180\,min visits, CNY 3,269.34 (\textbf{$Q=89.8$}).\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Figure~\ref{fig:workbench-showcase} shows how the PC and mobile Atlas workbench supports viewing, comparing, editing, and navigating real trips:
+\begin{itemize}[leftmargin=1.3em,itemsep=1.5pt,topsep=2pt]
+\item \textbf{Weather-themed timeline and trade-off comparison:} On the four-day Guangzhou--Wuhan trip (Figure~\ref{fig:workbench-showcase}a), the workbench pairs the verified preview (CNY 2,640) and 9 cached road segments with display-only Amap rain forecasts ($10^\circ$C day / $3^\circ$C night). On Shanghai--Hangzhou (Figure~\ref{fig:workbench-showcase}b), plain-language comparison cards highlight a budget-first option saving CNY 1,391.47 and adding 60 visit minutes for 5 extra transit minutes ($48\to53$\,min).
+\item \textbf{Booking-safe edit preview before saving:} Extending Day~3 Wukang Road by 15 minutes on Nanjing--Shanghai runs Gate $A$ in preview mode (Figure~\ref{fig:workbench-showcase}c), confirming unchanged cost (CNY 3,856.14), transit (97\,min), $+15$\,min visits ($720\to735$\,min), and intact bookings while leaving the original plan untouched until saved as a new version. Conflicting edits or impossible budgets (such as CNY 200 for four days) are blocked with clear reasons.
+\end{itemize}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=1.0\linewidth]{figures/workbench_showcase.pdf}
+\caption{Cross-device Atlas workbench. \textbf{(a) PC workbench.} Daily timeline, display-only weather theme ($10^\circ$C rain), and 9-leg Wuhan route map. \textbf{(b) Trade-off comparison.} Budget-first option saving CNY 1,391 and adding 60 visit minutes for $+5$\,min transit on Hangzhou. \textbf{(c) Edit audit.} Pre-adoption Gate-$A$ preview for $+15$\,min at Wukang Road preserving bookings and CNY 3,856.14 cost. \textbf{(d--e) Mobile UI \& Amap action.} Mobile timeline locking the 15:00--16:00 Shanghai Museum slot, paired with an official traffic-colored Amap route embed ($+4$\,min alert) and one-tap launch.}
+\label{fig:workbench-showcase}
+\end{figure}
+
+\begin{itemize}[leftmargin=1.3em,itemsep=1.5pt,topsep=0pt]
+\item \textbf{Mobile continuity and live Amap navigation:} Reopening saved trips on mobile ($430\times932$, Figure~\ref{fig:workbench-showcase}d--e) keeps version switching, the Shanghai Museum \code{Booking Locked} badge, and bottom \code{AI Assistant} / \code{Map} buttons without horizontal clipping. Route drawers pair four-mode travel-time checks (walking, driving, public transit, and subway-priority, such as $30$\,min and $21.4$\,km driving to Zhejiang Provincial Museum with a $+4$\,min live shift) and trial re-scheduling with an official \code{amap.com/ssr/embed/dir} traffic map and one-tap Amap launch.
+\end{itemize}
+
+\section{Conclusion, Limitations, and Future Work}
+\label{sec:conclusion}
+\sys{} shows that dependable travel planning comes from letting language models handle intent parsing and coarse sketching while deterministic code handles bounded search, independent Gate-$A$ verification, and cross-device editing. Across 270 repeated benchmark runs and controlled mechanism tests, this design lifts strict pass rates from 10.0\% to 65.6\% while cutting input tokens by 86.7\%, matches 12/12 stepwise schedules at 72.1\% lower token cost, raises jointly valid trip comfort $Q$ from 75.2 to 93.0, returns 7/12 verified plans within 30\,s, and matches cloud quality ($Q=96.4$) on a paired multi-day case with a local \code{Qwen-4B} model.
+
+\paragraph{Limitations and future work.}
+Three practical boundaries point to future improvements. Ticket and hotel prices in V20 come from frozen snapshots rather than live room or seat inventory, so travelers still confirm final availability through the workbench's pre-departure checklist and \code{12306} links. In addition, Amap weather forecasts currently serve as visual reference rather than automatically swapping outdoor stops during rain, and our new Xi'an and Xiamen catalogs still need remaining missing prices filled before open-ended generation covers all 12 cities equally. Finally, when local \code{Qwen-4B} sketch calls hit time limits, rule-based fallback guarantees a valid trip but offers less creative theme variety than cloud sketches. Future work will connect live inventory APIs, add weather-aware indoor swap rules, and run user studies with real travelers.
+
+\clearpage
+\begin{thebibliography}{4}
+\bibitem[Kambhampati et~al.(2024)]{kambhampati2024modulo}
+Subbarao Kambhampati, Karthik Valmeekam, Lin Guan, Mudit Verma, Kaya Stechly, Siddhant Bhambri, Lucas Paul Saldyt, and Anil B Murthy.
+Position: LLMs can't plan, but can help planning in LLM-Modulo frameworks.
+In \emph{Proceedings of the 41st International Conference on Machine Learning}, volume 235 of \emph{Proceedings of Machine Learning Research}, pp.\ 22895--22907, 2024.
+\url{https://proceedings.mlr.press/v235/kambhampati24a.html}.
+
+\bibitem[Shao et~al.(2026)]{shao2026chinatravel}
+Jie-Jing Shao, Bo-Wen Zhang, Xiao-Wen Yang, Baizhi Chen, Si-Yu Han, Jinghao Pang, Wen-Da Wei, Guohao Cai, Zhenhua Dong, Lan-Zhe Guo, and Yu-Feng Li.
+ChinaTravel: An open-ended travel planning benchmark with compositional constraint validation for language agents.
+\emph{International Conference on Learning Representations}, 2026.
+arXiv:2412.13682v5. \url{https://arxiv.org/abs/2412.13682v5}.
+
+\bibitem[Xie et~al.(2024)]{xie2024travelplanner}
+Jian Xie, Kai Zhang, Jiangjie Chen, Tinghui Zhu, Renze Lou, Yuandong Tian, Yanghua Xiao, and Yu Su.
+TravelPlanner: A benchmark for real-world planning with language agents.
+In \emph{Proceedings of the 41st International Conference on Machine Learning}, volume 235 of \emph{Proceedings of Machine Learning Research}, pp.\ 54590--54613, 2024.
+\url{https://proceedings.mlr.press/v235/xie24j.html}.
+
+\bibitem[Yao et~al.(2023)]{yao2023react}
+Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, and Yuan Cao.
+ReAct: Synergizing reasoning and acting in language models.
+In \emph{International Conference on Learning Representations}, 2023.
+\url{https://arxiv.org/abs/2210.03629}.
+\end{thebibliography}
+
+\appendix
+\section{Implementation Details}
+\label{app:implementation}
+\subsection{Code Structure}
+Table~\ref{tab:code-map} maps each pipeline stage, verification module, local model runner, and cross-device Atlas workbench component to its relative path inside the formal submission package (\code{01\_}\zh{项目}\code{/ShortTrip/} with \code{app/}, \code{config/}, \code{docs/}, \code{tools/}, \code{vendor/}, and \code{runtime/}, alongside \code{02\_}\zh{演示视频}\code{/}, \code{03\_}\zh{汇报PPT}\code{/}, and \code{04\_}\zh{项目报告}\code{/}).
+
+\begin{table}[htbp]
+\centering\small
+\caption{Principal implementation modules across the planning core, evaluation suite, local 4B runtime, and standalone delivery package.}
+\label{tab:code-map}
+\begin{tabular}{@{}p{.26\linewidth}>{\raggedright\arraybackslash}p{.69\linewidth}@{}}
+\toprule
+\rowcolor{subhdr}\textbf{System Component} & \textbf{Principal Source (Relative to \code{01\_}\zh{项目}\code{/ShortTrip/})}\\
+\midrule
+Root entrypoints \& config & \path{Start.cmd}, \path{Demo.cmd}, \path{Configure.cmd} (DPAPI), \path{Stop.cmd}, \path{config/VERSION.json}\\
+Interpretation \& revisions & \path{app/combined}\ \path{version_personalized/chinatravel/personalization/tripspec.py}\\
+12-city V20 catalog \& curation & \path{.../personalization/world_facts.py}, \path{trip_world.py}, \path{app/ShortTrip/artifacts/data/}, \url{https://github.com/ruojimy/chinatravel-five-city}\\
+Sketch \& bounded search & \path{.../personalization/trip_sketch.py}, \path{sketch_planning.py}, \path{integrated_planning.py}\\
+Assessment, $Q$ \& edits & \path{.../personalization/plan_assessment.py}, \path{trip_recovery.py}, \path{hotel_change.py}, \path{app/experience-scoring/score_itinerary.py}\\
+PC \& mobile Atlas UI & \path{app/shorttrip-webui/shorttrip-webui/webui/atlas.html}, \path{archive-library.html}, \path{atlas.js}, \path{itinerary-edit.js}, \path{plan-differences.js}, \path{backend/server.py}\\
+Local Qwen-4B \& launcher & \path{tools/launcher/Start-LocalModel.cmd}, \path{start.py}, \path{app/ShortTrip/artifacts/local/Qwen3.5-4B-Q8_0.gguf}\\
+Offline wheels \& validation & \path{vendor/wheels/} (59 wheels), \path{tools/validation/capture-feature-screenshots.cjs}, \path{check-curated-delivery.cjs}\\
+Submission media \& report & \code{../02\_}\zh{演示视频}\code{/ShortTrip\_Demo\_English.mp4}, \code{../03\_}\zh{汇报PPT}\code{/ShortTrip\_Final.pptx}, \code{../04\_}\zh{项目报告}\code{/ShortTrip\_Report.pdf}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Refinement Operators and Material-Difference Thresholds}
+\label{app:thresholds}
+Table~\ref{tab:operators} summarizes the local refinement and interactive editing operators guarded by Gate $A$. A candidate produced by nearby-visit refinement must preserve matched preference components and add at least 60 minutes of sightseeing. Implemented thresholds allow at most 15 extra transfer minutes and 12 extra access-walking minutes, while cost increases cannot exceed $\min(\text{CNY }120,\,0.025\,C_{\mathrm{ref}})$. When filtering the non-dominated set $\mathcal F$ for displayed alternatives, material-difference rules require a separation of at least CNY 100 in total cost, 15 minutes in city transfers, 15 minutes in access walking, or 30 minutes in sightseeing, or an additional satisfied goal or full-day visit gain. Fuller-pace comparisons flag a large detour whenever extra nonterminal transit reaches at least $\max(60,\Delta V+30)$ minutes.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Schedule refinement and interactive editing operators guarded by independent recomputation $A(\pi';R,W)=1$.}
+\label{tab:operators}
+\begin{tabular}{@{}p{.19\linewidth}p{.33\linewidth}p{.41\linewidth}@{}}
+\toprule
+\rowcolor{subhdr}\textbf{Operator} & \textbf{Schedule Perturbation $\mathcal N_o(\pi)$} & \textbf{Invariance and Acceptance Safeguard}\\
+\midrule
+Meal refinement & Substitute a restaurant within its meal slot & Recompute adjacent transit legs, protect first/locked choices, and re-verify Eq.~\eqref{eq:feasibility}.\\
+Nearby visit & Insert or swap a spatially proximate attraction & Enforce remaining $(b_t,b_c)$ and require $\geq 60$\,min net sightseeing gain on swaps.\\
+Day-order \& UI edit & Permute movable stops or shift times/hotels & Lock reserved slots, report exact overlap minutes on conflict, and save adopted revisions.\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Experimental Details and Complete Tables}
+\label{app:ablations}
+\label{app:newprotocol}
+\label{app:experiment-tables}
+The evaluation combines two separately documented experimental suites with distinct protocols and denominators: (1) the December repeated system comparison and module ablation suite derived from ChinaTravel revision \code{a7d893afb628af6ca181625b6c7cca2d60a6bccb} (packaged with its protocol, sampling manifest, summary CSVs, integrity audits, and runner scripts in \path{materials/evidence/supplement_20261205/}), and (2) the November presentation suite covering E1 early delivery, E5 proposal granularity, E6 experience scoring, and paired backend replacement (raw outputs preserved in \zh{项目材料}\code{/04\_}\zh{实验原始记录}\code{/experiment/} and summarized in \path{presentation_experiments.json}). Each main repeat performs fresh requirement interpretation under \code{deepseek-flash} (temperature 0), whereas ablations share parsed requirements within each request-repeat to isolate downstream search and refinement effects. Three-repeat strict stability is 19/30 for \sys{} (Wilson 95\% CI 45.5--78.1\%), 2/30 for ChinaTravel (1.8--21.3\%), and 0/30 for Direct LLM (0--11.4\%). Tables~\ref{tab:repeated}--\ref{tab:experience} provide the complete numerical summaries underlying Section~\ref{sec:experiments}.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Repeated 30-request comparison (90 runs per method). Complete counts internally verified schedules, while Official and Strict evaluate benchmark and project compliance. Time is the median across attempts, and calls/tokens are means.}
+\label{tab:repeated}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+\rowcolor{subhdr}\textbf{Method} & \textbf{Complete /90} & \textbf{Official /90} & \textbf{Strict /90} & \textbf{Stable /30} & \textbf{Time (s)} & \textbf{Mean Calls} & \textbf{Input Tokens}\\
+\midrule
+Direct LLM & --- & 2 (2.2\%) & 0 (0.0\%) & 0 & 13.5 & 1.00 & 17,578.6\\
+ChinaTravel LLMNeSy & 55 (61.1\%) & 44 (48.9\%) & 9 (10.0\%) & 2 & 51.6 & 18.60 & 22,966.2\\
+\rowcolor{oursbg}\textbf{\sys{} (Ours)} & \textbf{80 (88.9\%)} & \textbf{59 (65.6\%)} & \textbf{59 (65.6\%)} & \textbf{19} & \textbf{30.9} & \textbf{1.89} & \textbf{3,057.8}\\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Module ablation outcomes across 45 runs per variant (15 requests $\times$ 3 repeats). Deltas report full system minus the removed-module variant over jointly valid run pairs. Time is median generation time excluding shared parsing.}
+\label{tab:new-ablation}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+\rowcolor{subhdr}\textbf{Variant} & \textbf{Gen.\ Time (s)} & \textbf{$\Delta$ Candidates} & \textbf{$\Delta$ Layouts} & \textbf{$\Delta$ Visits (min)} & \textbf{$\Delta$ Transfers (min)}\\
+\midrule
+\rowcolor{oursbg}\textbf{Full \sys{} system} & \textbf{19.8} & --- & --- & --- & ---\\
+No model sketches & 12.8 & $+2.3$ & $+2.3$ & $-44.0$ & $+3.0$\\
+No extended search & 16.8 & $+7.7$ & $+6.5$ & $-62.0$ & $-31.8$\\
+No meal refinement & 19.9 & $-0.1$ & $0.0$ & $+27.0$ & $-6.4$\\
+No visit refinement & 19.5 & $+0.4$ & $0.0$ & $+28.0$ & $-2.1$\\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{5.5pt}
+\caption{Five-component experience breakdown ($S_T$ transport, $S_D$ density, $S_U$ daytime use, $S_H$ hotel stability, $S_R$ non-repetition) across jointly scored requests.}
+\label{tab:experience}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+\rowcolor{subhdr}\textbf{Method} & \textbf{$S_T$} & \textbf{$S_D$} & \textbf{$S_U$} & \textbf{$S_H$} & \textbf{$S_R$} & \textbf{$Q$} & \textbf{Official Pass}\\
+\midrule
+Single-pass LLM & 60.7 & 71.6 & 100.0 & 100.0 & 100.0 & 83.1 & 0/5\\
+ChinaTravel LLMNeSy & 75.4 & 58.7 & 80.0 & 100.0 & 100.0 & 80.5 & 5/5\\
+\rowcolor{oursbg}\textbf{\sys{} (Ours)} & \textbf{84.1} & \textbf{91.1} & \textbf{100.0} & \textbf{100.0} & \textbf{100.0} & \textbf{93.8} & \textbf{5/5}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Reproducibility and Standalone Verification}
+\label{app:reproduction}
+Experiment execution, scoring, and figure-rendering scripts are preserved in \path{source/supplement_run.py}, \path{app/experience-scoring/score_itinerary.py}, and \path{scripts/render_exemplar_fig2_fig3.py}, backed by audit records in \path{COMPLETION_AUDIT.json} and \path{presentation_experiments.json}. In the standalone delivery package (\code{Start.cmd} / \code{Demo.cmd} on 64-bit Windows Python 3.12, ports \code{8795}/\code{8781}/\code{18080}), clean-environment acceptance verified offline installation from 59 bundled wheels (\code{pip check} clean), 33 targeted unit and regression checks (20 \code{TripSpec}, 9 sketch, and 4 route-geometry tests), zero-error loading of all 18 curated archives (69 candidate versions and 6 adopted edits across 12 cities and 1--5 days) with 250/250 cached daily road-geometry segments across 55 itinerary days, and four-mode official \code{amap.com/ssr/embed/dir} route checks on desktop and 390\,px mobile viewports. On a live Shanghai--Hangzhou browser check, cloud \code{deepseek-flash} completed parsing in 1.37\,s and yielded 4 verified versions (8.90\,s planner first-valid), while local \code{Qwen3.5-4B-Q8\_0} (\code{llama.cpp} CUDA 12.4) completed parsing in 2.31\,s and recovered 3 verified versions in a 17.26\,s programmatic recovery stage after initial sketch timeout. Compile this manuscript via \code{xelatex ShortTrip\_Final\_Report.tex} twice.
+
+\section{Course Deliverables, Attribution, and AI Use}
+\label{app:engineering}
+\label{app:disclosure}
+Table~\ref{tab:deliverables} summarizes fulfillment of all Project~3 (\emph{AI Travel Planning and Action Assistant}) requirements. Prices, timetables, and opening hours reflect traceable V20 snapshot records and cached/live Amap queries rather than partner hotel/ticket inventory or payment APIs, which the interface explicitly distinguishes in its Booking and Pre-departure Review panels (including official \code{12306} rail links). Weather queries provide display and pre-departure context without automatically altering schedules.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Fulfillment status of course Project~3 functional, evaluation, and demonstration deliverables.}
+\label{tab:deliverables}
+\begin{tabular}{@{}p{.255\linewidth}p{.69\linewidth}@{}}
+\toprule
+\rowcolor{subhdr}\textbf{Course Requirement} & \textbf{Delivered Implementation and Verified Evidence}\\
+\midrule
+Generate, edit, and save & Verified across PC and mobile Atlas views (\code{8795}) with 18 curated archives (69 versions, 6 adopted edits), pre-adoption Gate-$A$ edit previews, route reordering, and version recovery.\\
+Traceable sources \& timestamps & 12-city V20 catalog retains source files, SHA-256 digests, snapshot commits, cached Amap road geometries (250/250 segments), and live route/weather query timestamps.\\
+Quotes versus estimates & Historical snapshot fares, hotel nightly rates, and live-queried vs.\ archived transfer durations are explicitly separated in UI cards, Booking panels, and Pre-departure checklists.\\
+External map action & Four-mode backend duration checks with trial re-scheduling, paired with official \code{amap.com/ssr/embed/dir} traffic-colored embeds and one-tap Amap launch (Figure~\ref{fig:workbench-showcase}e).\\
+Comprehensive AI evaluation & Multi-repeat 30-request benchmark, 4-module ablations, batch-vs-stepwise granularity, 30\,s early-delivery responsiveness, five-component experience $Q$, and local \code{Qwen-4B} fallback parity.\\
+Demonstration videos & Completed 2-minute English demo (\code{ShortTrip\_Demo\_English.mp4} in \code{02\_}\zh{演示视频}\code{/}, plus companion Chinese cut) covering generation, conflict guard, AI repair, CNY 200 infeasibility diagnosis, comparison, weather, and mobile Amap navigation.\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Team attribution.}
+This project was completed jointly by \zh{曹凌玮} (202464870027), \zh{季昱行} (202430380180), and \zh{谢楚睿} (202464871131), covering requirement DSL and personalization, 12-city data engineering, sketch-guided bounded search and independent verification, experience evaluation and local \code{Qwen3.5-4B} deployment, and cross-device Atlas workbench integration with demonstration production.
+
+\paragraph{AI-use disclosure.}
+At runtime, \sys{} invokes cloud \code{deepseek-flash} or local \code{Qwen3.5-4B-Q8\_0} solely for structured requirement extraction, optional layout sketching, and assistant-guided edit requests, while all timetable construction, expense calculation, and feasibility checks are executed deterministically in Python. AI coding and writing assistants supported code refactoring, figure scripting, and English manuscript polishing, with all experimental runs, metrics, and factual claims verified against stored project artifacts by the authors.
+\end{document}

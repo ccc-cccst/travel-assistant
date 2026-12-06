@@ -1,0 +1,121 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "48f8199f1c934a84bdcde49434cc3d8e",
+  "incident_file": "result/incidents/48f8199f1c934a84bdcde49434cc3d8e.json",
+  "occurred_at": "2026-11-21T06:32:20.094078+00:00",
+  "error_code": "TRIP-SEARCH-002",
+  "reason_code": "search_exhausted",
+  "stage": "search",
+  "category": "search_result",
+  "message": "本轮试排没有得到通过核验的候选。试排的组合没有安排下景点游览。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "stop_reason": "trial_completed",
+    "evidence": {
+      "search_diagnostics": [
+        {
+          "sketch_id": "bd640be6be1134f84e06cd3a",
+          "source": "program",
+          "slice_seconds": 4.8,
+          "metrics": {
+            "seconds": 2.2980990999931237,
+            "route_calls": 601,
+            "attempts": 54,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "no_attractions": 52,
+            "arrival_return_window": 2
+          },
+          "meal_rejections": {},
+          "first_meal_failure": null
+        },
+        {
+          "sketch_id": "e515941dea4729bee65490c9",
+          "source": "program",
+          "slice_seconds": 5.4254,
+          "metrics": {
+            "seconds": 0.4987334000034025,
+            "route_calls": 222,
+            "attempts": 54,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "no_attractions": 54
+          },
+          "meal_rejections": {},
+          "first_meal_failure": null
+        },
+        {
+          "sketch_id": "9a781a41f7ee6bf5495e1b1c",
+          "source": "model",
+          "slice_seconds": 6.0,
+          "metrics": {
+            "seconds": 0.28029560000868514,
+            "route_calls": 83,
+            "attempts": 54,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "no_attractions": 54
+          },
+          "meal_rejections": {},
+          "first_meal_failure": null
+        },
+        {
+          "sketch_id": "dcd75286d66648bde3b1aff2",
+          "source": "model",
+          "slice_seconds": 6.0,
+          "metrics": {
+            "seconds": 0.17381439999735449,
+            "route_calls": 16,
+            "attempts": 54,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "no_attractions": 54
+          },
+          "meal_rejections": {},
+          "first_meal_failure": null
+        },
+        {
+          "sketch_id": null,
+          "source": "fallback",
+          "slice_seconds": 20.7482,
+          "metrics": {
+            "seconds": 0.3631859000015538,
+            "route_calls": 313,
+            "attempts": 54,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "no_attractions": 50,
+            "arrival_return_window": 4
+          },
+          "meal_rejections": {},
+          "first_meal_failure": null
+        }
+      ],
+      "issues": [],
+      "verification_rejections": {}
+    }
+  },
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L001",
+    "L007"
+  ],
+  "signature": "04fc5f9fbc484f32471a",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P037_open_requirements\\live_02\\medium_90",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

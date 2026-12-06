@@ -1,0 +1,45 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "39069c97ab384c94a0c7d419c166edfd",
+  "incident_file": "result/incidents/39069c97ab384c94a0c7d419c166edfd.json",
+  "occurred_at": "2026-11-21T06:28:56.496883+00:00",
+  "error_code": "TRIP-INPUT-006",
+  "reason_code": "planning_constraint_unsupported",
+  "stage": "input",
+  "category": "product_scope",
+  "message": "当前规划器无法核验以下要求。",
+  "diagnosis_status": "confirmed",
+  "evidence": {
+    "evidence": {
+      "unsupported_requirements": [
+        {
+          "field": "attraction",
+          "label": "景点",
+          "operator": "unspecified",
+          "unit": null,
+          "scope": "total_trip",
+          "strength": "fact",
+          "value": "景点推荐",
+          "source": {
+            "type": "original_text",
+            "text": "请帮我推荐一些景点",
+            "start": 48,
+            "end": 57
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        }
+      ]
+    }
+  },
+  "request": {
+    "id": "54f3fdf603fa4ddb8df43864edcc624d",
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [],
+  "signature": "5d125faa5e2abae4ed20",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\manual\\3f23cb9dff734014b4e8d77f3e55e887",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

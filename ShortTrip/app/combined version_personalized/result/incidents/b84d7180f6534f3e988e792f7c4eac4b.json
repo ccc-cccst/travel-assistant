@@ -1,0 +1,990 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "b84d7180f6534f3e988e792f7c4eac4b",
+  "incident_file": "result/incidents/b84d7180f6534f3e988e792f7c4eac4b.json",
+  "occurred_at": "2026-11-21T04:29:58.147914+00:00",
+  "error_code": "TRIP-RUNTIME-001",
+  "reason_code": "visit_evidence_unavailable",
+  "stage": "world_facts",
+  "category": "runtime",
+  "message": "请确认具体景点或入口：西湖",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "evidence": {
+      "unresolved_visits": [
+        {
+          "id": "requirement-7",
+          "field": "attraction",
+          "value": "西湖",
+          "strength": "fact",
+          "operator": "eq",
+          "scope": "total_trip",
+          "unit": null,
+          "source": {
+            "type": "original_text",
+            "text": "我们打算去杭州看西湖",
+            "start": 28,
+            "end": 38
+          }
+        }
+      ],
+      "place_groundings": [
+        {
+          "requirement_id": "requirement-7",
+          "status": "ambiguous",
+          "query": "西湖",
+          "records": [
+            {
+              "id": "attraction:hangzhou:2",
+              "kind": "attraction",
+              "name": "西湖风景名胜区",
+              "city": "杭州",
+              "aliases": [
+                {
+                  "name": "West Lake Scenic Area",
+                  "source_id": "379",
+                  "source_row_index": 379,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "西湖风景名胜区",
+                  "native_id": "2",
+                  "source_zh_sha256": "e208779f8e3b5d1fba2e9c1293c8a09c336c70b57dac90ed3c53209fc31fc0c6",
+                  "source_en_sha256": "c5997cfe1e85cb58edf834f1973e34b3a24e771e311784e0ad2be74cd00d60d3"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+                "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 2,
+                "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 30.228932,
+                "lon": 120.12792,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "自然风光"
+                ],
+                "source_field": "type",
+                "raw": "自然风光"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    0,
+                    1440
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "00:00",
+                  "close": "24:00"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 0.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                1.0,
+                2.0
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            },
+            {
+              "id": "attraction:hangzhou:3",
+              "kind": "attraction",
+              "name": "西湖游船",
+              "city": "杭州",
+              "aliases": [
+                {
+                  "name": "West Lake Boat Tour",
+                  "source_id": "380",
+                  "source_row_index": 380,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "西湖游船",
+                  "native_id": "3",
+                  "source_zh_sha256": "e208779f8e3b5d1fba2e9c1293c8a09c336c70b57dac90ed3c53209fc31fc0c6",
+                  "source_en_sha256": "c5997cfe1e85cb58edf834f1973e34b3a24e771e311784e0ad2be74cd00d60d3"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+                "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 3,
+                "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 30.253883,
+                "lon": 120.155772,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "自然风光"
+                ],
+                "source_field": "type",
+                "raw": "自然风光"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    480,
+                    1020
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "08:00",
+                  "close": "17:00"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 55.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                2.0,
+                3.0
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            },
+            {
+              "id": "attraction:hangzhou:41",
+              "kind": "attraction",
+              "name": "西湖文化广场",
+              "city": "杭州",
+              "aliases": [
+                {
+                  "name": "West Lake Cultural Plaza",
+                  "source_id": "418",
+                  "source_row_index": 418,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "西湖文化广场",
+                  "native_id": "41",
+                  "source_zh_sha256": "e208779f8e3b5d1fba2e9c1293c8a09c336c70b57dac90ed3c53209fc31fc0c6",
+                  "source_en_sha256": "c5997cfe1e85cb58edf834f1973e34b3a24e771e311784e0ad2be74cd00d60d3"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+                "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 41,
+                "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 30.282153,
+                "lon": 120.169641,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "公园"
+                ],
+                "source_field": "type",
+                "raw": "公园"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    0,
+                    1440
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "00:00",
+                  "close": "24:00"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 0.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                2.0,
+                3.5
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            },
+            {
+              "id": "attraction:hangzhou:168",
+              "kind": "attraction",
+              "name": "西湖博物馆",
+              "city": "杭州",
+              "aliases": [
+                {
+                  "name": "West Lake Museum",
+                  "source_id": "545",
+                  "source_row_index": 545,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "西湖博物馆",
+                  "native_id": "168",
+                  "source_zh_sha256": "e208779f8e3b5d1fba2e9c1293c8a09c336c70b57dac90ed3c53209fc31fc0c6",
+                  "source_en_sha256": "c5997cfe1e85cb58edf834f1973e34b3a24e771e311784e0ad2be74cd00d60d3"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+                "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 168,
+                "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 30.248032,
+                "lon": 120.164279,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "博物馆/纪念馆"
+                ],
+                "source_field": "type",
+                "raw": "博物馆/纪念馆"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    540,
+                    1020
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "09:00",
+                  "close": "17:00"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 0.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                2.0,
+                3.5
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            },
+            {
+              "id": "attraction:hangzhou:178",
+              "kind": "attraction",
+              "name": "杭州西湖风景名胜区-一公园",
+              "city": "杭州",
+              "aliases": [
+                {
+                  "name": "Hangzhou West Lake Scenic Area - First Park",
+                  "source_id": "555",
+                  "source_row_index": 555,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "杭州西湖风景名胜区-一公园",
+                  "native_id": "178",
+                  "source_zh_sha256": "e208779f8e3b5d1fba2e9c1293c8a09c336c70b57dac90ed3c53209fc31fc0c6",
+                  "source_en_sha256": "c5997cfe1e85cb58edf834f1973e34b3a24e771e311784e0ad2be74cd00d60d3"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+                "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 178,
+                "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 30.256318,
+                "lon": 120.16863,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "公园"
+                ],
+                "source_field": "type",
+                "raw": "公园"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    0,
+                    1440
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "00:00",
+                  "close": "24:00"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 0.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                0.5,
+                1.5
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            },
+            {
+              "id": "attraction:hangzhou:192",
+              "kind": "attraction",
+              "name": "西湖外事游船",
+              "city": "杭州",
+              "aliases": [
+                {
+                  "name": "West Lake Foreign Affairs Cruise",
+                  "source_id": "569",
+                  "source_row_index": 569,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "西湖外事游船",
+                  "native_id": "192",
+                  "source_zh_sha256": "e208779f8e3b5d1fba2e9c1293c8a09c336c70b57dac90ed3c53209fc31fc0c6",
+                  "source_en_sha256": "c5997cfe1e85cb58edf834f1973e34b3a24e771e311784e0ad2be74cd00d60d3"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+                "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 192,
+                "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 30.257497,
+                "lon": 120.169237,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "游乐园/体育娱乐"
+                ],
+                "source_field": "type",
+                "raw": "游乐园/体育娱乐"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    540,
+                    1290
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "09:00",
+                  "close": "21:30"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 48.8,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                0.5,
+                1.0
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            },
+            {
+              "id": "attraction:hangzhou:211",
+              "kind": "attraction",
+              "name": "杭州西湖风景名胜区-三天竺法镜寺",
+              "city": "杭州",
+              "aliases": [
+                {
+                  "name": "Hangzhou West Lake Scenic Area - Three Tianzhu Fajing Temple",
+                  "source_id": "588",
+                  "source_row_index": 588,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "杭州西湖风景名胜区-三天竺法镜寺",
+                  "native_id": "211",
+                  "source_zh_sha256": "e208779f8e3b5d1fba2e9c1293c8a09c336c70b57dac90ed3c53209fc31fc0c6",
+                  "source_en_sha256": "c5997cfe1e85cb58edf834f1973e34b3a24e771e311784e0ad2be74cd00d60d3"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+                "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 211,
+                "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 30.243037,
+                "lon": 120.111571,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "文化旅游区"
+                ],
+                "source_field": "type",
+                "raw": "文化旅游区"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    420,
+                    1020
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "07:00",
+                  "close": "17:00"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 0.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                0.5,
+                1.0
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            },
+            {
+              "id": "attraction:hangzhou:218",
+              "kind": "attraction",
+              "name": "杭州西湖风景名胜区-西湖幽静公园",
+              "city": "杭州",
+              "aliases": [
+                {
+                  "name": "Hangzhou West Lake Scenic Area - West Lake Serene Park",
+                  "source_id": "595",
+                  "source_row_index": 595,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "杭州西湖风景名胜区-西湖幽静公园",
+                  "native_id": "218",
+                  "source_zh_sha256": "e208779f8e3b5d1fba2e9c1293c8a09c336c70b57dac90ed3c53209fc31fc0c6",
+                  "source_en_sha256": "c5997cfe1e85cb58edf834f1973e34b3a24e771e311784e0ad2be74cd00d60d3"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+                "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 218,
+                "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 30.244173,
+                "lon": 120.131152,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "公园"
+                ],
+                "source_field": "type",
+                "raw": "公园"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    0,
+                    1440
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "00:00",
+                  "close": "24:00"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 0.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                1.0,
+                2.5
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            },
+            {
+              "id": "attraction:hangzhou:226",
+              "kind": "attraction",
+              "name": "浙江西湖美术馆",
+              "city": "杭州",
+              "aliases": [
+                {
+                  "name": "Zhejiang West Lake Art Museum",
+                  "source_id": "603",
+                  "source_row_index": 603,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "浙江西湖美术馆",
+                  "native_id": "226",
+                  "source_zh_sha256": "e208779f8e3b5d1fba2e9c1293c8a09c336c70b57dac90ed3c53209fc31fc0c6",
+                  "source_en_sha256": "c5997cfe1e85cb58edf834f1973e34b3a24e771e311784e0ad2be74cd00d60d3"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+                "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 226,
+                "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 30.257456,
+                "lon": 120.151311,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "美术馆/艺术馆"
+                ],
+                "source_field": "type",
+                "raw": "美术馆/艺术馆"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    540,
+                    1020
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "09:00",
+                  "close": "17:00"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 0.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                0.5,
+                2.0
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            },
+            {
+              "id": "attraction:hangzhou:273",
+              "kind": "attraction",
+              "name": "杭州西湖丝绸文化博物馆",
+              "city": "杭州",
+              "aliases": [
+                {
+                  "name": "Hangzhou West Lake Silk Culture Museum",
+                  "source_id": "650",
+                  "source_row_index": 650,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "杭州西湖丝绸文化博物馆",
+                  "native_id": "273",
+                  "source_zh_sha256": "e208779f8e3b5d1fba2e9c1293c8a09c336c70b57dac90ed3c53209fc31fc0c6",
+                  "source_en_sha256": "c5997cfe1e85cb58edf834f1973e34b3a24e771e311784e0ad2be74cd00d60d3"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+                "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 273,
+                "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 30.183347,
+                "lon": 120.103168,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "博物馆/纪念馆"
+                ],
+                "source_field": "type",
+                "raw": "博物馆/纪念馆"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    540,
+                    990
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "09:00",
+                  "close": "16:30"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 0.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                2.0,
+                3.0
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            },
+            {
+              "id": "attraction:hangzhou:295",
+              "kind": "attraction",
+              "name": "杭州西湖风景名胜区-茅乡水情",
+              "city": "杭州",
+              "aliases": [
+                {
+                  "name": "Hangzhou West Lake Scenic Area - Maoxiang Water Charm",
+                  "source_id": "672",
+                  "source_row_index": 672,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "杭州西湖风景名胜区-茅乡水情",
+                  "native_id": "295",
+                  "source_zh_sha256": "e208779f8e3b5d1fba2e9c1293c8a09c336c70b57dac90ed3c53209fc31fc0c6",
+                  "source_en_sha256": "c5997cfe1e85cb58edf834f1973e34b3a24e771e311784e0ad2be74cd00d60d3"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+                "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 295,
+                "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 30.246219,
+                "lon": 120.132901,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "公园"
+                ],
+                "source_field": "type",
+                "raw": "公园"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    0,
+                    1440
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "00:00",
+                  "close": "24:00"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 0.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                3.0,
+                4.0
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            },
+            {
+              "id": "attraction:hangzhou:301",
+              "kind": "attraction",
+              "name": "西湖龙井茶文化景区",
+              "city": "杭州",
+              "aliases": [
+                {
+                  "name": "West Lake Longjing Tea Cultural Scenic Area",
+                  "source_id": "678",
+                  "source_row_index": 678,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "西湖龙井茶文化景区",
+                  "native_id": "301",
+                  "source_zh_sha256": "e208779f8e3b5d1fba2e9c1293c8a09c336c70b57dac90ed3c53209fc31fc0c6",
+                  "source_en_sha256": "c5997cfe1e85cb58edf834f1973e34b3a24e771e311784e0ad2be74cd00d60d3"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+                "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 301,
+                "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 30.231587,
+                "lon": 120.125016,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "文化旅游区"
+                ],
+                "source_field": "type",
+                "raw": "文化旅游区"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    480,
+                    1260
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "08:00",
+                  "close": "21:00"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 0.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                0.5,
+                2.0
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            }
+          ],
+          "match_basis": "name_or_alias_contains_text",
+          "matched_count": 12
+        }
+      ]
+    }
+  },
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [],
+  "signature": "1feebb4d23a346f5838a",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P036_delivery_adoption\\live_02\\human_7",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

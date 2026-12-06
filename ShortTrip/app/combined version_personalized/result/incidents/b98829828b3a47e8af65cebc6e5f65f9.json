@@ -1,0 +1,51 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "b98829828b3a47e8af65cebc6e5f65f9",
+  "incident_file": "result/incidents/b98829828b3a47e8af65cebc6e5f65f9.json",
+  "occurred_at": "2026-11-21T06:27:17.103023+00:00",
+  "error_code": "TRIP-SEARCH-002",
+  "reason_code": "search_exhausted",
+  "stage": "search",
+  "category": "search_result",
+  "message": "本轮试排没有得到通过核验的候选。本地可用于试排的住宿均未通过当前住宿条件。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "stop_reason": "trial_completed",
+    "evidence": {
+      "search_diagnostics": [
+        {
+          "sketch_id": null,
+          "source": "fallback",
+          "slice_seconds": 4.7327,
+          "metrics": {
+            "seconds": 0.037278000003425404,
+            "route_calls": 0,
+            "attempts": 1,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "no_compatible_hotel": 1
+          },
+          "meal_rejections": {},
+          "first_meal_failure": null
+        }
+      ],
+      "issues": [],
+      "verification_rejections": {}
+    }
+  },
+  "request": {
+    "id": "413994cb46154b83b24d2c8ffcc60471",
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L001",
+    "L007"
+  ],
+  "signature": "04fc5f9fbc484f32471a",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\manual\\32ff7f41d52b4a9d9c3e2c9b8bed6440\\attempt_1",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

@@ -1,0 +1,332 @@
+{
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "origin_city",
+      "value": "武汉",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置武汉",
+        "start": 0,
+        "end": 6
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-2",
+      "field": "destination_city",
+      "value": "广州",
+      "source": {
+        "type": "original_text",
+        "text": "去广州",
+        "start": 12,
+        "end": 15
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-3",
+      "field": "people",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "三个人",
+        "start": 8,
+        "end": 11
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-4",
+      "field": "days",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "玩3天",
+        "start": 15,
+        "end": 18
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-5",
+      "field": "budget",
+      "value": 9000,
+      "source": {
+        "type": "original_text",
+        "text": "预算9000人民币",
+        "start": 19,
+        "end": 28
+      },
+      "strength": "hard",
+      "treatment": "required",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-6",
+      "field": "room_count",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "住两间房",
+        "start": 29,
+        "end": 33
+      },
+      "strength": "hard",
+      "treatment": "required",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-7",
+      "field": "intercity_mode",
+      "value": "火车",
+      "source": {
+        "type": "original_text",
+        "text": "坐火车去",
+        "start": 34,
+        "end": 38
+      },
+      "strength": "hard",
+      "treatment": "required",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-8",
+      "field": "experience_example",
+      "value": "广州塔",
+      "source": {
+        "type": "original_text",
+        "text": "想去广州塔这样的景点",
+        "start": 39,
+        "end": 49
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": [
+        {
+          "status": "found",
+          "places": [
+            "广州塔"
+          ]
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "hard_pins": {},
+  "candidate_id": "117110d467e62f9c916485b9",
+  "hard_checks": [
+    {
+      "requirement_id": "requirement-5",
+      "field": "budget",
+      "label": "整团参考总费用",
+      "status": "passed",
+      "reason": null,
+      "expected": 9000,
+      "observed": {
+        "cny_per_group": 6176.56,
+        "limit": 9000
+      },
+      "unit": "CNY/group",
+      "scope": "total_trip",
+      "source": {
+        "type": "original_text",
+        "text": "预算9000人民币",
+        "start": 19,
+        "end": 28
+      }
+    },
+    {
+      "requirement_id": "requirement-6",
+      "field": "room_count",
+      "label": "每晚房间数",
+      "status": "passed",
+      "reason": null,
+      "expected": 2,
+      "observed": [
+        {
+          "day": 1,
+          "value": 2
+        },
+        {
+          "day": 2,
+          "value": 2
+        }
+      ],
+      "unit": "room",
+      "scope": "lodging",
+      "source": {
+        "type": "original_text",
+        "text": "住两间房",
+        "start": 29,
+        "end": 33
+      }
+    },
+    {
+      "requirement_id": "requirement-7",
+      "field": "intercity_mode",
+      "label": "往返班次类型",
+      "status": "passed",
+      "reason": null,
+      "expected": "火车",
+      "observed": {
+        "outbound": [
+          {
+            "id": "武汉:广州:train:1:G1001",
+            "mode": "train",
+            "service": "G1001",
+            "train_type": "高铁",
+            "from": "武汉站",
+            "to": "广州南站",
+            "departure": "07:25",
+            "arrival": "11:32",
+            "source_duration_hours": 4.12,
+            "duration_minutes": 247,
+            "fare": {
+              "value": 543.6,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_武汉_to_广州.json",
+              "sha256": "04048a0fba4fdb8bec6914fdbe5e84581cab323d76482afaec7746be2952ed6a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1001",
+                "From": "武汉站",
+                "To": "广州南站",
+                "BeginTime": "07:25"
+              }
+            },
+            "extra_evidence": {}
+          }
+        ]
+      },
+      "unit": null,
+      "scope": "outbound",
+      "source": {
+        "type": "original_text",
+        "text": "坐火车去",
+        "start": 34,
+        "end": 38
+      }
+    }
+  ],
+  "goals": [
+    {
+      "requirement_id": "requirement-8",
+      "field": "experience_example",
+      "operator": "example_of",
+      "value": "广州塔",
+      "source": {
+        "type": "original_text",
+        "text": "想去广州塔这样的景点",
+        "start": 39,
+        "end": 49
+      },
+      "status": "matched",
+      "reason": null,
+      "matched_places": [
+        {
+          "day": 1,
+          "name": "猎德大桥",
+          "id": "attraction:guangzhou:93",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/guangzhou/attractions.csv",
+            "sha256": "ebf26275bc67a59f4d6c5b72ba2425dabc0ccb381220a4dabe929a12b9ca2dd3",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 93,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "广州图书馆",
+          "id": "attraction:guangzhou:91",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/guangzhou/attractions.csv",
+            "sha256": "ebf26275bc67a59f4d6c5b72ba2425dabc0ccb381220a4dabe929a12b9ca2dd3",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 91,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "广州塔",
+          "id": "attraction:guangzhou:2",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/guangzhou/attractions.csv",
+            "sha256": "ebf26275bc67a59f4d6c5b72ba2425dabc0ccb381220a4dabe929a12b9ca2dd3",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        },
+        {
+          "day": 3,
+          "name": "帷幕开啦（广州塔）蜡像馆",
+          "id": "attraction:guangzhou:66",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/guangzhou/attractions.csv",
+            "sha256": "ebf26275bc67a59f4d6c5b72ba2425dabc0ccb381220a4dabe929a12b9ca2dd3",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 66,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        }
+      ],
+      "metric": null,
+      "direction": null,
+      "observed": null,
+      "primary": false,
+      "maximize_matches": false,
+      "exemplar_ids": [
+        "attraction:guangzhou:2"
+      ],
+      "resolved_tags": [
+        "人文景观"
+      ]
+    }
+  ]
+}

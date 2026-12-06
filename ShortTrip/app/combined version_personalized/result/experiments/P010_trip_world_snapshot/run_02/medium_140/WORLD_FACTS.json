@@ -1,0 +1,3613 @@
+{
+  "schema_version": "world_snapshot_v1",
+  "selection_policy": "confirmed_trip_v1",
+  "data": {
+    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+    "profile": "xiamen12_historical_v20_completion",
+    "source": "installed_snapshot",
+    "live_lookup": false
+  },
+  "request_id": null,
+  "request_revision": 1,
+  "origin": "北京",
+  "destination": "成都",
+  "days": 4,
+  "people": 2,
+  "requested_start_date": null,
+  "requested_return_date": null,
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "origin_city",
+      "value": "北京",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "original_text",
+        "text": "当前位置北京",
+        "start": 0,
+        "end": 6
+      }
+    },
+    {
+      "id": "requirement-2",
+      "field": "destination_city",
+      "value": "成都",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "original_text",
+        "text": "去成都",
+        "start": 12,
+        "end": 15
+      }
+    },
+    {
+      "id": "requirement-3",
+      "field": "people",
+      "value": 2,
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": "person",
+      "source": {
+        "type": "original_text",
+        "text": "两个人",
+        "start": 8,
+        "end": 11
+      }
+    },
+    {
+      "id": "requirement-4",
+      "field": "days",
+      "value": 4,
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": "day",
+      "source": {
+        "type": "original_text",
+        "text": "玩4天",
+        "start": 15,
+        "end": 18
+      }
+    },
+    {
+      "id": "requirement-5",
+      "field": "budget",
+      "value": 8000,
+      "strength": "hard",
+      "operator": "lte",
+      "scope": "total_trip",
+      "unit": "CNY/group",
+      "source": {
+        "type": "original_text",
+        "text": "预算8000人民币",
+        "start": 25,
+        "end": 34
+      }
+    },
+    {
+      "id": "requirement-6",
+      "field": "intercity_mode",
+      "value": "飞机",
+      "strength": "hard",
+      "operator": "select",
+      "scope": "round_trip",
+      "unit": null,
+      "source": {
+        "type": "original_text",
+        "text": "坐飞机往返",
+        "start": 19,
+        "end": 24
+      }
+    },
+    {
+      "id": "requirement-7",
+      "field": "room_count",
+      "value": 1,
+      "strength": "hard",
+      "operator": "eq",
+      "scope": "lodging",
+      "unit": "room",
+      "source": {
+        "type": "original_text",
+        "text": "住一间",
+        "start": 39,
+        "end": 42
+      }
+    },
+    {
+      "id": "requirement-8",
+      "field": "room_type",
+      "value": "大床房",
+      "strength": "hard",
+      "operator": "select",
+      "scope": "lodging",
+      "unit": null,
+      "source": {
+        "type": "original_text",
+        "text": "单间大床房",
+        "start": 52,
+        "end": 57
+      }
+    },
+    {
+      "id": "requirement-9",
+      "field": "meal_budget",
+      "value": 180,
+      "strength": "hard",
+      "operator": "lte",
+      "scope": "each_meal",
+      "unit": "CNY/person/meal",
+      "source": {
+        "type": "original_text",
+        "text": "人均一顿饭不要超过180",
+        "start": 58,
+        "end": 70
+      }
+    },
+    {
+      "id": "requirement-10",
+      "field": "cuisine",
+      "value": "火锅",
+      "strength": "soft",
+      "operator": "prefer",
+      "scope": "food",
+      "unit": null,
+      "source": {
+        "type": "original_text",
+        "text": "吃火锅",
+        "start": 35,
+        "end": 38
+      }
+    },
+    {
+      "id": "requirement-11",
+      "field": "hotel_feature",
+      "value": "管家服务",
+      "strength": "hard",
+      "operator": "require",
+      "scope": "lodging",
+      "unit": null,
+      "source": {
+        "type": "original_text",
+        "text": "有管家服务的酒店",
+        "start": 42,
+        "end": 50
+      }
+    }
+  ],
+  "place_groundings": [],
+  "candidates": {
+    "attraction": [
+      {
+        "id": "attraction:chengdu:0",
+        "kind": "attraction",
+        "name": "成都大熊猫繁育研究基地",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Chengdu Research Base of Giant Panda Breeding",
+            "source_id": "333",
+            "source_row_index": 333,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "成都大熊猫繁育研究基地",
+            "native_id": "0",
+            "source_zh_sha256": "9f93e7f491494c4ceb32938945b87e6fa214773ce3f0d0b9412496e900723fdb",
+            "source_en_sha256": "2e89c86b11efd1b706dc7628932c33e8489c341416a2ebe240fa51517402367e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chengdu/attractions.csv",
+          "sha256": "31b5f150d9e420df43189b32a304312cc02c82b4868487807a299c6c6cbfe773",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.747146,
+          "lon": 104.145729,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "游乐园/体育娱乐"
+          ],
+          "source_field": "type",
+          "raw": "游乐园/体育娱乐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              450,
+              1020
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "07:30",
+            "close": "17:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 55.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:chengdu:1",
+        "kind": "attraction",
+        "name": "都江堰景区",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Dujiangyan Irrigation System Scenic Area",
+            "source_id": "334",
+            "source_row_index": 334,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "都江堰景区",
+            "native_id": "1",
+            "source_zh_sha256": "9f93e7f491494c4ceb32938945b87e6fa214773ce3f0d0b9412496e900723fdb",
+            "source_en_sha256": "2e89c86b11efd1b706dc7628932c33e8489c341416a2ebe240fa51517402367e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chengdu/attractions.csv",
+          "sha256": "31b5f150d9e420df43189b32a304312cc02c82b4868487807a299c6c6cbfe773",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.00793,
+          "lon": 103.617627,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "自然风光"
+          ],
+          "source_field": "type",
+          "raw": "自然风光"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              480,
+              1080
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:00",
+            "close": "18:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 80.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": [
+          "recommendmintime"
+        ]
+      },
+      {
+        "id": "attraction:chengdu:2",
+        "kind": "attraction",
+        "name": "武侯祠",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Wuhou Shrine",
+            "source_id": "335",
+            "source_row_index": 335,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "武侯祠",
+            "native_id": "2",
+            "source_zh_sha256": "9f93e7f491494c4ceb32938945b87e6fa214773ce3f0d0b9412496e900723fdb",
+            "source_en_sha256": "2e89c86b11efd1b706dc7628932c33e8489c341416a2ebe240fa51517402367e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chengdu/attractions.csv",
+          "sha256": "31b5f150d9e420df43189b32a304312cc02c82b4868487807a299c6c6cbfe773",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.652927,
+          "lon": 104.054625,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "历史古迹"
+          ],
+          "source_field": "type",
+          "raw": "历史古迹"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              510,
+              1140
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:30",
+            "close": "19:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 50.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          3.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:chengdu:3",
+        "kind": "attraction",
+        "name": "杜甫草堂",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Du Fu Thatched Cottage",
+            "source_id": "336",
+            "source_row_index": 336,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "杜甫草堂",
+            "native_id": "3",
+            "source_zh_sha256": "9f93e7f491494c4ceb32938945b87e6fa214773ce3f0d0b9412496e900723fdb",
+            "source_en_sha256": "2e89c86b11efd1b706dc7628932c33e8489c341416a2ebe240fa51517402367e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chengdu/attractions.csv",
+          "sha256": "31b5f150d9e420df43189b32a304312cc02c82b4868487807a299c6c6cbfe773",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.666527,
+          "lon": 104.034938,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "历史古迹"
+          ],
+          "source_field": "type",
+          "raw": "历史古迹"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              510,
+              1140
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:30",
+            "close": "19:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 50.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.5,
+          4.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:chengdu:4",
+        "kind": "attraction",
+        "name": "青城山",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Mount Qingcheng",
+            "source_id": "337",
+            "source_row_index": 337,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "青城山",
+            "native_id": "4",
+            "source_zh_sha256": "9f93e7f491494c4ceb32938945b87e6fa214773ce3f0d0b9412496e900723fdb",
+            "source_en_sha256": "2e89c86b11efd1b706dc7628932c33e8489c341416a2ebe240fa51517402367e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chengdu/attractions.csv",
+          "sha256": "31b5f150d9e420df43189b32a304312cc02c82b4868487807a299c6c6cbfe773",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.911742,
+          "lon": 103.569195,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "自然风光"
+          ],
+          "source_field": "type",
+          "raw": "自然风光"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              510,
+              1050
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:30",
+            "close": "17:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 80.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          1.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:chengdu:5",
+        "kind": "attraction",
+        "name": "金沙遗址博物馆",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Jinsha Site Museum",
+            "source_id": "338",
+            "source_row_index": 338,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "金沙遗址博物馆",
+            "native_id": "5",
+            "source_zh_sha256": "9f93e7f491494c4ceb32938945b87e6fa214773ce3f0d0b9412496e900723fdb",
+            "source_en_sha256": "2e89c86b11efd1b706dc7628932c33e8489c341416a2ebe240fa51517402367e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chengdu/attractions.csv",
+          "sha256": "31b5f150d9e420df43189b32a304312cc02c82b4868487807a299c6c6cbfe773",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.687728,
+          "lon": 104.019188,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "博物馆/纪念馆"
+          ],
+          "source_field": "type",
+          "raw": "博物馆/纪念馆"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              540,
+              1080
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:00",
+            "close": "18:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 66.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.5,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:chengdu:6",
+        "kind": "attraction",
+        "name": "成都博物馆",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Chengdu Museum",
+            "source_id": "339",
+            "source_row_index": 339,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "成都博物馆",
+            "native_id": "6",
+            "source_zh_sha256": "9f93e7f491494c4ceb32938945b87e6fa214773ce3f0d0b9412496e900723fdb",
+            "source_en_sha256": "2e89c86b11efd1b706dc7628932c33e8489c341416a2ebe240fa51517402367e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chengdu/attractions.csv",
+          "sha256": "31b5f150d9e420df43189b32a304312cc02c82b4868487807a299c6c6cbfe773",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.663457,
+          "lon": 104.070226,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "博物馆/纪念馆"
+          ],
+          "source_field": "type",
+          "raw": "博物馆/纪念馆"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              540,
+              1020
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:00",
+            "close": "17:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.0,
+          1.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:chengdu:7",
+        "kind": "attraction",
+        "name": "蜀风雅韵川剧院",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Shufeng Yayun Sichuan Opera Theater",
+            "source_id": "340",
+            "source_row_index": 340,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "蜀风雅韵川剧院",
+            "native_id": "7",
+            "source_zh_sha256": "9f93e7f491494c4ceb32938945b87e6fa214773ce3f0d0b9412496e900723fdb",
+            "source_en_sha256": "2e89c86b11efd1b706dc7628932c33e8489c341416a2ebe240fa51517402367e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chengdu/attractions.csv",
+          "sha256": "31b5f150d9e420df43189b32a304312cc02c82b4868487807a299c6c6cbfe773",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.666437,
+          "lon": 104.052651,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "人文景观"
+          ],
+          "source_field": "type",
+          "raw": "人文景观"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              540,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:00",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 120.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": [
+          "recommendmintime"
+        ]
+      },
+      {
+        "id": "attraction:chengdu:8",
+        "kind": "attraction",
+        "name": "都江堰中华大熊猫苑(原熊猫乐园)",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Dujiangyan China Giant Panda Garden (formerly Panda Paradise)",
+            "source_id": "341",
+            "source_row_index": 341,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "都江堰中华大熊猫苑(原熊猫乐园)",
+            "native_id": "8",
+            "source_zh_sha256": "9f93e7f491494c4ceb32938945b87e6fa214773ce3f0d0b9412496e900723fdb",
+            "source_en_sha256": "2e89c86b11efd1b706dc7628932c33e8489c341416a2ebe240fa51517402367e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chengdu/attractions.csv",
+          "sha256": "31b5f150d9e420df43189b32a304312cc02c82b4868487807a299c6c6cbfe773",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.866632,
+          "lon": 103.583705,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "游乐园/体育娱乐"
+          ],
+          "source_field": "type",
+          "raw": "游乐园/体育娱乐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              510,
+              1020
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:30",
+            "close": "17:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 53.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.5,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:chengdu:9",
+        "kind": "attraction",
+        "name": "文殊坊",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Manjushri Lane",
+            "source_id": "342",
+            "source_row_index": 342,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "文殊坊",
+            "native_id": "9",
+            "source_zh_sha256": "9f93e7f491494c4ceb32938945b87e6fa214773ce3f0d0b9412496e900723fdb",
+            "source_en_sha256": "2e89c86b11efd1b706dc7628932c33e8489c341416a2ebe240fa51517402367e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chengdu/attractions.csv",
+          "sha256": "31b5f150d9e420df43189b32a304312cc02c82b4868487807a299c6c6cbfe773",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 9,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.678921,
+          "lon": 104.079826,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "商业街区"
+          ],
+          "source_field": "type",
+          "raw": "商业街区"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              0,
+              1440
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "00:00",
+            "close": "24:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": [
+          "recommendmintime"
+        ]
+      },
+      {
+        "id": "attraction:chengdu:10",
+        "kind": "attraction",
+        "name": "四川省川剧院",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Sichuan Opera Theater of Sichuan Province",
+            "source_id": "343",
+            "source_row_index": 343,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "四川省川剧院",
+            "native_id": "10",
+            "source_zh_sha256": "9f93e7f491494c4ceb32938945b87e6fa214773ce3f0d0b9412496e900723fdb",
+            "source_en_sha256": "2e89c86b11efd1b706dc7628932c33e8489c341416a2ebe240fa51517402367e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chengdu/attractions.csv",
+          "sha256": "31b5f150d9e420df43189b32a304312cc02c82b4868487807a299c6c6cbfe773",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.657672,
+          "lon": 104.075232,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "人文景观"
+          ],
+          "source_field": "type",
+          "raw": "人文景观"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              1200,
+              1280
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "20:00",
+            "close": "21:20"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 80.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          3.0,
+          4.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:chengdu:11",
+        "kind": "attraction",
+        "name": "熊猫谷",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Panda Valley",
+            "source_id": "344",
+            "source_row_index": 344,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "熊猫谷",
+            "native_id": "11",
+            "source_zh_sha256": "9f93e7f491494c4ceb32938945b87e6fa214773ce3f0d0b9412496e900723fdb",
+            "source_en_sha256": "2e89c86b11efd1b706dc7628932c33e8489c341416a2ebe240fa51517402367e"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chengdu/attractions.csv",
+          "sha256": "31b5f150d9e420df43189b32a304312cc02c82b4868487807a299c6c6cbfe773",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 11,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.968148,
+          "lon": 103.596947,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "自然风光"
+          ],
+          "source_field": "type",
+          "raw": "自然风光"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              450,
+              1080
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "07:30",
+            "close": "18:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.5,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      }
+    ],
+    "restaurant": [
+      {
+        "id": "restaurant:chengdu:22",
+        "kind": "restaurant",
+        "name": "玛歌庄园火锅(五龙山店)",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Margaux Manor Hot Pot (Wulongshan Branch)",
+            "source_id": "489",
+            "source_row_index": 489,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "玛歌庄园火锅(五龙山店)",
+            "native_id": "22",
+            "source_zh_sha256": "aee043d83c37cdec6937500a95c04c4d695e05c16f26df99876b5a7571df870f",
+            "source_en_sha256": "cab892c87db947b2a10a7db261f847c17e3f3f5fed08895e8cfdfe626733a0f3"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/chengdu/restaurants_chengdu.csv",
+          "sha256": "c1438cb53a6173f4c9c6abd132ba3e294de074217ace527ee6cd7765352f4b1d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 22,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.7618745,
+          "lon": 104.1683087,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "火锅"
+          ],
+          "source_field": "cuisine",
+          "raw": "火锅"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 121.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:chengdu:30",
+        "kind": "restaurant",
+        "name": "小龙翻大江·火锅美学(春熙店)",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Little Dragon Turns the Great River · Hot Pot Aesthetics (Chunxi Branch)",
+            "source_id": "497",
+            "source_row_index": 497,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "小龙翻大江·火锅美学(春熙店)",
+            "native_id": "30",
+            "source_zh_sha256": "aee043d83c37cdec6937500a95c04c4d695e05c16f26df99876b5a7571df870f",
+            "source_en_sha256": "cab892c87db947b2a10a7db261f847c17e3f3f5fed08895e8cfdfe626733a0f3"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/chengdu/restaurants_chengdu.csv",
+          "sha256": "c1438cb53a6173f4c9c6abd132ba3e294de074217ace527ee6cd7765352f4b1d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 30,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.652993,
+          "lon": 104.0791115,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "火锅"
+          ],
+          "source_field": "cuisine",
+          "raw": "火锅"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1380
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "23:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 169.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:chengdu:31",
+        "kind": "restaurant",
+        "name": "锦城印象火锅(彩虹店)",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Jincheng Impression Hot Pot (Rainbow Branch)",
+            "source_id": "498",
+            "source_row_index": 498,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "锦城印象火锅(彩虹店)",
+            "native_id": "31",
+            "source_zh_sha256": "aee043d83c37cdec6937500a95c04c4d695e05c16f26df99876b5a7571df870f",
+            "source_en_sha256": "cab892c87db947b2a10a7db261f847c17e3f3f5fed08895e8cfdfe626733a0f3"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/chengdu/restaurants_chengdu.csv",
+          "sha256": "c1438cb53a6173f4c9c6abd132ba3e294de074217ace527ee6cd7765352f4b1d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 31,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.6473226,
+          "lon": 104.0563677,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "火锅"
+          ],
+          "source_field": "cuisine",
+          "raw": "火锅"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1560
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "02:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 162.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:chengdu:34",
+        "kind": "restaurant",
+        "name": "蜀九香火锅(百花iHome店)",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Shu Jiu Xiang Hot Pot (Baihua iHome Branch)",
+            "source_id": "501",
+            "source_row_index": 501,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "蜀九香火锅(百花iHome店)",
+            "native_id": "34",
+            "source_zh_sha256": "aee043d83c37cdec6937500a95c04c4d695e05c16f26df99876b5a7571df870f",
+            "source_en_sha256": "cab892c87db947b2a10a7db261f847c17e3f3f5fed08895e8cfdfe626733a0f3"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/chengdu/restaurants_chengdu.csv",
+          "sha256": "c1438cb53a6173f4c9c6abd132ba3e294de074217ace527ee6cd7765352f4b1d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 34,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.6563,
+          "lon": 104.0405976,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "火锅"
+          ],
+          "source_field": "cuisine",
+          "raw": "火锅"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1380
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "23:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 121.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:chengdu:35",
+        "kind": "restaurant",
+        "name": "川西坝子火锅(清江东路3.0直营店)",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Chuanxi Bazi Hot Pot (Qingjiang East Road 3.0 Directly Operated Store)",
+            "source_id": "502",
+            "source_row_index": 502,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "川西坝子火锅(清江东路3.0直营店)",
+            "native_id": "35",
+            "source_zh_sha256": "aee043d83c37cdec6937500a95c04c4d695e05c16f26df99876b5a7571df870f",
+            "source_en_sha256": "cab892c87db947b2a10a7db261f847c17e3f3f5fed08895e8cfdfe626733a0f3"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/chengdu/restaurants_chengdu.csv",
+          "sha256": "c1438cb53a6173f4c9c6abd132ba3e294de074217ace527ee6cd7765352f4b1d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 35,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.6680611,
+          "lon": 104.0361071,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "火锅"
+          ],
+          "source_field": "cuisine",
+          "raw": "火锅"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              630,
+              1440
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:30",
+            "close": "24:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 121.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:chengdu:42",
+        "kind": "restaurant",
+        "name": "园里火锅(天府三街店)",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Yuanli Hot Pot (Tianfu Third Street Branch)",
+            "source_id": "509",
+            "source_row_index": 509,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "园里火锅(天府三街店)",
+            "native_id": "42",
+            "source_zh_sha256": "aee043d83c37cdec6937500a95c04c4d695e05c16f26df99876b5a7571df870f",
+            "source_en_sha256": "cab892c87db947b2a10a7db261f847c17e3f3f5fed08895e8cfdfe626733a0f3"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/chengdu/restaurants_chengdu.csv",
+          "sha256": "c1438cb53a6173f4c9c6abd132ba3e294de074217ace527ee6cd7765352f4b1d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 42,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.5477513,
+          "lon": 104.065963,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "火锅"
+          ],
+          "source_field": "cuisine",
+          "raw": "火锅"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1560
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "02:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 158.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:chengdu:45",
+        "kind": "restaurant",
+        "name": "蜀大侠火锅(春熙店)",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Shu Daxia Hot Pot (Chunxi Branch)",
+            "source_id": "512",
+            "source_row_index": 512,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "蜀大侠火锅(春熙店)",
+            "native_id": "45",
+            "source_zh_sha256": "aee043d83c37cdec6937500a95c04c4d695e05c16f26df99876b5a7571df870f",
+            "source_en_sha256": "cab892c87db947b2a10a7db261f847c17e3f3f5fed08895e8cfdfe626733a0f3"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/chengdu/restaurants_chengdu.csv",
+          "sha256": "c1438cb53a6173f4c9c6abd132ba3e294de074217ace527ee6cd7765352f4b1d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 45,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.6540734,
+          "lon": 104.0760104,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "火锅"
+          ],
+          "source_field": "cuisine",
+          "raw": "火锅"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1500
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "01:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 109.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:chengdu:48",
+        "kind": "restaurant",
+        "name": "冒椒火辣(奎星楼街店)",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Fiery Pepper Pot (Kui Xing Lou Street Branch)",
+            "source_id": "515",
+            "source_row_index": 515,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "冒椒火辣(奎星楼街店)",
+            "native_id": "48",
+            "source_zh_sha256": "aee043d83c37cdec6937500a95c04c4d695e05c16f26df99876b5a7571df870f",
+            "source_en_sha256": "cab892c87db947b2a10a7db261f847c17e3f3f5fed08895e8cfdfe626733a0f3"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/chengdu/restaurants_chengdu.csv",
+          "sha256": "c1438cb53a6173f4c9c6abd132ba3e294de074217ace527ee6cd7765352f4b1d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 48,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.668282,
+          "lon": 104.0536514,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "火锅"
+          ],
+          "source_field": "cuisine",
+          "raw": "火锅"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 74.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:chengdu:66",
+        "kind": "restaurant",
+        "name": "小龙翻大江文化火锅(宽窄店)",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Little Dragon Turns the Great River Cultural Hot Pot (Kuanzhai Branch)",
+            "source_id": "533",
+            "source_row_index": 533,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "小龙翻大江文化火锅(宽窄店)",
+            "native_id": "66",
+            "source_zh_sha256": "aee043d83c37cdec6937500a95c04c4d695e05c16f26df99876b5a7571df870f",
+            "source_en_sha256": "cab892c87db947b2a10a7db261f847c17e3f3f5fed08895e8cfdfe626733a0f3"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/chengdu/restaurants_chengdu.csv",
+          "sha256": "c1438cb53a6173f4c9c6abd132ba3e294de074217ace527ee6cd7765352f4b1d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 66,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.6635017,
+          "lon": 104.053473,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "火锅"
+          ],
+          "source_field": "cuisine",
+          "raw": "火锅"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1380
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "23:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 160.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:chengdu:70",
+        "kind": "restaurant",
+        "name": "吼堂老火锅(太古里总店)",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Roaring Hall Old Hot Pot (Taikoo Li Main Store)",
+            "source_id": "537",
+            "source_row_index": 537,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "吼堂老火锅(太古里总店)",
+            "native_id": "70",
+            "source_zh_sha256": "aee043d83c37cdec6937500a95c04c4d695e05c16f26df99876b5a7571df870f",
+            "source_en_sha256": "cab892c87db947b2a10a7db261f847c17e3f3f5fed08895e8cfdfe626733a0f3"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/chengdu/restaurants_chengdu.csv",
+          "sha256": "c1438cb53a6173f4c9c6abd132ba3e294de074217ace527ee6cd7765352f4b1d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 70,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.6505582,
+          "lon": 104.0815891,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "火锅"
+          ],
+          "source_field": "cuisine",
+          "raw": "火锅"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1560
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "02:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 137.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:chengdu:72",
+        "kind": "restaurant",
+        "name": "马路边边串串香(致民路店)",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Street Side Skewers (Zhimin Road Branch)",
+            "source_id": "539",
+            "source_row_index": 539,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "马路边边串串香(致民路店)",
+            "native_id": "72",
+            "source_zh_sha256": "aee043d83c37cdec6937500a95c04c4d695e05c16f26df99876b5a7571df870f",
+            "source_en_sha256": "cab892c87db947b2a10a7db261f847c17e3f3f5fed08895e8cfdfe626733a0f3"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/chengdu/restaurants_chengdu.csv",
+          "sha256": "c1438cb53a6173f4c9c6abd132ba3e294de074217ace527ee6cd7765352f4b1d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 72,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.6436622,
+          "lon": 104.0766041,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "火锅"
+          ],
+          "source_field": "cuisine",
+          "raw": "火锅"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 76.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:chengdu:74",
+        "kind": "restaurant",
+        "name": "巴蜀大宅门火锅(北门大桥店)",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Bashu Grand Mansion Gate Hot Pot (North Gate Bridge Branch)",
+            "source_id": "541",
+            "source_row_index": 541,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "巴蜀大宅门火锅(北门大桥店)",
+            "native_id": "74",
+            "source_zh_sha256": "aee043d83c37cdec6937500a95c04c4d695e05c16f26df99876b5a7571df870f",
+            "source_en_sha256": "cab892c87db947b2a10a7db261f847c17e3f3f5fed08895e8cfdfe626733a0f3"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/chengdu/restaurants_chengdu.csv",
+          "sha256": "c1438cb53a6173f4c9c6abd132ba3e294de074217ace527ee6cd7765352f4b1d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 74,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.6737236,
+          "lon": 104.0775719,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "火锅"
+          ],
+          "source_field": "cuisine",
+          "raw": "火锅"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1410
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "23:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 70.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      }
+    ],
+    "accommodation": [
+      {
+        "id": "accommodation:chengdu:6",
+        "kind": "accommodation",
+        "name": "雅悦蓝天酒店",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Elegant Azure Hotel",
+            "source_id": "385",
+            "source_row_index": 385,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "雅悦蓝天酒店",
+            "native_id": "6",
+            "source_zh_sha256": "c554810aa62f55df306105b1b93959ca71ca4ea9e29be7709d730664c67567cc",
+            "source_en_sha256": "7598c2e5c88fb30917e775d6e932f9f11ce6072d2eb3b939bf97a86a33c0abed"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/chengdu/accommodations.csv",
+          "sha256": "c69e9dddd97aa02895443be8c63353f0013b04492702eebdc960d6f54e99bf86",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.631369,
+          "lon": 104.144984,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "管家服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "管家服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 367.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:chengdu:10",
+        "kind": "accommodation",
+        "name": "成都宽窄人民公园地铁站亚朵S酒店",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Chengdu Kuanzhai People's Park Subway Station Atour S Hotel",
+            "source_id": "389",
+            "source_row_index": 389,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "成都宽窄人民公园地铁站亚朵S酒店",
+            "native_id": "10",
+            "source_zh_sha256": "c554810aa62f55df306105b1b93959ca71ca4ea9e29be7709d730664c67567cc",
+            "source_en_sha256": "7598c2e5c88fb30917e775d6e932f9f11ce6072d2eb3b939bf97a86a33c0abed"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/chengdu/accommodations.csv",
+          "sha256": "c69e9dddd97aa02895443be8c63353f0013b04492702eebdc960d6f54e99bf86",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.65955,
+          "lon": 104.057812,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "管家服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "管家服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 508.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:chengdu:22",
+        "kind": "accommodation",
+        "name": "成都缦道大酒店(金牛万达店)",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Chengdu Mandao Hotel (Jinniu Wanda Branch)",
+            "source_id": "401",
+            "source_row_index": 401,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "成都缦道大酒店(金牛万达店)",
+            "native_id": "22",
+            "source_zh_sha256": "c554810aa62f55df306105b1b93959ca71ca4ea9e29be7709d730664c67567cc",
+            "source_en_sha256": "7598c2e5c88fb30917e775d6e932f9f11ce6072d2eb3b939bf97a86a33c0abed"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/chengdu/accommodations.csv",
+          "sha256": "c69e9dddd97aa02895443be8c63353f0013b04492702eebdc960d6f54e99bf86",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 22,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.692287,
+          "lon": 104.067944,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "管家服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "管家服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 458.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:chengdu:49",
+        "kind": "accommodation",
+        "name": "成都宽窄巷子亚朵酒店",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Atour Hotel (Chengdu Kuanzhai Alley)",
+            "source_id": "428",
+            "source_row_index": 428,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "成都宽窄巷子亚朵酒店",
+            "native_id": "49",
+            "source_zh_sha256": "c554810aa62f55df306105b1b93959ca71ca4ea9e29be7709d730664c67567cc",
+            "source_en_sha256": "7598c2e5c88fb30917e775d6e932f9f11ce6072d2eb3b939bf97a86a33c0abed"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/chengdu/accommodations.csv",
+          "sha256": "c69e9dddd97aa02895443be8c63353f0013b04492702eebdc960d6f54e99bf86",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 49,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.660832,
+          "lon": 104.057322,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "管家服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "管家服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 429.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:chengdu:54",
+        "kind": "accommodation",
+        "name": "成都万达颐华酒店",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Wanda Yi, Chengdu",
+            "source_id": "433",
+            "source_row_index": 433,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "成都万达颐华酒店",
+            "native_id": "54",
+            "source_zh_sha256": "c554810aa62f55df306105b1b93959ca71ca4ea9e29be7709d730664c67567cc",
+            "source_en_sha256": "7598c2e5c88fb30917e775d6e932f9f11ce6072d2eb3b939bf97a86a33c0abed"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/chengdu/accommodations.csv",
+          "sha256": "c69e9dddd97aa02895443be8c63353f0013b04492702eebdc960d6f54e99bf86",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 54,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.62147,
+          "lon": 104.093632,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "管家服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "管家服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 629.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:chengdu:56",
+        "kind": "accommodation",
+        "name": "成都太古里IFS禧玥酒店",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Chengdu Taikoo Li IFS Joya Hotel",
+            "source_id": "435",
+            "source_row_index": 435,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "成都太古里IFS禧玥酒店",
+            "native_id": "56",
+            "source_zh_sha256": "c554810aa62f55df306105b1b93959ca71ca4ea9e29be7709d730664c67567cc",
+            "source_en_sha256": "7598c2e5c88fb30917e775d6e932f9f11ce6072d2eb3b939bf97a86a33c0abed"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/chengdu/accommodations.csv",
+          "sha256": "c69e9dddd97aa02895443be8c63353f0013b04492702eebdc960d6f54e99bf86",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 56,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.650551,
+          "lon": 104.083483,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "管家服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "管家服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 828.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:chengdu:90",
+        "kind": "accommodation",
+        "name": "成都释玥森林酒店",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Chengdu Shiyu Forest Hotel",
+            "source_id": "469",
+            "source_row_index": 469,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "成都释玥森林酒店",
+            "native_id": "90",
+            "source_zh_sha256": "c554810aa62f55df306105b1b93959ca71ca4ea9e29be7709d730664c67567cc",
+            "source_en_sha256": "7598c2e5c88fb30917e775d6e932f9f11ce6072d2eb3b939bf97a86a33c0abed"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/chengdu/accommodations.csv",
+          "sha256": "c69e9dddd97aa02895443be8c63353f0013b04492702eebdc960d6f54e99bf86",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 90,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.421395,
+          "lon": 104.23659,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "管家服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "管家服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 2895.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:chengdu:98",
+        "kind": "accommodation",
+        "name": "成都水街黉台酒店",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "ShuijieHongtai Hotel",
+            "source_id": "477",
+            "source_row_index": 477,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "成都水街黉台酒店",
+            "native_id": "98",
+            "source_zh_sha256": "c554810aa62f55df306105b1b93959ca71ca4ea9e29be7709d730664c67567cc",
+            "source_en_sha256": "7598c2e5c88fb30917e775d6e932f9f11ce6072d2eb3b939bf97a86a33c0abed"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/chengdu/accommodations.csv",
+          "sha256": "c69e9dddd97aa02895443be8c63353f0013b04492702eebdc960d6f54e99bf86",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 98,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.556067,
+          "lon": 104.049168,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "管家服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "管家服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 948.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:chengdu:106",
+        "kind": "accommodation",
+        "name": "成都尧棠公馆",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "YiuTeung Mansion",
+            "source_id": "485",
+            "source_row_index": 485,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "成都尧棠公馆",
+            "native_id": "106",
+            "source_zh_sha256": "c554810aa62f55df306105b1b93959ca71ca4ea9e29be7709d730664c67567cc",
+            "source_en_sha256": "7598c2e5c88fb30917e775d6e932f9f11ce6072d2eb3b939bf97a86a33c0abed"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/chengdu/accommodations.csv",
+          "sha256": "c69e9dddd97aa02895443be8c63353f0013b04492702eebdc960d6f54e99bf86",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 106,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.563862,
+          "lon": 104.049229,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "管家服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "管家服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 1038.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:chengdu:108",
+        "kind": "accommodation",
+        "name": "成都文殊坊亚朵酒店",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Atour Hotel (Chengdu Wenshufang)",
+            "source_id": "487",
+            "source_row_index": 487,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "成都文殊坊亚朵酒店",
+            "native_id": "108",
+            "source_zh_sha256": "c554810aa62f55df306105b1b93959ca71ca4ea9e29be7709d730664c67567cc",
+            "source_en_sha256": "7598c2e5c88fb30917e775d6e932f9f11ce6072d2eb3b939bf97a86a33c0abed"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/chengdu/accommodations.csv",
+          "sha256": "c69e9dddd97aa02895443be8c63353f0013b04492702eebdc960d6f54e99bf86",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 108,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.669485,
+          "lon": 104.070487,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "管家服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "管家服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 438.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:chengdu:197",
+        "kind": "accommodation",
+        "name": "铁港·锦江都城酒店(成都青白江铁路港店)",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "Tiegang Jinjiang Metropolo Hotel (Chengdu Qingbaijiang Railway Port Hotel)",
+            "source_id": "575",
+            "source_row_index": 575,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "铁港·锦江都城酒店(成都青白江铁路港店)",
+            "native_id": "197",
+            "source_zh_sha256": "c554810aa62f55df306105b1b93959ca71ca4ea9e29be7709d730664c67567cc",
+            "source_en_sha256": "7598c2e5c88fb30917e775d6e932f9f11ce6072d2eb3b939bf97a86a33c0abed"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/chengdu/accommodations.csv",
+          "sha256": "c69e9dddd97aa02895443be8c63353f0013b04492702eebdc960d6f54e99bf86",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 197,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.852179,
+          "lon": 104.301335,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "管家服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "管家服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 254.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:chengdu:220",
+        "kind": "accommodation",
+        "name": "SunGold尚古·未来酒店(太古里未来中心甄选店)",
+        "city": "成都",
+        "aliases": [
+          {
+            "name": "SunGold Shanggu Future Hotel (Taikoo Li Future Center Selection Store)",
+            "source_id": "598",
+            "source_row_index": 598,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "SunGold尚古·未来酒店(太古里未来中心甄选店)",
+            "native_id": "220",
+            "source_zh_sha256": "c554810aa62f55df306105b1b93959ca71ca4ea9e29be7709d730664c67567cc",
+            "source_en_sha256": "7598c2e5c88fb30917e775d6e932f9f11ce6072d2eb3b939bf97a86a33c0abed"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/chengdu/accommodations.csv",
+          "sha256": "c69e9dddd97aa02895443be8c63353f0013b04492702eebdc960d6f54e99bf86",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 220,
+          "poi_file_sha256": "e17fea55c8ec3f9555bc50b8cff4ece36f6063d5615d0d0ab407fab094086d31"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.6507,
+          "lon": 104.095332,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "管家服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "管家服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 344.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      }
+    ]
+  },
+  "coverage": {
+    "attraction": {
+      "discoverable": 333,
+      "planning_catalog": 333,
+      "matched": 333,
+      "returned": 12
+    },
+    "restaurant": {
+      "discoverable": 467,
+      "planning_catalog": 467,
+      "matched": 352,
+      "returned": 12
+    },
+    "accommodation": {
+      "discoverable": 379,
+      "planning_catalog": 379,
+      "matched": 25,
+      "returned": 12
+    }
+  },
+  "intercity": {
+    "outbound": [
+      {
+        "origin": "北京",
+        "destination": "成都",
+        "requested_date": null,
+        "status": "evidence_found",
+        "counts": {
+          "snapshot_records": 20,
+          "dated_observations": 0,
+          "conditional_records": 0,
+          "other_references": 0,
+          "snapshot_records_before_restrictions": 31
+        },
+        "records": [
+          {
+            "id": "北京:成都:airplane:0:FL130",
+            "mode": "airplane",
+            "service": "FL130",
+            "train_type": null,
+            "from": "北京大兴国际机场",
+            "to": "成都双流国际机场",
+            "departure": "04:48",
+            "arrival": "06:42",
+            "source_duration_hours": 1.9100000000000001,
+            "duration_minutes": 115,
+            "fare": {
+              "value": 796.02,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL130",
+                "From": "北京大兴国际机场",
+                "To": "成都双流国际机场",
+                "BeginTime": "04:48"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:成都:airplane:1:FL130",
+            "mode": "airplane",
+            "service": "FL130",
+            "train_type": null,
+            "from": "北京大兴国际机场",
+            "to": "成都双流国际机场",
+            "departure": "04:48",
+            "arrival": "06:42",
+            "source_duration_hours": 1.9100000000000001,
+            "duration_minutes": 115,
+            "fare": {
+              "value": 796.02,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL130",
+                "From": "北京大兴国际机场",
+                "To": "成都双流国际机场",
+                "BeginTime": "04:48"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:成都:airplane:2:FL125",
+            "mode": "airplane",
+            "service": "FL125",
+            "train_type": null,
+            "from": "北京大兴国际机场",
+            "to": "成都双流国际机场",
+            "departure": "09:17",
+            "arrival": "11:11",
+            "source_duration_hours": 1.9100000000000001,
+            "duration_minutes": 115,
+            "fare": {
+              "value": 805.13,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL125",
+                "From": "北京大兴国际机场",
+                "To": "成都双流国际机场",
+                "BeginTime": "09:17"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:成都:airplane:3:FL125",
+            "mode": "airplane",
+            "service": "FL125",
+            "train_type": null,
+            "from": "北京大兴国际机场",
+            "to": "成都双流国际机场",
+            "departure": "09:17",
+            "arrival": "11:11",
+            "source_duration_hours": 1.9100000000000001,
+            "duration_minutes": 115,
+            "fare": {
+              "value": 805.13,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL125",
+                "From": "北京大兴国际机场",
+                "To": "成都双流国际机场",
+                "BeginTime": "09:17"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:成都:airplane:4:FL128",
+            "mode": "airplane",
+            "service": "FL128",
+            "train_type": null,
+            "from": "北京大兴国际机场",
+            "to": "成都双流国际机场",
+            "departure": "13:56",
+            "arrival": "15:50",
+            "source_duration_hours": 1.9100000000000001,
+            "duration_minutes": 115,
+            "fare": {
+              "value": 801.18,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL128",
+                "From": "北京大兴国际机场",
+                "To": "成都双流国际机场",
+                "BeginTime": "13:56"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:成都:airplane:5:FL128",
+            "mode": "airplane",
+            "service": "FL128",
+            "train_type": null,
+            "from": "北京大兴国际机场",
+            "to": "成都双流国际机场",
+            "departure": "13:56",
+            "arrival": "15:50",
+            "source_duration_hours": 1.9100000000000001,
+            "duration_minutes": 115,
+            "fare": {
+              "value": 801.18,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL128",
+                "From": "北京大兴国际机场",
+                "To": "成都双流国际机场",
+                "BeginTime": "13:56"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:成都:airplane:6:FL123",
+            "mode": "airplane",
+            "service": "FL123",
+            "train_type": null,
+            "from": "北京大兴国际机场",
+            "to": "成都双流国际机场",
+            "departure": "14:10",
+            "arrival": "16:04",
+            "source_duration_hours": 1.9100000000000001,
+            "duration_minutes": 115,
+            "fare": {
+              "value": 750.67,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL123",
+                "From": "北京大兴国际机场",
+                "To": "成都双流国际机场",
+                "BeginTime": "14:10"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:成都:airplane:7:FL123",
+            "mode": "airplane",
+            "service": "FL123",
+            "train_type": null,
+            "from": "北京大兴国际机场",
+            "to": "成都双流国际机场",
+            "departure": "14:10",
+            "arrival": "16:04",
+            "source_duration_hours": 1.9100000000000001,
+            "duration_minutes": 115,
+            "fare": {
+              "value": 750.67,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL123",
+                "From": "北京大兴国际机场",
+                "To": "成都双流国际机场",
+                "BeginTime": "14:10"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:成都:airplane:8:FL124",
+            "mode": "airplane",
+            "service": "FL124",
+            "train_type": null,
+            "from": "北京首都国际机场",
+            "to": "成都双流国际机场",
+            "departure": "15:14",
+            "arrival": "17:08",
+            "source_duration_hours": 1.9100000000000001,
+            "duration_minutes": 115,
+            "fare": {
+              "value": 722.94,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL124",
+                "From": "北京首都国际机场",
+                "To": "成都双流国际机场",
+                "BeginTime": "15:14"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:成都:airplane:9:FL124",
+            "mode": "airplane",
+            "service": "FL124",
+            "train_type": null,
+            "from": "北京首都国际机场",
+            "to": "成都双流国际机场",
+            "departure": "15:14",
+            "arrival": "17:08",
+            "source_duration_hours": 1.9100000000000001,
+            "duration_minutes": 115,
+            "fare": {
+              "value": 722.94,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL124",
+                "From": "北京首都国际机场",
+                "To": "成都双流国际机场",
+                "BeginTime": "15:14"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:成都:airplane:10:FL126",
+            "mode": "airplane",
+            "service": "FL126",
+            "train_type": null,
+            "from": "北京大兴国际机场",
+            "to": "成都双流国际机场",
+            "departure": "15:24",
+            "arrival": "17:18",
+            "source_duration_hours": 1.9100000000000001,
+            "duration_minutes": 115,
+            "fare": {
+              "value": 758.9,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL126",
+                "From": "北京大兴国际机场",
+                "To": "成都双流国际机场",
+                "BeginTime": "15:24"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:成都:airplane:11:FL126",
+            "mode": "airplane",
+            "service": "FL126",
+            "train_type": null,
+            "from": "北京大兴国际机场",
+            "to": "成都双流国际机场",
+            "departure": "15:24",
+            "arrival": "17:18",
+            "source_duration_hours": 1.9100000000000001,
+            "duration_minutes": 115,
+            "fare": {
+              "value": 758.9,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL126",
+                "From": "北京大兴国际机场",
+                "To": "成都双流国际机场",
+                "BeginTime": "15:24"
+              }
+            },
+            "extra_evidence": {}
+          }
+        ],
+        "dated_observations": [],
+        "conditional_records": [],
+        "other_references": [],
+        "errors": [],
+        "current_availability": "unknown"
+      }
+    ],
+    "return": [
+      {
+        "origin": "成都",
+        "destination": "北京",
+        "requested_date": null,
+        "status": "evidence_found",
+        "counts": {
+          "snapshot_records": 20,
+          "dated_observations": 0,
+          "conditional_records": 0,
+          "other_references": 0,
+          "snapshot_records_before_restrictions": 31
+        },
+        "records": [
+          {
+            "id": "成都:北京:airplane:0:FL412",
+            "mode": "airplane",
+            "service": "FL412",
+            "train_type": null,
+            "from": "成都天府国际机场",
+            "to": "北京首都国际机场",
+            "departure": "01:44",
+            "arrival": "03:38",
+            "source_duration_hours": 1.9100000000000001,
+            "duration_minutes": 115,
+            "fare": {
+              "value": 753.45,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL412",
+                "From": "成都天府国际机场",
+                "To": "北京首都国际机场",
+                "BeginTime": "01:44"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "成都:北京:airplane:1:FL412",
+            "mode": "airplane",
+            "service": "FL412",
+            "train_type": null,
+            "from": "成都天府国际机场",
+            "to": "北京首都国际机场",
+            "departure": "01:44",
+            "arrival": "03:38",
+            "source_duration_hours": 1.9100000000000001,
+            "duration_minutes": 115,
+            "fare": {
+              "value": 753.45,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL412",
+                "From": "成都天府国际机场",
+                "To": "北京首都国际机场",
+                "BeginTime": "01:44"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "成都:北京:airplane:2:FL411",
+            "mode": "airplane",
+            "service": "FL411",
+            "train_type": null,
+            "from": "成都双流国际机场",
+            "to": "北京首都国际机场",
+            "departure": "02:38",
+            "arrival": "04:32",
+            "source_duration_hours": 1.9100000000000001,
+            "duration_minutes": 115,
+            "fare": {
+              "value": 729.14,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL411",
+                "From": "成都双流国际机场",
+                "To": "北京首都国际机场",
+                "BeginTime": "02:38"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "成都:北京:airplane:3:FL411",
+            "mode": "airplane",
+            "service": "FL411",
+            "train_type": null,
+            "from": "成都双流国际机场",
+            "to": "北京首都国际机场",
+            "departure": "02:38",
+            "arrival": "04:32",
+            "source_duration_hours": 1.9100000000000001,
+            "duration_minutes": 115,
+            "fare": {
+              "value": 729.14,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL411",
+                "From": "成都双流国际机场",
+                "To": "北京首都国际机场",
+                "BeginTime": "02:38"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "成都:北京:airplane:4:FL417",
+            "mode": "airplane",
+            "service": "FL417",
+            "train_type": null,
+            "from": "成都双流国际机场",
+            "to": "北京首都国际机场",
+            "departure": "03:20",
+            "arrival": "05:14",
+            "source_duration_hours": 1.9100000000000001,
+            "duration_minutes": 115,
+            "fare": {
+              "value": 785.96,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL417",
+                "From": "成都双流国际机场",
+                "To": "北京首都国际机场",
+                "BeginTime": "03:20"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "成都:北京:airplane:5:FL417",
+            "mode": "airplane",
+            "service": "FL417",
+            "train_type": null,
+            "from": "成都双流国际机场",
+            "to": "北京首都国际机场",
+            "departure": "03:20",
+            "arrival": "05:14",
+            "source_duration_hours": 1.9100000000000001,
+            "duration_minutes": 115,
+            "fare": {
+              "value": 785.96,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL417",
+                "From": "成都双流国际机场",
+                "To": "北京首都国际机场",
+                "BeginTime": "03:20"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "成都:北京:airplane:6:FL419",
+            "mode": "airplane",
+            "service": "FL419",
+            "train_type": null,
+            "from": "成都双流国际机场",
+            "to": "北京大兴国际机场",
+            "departure": "05:05",
+            "arrival": "06:59",
+            "source_duration_hours": 1.9100000000000001,
+            "duration_minutes": 115,
+            "fare": {
+              "value": 798.33,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL419",
+                "From": "成都双流国际机场",
+                "To": "北京大兴国际机场",
+                "BeginTime": "05:05"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "成都:北京:airplane:7:FL419",
+            "mode": "airplane",
+            "service": "FL419",
+            "train_type": null,
+            "from": "成都双流国际机场",
+            "to": "北京大兴国际机场",
+            "departure": "05:05",
+            "arrival": "06:59",
+            "source_duration_hours": 1.9100000000000001,
+            "duration_minutes": 115,
+            "fare": {
+              "value": 798.33,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL419",
+                "From": "成都双流国际机场",
+                "To": "北京大兴国际机场",
+                "BeginTime": "05:05"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "成都:北京:airplane:8:FL418",
+            "mode": "airplane",
+            "service": "FL418",
+            "train_type": null,
+            "from": "成都双流国际机场",
+            "to": "北京大兴国际机场",
+            "departure": "09:33",
+            "arrival": "11:27",
+            "source_duration_hours": 1.9100000000000001,
+            "duration_minutes": 115,
+            "fare": {
+              "value": 780.29,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL418",
+                "From": "成都双流国际机场",
+                "To": "北京大兴国际机场",
+                "BeginTime": "09:33"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "成都:北京:airplane:9:FL418",
+            "mode": "airplane",
+            "service": "FL418",
+            "train_type": null,
+            "from": "成都双流国际机场",
+            "to": "北京大兴国际机场",
+            "departure": "09:33",
+            "arrival": "11:27",
+            "source_duration_hours": 1.9100000000000001,
+            "duration_minutes": 115,
+            "fare": {
+              "value": 780.29,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL418",
+                "From": "成都双流国际机场",
+                "To": "北京大兴国际机场",
+                "BeginTime": "09:33"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "成都:北京:airplane:10:FL415",
+            "mode": "airplane",
+            "service": "FL415",
+            "train_type": null,
+            "from": "成都双流国际机场",
+            "to": "北京大兴国际机场",
+            "departure": "09:52",
+            "arrival": "11:46",
+            "source_duration_hours": 1.9100000000000001,
+            "duration_minutes": 115,
+            "fare": {
+              "value": 750.51,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL415",
+                "From": "成都双流国际机场",
+                "To": "北京大兴国际机场",
+                "BeginTime": "09:52"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "成都:北京:airplane:11:FL415",
+            "mode": "airplane",
+            "service": "FL415",
+            "train_type": null,
+            "from": "成都双流国际机场",
+            "to": "北京大兴国际机场",
+            "departure": "09:52",
+            "arrival": "11:46",
+            "source_duration_hours": 1.9100000000000001,
+            "duration_minutes": 115,
+            "fare": {
+              "value": 750.51,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+              "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "FlightID": "FL415",
+                "From": "成都双流国际机场",
+                "To": "北京大兴国际机场",
+                "BeginTime": "09:52"
+              }
+            },
+            "extra_evidence": {}
+          }
+        ],
+        "dated_observations": [],
+        "conditional_records": [],
+        "other_references": [],
+        "errors": [],
+        "current_availability": "unknown"
+      }
+    ]
+  },
+  "unapplied_fact_filters": [],
+  "verification_scope": {
+    "kind": "snapshot_reference",
+    "current_inventory": "unknown",
+    "actual_room_type_and_occupancy_verified": false,
+    "room_type_filter_basis": "benchmark_bed_count"
+  },
+  "snapshot_id": "274ce3c34fbdd08bf2a28350f4ae840ad41ff9da0413c366db67ac3e46e14aed"
+}

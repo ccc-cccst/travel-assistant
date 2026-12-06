@@ -1,0 +1,29 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "5b5d13b94c734ad09128f871c5fa8a21",
+  "incident_file": "result/incidents/5b5d13b94c734ad09128f871c5fa8a21.json",
+  "occurred_at": "2026-11-23T09:29:12.925408+00:00",
+  "error_code": "TRIP-RUNTIME-001",
+  "reason_code": "edit_conflict",
+  "stage": "itinerary_edit",
+  "category": "runtime",
+  "message": "上一站最早 15:45 出发，已晚于「人民广场」开始要求的 12:07。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "evidence": {
+      "day": 2,
+      "earliest_departure": "15:45",
+      "deadline": "12:07"
+    }
+  },
+  "request": {
+    "id": "e8c542a5a37a4d73a0543c1eb06c50d9",
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [],
+  "signature": "26b88d983ee7a47589a8",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\ShortTrip-Fusion-Dev\\combined version_personalized\\result\\workbench_edits\\ebed4da9e0ae4e3f94165f93e609ed59\\run",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}
