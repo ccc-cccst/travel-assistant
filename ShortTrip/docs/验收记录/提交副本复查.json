@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-06",
+  "copy_files_sha256_verified": 26702,
+  "copied_bytes": 7209303111,
+  "pip_check": "passed",
+  "offline_install": "59 wheels, fresh environment",
+  "unit_tests": {
+    "TripSpec": 20,
+    "trip_sketch": 9,
+    "route_geometry": 4
+  },
+  "demo_without_cloud_amap_keys": {
+    "archives": 18,
+    "days": 55,
+    "road_segments": 250,
+    "unverified_segments": 0,
+    "mobile_horizontal_overflow": false
+  },
+  "full_ui_checks": [
+    "四种出行方式分别核对耗时、切换高德原生地图和外链（地铁原图为公交）",
+    "地点编辑菜单与时间修改表单",
+    "更换景点入口",
+    "每日添加地点入口",
+    "方案比较面板",
+    "预订管理",
+    "AI 修改对话入口",
+    "地图的景点酒店美食筛选入口",
+    "出发前核对面板"
+  ],
+  "full_ui_page_errors": [],
+  "normal_query_cancellations": 2,
+  "native_checks": [
+    "四种外部选择传入正确原生地图类型和起终点",
+    "真实高德页面含路线卡、更多选项和地图canvas",
+    "路线弹窗没有本地Leaflet绘图",
+    "390px手机弹窗无横向溢出且保留高德原生地图",
+    "关闭弹窗清理iframe"
+  ],
+  "mobile": {
+    "width": 357,
+    "scrollWidth": 357
+  },
+  "http_queue_fix": {
+    "before_backlog": 5,
+    "after_backlog": 128,
+    "pages_per_condition": 12,
+    "before_pages_with_failed_requests": 11,
+    "before_failed_requests": 80,
+    "after_pages_with_failed_requests": 0,
+    "after_failed_requests": 0,
+    "after_page_errors": 0
+  },
+  "scope": {
+    "new_planning_requests": 0,
+    "ai_edit_messages_sent": 0,
+    "edits_adopted": 0,
+    "cloud_local_options": "configuration recognized; no new inference benchmark",
+    "local_model": "existing original 18080 service reused for availability; copied binary --version succeeded and weight/runtime SHA256 matched",
+    "source_modified": false,
+    "report": "reserved for author",
+    "zip_generated": false
+  }
+}

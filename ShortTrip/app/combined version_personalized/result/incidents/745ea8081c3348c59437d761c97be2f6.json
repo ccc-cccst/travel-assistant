@@ -1,0 +1,64 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "745ea8081c3348c59437d761c97be2f6",
+  "incident_file": "result/incidents/745ea8081c3348c59437d761c97be2f6.json",
+  "occurred_at": "2026-11-20T10:42:17.757982+00:00",
+  "error_code": "TRIP-INPUT-001",
+  "reason_code": "needs_confirmation",
+  "stage": "p009_pilot",
+  "category": "input",
+  "message": "试跑构造器尚无法逐项核验这些要求。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "evidence": {
+      "items": [
+        {
+          "field": "intercity_mode",
+          "label": "城际交通方式",
+          "operator": "select",
+          "unit": null,
+          "scope": "round_trip",
+          "strength": "hard",
+          "value": "高铁",
+          "source": {
+            "type": "original_text",
+            "text": "往返高铁",
+            "start": 46,
+            "end": 50
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        },
+        {
+          "field": "room_type",
+          "label": "房型",
+          "operator": "select",
+          "unit": null,
+          "scope": "lodging",
+          "strength": "hard",
+          "value": "双床房",
+          "source": {
+            "type": "original_text",
+            "text": "需要订一间双床房",
+            "start": 51,
+            "end": 59
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        }
+      ]
+    }
+  },
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L006"
+  ],
+  "signature": "acee17534f6738e5e371",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P009_stable_planning\\run_03\\human_69",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

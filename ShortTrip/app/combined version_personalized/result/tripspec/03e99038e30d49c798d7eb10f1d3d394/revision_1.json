@@ -1,0 +1,230 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "当前位置南京。我两个人想去成都玩3天，预算6000人民币，住一间大床房，想去成都大熊猫繁育研究基地以及一些自然风光景点，请给我一个旅行规划。",
+  "form": {
+    "start_city": "南京",
+    "target_city": "成都",
+    "days": 3,
+    "people_number": 2,
+    "start_date": "2026-11-22"
+  },
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "当前位置南京",
+          "start": 0,
+          "end": 6
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "成都",
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "去成都",
+          "start": 12,
+          "end": 15
+        },
+        {
+          "type": "original_text",
+          "text": "想去成都",
+          "start": 11,
+          "end": 15
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "form",
+        "path": "days"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "玩3天",
+          "start": 15,
+          "end": 18
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "两个人",
+          "start": 8,
+          "end": 11
+        },
+        {
+          "type": "original_text",
+          "text": "我两个人",
+          "start": 7,
+          "end": 11
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "start_date",
+      "label": "出发日期",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "2026-11-22",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "budget",
+      "label": "预算上限",
+      "operator": "lte",
+      "unit": "CNY/group",
+      "scope": "total_trip",
+      "strength": "hard",
+      "value": 6000,
+      "source": {
+        "type": "original_text",
+        "text": "预算6000人民币",
+        "start": 19,
+        "end": 28
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "room_count",
+      "label": "房间数量",
+      "operator": "eq",
+      "unit": "room",
+      "scope": "lodging",
+      "strength": "hard",
+      "value": 1,
+      "source": {
+        "type": "original_text",
+        "text": "住一间",
+        "start": 29,
+        "end": 32
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "room_type",
+      "label": "房型意向",
+      "operator": "record",
+      "unit": "room_type",
+      "scope": "lodging",
+      "strength": "fact",
+      "value": "大床房",
+      "source": {
+        "type": "original_text",
+        "text": "大床房",
+        "start": 32,
+        "end": 35
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "attraction",
+      "label": "景点",
+      "operator": "prefer",
+      "unit": "attraction",
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "成都大熊猫繁育研究基地",
+      "source": {
+        "type": "original_text",
+        "text": "想去成都大熊猫繁育研究基地",
+        "start": 36,
+        "end": 49
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "experience_theme",
+      "label": "体验主题",
+      "operator": "include",
+      "unit": "attraction",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "自然风光景点",
+      "source": {
+        "type": "original_text",
+        "text": "以及一些自然风光景点",
+        "start": 49,
+        "end": 59
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 9.46998,
+    "usage": {
+      "completion_tokens": 373,
+      "prompt_tokens": 1343,
+      "total_tokens": 1716
+    },
+    "error": null,
+    "name": "qwen3.5-4b-q8"
+  },
+  "model_provider": "qwen",
+  "request_id": "03e99038e30d49c798d7eb10f1d3d394"
+}

@@ -1,0 +1,859 @@
+{
+  "snapshot_id": "9c88bb58799f776d1cbc186fa3530a14877f56ba84d6a302ae7673f115fdafe3",
+  "candidate": {
+    "id": "034df8f6218a337ffea40d4c",
+    "sketch_id": "236bd0b7caeebf4be220286c",
+    "source": "program",
+    "itinerary": {
+      "people_number": 2,
+      "start_city": "上海",
+      "target_city": "杭州",
+      "itinerary": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "type": "train",
+              "start_time": "07:10",
+              "end_time": "09:38",
+              "start": "上海南站",
+              "end": "杭州南站",
+              "price": 65.95,
+              "cost": 131.9,
+              "tickets": 2,
+              "transports": [],
+              "TrainID": "K833"
+            },
+            {
+              "position": "浙江省博物馆(之江馆区)",
+              "type": "attraction",
+              "price": 0.0,
+              "cost": 0.0,
+              "start_time": "10:04",
+              "end_time": "12:34",
+              "transports": [
+                {
+                  "start": "杭州南站",
+                  "end": "浙江省博物馆(之江馆区)",
+                  "mode": "taxi",
+                  "start_time": "09:38",
+                  "end_time": "10:04",
+                  "cost": 75.17,
+                  "distance": 17.88,
+                  "price": 75.17,
+                  "cars": 1
+                }
+              ],
+              "tickets": 2
+            },
+            {
+              "position": "茶人村·只此江南",
+              "type": "lunch",
+              "price": 138.0,
+              "cost": 276.0,
+              "start_time": "12:44",
+              "end_time": "13:44",
+              "transports": [
+                {
+                  "start": "浙江省博物馆(之江馆区)",
+                  "end": "茶人村·只此江南",
+                  "mode": "taxi",
+                  "start_time": "12:34",
+                  "end_time": "12:44",
+                  "cost": 28.72,
+                  "distance": 6.86,
+                  "price": 28.72,
+                  "cars": 1
+                }
+              ]
+            },
+            {
+              "position": "罗莱夏朵·杭州紫萱度假村·解香楼(八盘岭路店)",
+              "type": "dinner",
+              "price": 650.0,
+              "cost": 1300.0,
+              "start_time": "17:00",
+              "end_time": "18:00",
+              "transports": [
+                {
+                  "start": "茶人村·只此江南",
+                  "end": "罗莱夏朵·杭州紫萱度假村·解香楼(八盘岭路店)",
+                  "mode": "taxi",
+                  "start_time": "16:58",
+                  "end_time": "17:00",
+                  "cost": 11.0,
+                  "distance": 1.35,
+                  "price": 11.0,
+                  "cars": 1
+                }
+              ]
+            },
+            {
+              "position": "白也民宿(西湖店)",
+              "type": "accommodation",
+              "price": 149.0,
+              "cost": 149.0,
+              "rooms": 1,
+              "start_time": "18:01",
+              "end_time": "24:00",
+              "transports": [
+                {
+                  "start": "罗莱夏朵·杭州紫萱度假村·解香楼(八盘岭路店)",
+                  "end": "白也民宿(西湖店)",
+                  "mode": "taxi",
+                  "start_time": "18:00",
+                  "end_time": "18:01",
+                  "cost": 11.0,
+                  "distance": 1.32,
+                  "price": 11.0,
+                  "cars": 1
+                }
+              ],
+              "room_type": 1
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "position": "浙江自然博物院(杭州馆)",
+              "type": "attraction",
+              "price": 0.0,
+              "cost": 0.0,
+              "start_time": "09:00",
+              "end_time": "10:00",
+              "transports": [
+                {
+                  "start": "白也民宿(西湖店)",
+                  "end": "浙江自然博物院(杭州馆)",
+                  "mode": "taxi",
+                  "start_time": "08:30",
+                  "end_time": "08:42",
+                  "cost": 32.8,
+                  "distance": 8.03,
+                  "price": 32.8,
+                  "cars": 1
+                }
+              ],
+              "tickets": 2
+            },
+            {
+              "position": "江浙荟(西湖湖滨in77B区店)",
+              "type": "lunch",
+              "price": 139.0,
+              "cost": 278.0,
+              "start_time": "11:00",
+              "end_time": "12:00",
+              "transports": [
+                {
+                  "start": "浙江自然博物院(杭州馆)",
+                  "end": "江浙荟(西湖湖滨in77B区店)",
+                  "mode": "taxi",
+                  "start_time": "10:00",
+                  "end_time": "10:04",
+                  "cost": 15.79,
+                  "distance": 3.17,
+                  "price": 15.79,
+                  "cars": 1
+                }
+              ]
+            },
+            {
+              "position": "江南春(中山中路店)",
+              "type": "dinner",
+              "price": 15.0,
+              "cost": 30.0,
+              "start_time": "17:00",
+              "end_time": "18:00",
+              "transports": [
+                {
+                  "start": "江浙荟(西湖湖滨in77B区店)",
+                  "end": "江南春(中山中路店)",
+                  "mode": "taxi",
+                  "start_time": "16:59",
+                  "end_time": "17:00",
+                  "cost": 11.0,
+                  "distance": 0.72,
+                  "price": 11.0,
+                  "cars": 1
+                }
+              ]
+            },
+            {
+              "type": "train",
+              "start_time": "19:02",
+              "end_time": "21:13",
+              "start": "杭州站",
+              "end": "上海南站",
+              "price": 65.95,
+              "cost": 131.9,
+              "tickets": 2,
+              "transports": [
+                {
+                  "start": "江南春(中山中路店)",
+                  "end": "杭州站",
+                  "mode": "taxi",
+                  "start_time": "18:00",
+                  "end_time": "18:02",
+                  "cost": 11.0,
+                  "distance": 1.5,
+                  "price": 11.0,
+                  "cars": 1
+                }
+              ],
+              "TrainID": "K5838"
+            }
+          ]
+        }
+      ]
+    },
+    "validation": {
+      "passed": true,
+      "issues": [],
+      "total_cost": 2493.28,
+      "protocol": "typed_request_v2",
+      "scope": "same_day_intercity_tickets",
+      "snapshot_evidence": {
+        "tickets": [
+          {
+            "direction": "outbound",
+            "service": "K833",
+            "records": [
+              {
+                "id": "上海:杭州:train:23:K833",
+                "mode": "train",
+                "service": "K833",
+                "train_type": "快速",
+                "from": "上海南站",
+                "to": "杭州南站",
+                "departure": "07:10",
+                "arrival": "09:38",
+                "source_duration_hours": 2.47,
+                "duration_minutes": 148,
+                "fare": {
+                  "value": 65.95,
+                  "unit": "CNY/person",
+                  "source_status": null,
+                  "usable_for_snapshot_budget": true,
+                  "verified_for_date": false
+                },
+                "status": "static_benchmark_snapshot",
+                "availability": "unknown",
+                "source": {
+                  "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_杭州.json",
+                  "sha256": "e5064d6d0d28ec96e25b09f8183bc3af5732403856d6ec0a9e7c253d7c9efbc0",
+                  "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                  "record_key": {
+                    "TrainID": "K833",
+                    "From": "上海南站",
+                    "To": "杭州南站",
+                    "BeginTime": "07:10"
+                  }
+                },
+                "extra_evidence": {}
+              }
+            ]
+          },
+          {
+            "direction": "return",
+            "service": "K5838",
+            "records": [
+              {
+                "id": "杭州:上海:train:167:K5838",
+                "mode": "train",
+                "service": "K5838",
+                "train_type": "快速",
+                "from": "杭州站",
+                "to": "上海南站",
+                "departure": "19:02",
+                "arrival": "21:13",
+                "source_duration_hours": 2.47,
+                "duration_minutes": 148,
+                "fare": {
+                  "value": 65.95,
+                  "unit": "CNY/person",
+                  "source_status": null,
+                  "usable_for_snapshot_budget": true,
+                  "verified_for_date": false
+                },
+                "status": "static_benchmark_snapshot",
+                "availability": "unknown",
+                "source": {
+                  "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_杭州_to_上海.json",
+                  "sha256": "b2dc6aa1078dbbdd1838ddf0cce2ccac6b6aef2d0109aae078dbec32e443f91f",
+                  "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                  "record_key": {
+                    "TrainID": "K5838",
+                    "From": "杭州站",
+                    "To": "上海南站",
+                    "BeginTime": "19:02"
+                  }
+                },
+                "extra_evidence": {}
+              }
+            ]
+          }
+        ],
+        "overnight_stays": [
+          {
+            "day": 1,
+            "id": "accommodation:hangzhou:377",
+            "name": "白也民宿(西湖店)",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+              "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "row_index_0based": 377,
+              "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+            },
+            "features": {
+              "values": [
+                "影音房"
+              ],
+              "source_field": "featurehoteltype",
+              "raw": "影音房"
+            },
+            "rooms": 1,
+            "benchmark_bed_count": 1.0,
+            "actual_room_type_and_occupancy_verified": false
+          }
+        ],
+        "attraction_ids": [
+          "attraction:hangzhou:30",
+          "attraction:hangzhou:40"
+        ]
+      }
+    },
+    "quality": {
+      "total_cost_cny": 2493.28,
+      "city_transit_minutes": 58,
+      "access_walk_minutes": 0,
+      "visit_minutes": 210,
+      "distinct_attractions": 2
+    },
+    "places": [
+      {
+        "day": 1,
+        "name": "浙江省博物馆(之江馆区)",
+        "id": "attraction:hangzhou:30",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+          "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 30,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "tags": [
+          "博物馆/纪念馆"
+        ],
+        "start_time": "10:04",
+        "end_time": "12:34"
+      },
+      {
+        "day": 1,
+        "name": "茶人村·只此江南",
+        "id": "restaurant:hangzhou:2",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+          "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "tags": [
+          "江浙菜"
+        ],
+        "start_time": "12:44",
+        "end_time": "13:44"
+      },
+      {
+        "day": 1,
+        "name": "罗莱夏朵·杭州紫萱度假村·解香楼(八盘岭路店)",
+        "id": "restaurant:hangzhou:6",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+          "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "tags": [
+          "创意菜"
+        ],
+        "start_time": "17:00",
+        "end_time": "18:00"
+      },
+      {
+        "day": 1,
+        "name": "白也民宿(西湖店)",
+        "id": "accommodation:hangzhou:377",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+          "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 377,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "tags": [
+          "影音房"
+        ],
+        "start_time": "18:01",
+        "end_time": "24:00"
+      },
+      {
+        "day": 2,
+        "name": "浙江自然博物院(杭州馆)",
+        "id": "attraction:hangzhou:40",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+          "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 40,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "tags": [
+          "博物馆/纪念馆"
+        ],
+        "start_time": "09:00",
+        "end_time": "10:00"
+      },
+      {
+        "day": 2,
+        "name": "江浙荟(西湖湖滨in77B区店)",
+        "id": "restaurant:hangzhou:8",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+          "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "tags": [
+          "江浙菜"
+        ],
+        "start_time": "11:00",
+        "end_time": "12:00"
+      },
+      {
+        "day": 2,
+        "name": "江南春(中山中路店)",
+        "id": "restaurant:hangzhou:267",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+          "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 267,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "tags": [
+          "小吃"
+        ],
+        "start_time": "17:00",
+        "end_time": "18:00"
+      }
+    ],
+    "adoption": [
+      {
+        "day": 1,
+        "proposed_core": [
+          "attraction:hangzhou:30"
+        ],
+        "adopted_core": [
+          "attraction:hangzhou:30"
+        ]
+      },
+      {
+        "day": 2,
+        "proposed_core": [
+          "attraction:hangzhou:40"
+        ],
+        "adopted_core": [
+          "attraction:hangzhou:40"
+        ]
+      }
+    ]
+  },
+  "assessment": {
+    "id": "034df8f6218a337ffea40d4c",
+    "source": "program",
+    "validation_report": {
+      "passed": true,
+      "issues": [],
+      "total_cost": 2493.28,
+      "protocol": "typed_request_v2",
+      "scope": "same_day_intercity_tickets",
+      "snapshot_evidence": {
+        "tickets": [
+          {
+            "direction": "outbound",
+            "service": "K833",
+            "records": [
+              {
+                "id": "上海:杭州:train:23:K833",
+                "mode": "train",
+                "service": "K833",
+                "train_type": "快速",
+                "from": "上海南站",
+                "to": "杭州南站",
+                "departure": "07:10",
+                "arrival": "09:38",
+                "source_duration_hours": 2.47,
+                "duration_minutes": 148,
+                "fare": {
+                  "value": 65.95,
+                  "unit": "CNY/person",
+                  "source_status": null,
+                  "usable_for_snapshot_budget": true,
+                  "verified_for_date": false
+                },
+                "status": "static_benchmark_snapshot",
+                "availability": "unknown",
+                "source": {
+                  "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_杭州.json",
+                  "sha256": "e5064d6d0d28ec96e25b09f8183bc3af5732403856d6ec0a9e7c253d7c9efbc0",
+                  "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                  "record_key": {
+                    "TrainID": "K833",
+                    "From": "上海南站",
+                    "To": "杭州南站",
+                    "BeginTime": "07:10"
+                  }
+                },
+                "extra_evidence": {}
+              }
+            ]
+          },
+          {
+            "direction": "return",
+            "service": "K5838",
+            "records": [
+              {
+                "id": "杭州:上海:train:167:K5838",
+                "mode": "train",
+                "service": "K5838",
+                "train_type": "快速",
+                "from": "杭州站",
+                "to": "上海南站",
+                "departure": "19:02",
+                "arrival": "21:13",
+                "source_duration_hours": 2.47,
+                "duration_minutes": 148,
+                "fare": {
+                  "value": 65.95,
+                  "unit": "CNY/person",
+                  "source_status": null,
+                  "usable_for_snapshot_budget": true,
+                  "verified_for_date": false
+                },
+                "status": "static_benchmark_snapshot",
+                "availability": "unknown",
+                "source": {
+                  "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_杭州_to_上海.json",
+                  "sha256": "b2dc6aa1078dbbdd1838ddf0cce2ccac6b6aef2d0109aae078dbec32e443f91f",
+                  "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                  "record_key": {
+                    "TrainID": "K5838",
+                    "From": "杭州站",
+                    "To": "上海南站",
+                    "BeginTime": "19:02"
+                  }
+                },
+                "extra_evidence": {}
+              }
+            ]
+          }
+        ],
+        "overnight_stays": [
+          {
+            "day": 1,
+            "id": "accommodation:hangzhou:377",
+            "name": "白也民宿(西湖店)",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+              "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "row_index_0based": 377,
+              "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+            },
+            "features": {
+              "values": [
+                "影音房"
+              ],
+              "source_field": "featurehoteltype",
+              "raw": "影音房"
+            },
+            "rooms": 1,
+            "benchmark_bed_count": 1.0,
+            "actual_room_type_and_occupancy_verified": false
+          }
+        ],
+        "attraction_ids": [
+          "attraction:hangzhou:30",
+          "attraction:hangzhou:40"
+        ]
+      },
+      "hard_requirements": []
+    },
+    "quality_vector": {
+      "total_cost_cny": 2493.28,
+      "city_transit_minutes": 58,
+      "access_walk_minutes": 0,
+      "visit_minutes": 210,
+      "distinct_attractions": 2,
+      "cost_breakdown_cny": {
+        "intercity": 263.8,
+        "admission": 0.0,
+        "meals": 1884.0,
+        "lodging": 149.0,
+        "city_transit": 196.48
+      },
+      "meal_cost_cny": 1884.0,
+      "lodging_cost_cny": 149.0,
+      "meal_share": 0.7556,
+      "meal_access_minutes": 4.2,
+      "highest_cost_meal": {
+        "day": 1,
+        "name": "罗莱夏朵·杭州紫萱度假村·解香楼(八盘岭路店)",
+        "cost_cny": 1300.0,
+        "pax_cny": 650.0,
+        "approach_minutes": 2
+      },
+      "peak_daily_city_transit_minutes": 39,
+      "terminal_access_minutes": 28,
+      "other_city_transit_minutes": 30,
+      "longest_transfer_minutes": 26,
+      "full_visit_days": 0,
+      "days": [
+        {
+          "day": 1,
+          "visit_minutes": 150,
+          "city_transit_minutes": 39,
+          "access_walk_minutes": 0,
+          "attractions": 1,
+          "longest_transfer_minutes": 26,
+          "terminal_access_minutes": 26,
+          "other_city_transit_minutes": 13
+        },
+        {
+          "day": 2,
+          "visit_minutes": 60,
+          "city_transit_minutes": 19,
+          "access_walk_minutes": 0,
+          "attractions": 1,
+          "longest_transfer_minutes": 12,
+          "terminal_access_minutes": 2,
+          "other_city_transit_minutes": 17
+        }
+      ]
+    },
+    "goals": [
+      {
+        "requirement_id": "requirement-6",
+        "field": "pace",
+        "operator": "prefer",
+        "value": "舒缓",
+        "source": {
+          "type": "original_text",
+          "text": "希望行程舒缓一些",
+          "start": 6,
+          "end": 14
+        },
+        "status": "measured",
+        "reason": null,
+        "matched_places": [],
+        "metric": "peak_daily_city_transit_minutes",
+        "direction": "minimize",
+        "observed": 39,
+        "primary": false,
+        "maximize_matches": false
+      },
+      {
+        "requirement_id": "requirement-7",
+        "field": "experience_theme",
+        "operator": "prefer",
+        "value": "博物馆",
+        "source": {
+          "type": "original_text",
+          "text": "喜欢博物馆",
+          "start": 0,
+          "end": 5
+        },
+        "status": "matched",
+        "reason": null,
+        "matched_places": [
+          {
+            "day": 1,
+            "name": "浙江省博物馆(之江馆区)",
+            "id": "attraction:hangzhou:30",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+              "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "row_index_0based": 30,
+              "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+            },
+            "tags": [
+              "博物馆/纪念馆"
+            ],
+            "start_time": "10:04",
+            "end_time": "12:34"
+          },
+          {
+            "day": 2,
+            "name": "浙江自然博物院(杭州馆)",
+            "id": "attraction:hangzhou:40",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+              "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "row_index_0based": 40,
+              "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+            },
+            "tags": [
+              "博物馆/纪念馆"
+            ],
+            "start_time": "09:00",
+            "end_time": "10:00"
+          }
+        ],
+        "metric": null,
+        "direction": null,
+        "observed": null,
+        "primary": false,
+        "maximize_matches": false,
+        "resolved_tags": [
+          "博物馆/纪念馆"
+        ],
+        "literal_terms": []
+      }
+    ],
+    "places": [
+      {
+        "day": 1,
+        "name": "浙江省博物馆(之江馆区)",
+        "id": "attraction:hangzhou:30",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+          "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 30,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "tags": [
+          "博物馆/纪念馆"
+        ],
+        "start_time": "10:04",
+        "end_time": "12:34"
+      },
+      {
+        "day": 1,
+        "name": "茶人村·只此江南",
+        "id": "restaurant:hangzhou:2",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+          "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "tags": [
+          "江浙菜"
+        ],
+        "start_time": "12:44",
+        "end_time": "13:44"
+      },
+      {
+        "day": 1,
+        "name": "罗莱夏朵·杭州紫萱度假村·解香楼(八盘岭路店)",
+        "id": "restaurant:hangzhou:6",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+          "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "tags": [
+          "创意菜"
+        ],
+        "start_time": "17:00",
+        "end_time": "18:00"
+      },
+      {
+        "day": 1,
+        "name": "白也民宿(西湖店)",
+        "id": "accommodation:hangzhou:377",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+          "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 377,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "tags": [
+          "影音房"
+        ],
+        "start_time": "18:01",
+        "end_time": "24:00"
+      },
+      {
+        "day": 2,
+        "name": "浙江自然博物院(杭州馆)",
+        "id": "attraction:hangzhou:40",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+          "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 40,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "tags": [
+          "博物馆/纪念馆"
+        ],
+        "start_time": "09:00",
+        "end_time": "10:00"
+      },
+      {
+        "day": 2,
+        "name": "江浙荟(西湖湖滨in77B区店)",
+        "id": "restaurant:hangzhou:8",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+          "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "tags": [
+          "江浙菜"
+        ],
+        "start_time": "11:00",
+        "end_time": "12:00"
+      },
+      {
+        "day": 2,
+        "name": "江南春(中山中路店)",
+        "id": "restaurant:hangzhou:267",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+          "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 267,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "tags": [
+          "小吃"
+        ],
+        "start_time": "17:00",
+        "end_time": "18:00"
+      }
+    ],
+    "pending_verifications": [
+      "current_ticket_and_room_availability",
+      "date_specific_prices_and_opening",
+      "inside_attraction_walking",
+      "actual_room_type_and_occupancy"
+    ]
+  }
+}

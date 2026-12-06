@@ -1,0 +1,328 @@
+{
+  "source": {
+    "filename": "ShortTrip_Final.pptx",
+    "library_file_id": "libfile_aa75074eefa88191a53f24b2d018fbbf",
+    "modified_at": "2026-12-01T12:55:19.787773Z",
+    "source_type": "user-provided final presentation",
+    "extraction": "Native Library text including slide tables; values transcribed without rerunning experiments"
+  },
+  "batch": {
+    "slide": 12,
+    "n": 12,
+    "time_limit_s": 120,
+    "columns": [
+      "method",
+      "official_pass",
+      "first_valid_s",
+      "final_s",
+      "model_calls",
+      "input_tokens",
+      "output_tokens"
+    ],
+    "rows": [
+      [
+        "Planner-only",
+        "6/12",
+        1.2,
+        3.8,
+        0,
+        0,
+        0
+      ],
+      [
+        "Stepwise DFS",
+        "7/12",
+        11.0,
+        12.3,
+        3.5,
+        52073,
+        21
+      ],
+      [
+        "ShortTrip Batch",
+        "7/12",
+        4.6,
+        7.2,
+        1,
+        14535.5,
+        16.5
+      ]
+    ],
+    "reported_median_paired_runtime_reduction_percent": 42.2,
+    "reported_input_token_reduction_percent": 72.1
+  },
+  "experience_weights": {
+    "slide": 13,
+    "transport": 0.25,
+    "density": 0.25,
+    "daytime": 0.15,
+    "hotel": 0.15,
+    "no_repeats": 0.2
+  },
+  "experience": {
+    "slide": 14,
+    "columns": [
+      "method",
+      "transport",
+      "density",
+      "daytime",
+      "hotel",
+      "no_repeats",
+      "Q",
+      "official_pass"
+    ],
+    "rows": [
+      [
+        "Single-pass LLM",
+        60.7,
+        71.6,
+        100.0,
+        100.0,
+        100.0,
+        83.1,
+        "0/5"
+      ],
+      [
+        "ChinaTravel LLMNeSy",
+        75.4,
+        58.7,
+        80.0,
+        100.0,
+        100.0,
+        80.5,
+        "5/5"
+      ],
+      [
+        "ShortTrip",
+        84.1,
+        91.1,
+        100.0,
+        100.0,
+        100.0,
+        93.8,
+        "5/5"
+      ]
+    ]
+  },
+  "common_valid_outcomes": {
+    "slide": 14,
+    "columns": [
+      "metric",
+      "ChinaTravel LLMNeSy",
+      "ShortTrip"
+    ],
+    "rows": [
+      [
+        "group_cost_RMB",
+        4647.5,
+        3764.5
+      ],
+      [
+        "city_transfers_min",
+        234.0,
+        197.0
+      ],
+      [
+        "transfer_walking_min",
+        118.2,
+        25.4
+      ],
+      [
+        "visits_min",
+        199.6,
+        342.0
+      ],
+      [
+        "Q",
+        75.2,
+        93.0
+      ]
+    ]
+  },
+  "wuhan": {
+    "slide": 14,
+    "columns": [
+      "metric",
+      "ChinaTravel LLMNeSy",
+      "ShortTrip",
+      "change"
+    ],
+    "rows": [
+      [
+        "transfers_min",
+        240,
+        137,
+        -103
+      ],
+      [
+        "walking_min",
+        132,
+        48,
+        -84
+      ],
+      [
+        "visits_min",
+        180,
+        180,
+        0
+      ],
+      [
+        "cost_RMB",
+        2880.36,
+        3269.34,
+        388.98
+      ],
+      [
+        "Q",
+        61.4,
+        89.8,
+        28.4
+      ]
+    ]
+  },
+  "cloud": {
+    "slide": 15,
+    "n": 12,
+    "model_label": "DeepSeek Flash",
+    "data": "same ChinaTravel data",
+    "columns": [
+      "architecture",
+      "returned",
+      "common_sense",
+      "valid_30s",
+      "valid_300s",
+      "first_valid_s",
+      "calls_median",
+      "input_tokens_median",
+      "output_tokens_median"
+    ],
+    "rows": [
+      [
+        "Single-pass LLM",
+        "12/12",
+        "0/12",
+        "0/12",
+        "0/12",
+        null,
+        1,
+        39639,
+        2016.5
+      ],
+      [
+        "ChinaTravel LLMNeSy",
+        "8/12",
+        "8/12",
+        "0/12",
+        "8/12",
+        43.5,
+        15,
+        15763,
+        2835
+      ],
+      [
+        "ShortTrip",
+        "12/12",
+        "12/12",
+        "7/12",
+        "8/12",
+        12.2,
+        2,
+        3267.5,
+        788
+      ]
+    ]
+  },
+  "cloud_paired": {
+    "slide": 15,
+    "n": 5,
+    "columns": [
+      "metric",
+      "ChinaTravel LLMNeSy",
+      "ShortTrip"
+    ],
+    "rows": [
+      [
+        "first_valid_median_s",
+        47.1,
+        21.6
+      ],
+      [
+        "input_tokens_median",
+        15295,
+        3198
+      ],
+      [
+        "sightseeing_mean_min",
+        199.6,
+        342.0
+      ],
+      [
+        "transfer_walking_mean_min",
+        118.2,
+        25.4
+      ]
+    ]
+  },
+  "local_case": {
+    "slide": 16,
+    "n": 1,
+    "columns": [
+      "metric",
+      "DeepSeek-4.1 Flash API",
+      "Qwen-4B Local"
+    ],
+    "rows": [
+      [
+        "understanding_s",
+        3.1,
+        10.8
+      ],
+      [
+        "planning_idea_s",
+        2.6,
+        24.0
+      ],
+      [
+        "first_valid_s",
+        9.6,
+        39.1
+      ],
+      [
+        "final_s",
+        15.7,
+        45.0
+      ],
+      [
+        "Q",
+        96.4,
+        96.4
+      ],
+      [
+        "sightseeing_min",
+        330,
+        330
+      ],
+      [
+        "city_transfers_min",
+        25,
+        25
+      ],
+      [
+        "transfer_walking_min",
+        2,
+        2
+      ],
+      [
+        "group_snapshot_cost_RMB",
+        2708.76,
+        2708.76
+      ]
+    ]
+  },
+  "interpretation_notes": [
+    "The slide 16 table and visible text describe one local-model case; the speaker note mentions ten. The paper follows the displayed single-case table.",
+    "Experience summary Q values and common-valid Q values are retained as separate reported summaries.",
+    "The planning-only and cloud experiments retain separate methods, time windows and denominators.",
+    "The older local three-method SUMMARY.json has different results and is not the source for these presentation tables."
+  ]
+}

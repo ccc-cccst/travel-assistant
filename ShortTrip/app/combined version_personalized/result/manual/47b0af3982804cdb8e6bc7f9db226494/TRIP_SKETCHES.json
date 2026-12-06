@@ -1,0 +1,638 @@
+{
+  "schema_version": "trip_sketch_v1",
+  "snapshot_id": "0e9b96963c32ddd93e4f69c8e84978b3e7a2bfeb9af9f6cef1dadaa0b5ecae44",
+  "request_id": "aad9882dd79b43a5be36d89cbe208329",
+  "request_revision": 1,
+  "state": "ready_for_trial",
+  "fixed_appointments": [],
+  "issues": [],
+  "sketches": [
+    {
+      "id": "7003c4b4dede3bc440912367",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:chongqing:0",
+            "attraction:chongqing:11"
+          ],
+          "alternative_ids": [
+            "attraction:chongqing:7",
+            "attraction:chongqing:6"
+          ],
+          "restaurant_ids": [
+            "restaurant:chongqing:4",
+            "restaurant:chongqing:9"
+          ],
+          "lodging_ids": [
+            "accommodation:chongqing:10",
+            "accommodation:chongqing:11"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:chongqing:1",
+            "attraction:chongqing:2"
+          ],
+          "alternative_ids": [
+            "attraction:chongqing:5",
+            "attraction:chongqing:7"
+          ],
+          "restaurant_ids": [
+            "restaurant:chongqing:9",
+            "restaurant:chongqing:4"
+          ],
+          "lodging_ids": [
+            "accommodation:chongqing:1",
+            "accommodation:chongqing:8"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [
+            "attraction:chongqing:3",
+            "attraction:chongqing:4"
+          ],
+          "alternative_ids": [
+            "attraction:chongqing:6",
+            "attraction:chongqing:9"
+          ],
+          "restaurant_ids": [
+            "restaurant:chongqing:6",
+            "restaurant:chongqing:2"
+          ],
+          "lodging_ids": [
+            "accommodation:chongqing:0",
+            "accommodation:chongqing:6"
+          ]
+        },
+        {
+          "day": 4,
+          "core_ids": [
+            "attraction:chongqing:5",
+            "attraction:chongqing:7"
+          ],
+          "alternative_ids": [
+            "attraction:chongqing:6",
+            "attraction:chongqing:9"
+          ],
+          "restaurant_ids": [
+            "restaurant:chongqing:9",
+            "restaurant:chongqing:4"
+          ],
+          "lodging_ids": [
+            "accommodation:chongqing:1",
+            "accommodation:chongqing:8"
+          ]
+        },
+        {
+          "day": 5,
+          "core_ids": [
+            "attraction:chongqing:6"
+          ],
+          "alternative_ids": [
+            "attraction:chongqing:9",
+            "attraction:chongqing:10"
+          ],
+          "restaurant_ids": [
+            "restaurant:chongqing:4",
+            "restaurant:chongqing:0"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "named_goals_and_geographic_proximity",
+      "goal_evidence": []
+    },
+    {
+      "id": "55af4d3fa841b27dc0260f6e",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:chongqing:1",
+            "attraction:chongqing:2"
+          ],
+          "alternative_ids": [
+            "attraction:chongqing:5",
+            "attraction:chongqing:7"
+          ],
+          "restaurant_ids": [
+            "restaurant:chongqing:9",
+            "restaurant:chongqing:4"
+          ],
+          "lodging_ids": [
+            "accommodation:chongqing:1",
+            "accommodation:chongqing:8"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:chongqing:3",
+            "attraction:chongqing:4"
+          ],
+          "alternative_ids": [
+            "attraction:chongqing:6",
+            "attraction:chongqing:11"
+          ],
+          "restaurant_ids": [
+            "restaurant:chongqing:6",
+            "restaurant:chongqing:2"
+          ],
+          "lodging_ids": [
+            "accommodation:chongqing:0",
+            "accommodation:chongqing:6"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [
+            "attraction:chongqing:5",
+            "attraction:chongqing:7"
+          ],
+          "alternative_ids": [
+            "attraction:chongqing:0",
+            "attraction:chongqing:11"
+          ],
+          "restaurant_ids": [
+            "restaurant:chongqing:9",
+            "restaurant:chongqing:4"
+          ],
+          "lodging_ids": [
+            "accommodation:chongqing:1",
+            "accommodation:chongqing:8"
+          ]
+        },
+        {
+          "day": 4,
+          "core_ids": [
+            "attraction:chongqing:6"
+          ],
+          "alternative_ids": [
+            "attraction:chongqing:11",
+            "attraction:chongqing:0"
+          ],
+          "restaurant_ids": [
+            "restaurant:chongqing:4",
+            "restaurant:chongqing:0"
+          ],
+          "lodging_ids": [
+            "accommodation:chongqing:10",
+            "accommodation:chongqing:11"
+          ]
+        },
+        {
+          "day": 5,
+          "core_ids": [
+            "attraction:chongqing:8"
+          ],
+          "alternative_ids": [
+            "attraction:chongqing:0",
+            "attraction:chongqing:11"
+          ],
+          "restaurant_ids": [
+            "restaurant:chongqing:4",
+            "restaurant:chongqing:9"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "named_goals_and_geographic_proximity",
+      "goal_evidence": []
+    },
+    {
+      "id": "ee4d816ba3a74877ff2fb308",
+      "source": "model",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:chongqing:6",
+            "attraction:chongqing:0"
+          ],
+          "alternative_ids": [
+            "attraction:chongqing:11"
+          ],
+          "restaurant_ids": [
+            "restaurant:chongqing:0",
+            "restaurant:chongqing:6"
+          ],
+          "lodging_ids": [
+            "accommodation:chongqing:10",
+            "accommodation:chongqing:9"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:chongqing:9"
+          ],
+          "alternative_ids": [
+            "attraction:chongqing:3"
+          ],
+          "restaurant_ids": [
+            "restaurant:chongqing:10"
+          ],
+          "lodging_ids": [
+            "accommodation:chongqing:7",
+            "accommodation:chongqing:4"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [
+            "attraction:chongqing:1",
+            "attraction:chongqing:2"
+          ],
+          "alternative_ids": [
+            "attraction:chongqing:5"
+          ],
+          "restaurant_ids": [],
+          "lodging_ids": [
+            "accommodation:chongqing:8",
+            "accommodation:chongqing:5"
+          ]
+        },
+        {
+          "day": 4,
+          "core_ids": [
+            "attraction:chongqing:10"
+          ],
+          "alternative_ids": [],
+          "restaurant_ids": [
+            "restaurant:chongqing:2"
+          ],
+          "lodging_ids": [
+            "accommodation:chongqing:2",
+            "accommodation:chongqing:6"
+          ]
+        },
+        {
+          "day": 5,
+          "core_ids": [
+            "attraction:chongqing:7",
+            "attraction:chongqing:4"
+          ],
+          "alternative_ids": [
+            "attraction:chongqing:11"
+          ],
+          "restaurant_ids": [
+            "restaurant:chongqing:4",
+            "restaurant:chongqing:5"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "model_proposal",
+      "goal_evidence": []
+    },
+    {
+      "id": "13002828b98f1541c98ae801",
+      "source": "model",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:chongqing:4",
+            "attraction:chongqing:11"
+          ],
+          "alternative_ids": [
+            "attraction:chongqing:6"
+          ],
+          "restaurant_ids": [
+            "restaurant:chongqing:7",
+            "restaurant:chongqing:11"
+          ],
+          "lodging_ids": [
+            "accommodation:chongqing:10",
+            "accommodation:chongqing:0"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:chongqing:3",
+            "attraction:chongqing:9"
+          ],
+          "alternative_ids": [],
+          "restaurant_ids": [
+            "restaurant:chongqing:10"
+          ],
+          "lodging_ids": [
+            "accommodation:chongqing:7",
+            "accommodation:chongqing:4"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [
+            "attraction:chongqing:5",
+            "attraction:chongqing:1"
+          ],
+          "alternative_ids": [
+            "attraction:chongqing:2"
+          ],
+          "restaurant_ids": [],
+          "lodging_ids": [
+            "accommodation:chongqing:8",
+            "accommodation:chongqing:5"
+          ]
+        },
+        {
+          "day": 4,
+          "core_ids": [
+            "attraction:chongqing:10"
+          ],
+          "alternative_ids": [],
+          "restaurant_ids": [
+            "restaurant:chongqing:2"
+          ],
+          "lodging_ids": [
+            "accommodation:chongqing:2",
+            "accommodation:chongqing:6"
+          ]
+        },
+        {
+          "day": 5,
+          "core_ids": [
+            "attraction:chongqing:7",
+            "attraction:chongqing:0"
+          ],
+          "alternative_ids": [
+            "attraction:chongqing:6"
+          ],
+          "restaurant_ids": [
+            "restaurant:chongqing:0",
+            "restaurant:chongqing:4"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "model_proposal",
+      "goal_evidence": []
+    }
+  ],
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 4.66876,
+    "usage": {
+      "prompt_tokens": 1632,
+      "completion_tokens": 753,
+      "total_tokens": 2385,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1504
+    },
+    "error": null,
+    "name": "deepseek-flash",
+    "draft": {
+      "layouts": [
+        [
+          {
+            "day": 1,
+            "core_ids": [
+              "attraction:chongqing:6",
+              "attraction:chongqing:0"
+            ],
+            "alternative_ids": [
+              "attraction:chongqing:11"
+            ],
+            "restaurant_ids": [
+              "restaurant:chongqing:0",
+              "restaurant:chongqing:6"
+            ],
+            "lodging_ids": [
+              "accommodation:chongqing:10",
+              "accommodation:chongqing:9"
+            ]
+          },
+          {
+            "day": 2,
+            "core_ids": [
+              "attraction:chongqing:9"
+            ],
+            "alternative_ids": [
+              "attraction:chongqing:3"
+            ],
+            "restaurant_ids": [
+              "restaurant:chongqing:10"
+            ],
+            "lodging_ids": [
+              "accommodation:chongqing:7",
+              "accommodation:chongqing:4"
+            ]
+          },
+          {
+            "day": 3,
+            "core_ids": [
+              "attraction:chongqing:1",
+              "attraction:chongqing:2"
+            ],
+            "alternative_ids": [
+              "attraction:chongqing:5"
+            ],
+            "restaurant_ids": [],
+            "lodging_ids": [
+              "accommodation:chongqing:8",
+              "accommodation:chongqing:5"
+            ]
+          },
+          {
+            "day": 4,
+            "core_ids": [
+              "attraction:chongqing:10"
+            ],
+            "alternative_ids": [],
+            "restaurant_ids": [
+              "restaurant:chongqing:2"
+            ],
+            "lodging_ids": [
+              "accommodation:chongqing:2",
+              "accommodation:chongqing:6"
+            ]
+          },
+          {
+            "day": 5,
+            "core_ids": [
+              "attraction:chongqing:7",
+              "attraction:chongqing:4"
+            ],
+            "alternative_ids": [
+              "attraction:chongqing:11"
+            ],
+            "restaurant_ids": [
+              "restaurant:chongqing:4",
+              "restaurant:chongqing:5"
+            ],
+            "lodging_ids": []
+          }
+        ],
+        [
+          {
+            "day": 1,
+            "core_ids": [
+              "attraction:chongqing:4",
+              "attraction:chongqing:11"
+            ],
+            "alternative_ids": [
+              "attraction:chongqing:6"
+            ],
+            "restaurant_ids": [
+              "restaurant:chongqing:7",
+              "restaurant:chongqing:11"
+            ],
+            "lodging_ids": [
+              "accommodation:chongqing:10",
+              "accommodation:chongqing:0"
+            ]
+          },
+          {
+            "day": 2,
+            "core_ids": [
+              "attraction:chongqing:3",
+              "attraction:chongqing:9"
+            ],
+            "alternative_ids": [],
+            "restaurant_ids": [
+              "restaurant:chongqing:10"
+            ],
+            "lodging_ids": [
+              "accommodation:chongqing:7",
+              "accommodation:chongqing:4"
+            ]
+          },
+          {
+            "day": 3,
+            "core_ids": [
+              "attraction:chongqing:5",
+              "attraction:chongqing:1"
+            ],
+            "alternative_ids": [
+              "attraction:chongqing:2"
+            ],
+            "restaurant_ids": [],
+            "lodging_ids": [
+              "accommodation:chongqing:8",
+              "accommodation:chongqing:5"
+            ]
+          },
+          {
+            "day": 4,
+            "core_ids": [
+              "attraction:chongqing:10"
+            ],
+            "alternative_ids": [],
+            "restaurant_ids": [
+              "restaurant:chongqing:2"
+            ],
+            "lodging_ids": [
+              "accommodation:chongqing:2",
+              "accommodation:chongqing:6"
+            ]
+          },
+          {
+            "day": 5,
+            "core_ids": [
+              "attraction:chongqing:7",
+              "attraction:chongqing:0"
+            ],
+            "alternative_ids": [
+              "attraction:chongqing:6"
+            ],
+            "restaurant_ids": [
+              "restaurant:chongqing:0",
+              "restaurant:chongqing:4"
+            ],
+            "lodging_ids": []
+          }
+        ]
+      ]
+    },
+    "rejected": []
+  },
+  "regional_alternative": {
+    "id": "87624af0a71ca923463e3660",
+    "source": "nearby_regions",
+    "days": [
+      {
+        "day": 1,
+        "core_ids": [
+          "attraction:chongqing:4"
+        ],
+        "alternative_ids": [
+          "attraction:chongqing:6",
+          "attraction:chongqing:11"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:chongqing:10",
+          "accommodation:chongqing:11"
+        ]
+      },
+      {
+        "day": 2,
+        "core_ids": [
+          "attraction:chongqing:6",
+          "attraction:chongqing:11"
+        ],
+        "alternative_ids": [
+          "attraction:chongqing:0",
+          "attraction:chongqing:7"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:chongqing:10",
+          "accommodation:chongqing:11"
+        ]
+      },
+      {
+        "day": 3,
+        "core_ids": [
+          "attraction:chongqing:0",
+          "attraction:chongqing:7"
+        ],
+        "alternative_ids": [
+          "attraction:chongqing:3",
+          "attraction:chongqing:9"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:chongqing:10",
+          "accommodation:chongqing:11"
+        ]
+      },
+      {
+        "day": 4,
+        "core_ids": [
+          "attraction:chongqing:3"
+        ],
+        "alternative_ids": [
+          "attraction:chongqing:9",
+          "attraction:chongqing:10"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:chongqing:10",
+          "accommodation:chongqing:11"
+        ]
+      },
+      {
+        "day": 5,
+        "core_ids": [
+          "attraction:chongqing:9"
+        ],
+        "alternative_ids": [
+          "attraction:chongqing:10",
+          "attraction:chongqing:5"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": []
+      }
+    ],
+    "basis": "daily_visit_clusters_and_shared_lodging",
+    "goal_evidence": []
+  }
+}

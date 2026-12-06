@@ -1,0 +1,4442 @@
+{
+  "schema_version": "world_snapshot_v1",
+  "selection_policy": "confirmed_trip_v1",
+  "data": {
+    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+    "profile": "xiamen12_historical_v20_completion",
+    "source": "installed_snapshot",
+    "live_lookup": false
+  },
+  "request_id": "17b0a01ccdd744ef9edba277dd4e15d3",
+  "request_revision": 1,
+  "origin": "北京",
+  "destination": "西安",
+  "days": 3,
+  "people": 2,
+  "requested_start_date": "2026-11-28",
+  "requested_return_date": "2026-11-30",
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "origin_city",
+      "value": "北京",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      }
+    },
+    {
+      "id": "requirement-2",
+      "field": "destination_city",
+      "value": "西安",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      }
+    },
+    {
+      "id": "requirement-3",
+      "field": "days",
+      "value": 3,
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": "day",
+      "source": {
+        "type": "form",
+        "path": "days"
+      }
+    },
+    {
+      "id": "requirement-4",
+      "field": "people",
+      "value": 2,
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": "person",
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      }
+    },
+    {
+      "id": "requirement-5",
+      "field": "start_date",
+      "value": "2026-11-28",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      }
+    },
+    {
+      "id": "requirement-6",
+      "field": "budget",
+      "value": 9000,
+      "strength": "hard",
+      "operator": "lte",
+      "scope": "total_trip",
+      "unit": "CNY/group",
+      "source": {
+        "type": "form",
+        "path": "budget"
+      }
+    },
+    {
+      "id": "requirement-7",
+      "field": "intercity_mode",
+      "value": "火车",
+      "strength": "hard",
+      "operator": "select",
+      "scope": "round_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "intercity_modes"
+      }
+    }
+  ],
+  "place_groundings": [],
+  "candidates": {
+    "attraction": [
+      {
+        "id": "attraction:xian:1",
+        "kind": "attraction",
+        "name": "大兴善寺",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+          "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.22710856385636,
+          "lon": 108.93881733730333,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "monument"
+          ],
+          "source_field": "type",
+          "raw": "monument"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              480,
+              1020
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:00",
+            "close": "17:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.75,
+          1.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:xian:3",
+        "kind": "attraction",
+        "name": "秦始皇兵马俑",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+          "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.385,
+          "lon": 109.27305556,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [],
+          "source_field": "type",
+          "raw": null
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              510,
+              1110
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:30",
+            "close": "18:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 120.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.5,
+          4.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:xian:4",
+        "kind": "attraction",
+        "name": "大雁塔",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+          "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.21976944,
+          "lon": 108.95933611,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [],
+          "source_field": "type",
+          "raw": null
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              540,
+              1050
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:00",
+            "close": "17:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 10.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.5,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:xian:5",
+        "kind": "attraction",
+        "name": "陕西历史博物馆",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+          "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.22505,
+          "lon": 108.95063,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [],
+          "source_field": "type",
+          "raw": null
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              510,
+              1140
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:30",
+            "close": "19:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.5,
+          4.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:xian:6",
+        "kind": "attraction",
+        "name": "西安钟楼",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+          "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.26101,
+          "lon": 108.94238,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [],
+          "source_field": "type",
+          "raw": null
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              510,
+              1080
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:30",
+            "close": "18:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 30.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          1.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:xian:7",
+        "kind": "attraction",
+        "name": "西安鼓楼",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+          "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.261793573,
+          "lon": 108.93893069,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [],
+          "source_field": "type",
+          "raw": null
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              510,
+              1080
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:30",
+            "close": "18:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 30.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          1.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:xian:8",
+        "kind": "attraction",
+        "name": "回民街",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+          "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {
+          "dynamic_field_evidence": {
+            "record_id": "attraction:xian:8",
+            "city": "西安",
+            "name": "回民街",
+            "source_csv_sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "fields": {
+              "lat": 34.264587,
+              "lon": 108.936378
+            },
+            "field_provenance": {
+              "lat": "amap_same_name_city_poi",
+              "lon": "amap_same_name_city_poi"
+            },
+            "coordinate_system": "GCJ02",
+            "provider_poi_id": "B001D140J1",
+            "provider_url": "https://www.amap.com/place/B001D140J1",
+            "captured_at_utc": "2026-11-15T14:36:13.871762+00:00",
+            "source_raw_sha256": "461cf99bcd9392a9e7d428a7a13b667e54950c968a46273fa3dd90ded4bc075e",
+            "evidence_path": "live_capture/dynamic_live.sqlite3",
+            "source_row_id": 1,
+            "status": "single_provider_conditionally_verified",
+            "prior_reference_position": [
+              34.2638,
+              108.934
+            ],
+            "prior_reference_distance_m": 235.0,
+            "boundary": "Identity and coordinate match only; current opening, booking and other fields are not inferred.",
+            "field_conflicts": [
+              {
+                "fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "status": "conflict_unresolved_do_not_treat_as_current",
+                "benchmark_value": [
+                  "10:00",
+                  "23:00"
+                ],
+                "benchmark_source": "attractions/xian/attractions.csv; historical sandbox value",
+                "amap_value": "24小时营业",
+                "amap_source_raw_sha256": "461cf99bcd9392a9e7d428a7a13b667e54950c968a46273fa3dd90ded4bc075e",
+                "amap_evidence_path": "live_capture/dynamic_live.sqlite3",
+                "amap_source_row_id": 1,
+                "rule_planner_limitation": "uses historical benchmark hours; pass does not establish current operating hours"
+              }
+            ],
+            "inactive_date_scoped_fields": []
+          }
+        },
+        "location": {
+          "lat": 34.264587,
+          "lon": 108.936378,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [],
+          "source_field": "type",
+          "raw": null
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              600,
+              1380
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:00",
+            "close": "23:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.5,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:xian:11",
+        "kind": "attraction",
+        "name": "华清宫",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+          "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 9,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.365,
+          "lon": 109.207222222,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [],
+          "source_field": "type",
+          "raw": null
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              450,
+              1120
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "07:30",
+            "close": "18:40"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 120.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          4.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:xian:12",
+        "kind": "attraction",
+        "name": "西安碑林博物馆",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+          "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {
+          "dynamic_field_evidence": {
+            "record_id": "attraction:xian:12",
+            "city": "西安",
+            "name": "西安碑林博物馆",
+            "source_csv_sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "fields": {},
+            "field_provenance": {},
+            "status": "conditional_reference",
+            "field_conflicts": [
+              {
+                "field": "opening_hours",
+                "state": "unresolved_source_conflict",
+                "benchmark": [
+                  "09:00",
+                  "18:30"
+                ],
+                "observed_ranges": [
+                  [
+                    "08:00",
+                    "18:30"
+                  ],
+                  [
+                    "08:00",
+                    "19:00"
+                  ],
+                  [
+                    "08:00",
+                    "18:00"
+                  ]
+                ],
+                "source_schedule": "08:00-18:30(3月1日-6月30日,9月1日-11月30日 周一-周日) ；08:00-19:00(7月1日-8月31日 周一-周日)； 08:00-18:00(12月1日-次年2月28日 周一-周日)",
+                "evidence_path": "entity_evidence_attraction_xian_12_2.json",
+                "evidence_sha256": "0bbfddded542a7355a002a9bfa76f254982a34f920444b8701e17c697a654c80"
+              }
+            ],
+            "observations": [
+              {
+                "evidence_path": "entity_evidence_attraction_xian_12_1.json",
+                "evidence_sha256": "a31d39cc825848df5b0f0eee4cf48b6cd099a9b936d95a2635e2fb1f9ac12ec6",
+                "outcomes": [
+                  {
+                    "field": "price",
+                    "status": "matches_benchmark_source_reference"
+                  },
+                  {
+                    "field": "opening_hours",
+                    "status": "matches_benchmark_days_unconfirmed"
+                  }
+                ]
+              },
+              {
+                "evidence_path": "entity_evidence_attraction_xian_12_2.json",
+                "evidence_sha256": "0bbfddded542a7355a002a9bfa76f254982a34f920444b8701e17c697a654c80",
+                "outcomes": [
+                  {
+                    "field": "price",
+                    "status": "matches_benchmark_source_reference"
+                  },
+                  {
+                    "field": "opening_hours",
+                    "status": "conflict_with_seasonal_government_table"
+                  },
+                  {
+                    "field": "opening_hours",
+                    "status": "matches_benchmark_days_unconfirmed"
+                  }
+                ]
+              }
+            ],
+            "inactive_date_scoped_fields": []
+          }
+        },
+        "location": {
+          "lat": 34.255,
+          "lon": 108.94833333,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [],
+          "source_field": "type",
+          "raw": null
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              540,
+              1110
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:00",
+            "close": "18:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 85.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.5,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:xian:13",
+        "kind": "attraction",
+        "name": "汉阳陵",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+          "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 11,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.44379722,
+          "lon": 108.94071111,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [],
+          "source_field": "type",
+          "raw": null
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              510,
+              1110
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:30",
+            "close": "18:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 70.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:xian:14",
+        "kind": "attraction",
+        "name": "大唐芙蓉园",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+          "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 12,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.2149,
+          "lon": 108.9691,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [],
+          "source_field": "type",
+          "raw": null
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              540,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:00",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 120.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          4.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:xian:15",
+        "kind": "attraction",
+        "name": "大明宫国家遗址公园",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+          "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 13,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.291388888,
+          "lon": 108.959444444,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [],
+          "source_field": "type",
+          "raw": null
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              510,
+              1080
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:30",
+            "close": "18:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 60.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          4.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      }
+    ],
+    "restaurant": [
+      {
+        "id": "restaurant:xian:5",
+        "kind": "restaurant",
+        "name": "西安饭庄",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+          "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {
+          "catalog_normalization": {
+            "name": "西安饭庄",
+            "labels": [
+              "陕西菜"
+            ],
+            "source": {
+              "url": "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/5d983c9bfe2248a38d9fbf5cb8c6a4ce",
+              "observed_at_utc": "2026-11-19T13:20:38+00:00",
+              "sha256": "b7b4e96d6773eb3f14b7540af9a3b1f23ca04e63f2237d95f8a3fbd95e5a1002"
+            }
+          }
+        },
+        "location": {
+          "lat": 34.260925,
+          "lon": 108.953142,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "陕西菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "陕西菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              630,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:30",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 128.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:xian:7",
+        "kind": "restaurant",
+        "name": "樊记腊汁肉夹馍",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+          "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.2590816,
+          "lon": 108.9388866,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [],
+          "source_field": "cuisine",
+          "raw": null
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              450,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "07:30",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 20.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:xian:23",
+        "kind": "restaurant",
+        "name": "节奏烧烤音乐餐吧(德福巷店)",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+          "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.255355,
+          "lon": 108.939243,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "咖啡"
+          ],
+          "source_field": "cuisine",
+          "raw": "咖啡"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              1080,
+              1560
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "18:00",
+            "close": "02:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 51.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:xian:24",
+        "kind": "restaurant",
+        "name": "中街冷饮批发(黄金屋店)",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+          "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 11,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.246912,
+          "lon": 108.921616,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "清真菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "清真菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              540,
+              1380
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:00",
+            "close": "23:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 12.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:xian:26",
+        "kind": "restaurant",
+        "name": "雷记绿豆馅饼(中贸广场店)",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+          "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 13,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.246692,
+          "lon": 108.941946,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [],
+          "source_field": "cuisine",
+          "raw": null
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              630,
+              1080
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:30",
+            "close": "18:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 14.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:xian:27",
+        "kind": "restaurant",
+        "name": "壹览江南花雕酒馆(西荷花园店)",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+          "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 14,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.237082,
+          "lon": 108.925351,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              600,
+              1380
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:00",
+            "close": "23:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 98.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:xian:28",
+        "kind": "restaurant",
+        "name": "清真疆域客椒麻鸡体验店",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+          "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 15,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.258762,
+          "lon": 108.971189,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [],
+          "source_field": "cuisine",
+          "raw": null
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              540,
+              1380
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:00",
+            "close": "23:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 29.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:xian:29",
+        "kind": "restaurant",
+        "name": "捞一碗biangbiang面(交大店)",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+          "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 16,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.24589,
+          "lon": 108.983882,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "面馆"
+          ],
+          "source_field": "cuisine",
+          "raw": "面馆"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              600,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:00",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 14.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:xian:30",
+        "kind": "restaurant",
+        "name": "咪咪小面",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+          "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 17,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.242155,
+          "lon": 108.968027,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "川菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "川菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              0,
+              1439
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "00:00",
+            "close": "23:59"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 28.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:xian:31",
+        "kind": "restaurant",
+        "name": "和拾茶苑餐厅",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+          "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 18,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.255081,
+          "lon": 108.958306,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "中餐"
+          ],
+          "source_field": "cuisine",
+          "raw": "中餐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              570,
+              1200
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:30",
+            "close": "20:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 48.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:xian:32",
+        "kind": "restaurant",
+        "name": "三军味道私房菜",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+          "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 19,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.251134,
+          "lon": 108.947506,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [],
+          "source_field": "cuisine",
+          "raw": null
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 51.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:xian:33",
+        "kind": "restaurant",
+        "name": "阿晴煲仔饭(交大店)",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+          "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 20,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.247382,
+          "lon": 108.987908,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [],
+          "source_field": "cuisine",
+          "raw": null
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              570,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:30",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 26.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      }
+    ],
+    "accommodation": [
+      {
+        "id": "accommodation:xian:2",
+        "kind": "accommodation",
+        "name": "西安索菲特传奇酒店（人民大厦）",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+          "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.26697632881779,
+          "lon": 108.95426448155578,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "管家服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "管家服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 1440.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "source_value",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:xian:3",
+        "kind": "accommodation",
+        "name": "西安索菲特人民大厦",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+          "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.266459,
+          "lon": 108.955067,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "泳池"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "泳池"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 491.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "source_value",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:xian:9",
+        "kind": "accommodation",
+        "name": "维也纳国际酒店西安北站店",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+          "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.360293,
+          "lon": 108.933371,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [],
+          "source_field": "featurehoteltype",
+          "raw": null
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 191.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "source_value",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:xian:68",
+        "kind": "accommodation",
+        "name": "追风者青年旅社(南稍门地铁站店)",
+        "city": "西安",
+        "aliases": [
+          {
+            "name": "追风者青年旅舍(南稍门地铁站店)",
+            "source_url": "https://hotels.ctrip.com/hotels/120086855.html",
+            "evidence": "profile_curated_name"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+          "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 13,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.239574,
+          "lon": 108.943244,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "青年旅舍"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "青年旅舍"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 42.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "source_value",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:xian:69",
+        "kind": "accommodation",
+        "name": "今天商务宾馆",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+          "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 14,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.246214,
+          "lon": 108.997683,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "快捷酒店"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "快捷酒店"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 56.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "source_value",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:xian:70",
+        "kind": "accommodation",
+        "name": "鸿盛宾馆(红会医院店)",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+          "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 15,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.243433,
+          "lon": 108.944808,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "经济型"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "经济型"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 39.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "source_value",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:xian:74",
+        "kind": "accommodation",
+        "name": "真情宾馆(西安钟鼓楼店)",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+          "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 19,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.256884,
+          "lon": 108.938021,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "旅馆"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "旅馆"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 184.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "source_value",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:xian:76",
+        "kind": "accommodation",
+        "name": "清雅公寓(西安西京医院店)",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+          "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 21,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.268035,
+          "lon": 108.98385,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "民宿"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "民宿"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 123.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "source_value",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:xian:77",
+        "kind": "accommodation",
+        "name": "此时此刻公寓式酒店",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+          "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 22,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.238273,
+          "lon": 108.941224,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "公寓式酒店"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "公寓式酒店"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 60.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "source_value",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:xian:81",
+        "kind": "accommodation",
+        "name": "大裕招待所",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+          "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 26,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.24753,
+          "lon": 108.948544,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [],
+          "source_field": "featurehoteltype",
+          "raw": null
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 55.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "source_value",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:xian:82",
+        "kind": "accommodation",
+        "name": "西安盛唐阁宾馆(李家村万达广场店)",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+          "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 27,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.246383,
+          "lon": 108.959117,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "旅馆"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "旅馆"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 108.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "source_value",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:xian:85",
+        "kind": "accommodation",
+        "name": "西安旺达宾馆(交大店)",
+        "city": "西安",
+        "aliases": [],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+          "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 30,
+          "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 34.24214,
+          "lon": 108.977494,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "旅馆"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "旅馆"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 52.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "source_value",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      }
+    ]
+  },
+  "coverage": {
+    "attraction": {
+      "discoverable": 591,
+      "planning_catalog": 591,
+      "matched": 589,
+      "returned": 12
+    },
+    "restaurant": {
+      "discoverable": 487,
+      "planning_catalog": 487,
+      "matched": 450,
+      "returned": 12
+    },
+    "accommodation": {
+      "discoverable": 706,
+      "planning_catalog": 706,
+      "matched": 248,
+      "returned": 12
+    }
+  },
+  "intercity": {
+    "outbound": [
+      {
+        "origin": "北京",
+        "destination": "西安",
+        "requested_date": "2026-11-28",
+        "status": "evidence_found",
+        "counts": {
+          "snapshot_records": 37,
+          "dated_observations": 0,
+          "conditional_records": 47,
+          "other_references": 47,
+          "snapshot_records_before_restrictions": 37
+        },
+        "records": [
+          {
+            "id": "北京:西安:train:0:Z179",
+            "mode": "train",
+            "service": "Z179",
+            "train_type": "普速",
+            "from": "北京西",
+            "to": "西安",
+            "departure": "18:20",
+            "arrival": "06:51",
+            "source_duration_hours": 12.52,
+            "duration_minutes": 751,
+            "fare": {
+              "value": 148.5,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "Z179",
+                "From": "北京西",
+                "To": "西安",
+                "BeginTime": "18:20"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:西安:train:0:G651",
+            "mode": "train",
+            "service": "G651",
+            "train_type": "高铁",
+            "from": "北京丰台",
+            "to": "西安北",
+            "departure": "06:38",
+            "arrival": "12:20",
+            "source_duration_hours": 5.7,
+            "duration_minutes": 342,
+            "fare": {
+              "value": 614.0,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G651",
+                "From": "北京丰台",
+                "To": "西安北",
+                "BeginTime": "06:38"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "O"
+            }
+          },
+          {
+            "id": "北京:西安:train:1:G321",
+            "mode": "train",
+            "service": "G321",
+            "train_type": "高铁",
+            "from": "北京西",
+            "to": "西安北",
+            "departure": "07:00",
+            "arrival": "11:20",
+            "source_duration_hours": 4.33,
+            "duration_minutes": 260,
+            "fare": {
+              "value": 618.0,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G321",
+                "From": "北京西",
+                "To": "西安北",
+                "BeginTime": "07:00"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "O"
+            }
+          },
+          {
+            "id": "北京:西安:train:2:K507",
+            "mode": "train",
+            "service": "K507",
+            "train_type": "普速",
+            "from": "北京西",
+            "to": "西安东",
+            "departure": "07:12",
+            "arrival": "23:00",
+            "source_duration_hours": 15.8,
+            "duration_minutes": 948,
+            "fare": {
+              "value": 152.5,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "K507",
+                "From": "北京西",
+                "To": "西安东",
+                "BeginTime": "07:12"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "1"
+            }
+          },
+          {
+            "id": "北京:西安:train:3:G3931",
+            "mode": "train",
+            "service": "G3931",
+            "train_type": "高铁",
+            "from": "北京西",
+            "to": "西安北",
+            "departure": "07:39",
+            "arrival": "13:25",
+            "source_duration_hours": 5.77,
+            "duration_minutes": 346,
+            "fare": {
+              "value": 618.0,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G3931",
+                "From": "北京西",
+                "To": "西安北",
+                "BeginTime": "07:39"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "O"
+            }
+          },
+          {
+            "id": "北京:西安:train:4:G351",
+            "mode": "train",
+            "service": "G351",
+            "train_type": "高铁",
+            "from": "北京西",
+            "to": "西安北",
+            "departure": "07:55",
+            "arrival": "12:05",
+            "source_duration_hours": 4.17,
+            "duration_minutes": 250,
+            "fare": {
+              "value": 618.0,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G351",
+                "From": "北京西",
+                "To": "西安北",
+                "BeginTime": "07:55"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "O"
+            }
+          },
+          {
+            "id": "北京:西安:train:5:G2455",
+            "mode": "train",
+            "service": "G2455",
+            "train_type": "高铁",
+            "from": "北京北",
+            "to": "西安北",
+            "departure": "08:08",
+            "arrival": "14:51",
+            "source_duration_hours": 6.72,
+            "duration_minutes": 403,
+            "fare": {
+              "value": 513.0,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G2455",
+                "From": "北京北",
+                "To": "西安北",
+                "BeginTime": "08:08"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "O"
+            }
+          },
+          {
+            "id": "北京:西安:train:6:G357",
+            "mode": "train",
+            "service": "G357",
+            "train_type": "高铁",
+            "from": "北京西",
+            "to": "西安北",
+            "departure": "08:10",
+            "arrival": "12:31",
+            "source_duration_hours": 4.35,
+            "duration_minutes": 261,
+            "fare": {
+              "value": 618.0,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G357",
+                "From": "北京西",
+                "To": "西安北",
+                "BeginTime": "08:10"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "O"
+            }
+          },
+          {
+            "id": "北京:西安:train:7:G655",
+            "mode": "train",
+            "service": "G655",
+            "train_type": "高铁",
+            "from": "北京西",
+            "to": "西安",
+            "departure": "08:26",
+            "arrival": "14:20",
+            "source_duration_hours": 5.9,
+            "duration_minutes": 354,
+            "fare": {
+              "value": 618.0,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G655",
+                "From": "北京西",
+                "To": "西安",
+                "BeginTime": "08:26"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "O"
+            }
+          },
+          {
+            "id": "北京:西安:train:8:G969",
+            "mode": "train",
+            "service": "G969",
+            "train_type": "高铁",
+            "from": "北京西",
+            "to": "西安北",
+            "departure": "09:10",
+            "arrival": "15:07",
+            "source_duration_hours": 5.95,
+            "duration_minutes": 357,
+            "fare": {
+              "value": 618.0,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G969",
+                "From": "北京西",
+                "To": "西安北",
+                "BeginTime": "09:10"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "O"
+            }
+          },
+          {
+            "id": "北京:西安:train:9:G1307",
+            "mode": "train",
+            "service": "G1307",
+            "train_type": "高铁",
+            "from": "北京丰台",
+            "to": "西安北",
+            "departure": "09:29",
+            "arrival": "15:18",
+            "source_duration_hours": 5.82,
+            "duration_minutes": 349,
+            "fare": {
+              "value": 614.0,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1307",
+                "From": "北京丰台",
+                "To": "西安北",
+                "BeginTime": "09:29"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "O"
+            }
+          },
+          {
+            "id": "北京:西安:train:10:G1591",
+            "mode": "train",
+            "service": "G1591",
+            "train_type": "高铁",
+            "from": "北京西",
+            "to": "西安北",
+            "departure": "09:40",
+            "arrival": "15:32",
+            "source_duration_hours": 5.87,
+            "duration_minutes": 352,
+            "fare": {
+              "value": 618.0,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1591",
+                "From": "北京西",
+                "To": "西安北",
+                "BeginTime": "09:40"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "O"
+            }
+          }
+        ],
+        "dated_observations": [],
+        "conditional_records": [
+          {
+            "mode": "train",
+            "name": "G651",
+            "data": {
+              "TrainID": "G651",
+              "TrainType": "高铁",
+              "From": "北京丰台",
+              "To": "西安北",
+              "BeginTime": "06:38",
+              "EndTime": "12:20",
+              "Duration": 5.7,
+              "Cost": null,
+              "BenchmarkHistoricalCost": 614.0,
+              "BenchmarkFareDate": "2026-11-16",
+              "BenchmarkFareSeat": "O",
+              "BenchmarkFareSource": "12306_official_published_reference",
+              "BenchmarkFareEvidenceSHA256": "59ad6a3f4351c83035f26ebe1c34b4d04785cfb25106e97cebba6792a9df95b8",
+              "BenchmarkFareEvidencePath": "benchmark12_evidence/12306/59ad6a3f4351c83035f26ebe1c34b4d04785cfb25106e97cebba6792a9df95b8/response.bin",
+              "BenchmarkFareStatus": "historical_conditional_not_travel_date_or_availability",
+              "ArrivalDayOffset": null,
+              "BenchmarkHistoricalScheduleOnly": null
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "G321",
+            "data": {
+              "TrainID": "G321",
+              "TrainType": "高铁",
+              "From": "北京西",
+              "To": "西安北",
+              "BeginTime": "07:00",
+              "EndTime": "11:20",
+              "Duration": 4.33,
+              "Cost": null,
+              "BenchmarkHistoricalCost": 618.0,
+              "BenchmarkFareDate": "2026-11-16",
+              "BenchmarkFareSeat": "O",
+              "BenchmarkFareSource": "12306_official_published_reference",
+              "BenchmarkFareEvidenceSHA256": "59ad6a3f4351c83035f26ebe1c34b4d04785cfb25106e97cebba6792a9df95b8",
+              "BenchmarkFareEvidencePath": "benchmark12_evidence/12306/59ad6a3f4351c83035f26ebe1c34b4d04785cfb25106e97cebba6792a9df95b8/response.bin",
+              "BenchmarkFareStatus": "historical_conditional_not_travel_date_or_availability",
+              "ArrivalDayOffset": null,
+              "BenchmarkHistoricalScheduleOnly": null
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "K507",
+            "data": {
+              "TrainID": "K507",
+              "TrainType": "普速",
+              "From": "北京西",
+              "To": "西安东",
+              "BeginTime": "07:12",
+              "EndTime": "23:00",
+              "Duration": 15.8,
+              "Cost": null,
+              "BenchmarkHistoricalCost": 152.5,
+              "BenchmarkFareDate": "2026-11-16",
+              "BenchmarkFareSeat": "1",
+              "BenchmarkFareSource": "12306_official_published_reference",
+              "BenchmarkFareEvidenceSHA256": "59ad6a3f4351c83035f26ebe1c34b4d04785cfb25106e97cebba6792a9df95b8",
+              "BenchmarkFareEvidencePath": "benchmark12_evidence/12306/59ad6a3f4351c83035f26ebe1c34b4d04785cfb25106e97cebba6792a9df95b8/response.bin",
+              "BenchmarkFareStatus": "historical_conditional_not_travel_date_or_availability",
+              "ArrivalDayOffset": null,
+              "BenchmarkHistoricalScheduleOnly": null
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "G3931",
+            "data": {
+              "TrainID": "G3931",
+              "TrainType": "高铁",
+              "From": "北京西",
+              "To": "西安北",
+              "BeginTime": "07:39",
+              "EndTime": "13:25",
+              "Duration": 5.77,
+              "Cost": null,
+              "BenchmarkHistoricalCost": 618.0,
+              "BenchmarkFareDate": "2026-11-16",
+              "BenchmarkFareSeat": "O",
+              "BenchmarkFareSource": "12306_official_published_reference",
+              "BenchmarkFareEvidenceSHA256": "59ad6a3f4351c83035f26ebe1c34b4d04785cfb25106e97cebba6792a9df95b8",
+              "BenchmarkFareEvidencePath": "benchmark12_evidence/12306/59ad6a3f4351c83035f26ebe1c34b4d04785cfb25106e97cebba6792a9df95b8/response.bin",
+              "BenchmarkFareStatus": "historical_conditional_not_travel_date_or_availability",
+              "ArrivalDayOffset": null,
+              "BenchmarkHistoricalScheduleOnly": null
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "G351",
+            "data": {
+              "TrainID": "G351",
+              "TrainType": "高铁",
+              "From": "北京西",
+              "To": "西安北",
+              "BeginTime": "07:55",
+              "EndTime": "12:05",
+              "Duration": 4.17,
+              "Cost": null,
+              "BenchmarkHistoricalCost": 618.0,
+              "BenchmarkFareDate": "2026-11-16",
+              "BenchmarkFareSeat": "O",
+              "BenchmarkFareSource": "12306_official_published_reference",
+              "BenchmarkFareEvidenceSHA256": "59ad6a3f4351c83035f26ebe1c34b4d04785cfb25106e97cebba6792a9df95b8",
+              "BenchmarkFareEvidencePath": "benchmark12_evidence/12306/59ad6a3f4351c83035f26ebe1c34b4d04785cfb25106e97cebba6792a9df95b8/response.bin",
+              "BenchmarkFareStatus": "historical_conditional_not_travel_date_or_availability",
+              "ArrivalDayOffset": null,
+              "BenchmarkHistoricalScheduleOnly": null
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "G2455",
+            "data": {
+              "TrainID": "G2455",
+              "TrainType": "高铁",
+              "From": "北京北",
+              "To": "西安北",
+              "BeginTime": "08:08",
+              "EndTime": "14:51",
+              "Duration": 6.72,
+              "Cost": null,
+              "BenchmarkHistoricalCost": 513.0,
+              "BenchmarkFareDate": "2026-11-16",
+              "BenchmarkFareSeat": "O",
+              "BenchmarkFareSource": "12306_official_published_reference",
+              "BenchmarkFareEvidenceSHA256": "59ad6a3f4351c83035f26ebe1c34b4d04785cfb25106e97cebba6792a9df95b8",
+              "BenchmarkFareEvidencePath": "benchmark12_evidence/12306/59ad6a3f4351c83035f26ebe1c34b4d04785cfb25106e97cebba6792a9df95b8/response.bin",
+              "BenchmarkFareStatus": "historical_conditional_not_travel_date_or_availability",
+              "ArrivalDayOffset": null,
+              "BenchmarkHistoricalScheduleOnly": null
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "G357",
+            "data": {
+              "TrainID": "G357",
+              "TrainType": "高铁",
+              "From": "北京西",
+              "To": "西安北",
+              "BeginTime": "08:10",
+              "EndTime": "12:31",
+              "Duration": 4.35,
+              "Cost": null,
+              "BenchmarkHistoricalCost": 618.0,
+              "BenchmarkFareDate": "2026-11-16",
+              "BenchmarkFareSeat": "O",
+              "BenchmarkFareSource": "12306_official_published_reference",
+              "BenchmarkFareEvidenceSHA256": "59ad6a3f4351c83035f26ebe1c34b4d04785cfb25106e97cebba6792a9df95b8",
+              "BenchmarkFareEvidencePath": "benchmark12_evidence/12306/59ad6a3f4351c83035f26ebe1c34b4d04785cfb25106e97cebba6792a9df95b8/response.bin",
+              "BenchmarkFareStatus": "historical_conditional_not_travel_date_or_availability",
+              "ArrivalDayOffset": null,
+              "BenchmarkHistoricalScheduleOnly": null
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "G655",
+            "data": {
+              "TrainID": "G655",
+              "TrainType": "高铁",
+              "From": "北京西",
+              "To": "西安",
+              "BeginTime": "08:26",
+              "EndTime": "14:20",
+              "Duration": 5.9,
+              "Cost": null,
+              "BenchmarkHistoricalCost": 618.0,
+              "BenchmarkFareDate": "2026-11-16",
+              "BenchmarkFareSeat": "O",
+              "BenchmarkFareSource": "12306_official_published_reference",
+              "BenchmarkFareEvidenceSHA256": "59ad6a3f4351c83035f26ebe1c34b4d04785cfb25106e97cebba6792a9df95b8",
+              "BenchmarkFareEvidencePath": "benchmark12_evidence/12306/59ad6a3f4351c83035f26ebe1c34b4d04785cfb25106e97cebba6792a9df95b8/response.bin",
+              "BenchmarkFareStatus": "historical_conditional_not_travel_date_or_availability",
+              "ArrivalDayOffset": null,
+              "BenchmarkHistoricalScheduleOnly": null
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "G969",
+            "data": {
+              "TrainID": "G969",
+              "TrainType": "高铁",
+              "From": "北京西",
+              "To": "西安北",
+              "BeginTime": "09:10",
+              "EndTime": "15:07",
+              "Duration": 5.95,
+              "Cost": null,
+              "BenchmarkHistoricalCost": 618.0,
+              "BenchmarkFareDate": "2026-11-16",
+              "BenchmarkFareSeat": "O",
+              "BenchmarkFareSource": "12306_official_published_reference",
+              "BenchmarkFareEvidenceSHA256": "59ad6a3f4351c83035f26ebe1c34b4d04785cfb25106e97cebba6792a9df95b8",
+              "BenchmarkFareEvidencePath": "benchmark12_evidence/12306/59ad6a3f4351c83035f26ebe1c34b4d04785cfb25106e97cebba6792a9df95b8/response.bin",
+              "BenchmarkFareStatus": "historical_conditional_not_travel_date_or_availability",
+              "ArrivalDayOffset": null,
+              "BenchmarkHistoricalScheduleOnly": null
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "G1307",
+            "data": {
+              "TrainID": "G1307",
+              "TrainType": "高铁",
+              "From": "北京丰台",
+              "To": "西安北",
+              "BeginTime": "09:29",
+              "EndTime": "15:18",
+              "Duration": 5.82,
+              "Cost": null,
+              "BenchmarkHistoricalCost": 614.0,
+              "BenchmarkFareDate": "2026-11-16",
+              "BenchmarkFareSeat": "O",
+              "BenchmarkFareSource": "12306_official_published_reference",
+              "BenchmarkFareEvidenceSHA256": "59ad6a3f4351c83035f26ebe1c34b4d04785cfb25106e97cebba6792a9df95b8",
+              "BenchmarkFareEvidencePath": "benchmark12_evidence/12306/59ad6a3f4351c83035f26ebe1c34b4d04785cfb25106e97cebba6792a9df95b8/response.bin",
+              "BenchmarkFareStatus": "historical_conditional_not_travel_date_or_availability",
+              "ArrivalDayOffset": null,
+              "BenchmarkHistoricalScheduleOnly": null
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "G1591",
+            "data": {
+              "TrainID": "G1591",
+              "TrainType": "高铁",
+              "From": "北京西",
+              "To": "西安北",
+              "BeginTime": "09:40",
+              "EndTime": "15:32",
+              "Duration": 5.87,
+              "Cost": null,
+              "BenchmarkHistoricalCost": 618.0,
+              "BenchmarkFareDate": "2026-11-16",
+              "BenchmarkFareSeat": "O",
+              "BenchmarkFareSource": "12306_official_published_reference",
+              "BenchmarkFareEvidenceSHA256": "59ad6a3f4351c83035f26ebe1c34b4d04785cfb25106e97cebba6792a9df95b8",
+              "BenchmarkFareEvidencePath": "benchmark12_evidence/12306/59ad6a3f4351c83035f26ebe1c34b4d04785cfb25106e97cebba6792a9df95b8/response.bin",
+              "BenchmarkFareStatus": "historical_conditional_not_travel_date_or_availability",
+              "ArrivalDayOffset": null,
+              "BenchmarkHistoricalScheduleOnly": null
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "G365",
+            "data": {
+              "TrainID": "G365",
+              "TrainType": "高铁",
+              "From": "北京西",
+              "To": "西安北",
+              "BeginTime": "09:55",
+              "EndTime": "14:05",
+              "Duration": 4.17,
+              "Cost": null,
+              "BenchmarkHistoricalCost": 618.0,
+              "BenchmarkFareDate": "2026-11-16",
+              "BenchmarkFareSeat": "O",
+              "BenchmarkFareSource": "12306_official_published_reference",
+              "BenchmarkFareEvidenceSHA256": "59ad6a3f4351c83035f26ebe1c34b4d04785cfb25106e97cebba6792a9df95b8",
+              "BenchmarkFareEvidencePath": "benchmark12_evidence/12306/59ad6a3f4351c83035f26ebe1c34b4d04785cfb25106e97cebba6792a9df95b8/response.bin",
+              "BenchmarkFareStatus": "historical_conditional_not_travel_date_or_availability",
+              "ArrivalDayOffset": null,
+              "BenchmarkHistoricalScheduleOnly": null
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+              "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          }
+        ],
+        "other_references": [
+          {
+            "mode": "train",
+            "name": "G651",
+            "from": "北京丰台",
+            "to": "西安北",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "G321",
+            "from": "北京西",
+            "to": "西安北",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "K507",
+            "from": "北京西",
+            "to": "西安东",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "G3931",
+            "from": "北京西",
+            "to": "西安北",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "G351",
+            "from": "北京西",
+            "to": "西安北",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "G2455",
+            "from": "北京北",
+            "to": "西安北",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "G357",
+            "from": "北京西",
+            "to": "西安北",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "G655",
+            "from": "北京西",
+            "to": "西安",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "G969",
+            "from": "北京西",
+            "to": "西安北",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "G1307",
+            "from": "北京丰台",
+            "to": "西安北",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "G1591",
+            "from": "北京西",
+            "to": "西安北",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "G365",
+            "from": "北京西",
+            "to": "西安北",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          }
+        ],
+        "errors": [],
+        "current_availability": "unknown"
+      }
+    ],
+    "return": [
+      {
+        "origin": "西安",
+        "destination": "北京",
+        "requested_date": "2026-11-30",
+        "status": "evidence_found",
+        "counts": {
+          "snapshot_records": 36,
+          "dated_observations": 0,
+          "conditional_records": 53,
+          "other_references": 53,
+          "snapshot_records_before_restrictions": 39
+        },
+        "records": [
+          {
+            "id": "西安:北京:train:0:G652",
+            "mode": "train",
+            "service": "G652",
+            "train_type": "高铁",
+            "from": "西安北",
+            "to": "北京西",
+            "departure": "07:07",
+            "arrival": "12:13",
+            "source_duration_hours": 5.1,
+            "duration_minutes": 306,
+            "fare": {
+              "value": 618.0,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G652",
+                "From": "西安北",
+                "To": "北京西",
+                "BeginTime": "07:07"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "西安:北京:train:1:G366",
+            "mode": "train",
+            "service": "G366",
+            "train_type": "高铁",
+            "from": "西安北",
+            "to": "北京西",
+            "departure": "09:10",
+            "arrival": "13:30",
+            "source_duration_hours": 4.33,
+            "duration_minutes": 260,
+            "fare": {
+              "value": 618.0,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G366",
+                "From": "西安北",
+                "To": "北京西",
+                "BeginTime": "09:10"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "西安:北京:train:0:Z180",
+            "mode": "train",
+            "service": "Z180",
+            "train_type": "普速",
+            "from": "西安",
+            "to": "北京西",
+            "departure": "00:27",
+            "arrival": "13:33",
+            "source_duration_hours": 13.1,
+            "duration_minutes": 786,
+            "fare": {
+              "value": 148.5,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "Z180",
+                "From": "西安",
+                "To": "北京西",
+                "BeginTime": "00:27"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "1"
+            }
+          },
+          {
+            "id": "西安:北京:train:1:D102",
+            "mode": "train",
+            "service": "D102",
+            "train_type": "高铁",
+            "from": "西安",
+            "to": "北京西",
+            "departure": "02:00",
+            "arrival": "14:31",
+            "source_duration_hours": 12.52,
+            "duration_minutes": 751,
+            "fare": {
+              "value": 370.0,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D102",
+                "From": "西安",
+                "To": "北京西",
+                "BeginTime": "02:00"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "O"
+            }
+          },
+          {
+            "id": "西安:北京:train:2:D30",
+            "mode": "train",
+            "service": "D30",
+            "train_type": "高铁",
+            "from": "西安",
+            "to": "北京西",
+            "departure": "02:06",
+            "arrival": "14:37",
+            "source_duration_hours": 12.52,
+            "duration_minutes": 751,
+            "fare": {
+              "value": 370.0,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D30",
+                "From": "西安",
+                "To": "北京西",
+                "BeginTime": "02:06"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "O"
+            }
+          },
+          {
+            "id": "西安:北京:train:3:K508",
+            "mode": "train",
+            "service": "K508",
+            "train_type": "普速",
+            "from": "西安东",
+            "to": "北京西",
+            "departure": "06:05",
+            "arrival": "21:38",
+            "source_duration_hours": 15.55,
+            "duration_minutes": 933,
+            "fare": {
+              "value": 152.5,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "K508",
+                "From": "西安东",
+                "To": "北京西",
+                "BeginTime": "06:05"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "1"
+            }
+          },
+          {
+            "id": "西安:北京:train:5:G654",
+            "mode": "train",
+            "service": "G654",
+            "train_type": "高铁",
+            "from": "西安",
+            "to": "北京西",
+            "departure": "07:47",
+            "arrival": "13:17",
+            "source_duration_hours": 5.5,
+            "duration_minutes": 330,
+            "fare": {
+              "value": 618.0,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G654",
+                "From": "西安",
+                "To": "北京西",
+                "BeginTime": "07:47"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "O"
+            }
+          },
+          {
+            "id": "西安:北京:train:6:D1044",
+            "mode": "train",
+            "service": "D1044",
+            "train_type": "高铁",
+            "from": "西安北",
+            "to": "清河",
+            "departure": "08:05",
+            "arrival": "16:17",
+            "source_duration_hours": 8.2,
+            "duration_minutes": 492,
+            "fare": {
+              "value": 489.0,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D1044",
+                "From": "西安北",
+                "To": "清河",
+                "BeginTime": "08:05"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "O"
+            }
+          },
+          {
+            "id": "西安:北京:train:8:G358",
+            "mode": "train",
+            "service": "G358",
+            "train_type": "高铁",
+            "from": "西安北",
+            "to": "北京西",
+            "departure": "10:02",
+            "arrival": "14:21",
+            "source_duration_hours": 4.32,
+            "duration_minutes": 259,
+            "fare": {
+              "value": 618.0,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G358",
+                "From": "西安北",
+                "To": "北京西",
+                "BeginTime": "10:02"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "O"
+            }
+          },
+          {
+            "id": "西安:北京:train:9:G322",
+            "mode": "train",
+            "service": "G322",
+            "train_type": "高铁",
+            "from": "西安北",
+            "to": "北京西",
+            "departure": "10:09",
+            "arrival": "14:26",
+            "source_duration_hours": 4.28,
+            "duration_minutes": 257,
+            "fare": {
+              "value": 618.0,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G322",
+                "From": "西安北",
+                "To": "北京西",
+                "BeginTime": "10:09"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "O"
+            }
+          },
+          {
+            "id": "西安:北京:train:10:G672",
+            "mode": "train",
+            "service": "G672",
+            "train_type": "高铁",
+            "from": "西安北",
+            "to": "北京西",
+            "departure": "10:20",
+            "arrival": "15:48",
+            "source_duration_hours": 5.47,
+            "duration_minutes": 328,
+            "fare": {
+              "value": 618.0,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G672",
+                "From": "西安北",
+                "To": "北京西",
+                "BeginTime": "10:20"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "O"
+            }
+          },
+          {
+            "id": "西安:北京:train:11:G686",
+            "mode": "train",
+            "service": "G686",
+            "train_type": "高铁",
+            "from": "西安北",
+            "to": "北京西",
+            "departure": "10:39",
+            "arrival": "16:19",
+            "source_duration_hours": 5.67,
+            "duration_minutes": 340,
+            "fare": {
+              "value": 618.0,
+              "unit": "CNY/person",
+              "source_status": "12306_historical_benchmark_reference",
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "historical_conditional_benchmark",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G686",
+                "From": "西安北",
+                "To": "北京西",
+                "BeginTime": "10:39"
+              }
+            },
+            "extra_evidence": {
+              "CostSource": "12306_historical_benchmark_reference",
+              "CostDate": "2026-11-16",
+              "CostSeatCode": "O"
+            }
+          }
+        ],
+        "dated_observations": [],
+        "conditional_records": [
+          {
+            "mode": "train",
+            "name": "K546",
+            "data": {
+              "TrainID": "K546",
+              "TrainType": "普速",
+              "From": "西安",
+              "To": "北京西",
+              "BeginTime": "00:05",
+              "EndTime": "16:48",
+              "Duration": 16.72,
+              "Cost": null,
+              "BenchmarkHistoricalCost": null,
+              "BenchmarkFareDate": null,
+              "BenchmarkFareSeat": null,
+              "BenchmarkFareSource": null,
+              "BenchmarkFareEvidenceSHA256": null,
+              "BenchmarkFareEvidencePath": null,
+              "BenchmarkFareStatus": null
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "Z180",
+            "data": {
+              "TrainID": "Z180",
+              "TrainType": "普速",
+              "From": "西安",
+              "To": "北京西",
+              "BeginTime": "00:27",
+              "EndTime": "13:33",
+              "Duration": 13.1,
+              "Cost": null,
+              "BenchmarkHistoricalCost": 148.5,
+              "BenchmarkFareDate": "2026-11-16",
+              "BenchmarkFareSeat": "1",
+              "BenchmarkFareSource": "12306_official_published_reference",
+              "BenchmarkFareEvidenceSHA256": "6ee516a696cbf9dc8d83677327487920b20259f62e7d1df0c78ae88891262cab",
+              "BenchmarkFareEvidencePath": "benchmark12_evidence/12306/6ee516a696cbf9dc8d83677327487920b20259f62e7d1df0c78ae88891262cab/response.bin",
+              "BenchmarkFareStatus": "historical_conditional_not_travel_date_or_availability"
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "D102",
+            "data": {
+              "TrainID": "D102",
+              "TrainType": "高铁",
+              "From": "西安",
+              "To": "北京西",
+              "BeginTime": "02:00",
+              "EndTime": "14:31",
+              "Duration": 12.52,
+              "Cost": null,
+              "BenchmarkHistoricalCost": 370.0,
+              "BenchmarkFareDate": "2026-11-16",
+              "BenchmarkFareSeat": "O",
+              "BenchmarkFareSource": "12306_official_published_reference",
+              "BenchmarkFareEvidenceSHA256": "6ee516a696cbf9dc8d83677327487920b20259f62e7d1df0c78ae88891262cab",
+              "BenchmarkFareEvidencePath": "benchmark12_evidence/12306/6ee516a696cbf9dc8d83677327487920b20259f62e7d1df0c78ae88891262cab/response.bin",
+              "BenchmarkFareStatus": "historical_conditional_not_travel_date_or_availability"
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "D30",
+            "data": {
+              "TrainID": "D30",
+              "TrainType": "高铁",
+              "From": "西安",
+              "To": "北京西",
+              "BeginTime": "02:06",
+              "EndTime": "14:37",
+              "Duration": 12.52,
+              "Cost": null,
+              "BenchmarkHistoricalCost": 370.0,
+              "BenchmarkFareDate": "2026-11-16",
+              "BenchmarkFareSeat": "O",
+              "BenchmarkFareSource": "12306_official_published_reference",
+              "BenchmarkFareEvidenceSHA256": "6ee516a696cbf9dc8d83677327487920b20259f62e7d1df0c78ae88891262cab",
+              "BenchmarkFareEvidencePath": "benchmark12_evidence/12306/6ee516a696cbf9dc8d83677327487920b20259f62e7d1df0c78ae88891262cab/response.bin",
+              "BenchmarkFareStatus": "historical_conditional_not_travel_date_or_availability"
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "K508",
+            "data": {
+              "TrainID": "K508",
+              "TrainType": "普速",
+              "From": "西安东",
+              "To": "北京西",
+              "BeginTime": "06:05",
+              "EndTime": "21:38",
+              "Duration": 15.55,
+              "Cost": null,
+              "BenchmarkHistoricalCost": 152.5,
+              "BenchmarkFareDate": "2026-11-16",
+              "BenchmarkFareSeat": "1",
+              "BenchmarkFareSource": "12306_official_published_reference",
+              "BenchmarkFareEvidenceSHA256": "6ee516a696cbf9dc8d83677327487920b20259f62e7d1df0c78ae88891262cab",
+              "BenchmarkFareEvidencePath": "benchmark12_evidence/12306/6ee516a696cbf9dc8d83677327487920b20259f62e7d1df0c78ae88891262cab/response.bin",
+              "BenchmarkFareStatus": "historical_conditional_not_travel_date_or_availability"
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "G654",
+            "data": {
+              "TrainID": "G654",
+              "TrainType": "高铁",
+              "From": "西安",
+              "To": "北京西",
+              "BeginTime": "07:47",
+              "EndTime": "13:17",
+              "Duration": 5.5,
+              "Cost": null,
+              "BenchmarkHistoricalCost": 618.0,
+              "BenchmarkFareDate": "2026-11-16",
+              "BenchmarkFareSeat": "O",
+              "BenchmarkFareSource": "12306_official_published_reference",
+              "BenchmarkFareEvidenceSHA256": "6ee516a696cbf9dc8d83677327487920b20259f62e7d1df0c78ae88891262cab",
+              "BenchmarkFareEvidencePath": "benchmark12_evidence/12306/6ee516a696cbf9dc8d83677327487920b20259f62e7d1df0c78ae88891262cab/response.bin",
+              "BenchmarkFareStatus": "historical_conditional_not_travel_date_or_availability"
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "D1044",
+            "data": {
+              "TrainID": "D1044",
+              "TrainType": "高铁",
+              "From": "西安北",
+              "To": "清河",
+              "BeginTime": "08:05",
+              "EndTime": "16:17",
+              "Duration": 8.2,
+              "Cost": null,
+              "BenchmarkHistoricalCost": 489.0,
+              "BenchmarkFareDate": "2026-11-16",
+              "BenchmarkFareSeat": "O",
+              "BenchmarkFareSource": "12306_official_published_reference",
+              "BenchmarkFareEvidenceSHA256": "6ee516a696cbf9dc8d83677327487920b20259f62e7d1df0c78ae88891262cab",
+              "BenchmarkFareEvidencePath": "benchmark12_evidence/12306/6ee516a696cbf9dc8d83677327487920b20259f62e7d1df0c78ae88891262cab/response.bin",
+              "BenchmarkFareStatus": "historical_conditional_not_travel_date_or_availability"
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "G358",
+            "data": {
+              "TrainID": "G358",
+              "TrainType": "高铁",
+              "From": "西安北",
+              "To": "北京西",
+              "BeginTime": "10:02",
+              "EndTime": "14:21",
+              "Duration": 4.32,
+              "Cost": null,
+              "BenchmarkHistoricalCost": 618.0,
+              "BenchmarkFareDate": "2026-11-16",
+              "BenchmarkFareSeat": "O",
+              "BenchmarkFareSource": "12306_official_published_reference",
+              "BenchmarkFareEvidenceSHA256": "6ee516a696cbf9dc8d83677327487920b20259f62e7d1df0c78ae88891262cab",
+              "BenchmarkFareEvidencePath": "benchmark12_evidence/12306/6ee516a696cbf9dc8d83677327487920b20259f62e7d1df0c78ae88891262cab/response.bin",
+              "BenchmarkFareStatus": "historical_conditional_not_travel_date_or_availability"
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "G322",
+            "data": {
+              "TrainID": "G322",
+              "TrainType": "高铁",
+              "From": "西安北",
+              "To": "北京西",
+              "BeginTime": "10:09",
+              "EndTime": "14:26",
+              "Duration": 4.28,
+              "Cost": null,
+              "BenchmarkHistoricalCost": 618.0,
+              "BenchmarkFareDate": "2026-11-16",
+              "BenchmarkFareSeat": "O",
+              "BenchmarkFareSource": "12306_official_published_reference",
+              "BenchmarkFareEvidenceSHA256": "6ee516a696cbf9dc8d83677327487920b20259f62e7d1df0c78ae88891262cab",
+              "BenchmarkFareEvidencePath": "benchmark12_evidence/12306/6ee516a696cbf9dc8d83677327487920b20259f62e7d1df0c78ae88891262cab/response.bin",
+              "BenchmarkFareStatus": "historical_conditional_not_travel_date_or_availability"
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "G672",
+            "data": {
+              "TrainID": "G672",
+              "TrainType": "高铁",
+              "From": "西安北",
+              "To": "北京西",
+              "BeginTime": "10:20",
+              "EndTime": "15:48",
+              "Duration": 5.47,
+              "Cost": null,
+              "BenchmarkHistoricalCost": 618.0,
+              "BenchmarkFareDate": "2026-11-16",
+              "BenchmarkFareSeat": "O",
+              "BenchmarkFareSource": "12306_official_published_reference",
+              "BenchmarkFareEvidenceSHA256": "6ee516a696cbf9dc8d83677327487920b20259f62e7d1df0c78ae88891262cab",
+              "BenchmarkFareEvidencePath": "benchmark12_evidence/12306/6ee516a696cbf9dc8d83677327487920b20259f62e7d1df0c78ae88891262cab/response.bin",
+              "BenchmarkFareStatus": "historical_conditional_not_travel_date_or_availability"
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "G686",
+            "data": {
+              "TrainID": "G686",
+              "TrainType": "高铁",
+              "From": "西安北",
+              "To": "北京西",
+              "BeginTime": "10:39",
+              "EndTime": "16:19",
+              "Duration": 5.67,
+              "Cost": null,
+              "BenchmarkHistoricalCost": 618.0,
+              "BenchmarkFareDate": "2026-11-16",
+              "BenchmarkFareSeat": "O",
+              "BenchmarkFareSource": "12306_official_published_reference",
+              "BenchmarkFareEvidenceSHA256": "6ee516a696cbf9dc8d83677327487920b20259f62e7d1df0c78ae88891262cab",
+              "BenchmarkFareEvidencePath": "benchmark12_evidence/12306/6ee516a696cbf9dc8d83677327487920b20259f62e7d1df0c78ae88891262cab/response.bin",
+              "BenchmarkFareStatus": "historical_conditional_not_travel_date_or_availability"
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          },
+          {
+            "mode": "train",
+            "name": "G658",
+            "data": {
+              "TrainID": "G658",
+              "TrainType": "高铁",
+              "From": "西安",
+              "To": "北京西",
+              "BeginTime": "10:45",
+              "EndTime": "16:42",
+              "Duration": 5.95,
+              "Cost": null,
+              "BenchmarkHistoricalCost": 618.0,
+              "BenchmarkFareDate": "2026-11-16",
+              "BenchmarkFareSeat": "O",
+              "BenchmarkFareSource": "12306_official_published_reference",
+              "BenchmarkFareEvidenceSHA256": "6ee516a696cbf9dc8d83677327487920b20259f62e7d1df0c78ae88891262cab",
+              "BenchmarkFareEvidencePath": "benchmark12_evidence/12306/6ee516a696cbf9dc8d83677327487920b20259f62e7d1df0c78ae88891262cab/response.bin",
+              "BenchmarkFareStatus": "historical_conditional_not_travel_date_or_availability"
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+              "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          }
+        ],
+        "other_references": [
+          {
+            "mode": "train",
+            "name": "K546",
+            "from": "西安",
+            "to": "北京西",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "Z180",
+            "from": "西安",
+            "to": "北京西",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "D102",
+            "from": "西安",
+            "to": "北京西",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "D30",
+            "from": "西安",
+            "to": "北京西",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "K508",
+            "from": "西安东",
+            "to": "北京西",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "G654",
+            "from": "西安",
+            "to": "北京西",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "D1044",
+            "from": "西安北",
+            "to": "清河",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "G358",
+            "from": "西安北",
+            "to": "北京西",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "G322",
+            "from": "西安北",
+            "to": "北京西",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "G672",
+            "from": "西安北",
+            "to": "北京西",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "G686",
+            "from": "西安北",
+            "to": "北京西",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          },
+          {
+            "mode": "train",
+            "name": "G658",
+            "from": "西安",
+            "to": "北京西",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          }
+        ],
+        "errors": [],
+        "current_availability": "unknown"
+      }
+    ]
+  },
+  "unapplied_fact_filters": [],
+  "verification_scope": {
+    "kind": "snapshot_reference",
+    "current_inventory": "unknown",
+    "actual_room_type_and_occupancy_verified": false,
+    "room_type_policy": "booking_note",
+    "historical_city_reference": true
+  },
+  "snapshot_id": "061688b288a1d07689165440fcbee8da345720f15ec370c7ee7b321eefac7f61"
+}

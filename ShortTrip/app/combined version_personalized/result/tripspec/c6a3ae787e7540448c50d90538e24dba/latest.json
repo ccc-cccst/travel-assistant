@@ -1,0 +1,183 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "",
+  "form": {
+    "start_city": "南京",
+    "target_city": "上海",
+    "days": 4,
+    "people_number": 2,
+    "start_date": "2026-11-27",
+    "budget": 8000,
+    "intercity_modes": [
+      "高铁"
+    ],
+    "profile": {
+      "cuisines": [
+        "本帮菜"
+      ]
+    },
+    "appointments": [
+      {
+        "name": "上海博物馆",
+        "day": 2,
+        "start_time": "15:00",
+        "duration_minutes": 60
+      }
+    ]
+  },
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "上海",
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 4,
+      "source": {
+        "type": "form",
+        "path": "days"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "start_date",
+      "label": "出发日期",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "2026-11-27",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "budget",
+      "label": "预算上限",
+      "operator": "lte",
+      "unit": "CNY/group",
+      "scope": "total_trip",
+      "strength": "hard",
+      "value": 8000,
+      "source": {
+        "type": "form",
+        "path": "budget"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "intercity_mode",
+      "label": "城际交通方式",
+      "operator": "select",
+      "unit": null,
+      "scope": "round_trip",
+      "strength": "hard",
+      "value": "高铁",
+      "source": {
+        "type": "form",
+        "path": "intercity_modes"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "cuisine",
+      "label": "菜系",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "food",
+      "strength": "soft",
+      "value": "本帮菜",
+      "source": {
+        "type": "form",
+        "path": "profile.cuisines"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "appointment",
+      "label": "已预约",
+      "operator": "include",
+      "unit": null,
+      "scope": "appointment",
+      "strength": "hard",
+      "value": {
+        "name": "上海博物馆",
+        "day": 2,
+        "start_time": "15:00",
+        "duration_minutes": 60
+      },
+      "source": {
+        "type": "form",
+        "path": "appointments[0]"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 0,
+    "elapsed_seconds": 0,
+    "usage": {},
+    "error": null,
+    "name": null
+  },
+  "model_provider": "program",
+  "request_id": "c6a3ae787e7540448c50d90538e24dba"
+}

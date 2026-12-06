@@ -1,0 +1,64 @@
+{
+  "id": "matrix_heatmap",
+  "title": "二维条件或关系矩阵",
+  "intents": [
+    "association",
+    "response",
+    "comparison",
+    "error_structure"
+  ],
+  "module": "ccfa_analysis_panels",
+  "function": "matrix_heatmap",
+  "required": [
+    "values",
+    "row_labels",
+    "col_labels"
+  ],
+  "signature": "(ax, values, row_labels, col_labels, *, cmap='viridis', vmin=None, vmax=None, center=None, annotate=False, fmt='.1f', missing_color='#EEEEEE')",
+  "why": "行列位置编码两个离散条件，连续色阶揭示交互、区块与局部异常。",
+  "avoid_when": "色阶必须按数值意义设置，不能为突出方法随意截断。",
+  "fusion_role": "接指定行列切片或排名图",
+  "adaptation_controls": [
+    "panel width and aspect ratio",
+    "final-size typography",
+    "shared entity colors",
+    "axis meaning and units",
+    "selective annotations"
+  ],
+  "terms": [
+    "热图",
+    "胜率矩阵"
+  ],
+  "source_ids": [
+    "figstudy-cvpr2025-towards-precise-scaling-laws-for-video-diffusion-transformers",
+    "figstudy-iccv2025-scendi-score-prompt-aware-diversity-evaluation-via-schur-complement-of-c",
+    "figstudy-eccv2026-pushing-the-limits-of-high-resolution-weather-forecasting-through-data-s",
+    "nmi-2026-random-noise-calibration",
+    "figstudy-icml2025-improving-multi-class-calibration-through-normalization-aware-isotonic-t",
+    "figstudy-more-iclr2026-atlas-adaptive-transfer-scaling-laws-for-multilingual-pretraining-finetunin",
+    "figstudy-more-icml2025-a-unified-approach-to-routing-and-cascading-for-llms",
+    "figstudy-more-icml2026-model-merging-scaling-laws-in-large-language-models"
+  ],
+  "study_ids": [
+    "vision-scaling-optimum-grid",
+    "vision-scendi-controlled-surface",
+    "vision-weather-variable-horizon-heatmap",
+    "nmi26-parameter-surface-with-slices",
+    "ml25-calibration-win-matrices",
+    "iclr26-atlas-transfer-matrix",
+    "icml25-routing-estimator-noise-surface",
+    "icml26-merging-order-stability"
+  ],
+  "basis": "Adaptable statistical grammar; linked source cards describe inspected designs and explicit adaptations.",
+  "data_requirements": {},
+  "horizontal_labels": false,
+  "input_types": [
+    "matrix_values"
+  ],
+  "chart_types": [
+    "heatmap"
+  ],
+  "analysis_elements": [
+    "matrix"
+  ]
+}

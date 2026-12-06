@@ -1,0 +1,52 @@
+{
+  "protocol": "integrated_planning_v1",
+  "stage": "itinerary_edit",
+  "request_id": "e8c542a5a37a4d73a0543c1eb06c50d9",
+  "request_revision": 1,
+  "state": "edit_conflict",
+  "message": "修改后的行程未通过核验。午晚餐须在餐窗内保留一小时。",
+  "reason_code": "edit_conflict",
+  "evidence": {
+    "issues": [
+      {
+        "code": "meal_window",
+        "message": "午晚餐须在餐窗内保留一小时"
+      }
+    ]
+  },
+  "diagnostic": {
+    "schema_version": "trip_error_v1",
+    "incident_id": "5718fc0139e04ceebc1c2f569b62bddd",
+    "incident_file": "result/incidents/5718fc0139e04ceebc1c2f569b62bddd.json",
+    "occurred_at": "2026-12-06T07:09:09.961885+00:00",
+    "error_code": "TRIP-RUNTIME-001",
+    "reason_code": "edit_conflict",
+    "stage": "itinerary_edit",
+    "category": "runtime",
+    "message": "修改后的行程未通过核验。午晚餐须在餐窗内保留一小时。",
+    "diagnosis_status": "undetermined",
+    "evidence": {
+      "evidence": {
+        "issues": [
+          {
+            "code": "meal_window",
+            "message": "午晚餐须在餐窗内保留一小时"
+          }
+        ]
+      }
+    },
+    "request": {
+      "id": "e8c542a5a37a4d73a0543c1eb06c50d9",
+      "trip": {},
+      "money_budget": null
+    },
+    "lesson_ids": [],
+    "signature": "26b88d983ee7a47589a8",
+    "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\ShortTrip-完整交付-20261206\\combined version_personalized\\result\\workbench_edits\\88cb968c2cac41048ae6d14c966cba6e\\run",
+    "review_status": "needs_review",
+    "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+  },
+  "error_code": "TRIP-RUNTIME-001",
+  "incident_id": "5718fc0139e04ceebc1c2f569b62bddd",
+  "lesson_ids": []
+}

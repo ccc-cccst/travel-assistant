@@ -1,0 +1,127 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "[当前位置深圳,目标位置成都,旅行人数2,旅行天数3] 总预算5750块钱，如何游玩较多景点3天？",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "深圳",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置深圳",
+        "start": 1,
+        "end": 7
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "成都",
+      "source": {
+        "type": "original_text",
+        "text": "目标位置成都",
+        "start": 8,
+        "end": 14
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "旅行人数2",
+        "start": 15,
+        "end": 20
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "旅行天数3",
+        "start": 21,
+        "end": 26
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "budget",
+      "label": "预算上限",
+      "operator": "lte",
+      "unit": "CNY/group",
+      "scope": "total_trip",
+      "strength": "hard",
+      "value": 5750,
+      "source": {
+        "type": "original_text",
+        "text": "总预算5750",
+        "start": 28,
+        "end": 35
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "attraction_count",
+      "label": "景点数量",
+      "operator": "maximize",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": true,
+      "source": {
+        "type": "original_text",
+        "text": "如何游玩较多景点3天",
+        "start": 38,
+        "end": 48
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 2.26992,
+    "usage": {
+      "prompt_tokens": 1402,
+      "completion_tokens": 223,
+      "total_tokens": 1625,
+      "prompt_cache_hit_tokens": 1152,
+      "prompt_cache_miss_tokens": 250
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "60f8ac7b066847ffaab63b9f0d1e0b76"
+}

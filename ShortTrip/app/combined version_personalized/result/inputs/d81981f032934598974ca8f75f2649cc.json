@@ -1,0 +1,199 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "当前位置杭州。我两个人想去北京玩3天，预算6000人民币，住一间大床房，坐飞机去，想去中国国家博物馆，请给我一个旅行规划。",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "杭州",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置杭州",
+        "start": 0,
+        "end": 6
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "北京",
+      "source": {
+        "type": "original_text",
+        "text": "去北京",
+        "start": 12,
+        "end": 15
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "想去北京玩3天",
+          "start": 11,
+          "end": 18
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "两个人",
+        "start": 8,
+        "end": 11
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我两个人",
+          "start": 7,
+          "end": 11
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "玩3天",
+        "start": 15,
+        "end": 18
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "想去北京玩3天",
+          "start": 11,
+          "end": 18
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "budget",
+      "label": "预算上限",
+      "operator": "lte",
+      "unit": "CNY/group",
+      "scope": "total_trip",
+      "strength": "hard",
+      "value": 6000,
+      "source": {
+        "type": "original_text",
+        "text": "预算6000人民币",
+        "start": 19,
+        "end": 28
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "room_count",
+      "label": "房间数量",
+      "operator": "eq",
+      "unit": "room",
+      "scope": "lodging",
+      "strength": "hard",
+      "value": 1,
+      "source": {
+        "type": "original_text",
+        "text": "住一间大床房",
+        "start": 29,
+        "end": 35
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "intercity_mode",
+      "label": "城际交通方式",
+      "operator": "select",
+      "unit": null,
+      "scope": "outbound",
+      "strength": "hard",
+      "value": "飞机",
+      "source": {
+        "type": "original_text",
+        "text": "坐飞机去",
+        "start": 36,
+        "end": 40
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "room_type",
+      "label": "房型意向",
+      "operator": "record",
+      "unit": null,
+      "scope": "lodging",
+      "strength": "fact",
+      "value": "大床房",
+      "source": {
+        "type": "original_text",
+        "text": "住一间大床房",
+        "start": 29,
+        "end": 35
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "attraction",
+      "label": "景点",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "中国国家博物馆",
+      "source": {
+        "type": "original_text",
+        "text": "想去中国国家博物馆",
+        "start": 41,
+        "end": 50
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.52379,
+    "usage": {
+      "prompt_tokens": 1520,
+      "completion_tokens": 331,
+      "total_tokens": 1851,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 240
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "b29cc132c4e64f7f97217e3793984784"
+}

@@ -1,0 +1,367 @@
+{
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "origin_city",
+      "value": "上海",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置上海",
+        "start": 0,
+        "end": 6
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-2",
+      "field": "destination_city",
+      "value": "杭州",
+      "source": {
+        "type": "original_text",
+        "text": "去杭州",
+        "start": 13,
+        "end": 16
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-3",
+      "field": "people",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "我和朋友",
+        "start": 7,
+        "end": 11
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-4",
+      "field": "days",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "玩三天",
+        "start": 16,
+        "end": 19
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-5",
+      "field": "intercity_mode",
+      "value": "高铁",
+      "source": {
+        "type": "original_text",
+        "text": "坐高铁往返",
+        "start": 20,
+        "end": 25
+      },
+      "strength": "hard",
+      "treatment": "required",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-6",
+      "field": "attraction",
+      "value": "西湖",
+      "source": {
+        "type": "original_text",
+        "text": "想看西湖和西溪湿地",
+        "start": 26,
+        "end": 35
+      },
+      "strength": "soft",
+      "treatment": "preference",
+      "target": null,
+      "primary": false,
+      "grounding": [
+        {
+          "status": "ambiguous",
+          "places": [
+            "西湖风景名胜区",
+            "西湖游船",
+            "西湖文化广场",
+            "西湖博物馆",
+            "杭州西湖风景名胜区-一公园",
+            "西湖外事游船",
+            "杭州西湖风景名胜区-三天竺法镜寺",
+            "杭州西湖风景名胜区-西湖幽静公园",
+            "浙江西湖美术馆",
+            "杭州西湖丝绸文化博物馆",
+            "杭州西湖风景名胜区-茅乡水情",
+            "西湖龙井茶文化景区"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "requirement-7",
+      "field": "attraction",
+      "value": "西溪湿地",
+      "source": {
+        "type": "original_text",
+        "text": "想看西湖和西溪湿地",
+        "start": 26,
+        "end": 35
+      },
+      "strength": "soft",
+      "treatment": "preference",
+      "target": null,
+      "primary": false,
+      "grounding": [
+        {
+          "status": "unconfirmed_match",
+          "places": [
+            "西溪湿地洪园"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "requirement-8",
+      "field": "experience_theme",
+      "value": "运河一带",
+      "source": {
+        "type": "original_text",
+        "text": "晚上逛逛运河一带",
+        "start": 36,
+        "end": 44
+      },
+      "strength": "soft",
+      "treatment": "preference",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    }
+  ],
+  "issues": [],
+  "hard_pins": {},
+  "candidate_id": "13ddba7a6f582b01985764c5",
+  "hard_checks": [
+    {
+      "requirement_id": "requirement-5",
+      "field": "intercity_mode",
+      "label": "往返班次类型",
+      "status": "passed",
+      "reason": null,
+      "expected": "高铁",
+      "observed": {
+        "outbound": [
+          {
+            "id": "上海:杭州:train:21:G7543",
+            "mode": "train",
+            "service": "G7543",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "杭州东站",
+            "departure": "07:04",
+            "arrival": "07:56",
+            "source_duration_hours": 0.87,
+            "duration_minutes": 52,
+            "fare": {
+              "value": 107.17,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_杭州.json",
+              "sha256": "e5064d6d0d28ec96e25b09f8183bc3af5732403856d6ec0a9e7c253d7c9efbc0",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G7543",
+                "From": "上海虹桥站",
+                "To": "杭州东站",
+                "BeginTime": "07:04"
+              }
+            },
+            "extra_evidence": {}
+          }
+        ],
+        "return": [
+          {
+            "id": "杭州:上海:train:154:G7432",
+            "mode": "train",
+            "service": "G7432",
+            "train_type": "高铁",
+            "from": "杭州南站",
+            "to": "上海虹桥站",
+            "departure": "17:55",
+            "arrival": "19:03",
+            "source_duration_hours": 1.22,
+            "duration_minutes": 73,
+            "fare": {
+              "value": 107.17,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_杭州_to_上海.json",
+              "sha256": "b2dc6aa1078dbbdd1838ddf0cce2ccac6b6aef2d0109aae078dbec32e443f91f",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G7432",
+                "From": "杭州南站",
+                "To": "上海虹桥站",
+                "BeginTime": "17:55"
+              }
+            },
+            "extra_evidence": {}
+          }
+        ]
+      },
+      "unit": null,
+      "scope": "round_trip",
+      "source": {
+        "type": "original_text",
+        "text": "坐高铁往返",
+        "start": 20,
+        "end": 25
+      }
+    }
+  ],
+  "goals": [
+    {
+      "requirement_id": "requirement-6",
+      "field": "attraction",
+      "operator": "prefer",
+      "value": "西湖",
+      "source": {
+        "type": "original_text",
+        "text": "想看西湖和西溪湿地",
+        "start": 26,
+        "end": 35
+      },
+      "status": "insufficient_evidence",
+      "reason": "ambiguous_reference",
+      "matched_places": [
+        {
+          "day": 1,
+          "name": "西湖风景名胜区",
+          "id": "attraction:hangzhou:2",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "自然风光"
+          ],
+          "start_time": "08:13",
+          "end_time": "09:13"
+        }
+      ],
+      "metric": null,
+      "direction": null,
+      "observed": null,
+      "primary": false,
+      "maximize_matches": false
+    },
+    {
+      "requirement_id": "requirement-7",
+      "field": "attraction",
+      "operator": "prefer",
+      "value": "西溪湿地",
+      "source": {
+        "type": "original_text",
+        "text": "想看西湖和西溪湿地",
+        "start": 26,
+        "end": 35
+      },
+      "status": "insufficient_evidence",
+      "reason": "ambiguous_reference",
+      "matched_places": [
+        {
+          "day": 2,
+          "name": "西溪湿地洪园",
+          "id": "attraction:hangzhou:368",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 368,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "公园"
+          ],
+          "start_time": "08:42",
+          "end_time": "11:12"
+        }
+      ],
+      "metric": null,
+      "direction": null,
+      "observed": null,
+      "primary": false,
+      "maximize_matches": false
+    },
+    {
+      "requirement_id": "requirement-8",
+      "field": "experience_theme",
+      "operator": "prefer",
+      "value": "运河一带",
+      "source": {
+        "type": "original_text",
+        "text": "晚上逛逛运河一带",
+        "start": 36,
+        "end": 44
+      },
+      "status": "matched",
+      "reason": null,
+      "matched_places": [
+        {
+          "day": 2,
+          "name": "杭州运河夜游",
+          "id": "attraction:hangzhou:68",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 68,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "人文景观"
+          ],
+          "start_time": "19:00",
+          "end_time": "20:30"
+        }
+      ],
+      "metric": null,
+      "direction": null,
+      "observed": 1,
+      "primary": false,
+      "maximize_matches": false,
+      "preferred_start": "18:00"
+    }
+  ]
+}

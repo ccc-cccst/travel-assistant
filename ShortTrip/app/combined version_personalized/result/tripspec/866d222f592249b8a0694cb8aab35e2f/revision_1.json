@@ -1,0 +1,165 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "当前位置杭州。我一个人想去南京玩3天，住一间大床房，酒店要可以看电影，请给我一个旅行规划。",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "杭州",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置杭州",
+        "start": 0,
+        "end": 6
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "original_text",
+        "text": "去南京",
+        "start": 12,
+        "end": 15
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "想去南京玩3天",
+          "start": 11,
+          "end": 18
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 1,
+      "source": {
+        "type": "original_text",
+        "text": "一个人",
+        "start": 8,
+        "end": 11
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我一个人",
+          "start": 7,
+          "end": 11
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "玩3天",
+        "start": 15,
+        "end": 18
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "想去南京玩3天",
+          "start": 11,
+          "end": 18
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "room_count",
+      "label": "房间数量",
+      "operator": "eq",
+      "unit": "room",
+      "scope": "lodging",
+      "strength": "hard",
+      "value": 1,
+      "source": {
+        "type": "original_text",
+        "text": "住一间大床房",
+        "start": 19,
+        "end": 25
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "room_type",
+      "label": "房型意向",
+      "operator": "record",
+      "unit": null,
+      "scope": "lodging",
+      "strength": "fact",
+      "value": "大床房",
+      "source": {
+        "type": "original_text",
+        "text": "住一间大床房",
+        "start": 19,
+        "end": 25
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "hotel_feature",
+      "label": "酒店设施",
+      "operator": "require",
+      "unit": null,
+      "scope": "lodging",
+      "strength": "hard",
+      "value": "可以看电影",
+      "source": {
+        "type": "original_text",
+        "text": "酒店要可以看电影",
+        "start": 26,
+        "end": 34
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.38118,
+    "usage": {
+      "prompt_tokens": 1400,
+      "completion_tokens": 257,
+      "total_tokens": 1657,
+      "prompt_cache_hit_tokens": 1152,
+      "prompt_cache_miss_tokens": 248
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "866d222f592249b8a0694cb8aab35e2f"
+}

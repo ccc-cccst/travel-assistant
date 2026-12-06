@@ -1,0 +1,196 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "我们两个人从南京出发去上海玩三天，想吃本帮菜、少走路。第二天15:00有一个固定预约，第三天晚上需要返回南京，希望行程不要太赶。",
+  "form": {
+    "start_date": "2026-11-27"
+  },
+  "items": [
+    {
+      "field": "start_date",
+      "label": "出发日期",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "2026-11-27",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "original_text",
+        "text": "从南京",
+        "start": 5,
+        "end": 8
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "从南京出发",
+          "start": 5,
+          "end": 10
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "上海",
+      "source": {
+        "type": "original_text",
+        "text": "去上海",
+        "start": 10,
+        "end": 13
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "去上海玩",
+          "start": 10,
+          "end": 14
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "两个人",
+        "start": 2,
+        "end": 5
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我们两个人",
+          "start": 0,
+          "end": 5
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "玩三天",
+        "start": 13,
+        "end": 16
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "三天",
+          "start": 14,
+          "end": 16
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "pace",
+      "label": "节奏",
+      "operator": "minimize",
+      "unit": "string",
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "walking",
+      "source": {
+        "type": "original_text",
+        "text": "少走路",
+        "start": 23,
+        "end": 26
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "pace",
+      "label": "节奏",
+      "operator": "prefer",
+      "unit": "string",
+      "scope": "local_experience",
+      "strength": "soft",
+      "value": "舒缓",
+      "source": {
+        "type": "original_text",
+        "text": "希望行程不要太赶",
+        "start": 55,
+        "end": 63
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "cuisine",
+      "label": "菜系",
+      "operator": "prefer",
+      "unit": "string",
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "本帮菜",
+      "source": {
+        "type": "original_text",
+        "text": "想吃本帮菜",
+        "start": 17,
+        "end": 22
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [
+    {
+      "code": "unverified_requirement",
+      "field": "appointment",
+      "message": "请检查已预约的来源或值。",
+      "blocking": true,
+      "id": "q1"
+    }
+  ],
+  "state": "needs_confirmation",
+  "ready": false,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 22.92407,
+    "usage": {
+      "completion_tokens": 921,
+      "prompt_tokens": 1324,
+      "total_tokens": 2245
+    },
+    "error": null,
+    "name": "qwen3.5-4b-q8"
+  },
+  "model_provider": "qwen",
+  "request_id": "0f64cc9d9c21443d828a1a2aaab7f238"
+}

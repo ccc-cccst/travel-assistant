@@ -1,0 +1,137 @@
+{
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "origin_city",
+      "value": "广州",
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-2",
+      "field": "destination_city",
+      "value": "深圳",
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-3",
+      "field": "days",
+      "value": 2,
+      "source": {
+        "type": "form",
+        "path": "days"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-4",
+      "field": "people",
+      "value": 2,
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-5",
+      "field": "start_date",
+      "value": "2026-11-22",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-6",
+      "field": "hotel",
+      "value": "深圳大梅沙京基洲际度假酒店",
+      "source": {
+        "type": "original_text",
+        "text": "住深圳大梅沙京基洲际度假酒店",
+        "start": 22,
+        "end": 36
+      },
+      "strength": "hard",
+      "treatment": "required",
+      "target": null,
+      "primary": false,
+      "grounding": [
+        {
+          "status": "found",
+          "places": [
+            "深圳大梅沙京基洲际度假酒店"
+          ]
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "hard_pins": {
+    "requirement-6": {
+      "id": "accommodation:shenzhen:106",
+      "name": "深圳大梅沙京基洲际度假酒店"
+    }
+  },
+  "candidate_id": "1e5cff76a048d0d78a8c16e0",
+  "hard_checks": [
+    {
+      "requirement_id": "requirement-6",
+      "field": "hotel",
+      "label": "指定酒店实体",
+      "status": "passed",
+      "reason": null,
+      "expected": "深圳大梅沙京基洲际度假酒店",
+      "observed": {
+        "requested_place": {
+          "id": "accommodation:shenzhen:106",
+          "name": "深圳大梅沙京基洲际度假酒店"
+        },
+        "overnight_places": [
+          {
+            "day": 1,
+            "id": "accommodation:shenzhen:106",
+            "name": "深圳大梅沙京基洲际度假酒店"
+          }
+        ]
+      },
+      "unit": null,
+      "scope": "lodging",
+      "source": {
+        "type": "original_text",
+        "text": "住深圳大梅沙京基洲际度假酒店",
+        "start": 22,
+        "end": 36
+      }
+    }
+  ],
+  "goals": []
+}

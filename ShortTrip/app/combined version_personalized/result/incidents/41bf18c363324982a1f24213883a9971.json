@@ -1,0 +1,35 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "41bf18c363324982a1f24213883a9971",
+  "incident_file": "result/incidents/41bf18c363324982a1f24213883a9971.json",
+  "occurred_at": "2026-11-20T09:40:48.870014+00:00",
+  "error_code": "TRIP-CITY-001",
+  "reason_code": "planning_city_frozen",
+  "stage": "planning_scope",
+  "category": "product_scope",
+  "message": "西安暂不开放行程规划，请选择当前开放的城市。",
+  "diagnosis_status": "confirmed",
+  "evidence": {
+    "evidence": {
+      "frozen_city_fields": {
+        "origin_city": "西安"
+      }
+    }
+  },
+  "request": {
+    "id": "5932efca16884db7",
+    "trip": {
+      "origin_city": "西安",
+      "destination_city": "上海",
+      "days": 2,
+      "people": 2,
+      "start_date": null
+    },
+    "money_budget": null
+  },
+  "lesson_ids": [],
+  "signature": "ac9021b255fa3193ed46",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\api_errors\\455c33f7c35045ee87145edbd12a5b65",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

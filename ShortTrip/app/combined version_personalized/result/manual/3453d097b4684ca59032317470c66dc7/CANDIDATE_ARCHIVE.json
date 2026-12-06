@@ -1,0 +1,82 @@
+{
+  "schema_version": "sketch_trial_v1",
+  "state": "search_timeout",
+  "snapshot_id": "1147f1918de8383f191676f28a3effbb6d3d6de98f7e17025e9cad898d23b71f",
+  "message": "本轮试排没有得到通过核验的候选。",
+  "stop_reason": "deadline",
+  "archive": [],
+  "checked": [],
+  "diagnostics": [
+    {
+      "sketch_id": "d4928af0474bb26d2b13cabd",
+      "source": "program",
+      "supplemented_for_pace": false,
+      "slice_seconds": 1.2932,
+      "metrics": {
+        "seconds": 1.3406335999998191,
+        "route_calls": 55,
+        "attempts": 0,
+        "candidates": 0,
+        "budget_exhausted": true
+      },
+      "reasons": {},
+      "meal_rejections": {},
+      "first_meal_failure": null
+    },
+    {
+      "sketch_id": "da68c7a246aabb01b1e7e4df",
+      "source": "program",
+      "supplemented_for_pace": false,
+      "slice_seconds": 1.277,
+      "metrics": {
+        "seconds": 1.3073678000000655,
+        "route_calls": 76,
+        "attempts": 0,
+        "candidates": 0,
+        "budget_exhausted": true
+      },
+      "reasons": {},
+      "meal_rejections": {},
+      "first_meal_failure": null
+    },
+    {
+      "sketch_id": "603c98aa56c37abfbae63e48",
+      "source": "model",
+      "supplemented_for_pace": false,
+      "slice_seconds": 1.2613,
+      "metrics": {
+        "seconds": 1.2617445999994743,
+        "route_calls": 147,
+        "attempts": 0,
+        "candidates": 0,
+        "budget_exhausted": true
+      },
+      "reasons": {},
+      "meal_rejections": {},
+      "first_meal_failure": null
+    },
+    {
+      "sketch_id": null,
+      "source": "fallback",
+      "supplemented_for_pace": false,
+      "slice_seconds": 1.2596,
+      "metrics": {
+        "seconds": 1.2920408999998472,
+        "route_calls": 140,
+        "attempts": 0,
+        "candidates": 0,
+        "budget_exhausted": true
+      },
+      "reasons": {},
+      "meal_rejections": {},
+      "first_meal_failure": null
+    }
+  ],
+  "first_verified_seconds": null,
+  "planning_seconds": 23.533420200000364,
+  "preparation_seconds": 18.327038500000526,
+  "search_seconds": 5.206381699999838,
+  "verification_seconds": 0,
+  "route_calls": 418,
+  "model_calls": 0
+}

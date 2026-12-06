@@ -1,0 +1,1245 @@
+{
+  "recommended_id": "13ddba7a6f582b01985764c5",
+  "alternatives": [
+    {
+      "id": "9e3c3690d3e275f566dd5db8",
+      "delta_from_recommended": {
+        "total_cost_cny": -298.69,
+        "city_transit_minutes": -16,
+        "access_walk_minutes": 0,
+        "visit_minutes": -210
+      },
+      "improvements": [
+        "total_cost_cny",
+        "city_transit_minutes"
+      ],
+      "matched_named_goal_delta": 0
+    },
+    {
+      "id": "ae8a25fefce6b50cba14f962",
+      "delta_from_recommended": {
+        "total_cost_cny": -238.8,
+        "city_transit_minutes": -21,
+        "access_walk_minutes": 5,
+        "visit_minutes": -270
+      },
+      "improvements": [
+        "total_cost_cny",
+        "city_transit_minutes"
+      ],
+      "matched_named_goal_delta": 0
+    }
+  ],
+  "candidates": [
+    {
+      "id": "13ddba7a6f582b01985764c5",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "name": "上海虹桥站 → 杭州东站",
+              "kind": "train",
+              "service": "G7543",
+              "time": "07:04–07:56",
+              "incoming_minutes": 0,
+              "incoming_modes": [],
+              "group_cost_cny": 214.34
+            },
+            {
+              "name": "西湖风景名胜区",
+              "kind": "attraction",
+              "incoming_minutes": 17,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 60,
+              "tags": [
+                "自然风光"
+              ],
+              "location": {
+                "lat": 30.228932,
+                "lon": 120.12792,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                1.0,
+                2.0
+              ],
+              "opening_windows": [
+                [
+                  0,
+                  1440
+                ]
+              ]
+            },
+            {
+              "name": "江南茶语庭院餐厅(九溪店)",
+              "kind": "lunch",
+              "incoming_minutes": 3,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 160.0,
+              "stay_minutes": 60,
+              "tags": [
+                "农家菜"
+              ],
+              "location": {
+                "lat": 30.2127686,
+                "lon": 120.1178893,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "钱江白条",
+                "龙井遇上虾",
+                "竹林鸡汤"
+              ],
+              "opening_windows": [
+                [
+                  600,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "九溪烟树",
+              "kind": "attraction",
+              "incoming_minutes": 0,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 60,
+              "tags": [
+                "自然风光"
+              ],
+              "location": {
+                "lat": 30.209072,
+                "lon": 120.119682,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                0.5,
+                1.0
+              ],
+              "opening_windows": [
+                [
+                  0,
+                  1440
+                ]
+              ]
+            },
+            {
+              "name": "兰桂坊·花园餐厅(西湖店)",
+              "kind": "dinner",
+              "incoming_minutes": 2,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 180.0,
+              "stay_minutes": 60,
+              "tags": [
+                "江浙菜"
+              ],
+              "location": {
+                "lat": 30.217308,
+                "lon": 120.1344272,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "糖醋里脊好经典",
+                "招牌桂花核桃羹",
+                "金蒜瓦罐鱼"
+              ],
+              "opening_windows": [
+                [
+                  660,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "白也民宿(西湖店)",
+              "kind": "accommodation",
+              "rooms": 1,
+              "estimated_rooms": true,
+              "incoming_minutes": 0,
+              "incoming_modes": [
+                "walk"
+              ],
+              "group_cost_cny": 149.0,
+              "tags": [
+                "影音房"
+              ],
+              "location": {
+                "lat": 30.217535,
+                "lon": 120.134875,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 120,
+          "transit_minutes": 22,
+          "group_cost_cny": 784.08
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "name": "西溪湿地洪园",
+              "kind": "attraction",
+              "incoming_minutes": 12,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 150,
+              "tags": [
+                "公园"
+              ],
+              "location": {
+                "lat": 30.255876,
+                "lon": 120.059675,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                2.5,
+                4.0
+              ],
+              "opening_windows": [
+                [
+                  510,
+                  1050
+                ]
+              ]
+            },
+            {
+              "name": "知竹(天竺路店)",
+              "kind": "lunch",
+              "incoming_minutes": 7,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 116.0,
+              "stay_minutes": 60,
+              "tags": [
+                "素食"
+              ],
+              "location": {
+                "lat": 30.2390497,
+                "lon": 120.106048,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "知味拌面",
+                "牛肝菌面",
+                "山菇手擀面"
+              ],
+              "opening_windows": [
+                [
+                  420,
+                  1200
+                ]
+              ]
+            },
+            {
+              "name": "弄堂里(西湖龙井店)",
+              "kind": "dinner",
+              "incoming_minutes": 2,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 152.0,
+              "stay_minutes": 60,
+              "tags": [
+                "江浙菜"
+              ],
+              "location": {
+                "lat": 30.2391407,
+                "lon": 120.1238907,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [],
+              "opening_windows": [
+                [
+                  630,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "杭州运河夜游",
+              "kind": "attraction",
+              "incoming_minutes": 9,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 238.0,
+              "stay_minutes": 90,
+              "requested_period": "晚间游览",
+              "tags": [
+                "人文景观"
+              ],
+              "location": {
+                "lat": 30.279528,
+                "lon": 120.168653,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                1.5,
+                3.0
+              ],
+              "opening_windows": [
+                [
+                  1140,
+                  1270
+                ]
+              ]
+            },
+            {
+              "name": "白也民宿(西湖店)",
+              "kind": "accommodation",
+              "rooms": 1,
+              "estimated_rooms": true,
+              "incoming_minutes": 11,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 149.0,
+              "tags": [
+                "影音房"
+              ],
+              "location": {
+                "lat": 30.217535,
+                "lon": 120.134875,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 240,
+          "transit_minutes": 41,
+          "group_cost_cny": 779.47
+        },
+        {
+          "day": 3,
+          "activities": [
+            {
+              "name": "京杭大运河杭州景区",
+              "kind": "attraction",
+              "incoming_minutes": 11,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 238.0,
+              "stay_minutes": 120,
+              "tags": [
+                "文化旅游区"
+              ],
+              "location": {
+                "lat": 30.280038,
+                "lon": 120.168853,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                2.0,
+                3.0
+              ],
+              "opening_windows": [
+                [
+                  540,
+                  1220
+                ]
+              ]
+            },
+            {
+              "name": "Burger LAB 汉堡实验室(中山中路店)",
+              "kind": "lunch",
+              "incoming_minutes": 3,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 114.0,
+              "stay_minutes": 60,
+              "tags": [
+                "创意菜"
+              ],
+              "location": {
+                "lat": 30.2562682,
+                "lon": 120.1698681,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "青咖喱菠萝烤鸡汉堡",
+                "原切牛排热带汉堡",
+                "日式炙烧蟹肉芝士汉堡"
+              ],
+              "opening_windows": [
+                [
+                  690,
+                  1320
+                ]
+              ]
+            },
+            {
+              "name": "清河坊街",
+              "kind": "attraction",
+              "incoming_minutes": 1,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 60,
+              "tags": [
+                "商业街区"
+              ],
+              "location": {
+                "lat": 30.245629,
+                "lon": 120.175778,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                1.0,
+                2.5
+              ],
+              "opening_windows": [
+                [
+                  0,
+                  1440
+                ]
+              ]
+            },
+            {
+              "name": "杭州南站 → 上海虹桥站",
+              "kind": "train",
+              "service": "G7432",
+              "time": "17:55–19:03",
+              "incoming_minutes": 20,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 214.34
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 180,
+          "transit_minutes": 35,
+          "group_cost_cny": 680.36
+        }
+      ],
+      "city": "杭州",
+      "guide_version": 1,
+      "metrics": {
+        "total_cost_cny": 2243.91,
+        "city_transit_minutes": 98,
+        "access_walk_minutes": 0,
+        "visit_minutes": 540,
+        "cost_breakdown_cny": {
+          "intercity": 428.68,
+          "admission": 476.0,
+          "meals": 722.0,
+          "lodging": 298.0,
+          "city_transit": 319.23
+        },
+        "longest_transfer_minutes": 20
+      },
+      "goals": [
+        {
+          "field": "attraction",
+          "operator": "prefer",
+          "value": "西湖",
+          "status": "insufficient_evidence",
+          "reason": "ambiguous_reference",
+          "primary": false,
+          "preferred_start": null,
+          "full_visit_days": null,
+          "matched_count": null
+        },
+        {
+          "field": "attraction",
+          "operator": "prefer",
+          "value": "西溪湿地",
+          "status": "insufficient_evidence",
+          "reason": "ambiguous_reference",
+          "primary": false,
+          "preferred_start": null,
+          "full_visit_days": null,
+          "matched_count": null
+        },
+        {
+          "field": "experience_theme",
+          "operator": "prefer",
+          "value": "运河一带",
+          "status": "matched",
+          "reason": null,
+          "primary": false,
+          "preferred_start": "18:00",
+          "full_visit_days": null,
+          "matched_count": null
+        }
+      ],
+      "delivery_status": "complete",
+      "room_notes": [],
+      "pending": [
+        "current_ticket_and_room_availability",
+        "date_specific_prices_and_opening",
+        "inside_attraction_walking",
+        "actual_room_type_and_occupancy"
+      ],
+      "budget_checks": []
+    },
+    {
+      "id": "9e3c3690d3e275f566dd5db8",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "name": "上海虹桥站 → 杭州东站",
+              "kind": "train",
+              "service": "G7543",
+              "time": "07:04–07:56",
+              "incoming_minutes": 0,
+              "incoming_modes": [],
+              "group_cost_cny": 214.34
+            },
+            {
+              "name": "西湖风景名胜区",
+              "kind": "attraction",
+              "incoming_minutes": 17,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 60,
+              "tags": [
+                "自然风光"
+              ],
+              "location": {
+                "lat": 30.228932,
+                "lon": 120.12792,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                1.0,
+                2.0
+              ],
+              "opening_windows": [
+                [
+                  0,
+                  1440
+                ]
+              ]
+            },
+            {
+              "name": "江南茶语庭院餐厅(九溪店)",
+              "kind": "lunch",
+              "incoming_minutes": 3,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 160.0,
+              "stay_minutes": 60,
+              "tags": [
+                "农家菜"
+              ],
+              "location": {
+                "lat": 30.2127686,
+                "lon": 120.1178893,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "钱江白条",
+                "龙井遇上虾",
+                "竹林鸡汤"
+              ],
+              "opening_windows": [
+                [
+                  600,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "兰桂坊·花园餐厅(西湖店)",
+              "kind": "dinner",
+              "incoming_minutes": 2,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 180.0,
+              "stay_minutes": 60,
+              "tags": [
+                "江浙菜"
+              ],
+              "location": {
+                "lat": 30.217308,
+                "lon": 120.1344272,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "糖醋里脊好经典",
+                "招牌桂花核桃羹",
+                "金蒜瓦罐鱼"
+              ],
+              "opening_windows": [
+                [
+                  660,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "白也民宿(西湖店)",
+              "kind": "accommodation",
+              "rooms": 1,
+              "estimated_rooms": true,
+              "incoming_minutes": 0,
+              "incoming_modes": [
+                "walk"
+              ],
+              "group_cost_cny": 149.0,
+              "tags": [
+                "影音房"
+              ],
+              "location": {
+                "lat": 30.217535,
+                "lon": 120.134875,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 60,
+          "transit_minutes": 22,
+          "group_cost_cny": 773.08
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "name": "西溪湿地洪园",
+              "kind": "attraction",
+              "incoming_minutes": 12,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 150,
+              "tags": [
+                "公园"
+              ],
+              "location": {
+                "lat": 30.255876,
+                "lon": 120.059675,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                2.5,
+                4.0
+              ],
+              "opening_windows": [
+                [
+                  510,
+                  1050
+                ]
+              ]
+            },
+            {
+              "name": "知竹(天竺路店)",
+              "kind": "lunch",
+              "incoming_minutes": 7,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 116.0,
+              "stay_minutes": 60,
+              "tags": [
+                "素食"
+              ],
+              "location": {
+                "lat": 30.2390497,
+                "lon": 120.106048,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "知味拌面",
+                "牛肝菌面",
+                "山菇手擀面"
+              ],
+              "opening_windows": [
+                [
+                  420,
+                  1200
+                ]
+              ]
+            },
+            {
+              "name": "弄堂里(西湖龙井店)",
+              "kind": "dinner",
+              "incoming_minutes": 2,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 152.0,
+              "stay_minutes": 60,
+              "tags": [
+                "江浙菜"
+              ],
+              "location": {
+                "lat": 30.2391407,
+                "lon": 120.1238907,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [],
+              "opening_windows": [
+                [
+                  630,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "白也民宿(西湖店)",
+              "kind": "accommodation",
+              "rooms": 1,
+              "estimated_rooms": true,
+              "incoming_minutes": 3,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 149.0,
+              "tags": [
+                "影音房"
+              ],
+              "location": {
+                "lat": 30.217535,
+                "lon": 120.134875,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 150,
+          "transit_minutes": 24,
+          "group_cost_cny": 497.57
+        },
+        {
+          "day": 3,
+          "activities": [
+            {
+              "name": "京杭大运河杭州景区",
+              "kind": "attraction",
+              "incoming_minutes": 11,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 238.0,
+              "stay_minutes": 120,
+              "tags": [
+                "文化旅游区"
+              ],
+              "location": {
+                "lat": 30.280038,
+                "lon": 120.168853,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                2.0,
+                3.0
+              ],
+              "opening_windows": [
+                [
+                  540,
+                  1220
+                ]
+              ]
+            },
+            {
+              "name": "Burger LAB 汉堡实验室(中山中路店)",
+              "kind": "lunch",
+              "incoming_minutes": 3,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 114.0,
+              "stay_minutes": 60,
+              "tags": [
+                "创意菜"
+              ],
+              "location": {
+                "lat": 30.2562682,
+                "lon": 120.1698681,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "青咖喱菠萝烤鸡汉堡",
+                "原切牛排热带汉堡",
+                "日式炙烧蟹肉芝士汉堡"
+              ],
+              "opening_windows": [
+                [
+                  690,
+                  1320
+                ]
+              ]
+            },
+            {
+              "name": "杭州南站 → 上海虹桥站",
+              "kind": "train",
+              "service": "G7432",
+              "time": "17:55–19:03",
+              "incoming_minutes": 22,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 214.34
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 120,
+          "transit_minutes": 36,
+          "group_cost_cny": 674.57
+        }
+      ],
+      "city": "杭州",
+      "guide_version": 1,
+      "metrics": {
+        "total_cost_cny": 1945.22,
+        "city_transit_minutes": 82,
+        "access_walk_minutes": 0,
+        "visit_minutes": 330,
+        "cost_breakdown_cny": {
+          "intercity": 428.68,
+          "admission": 238.0,
+          "meals": 722.0,
+          "lodging": 298.0,
+          "city_transit": 258.54
+        },
+        "longest_transfer_minutes": 22
+      },
+      "goals": [
+        {
+          "field": "attraction",
+          "operator": "prefer",
+          "value": "西湖",
+          "status": "insufficient_evidence",
+          "reason": "ambiguous_reference",
+          "primary": false,
+          "preferred_start": null,
+          "full_visit_days": null,
+          "matched_count": null
+        },
+        {
+          "field": "attraction",
+          "operator": "prefer",
+          "value": "西溪湿地",
+          "status": "insufficient_evidence",
+          "reason": "ambiguous_reference",
+          "primary": false,
+          "preferred_start": null,
+          "full_visit_days": null,
+          "matched_count": null
+        },
+        {
+          "field": "experience_theme",
+          "operator": "prefer",
+          "value": "运河一带",
+          "status": "unmet",
+          "reason": "matching_places_not_scheduled",
+          "primary": false,
+          "preferred_start": "18:00",
+          "full_visit_days": null,
+          "matched_count": null
+        }
+      ],
+      "delivery_status": "complete",
+      "room_notes": [],
+      "pending": [
+        "current_ticket_and_room_availability",
+        "date_specific_prices_and_opening",
+        "inside_attraction_walking",
+        "actual_room_type_and_occupancy"
+      ],
+      "budget_checks": []
+    },
+    {
+      "id": "ae8a25fefce6b50cba14f962",
+      "source": "nearby_regions",
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "name": "上海虹桥站 → 杭州东站",
+              "kind": "train",
+              "service": "G7543",
+              "time": "07:04–07:56",
+              "incoming_minutes": 0,
+              "incoming_modes": [],
+              "group_cost_cny": 214.34
+            },
+            {
+              "name": "西湖风景名胜区",
+              "kind": "attraction",
+              "incoming_minutes": 17,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 60,
+              "tags": [
+                "自然风光"
+              ],
+              "location": {
+                "lat": 30.228932,
+                "lon": 120.12792,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                1.0,
+                2.0
+              ],
+              "opening_windows": [
+                [
+                  0,
+                  1440
+                ]
+              ]
+            },
+            {
+              "name": "绿茶餐厅(龙井路店)",
+              "kind": "lunch",
+              "incoming_minutes": 0,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 208.0,
+              "stay_minutes": 60,
+              "tags": [
+                "江浙菜"
+              ],
+              "location": {
+                "lat": 30.232158,
+                "lon": 120.123977,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "面包诱惑",
+                "鱼头诱惑",
+                "绿茶烤肉"
+              ],
+              "opening_windows": [
+                [
+                  630,
+                  1290
+                ]
+              ]
+            },
+            {
+              "name": "弄堂里(西湖龙井店)",
+              "kind": "dinner",
+              "incoming_minutes": 1,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 152.0,
+              "stay_minutes": 60,
+              "tags": [
+                "江浙菜"
+              ],
+              "location": {
+                "lat": 30.2391407,
+                "lon": 120.1238907,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [],
+              "opening_windows": [
+                [
+                  630,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "杭州林涧居民宿(浙大玉泉店)",
+              "kind": "accommodation",
+              "rooms": 1,
+              "estimated_rooms": true,
+              "incoming_minutes": 3,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 199.0,
+              "tags": [
+                "管家服务"
+              ],
+              "location": {
+                "lat": 30.258488,
+                "lon": 120.118073,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 60,
+          "transit_minutes": 21,
+          "group_cost_cny": 854.72
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "name": "西溪湿地洪园",
+              "kind": "attraction",
+              "incoming_minutes": 8,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 150,
+              "tags": [
+                "公园"
+              ],
+              "location": {
+                "lat": 30.255876,
+                "lon": 120.059675,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                2.5,
+                4.0
+              ],
+              "opening_windows": [
+                [
+                  510,
+                  1050
+                ]
+              ]
+            },
+            {
+              "name": "COMMUNE幻师(西溪印象城店)",
+              "kind": "lunch",
+              "incoming_minutes": 1,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 210.0,
+              "stay_minutes": 60,
+              "tags": [
+                "西餐"
+              ],
+              "location": {
+                "lat": 30.2480043,
+                "lon": 120.0519365,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "红咖喱大虾意面",
+                "黑松露风干火腿披萨",
+                "加州蹦蹦虾"
+              ],
+              "opening_windows": [
+                [
+                  660,
+                  1620
+                ]
+              ]
+            },
+            {
+              "name": "集渔·泰式海鲜火锅(西溪印象城二期店)",
+              "kind": "dinner",
+              "incoming_minutes": 5,
+              "incoming_modes": [
+                "walk"
+              ],
+              "group_cost_cny": 242.0,
+              "stay_minutes": 60,
+              "tags": [
+                "火锅"
+              ],
+              "location": {
+                "lat": 30.246704,
+                "lon": 120.047523,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [],
+              "opening_windows": [
+                [
+                  630,
+                  1290
+                ]
+              ]
+            },
+            {
+              "name": "杭州林涧居民宿(浙大玉泉店)",
+              "kind": "accommodation",
+              "rooms": 1,
+              "estimated_rooms": true,
+              "incoming_minutes": 10,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 199.0,
+              "tags": [
+                "管家服务"
+              ],
+              "location": {
+                "lat": 30.258488,
+                "lon": 120.118073,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 150,
+          "transit_minutes": 24,
+          "group_cost_cny": 715.3
+        },
+        {
+          "day": 3,
+          "activities": [
+            {
+              "name": "杭州西湖风景名胜区-三天竺法镜寺",
+              "kind": "attraction",
+              "incoming_minutes": 2,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 60,
+              "tags": [
+                "文化旅游区"
+              ],
+              "location": {
+                "lat": 30.243037,
+                "lon": 120.111571,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                0.5,
+                1.0
+              ],
+              "opening_windows": [
+                [
+                  420,
+                  1020
+                ]
+              ]
+            },
+            {
+              "name": "知竹(天竺路店)",
+              "kind": "lunch",
+              "incoming_minutes": 1,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 116.0,
+              "stay_minutes": 60,
+              "tags": [
+                "素食"
+              ],
+              "location": {
+                "lat": 30.2390497,
+                "lon": 120.106048,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "知味拌面",
+                "牛肝菌面",
+                "山菇手擀面"
+              ],
+              "opening_windows": [
+                [
+                  420,
+                  1200
+                ]
+              ]
+            },
+            {
+              "name": "杭州南站 → 上海虹桥站",
+              "kind": "train",
+              "service": "G7432",
+              "time": "17:55–19:03",
+              "incoming_minutes": 29,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 214.34
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 60,
+          "transit_minutes": 32,
+          "group_cost_cny": 435.09
+        }
+      ],
+      "city": "杭州",
+      "guide_version": 1,
+      "metrics": {
+        "total_cost_cny": 2005.11,
+        "city_transit_minutes": 77,
+        "access_walk_minutes": 5,
+        "visit_minutes": 270,
+        "cost_breakdown_cny": {
+          "intercity": 428.68,
+          "admission": 0.0,
+          "meals": 928.0,
+          "lodging": 398.0,
+          "city_transit": 250.43
+        },
+        "longest_transfer_minutes": 29
+      },
+      "goals": [
+        {
+          "field": "attraction",
+          "operator": "prefer",
+          "value": "西湖",
+          "status": "insufficient_evidence",
+          "reason": "ambiguous_reference",
+          "primary": false,
+          "preferred_start": null,
+          "full_visit_days": null,
+          "matched_count": null
+        },
+        {
+          "field": "attraction",
+          "operator": "prefer",
+          "value": "西溪湿地",
+          "status": "insufficient_evidence",
+          "reason": "ambiguous_reference",
+          "primary": false,
+          "preferred_start": null,
+          "full_visit_days": null,
+          "matched_count": null
+        },
+        {
+          "field": "experience_theme",
+          "operator": "prefer",
+          "value": "运河一带",
+          "status": "unmet",
+          "reason": "matching_places_not_scheduled",
+          "primary": false,
+          "preferred_start": "18:00",
+          "full_visit_days": null,
+          "matched_count": null
+        }
+      ],
+      "delivery_status": "complete",
+      "room_notes": [],
+      "pending": [
+        "current_ticket_and_room_availability",
+        "date_specific_prices_and_opening",
+        "inside_attraction_walking",
+        "actual_room_type_and_occupancy"
+      ],
+      "budget_checks": []
+    }
+  ],
+  "verified_count": 15
+}

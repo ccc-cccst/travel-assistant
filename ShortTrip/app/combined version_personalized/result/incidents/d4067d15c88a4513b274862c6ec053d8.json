@@ -1,0 +1,45 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "d4067d15c88a4513b274862c6ec053d8",
+  "incident_file": "result/incidents/d4067d15c88a4513b274862c6ec053d8.json",
+  "occurred_at": "2026-11-21T06:28:38.165007+00:00",
+  "error_code": "TRIP-INPUT-006",
+  "reason_code": "planning_constraint_unsupported",
+  "stage": "input",
+  "category": "product_scope",
+  "message": "当前规划器无法核验以下要求。",
+  "diagnosis_status": "confirmed",
+  "evidence": {
+    "evidence": {
+      "unsupported_requirements": [
+        {
+          "field": "arrival_time",
+          "label": "抵达时段",
+          "operator": "eq",
+          "unit": null,
+          "scope": "outbound",
+          "strength": "fact",
+          "value": "晚上",
+          "source": {
+            "type": "original_text",
+            "text": "晚上从杭州出发去苏州",
+            "start": 34,
+            "end": 44
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        }
+      ]
+    }
+  },
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [],
+  "signature": "5d125faa5e2abae4ed20",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P037_open_requirements\\live_01\\human_36",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

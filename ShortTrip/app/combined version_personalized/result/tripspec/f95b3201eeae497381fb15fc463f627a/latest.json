@@ -1,0 +1,131 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "当前位置武汉。我和朋友两个人想去杭州玩3天，想去公园散步，请给我们一个旅行规划。",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "武汉",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置武汉",
+        "start": 0,
+        "end": 6
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "杭州",
+      "source": {
+        "type": "original_text",
+        "text": "去杭州",
+        "start": 15,
+        "end": 18
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "想去杭州玩3天",
+          "start": 14,
+          "end": 21
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "两个人",
+        "start": 11,
+        "end": 14
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我和朋友两个人",
+          "start": 7,
+          "end": 14
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "玩3天",
+        "start": 18,
+        "end": 21
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "想去杭州玩3天",
+          "start": 14,
+          "end": 21
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "experience_theme",
+      "label": "体验主题",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "公园散步",
+      "source": {
+        "type": "original_text",
+        "text": "想去公园散步",
+        "start": 22,
+        "end": 28
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.15046,
+    "usage": {
+      "prompt_tokens": 1395,
+      "completion_tokens": 183,
+      "total_tokens": 1578,
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 1011
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "f95b3201eeae497381fb15fc463f627a"
+}

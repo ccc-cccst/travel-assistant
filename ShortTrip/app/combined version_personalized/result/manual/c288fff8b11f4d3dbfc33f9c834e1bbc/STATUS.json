@@ -1,0 +1,32 @@
+{
+  "state": "complete",
+  "message": "行程已根据旅行快照核验。",
+  "stage": "assessment",
+  "protocol": "integrated_planning_v1",
+  "timings": {
+    "world_facts": 1.383354200006579,
+    "trip_sketch": 2.472643100001733,
+    "search": 4.024094000007608,
+    "assessment": 0.3336015000095358,
+    "meal_refinement": 0.29484069999307394
+  },
+  "elapsed_seconds": 8.551651899993885,
+  "request_id": "5df473bd949048fcb9524647780e25a7",
+  "request_revision": 1,
+  "model": {
+    "requests": 1,
+    "source": "live",
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1792,
+      "completion_tokens": 373,
+      "total_tokens": 2165,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1664
+    }
+  },
+  "delivery_status": "complete",
+  "stop_reason": "candidate_limit",
+  "candidate_count": 6,
+  "first_visible_seconds": 6.688352999990457
+}

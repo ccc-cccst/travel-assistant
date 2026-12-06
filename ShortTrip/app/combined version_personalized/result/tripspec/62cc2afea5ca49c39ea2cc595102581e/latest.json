@@ -1,0 +1,134 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "",
+  "form": {
+    "start_city": "南京",
+    "target_city": "上海",
+    "days": 2,
+    "people_number": 2,
+    "intercity_modes": [
+      "train"
+    ],
+    "rooms": 1,
+    "room_type": "单床房"
+  },
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "上海",
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "form",
+        "path": "days"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "intercity_mode",
+      "label": "城际交通方式",
+      "operator": "select",
+      "unit": null,
+      "scope": "round_trip",
+      "strength": "hard",
+      "value": "火车",
+      "source": {
+        "type": "form",
+        "path": "intercity_modes"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "room_count",
+      "label": "房间数量",
+      "operator": "eq",
+      "unit": "room",
+      "scope": "lodging",
+      "strength": "hard",
+      "value": 1,
+      "source": {
+        "type": "form",
+        "path": "rooms"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "room_type",
+      "label": "房型意向",
+      "operator": "record",
+      "unit": null,
+      "scope": "lodging",
+      "strength": "fact",
+      "value": "单床房",
+      "source": {
+        "type": "form",
+        "path": "room_type"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 0,
+    "elapsed_seconds": 0,
+    "usage": {},
+    "error": null,
+    "name": null
+  },
+  "request_id": "62cc2afea5ca49c39ea2cc595102581e"
+}

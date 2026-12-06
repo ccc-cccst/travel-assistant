@@ -1,0 +1,128 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "5614a1471746435cb31c1749b2f82f07",
+  "incident_file": "result/incidents/5614a1471746435cb31c1749b2f82f07.json",
+  "occurred_at": "2026-11-21T00:15:49.554528+00:00",
+  "error_code": "TRIP-SEARCH-002",
+  "reason_code": "search_exhausted",
+  "stage": "search",
+  "category": "search_result",
+  "message": "本轮试排没有得到通过核验的候选。试排多次未能安排用餐及其前后接驳。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "stop_reason": "trial_completed",
+    "evidence": {
+      "search_diagnostics": [
+        {
+          "sketch_id": "0d4fa87eb2a4bf5ea6aa03ec",
+          "source": "program",
+          "slice_seconds": 6.0,
+          "metrics": {
+            "seconds": 1.3583476000058,
+            "route_calls": 553,
+            "attempts": 36,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "meal_access": 36
+          },
+          "meal_rejections": {
+            "meal_to_next_required_stop": 468,
+            "arrival_misses_meal_window": 36
+          },
+          "first_meal_failure": {
+            "day": 2,
+            "meal": "dinner",
+            "from": "成都瑞吉酒店·宴庭中餐厅",
+            "previous_end": "12:30",
+            "window_end": "19:12",
+            "next_required_stop": "成都天府国际机场",
+            "next_deadline": "19:12",
+            "restaurant_rejections": {
+              "meal_to_next_required_stop": 13,
+              "arrival_misses_meal_window": 1
+            }
+          }
+        },
+        {
+          "sketch_id": "b92e36f1d1837bb993a484c9",
+          "source": "program",
+          "slice_seconds": 6.0,
+          "metrics": {
+            "seconds": 0.8302213999995729,
+            "route_calls": 633,
+            "attempts": 36,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "meal_access": 36
+          },
+          "meal_rejections": {
+            "meal_to_next_required_stop": 486,
+            "arrival_misses_meal_window": 18
+          },
+          "first_meal_failure": {
+            "day": 2,
+            "meal": "dinner",
+            "from": "烤匠麻辣烤鱼(IFS店)",
+            "previous_end": "12:00",
+            "window_end": "19:12",
+            "next_required_stop": "成都天府国际机场",
+            "next_deadline": "19:12",
+            "restaurant_rejections": {
+              "meal_to_next_required_stop": 14
+            }
+          }
+        },
+        {
+          "sketch_id": null,
+          "source": "fallback",
+          "slice_seconds": 21.8107,
+          "metrics": {
+            "seconds": 1.9150439999939408,
+            "route_calls": 972,
+            "attempts": 54,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "meal_access": 54
+          },
+          "meal_rejections": {
+            "meal_to_next_required_stop": 744,
+            "arrival_misses_meal_window": 12
+          },
+          "first_meal_failure": {
+            "day": 2,
+            "meal": "dinner",
+            "from": "七重空间大国重器互动体验馆",
+            "previous_end": "16:04",
+            "window_end": "19:12",
+            "next_required_stop": "成都天府国际机场",
+            "next_deadline": "19:12",
+            "restaurant_rejections": {
+              "meal_to_next_required_stop": 14
+            }
+          }
+        }
+      ],
+      "issues": [],
+      "verification_rejections": {}
+    }
+  },
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L001",
+    "L007"
+  ],
+  "signature": "04fc5f9fbc484f32471a",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P025_planning_coverage_repair\\targeted_01\\easy_185",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

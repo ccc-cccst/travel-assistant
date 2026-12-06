@@ -1,0 +1,168 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "当前位置苏州。我和女朋友打算去上海玩两天，预算1300元，希望酒店每晚不超过500元，开一间单床房。请给我一个旅行规划。",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "苏州",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置苏州",
+        "start": 0,
+        "end": 6
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "上海",
+      "source": {
+        "type": "original_text",
+        "text": "去上海",
+        "start": 14,
+        "end": 17
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "打算去上海玩两天",
+          "start": 12,
+          "end": 20
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "玩两天",
+        "start": 17,
+        "end": 20
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "budget",
+      "label": "预算上限",
+      "operator": "lte",
+      "unit": "CNY/group",
+      "scope": "total_trip",
+      "strength": "hard",
+      "value": 1300,
+      "source": {
+        "type": "original_text",
+        "text": "预算1300元",
+        "start": 21,
+        "end": 28
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "我和女朋友",
+        "start": 7,
+        "end": 12
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "lodging_budget",
+      "label": "住宿预算",
+      "operator": "lte",
+      "unit": "CNY/group/night",
+      "scope": "each_night",
+      "strength": "hard",
+      "value": 500,
+      "source": {
+        "type": "original_text",
+        "text": "酒店每晚不超过500元",
+        "start": 31,
+        "end": 42
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "room_count",
+      "label": "房间数量",
+      "operator": "eq",
+      "unit": "room",
+      "scope": "lodging",
+      "strength": "hard",
+      "value": 1,
+      "source": {
+        "type": "original_text",
+        "text": "开一间单床房",
+        "start": 43,
+        "end": 49
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "room_type",
+      "label": "房型意向",
+      "operator": "record",
+      "unit": null,
+      "scope": "lodging",
+      "strength": "fact",
+      "value": "单床房",
+      "source": {
+        "type": "original_text",
+        "text": "开一间单床房",
+        "start": 43,
+        "end": 49
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.73952,
+    "usage": {
+      "prompt_tokens": 1408,
+      "completion_tokens": 301,
+      "total_tokens": 1709,
+      "prompt_cache_hit_tokens": 1152,
+      "prompt_cache_miss_tokens": 256
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "c8bbbe664df2496eb9eb08888edfdf2c"
+}

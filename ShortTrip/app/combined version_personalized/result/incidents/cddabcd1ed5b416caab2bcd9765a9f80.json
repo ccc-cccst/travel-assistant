@@ -1,0 +1,29 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "cddabcd1ed5b416caab2bcd9765a9f80",
+  "incident_file": "result/incidents/cddabcd1ed5b416caab2bcd9765a9f80.json",
+  "occurred_at": "2026-11-21T00:21:31.724675+00:00",
+  "error_code": "TRIP-LODGING-001",
+  "reason_code": "lodging_evidence_unavailable",
+  "stage": "world_facts",
+  "category": "data_capability",
+  "message": "本地住宿资料只记录床数，无法核实所需房型或实际入住人数。",
+  "diagnosis_status": "confirmed",
+  "evidence": {
+    "evidence": {
+      "room_type": "单人房",
+      "rooms": 1,
+      "people": 1
+    }
+  },
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [],
+  "signature": "1f44389d3ffdebd993dc",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P026_experience_repair\\regression_01\\medium_41",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

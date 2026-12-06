@@ -1,0 +1,34 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "22022a51d7fd4e18ac46742db66f48e3",
+  "incident_file": "result/incidents/22022a51d7fd4e18ac46742db66f48e3.json",
+  "occurred_at": "2026-11-20T03:32:06.154537+00:00",
+  "error_code": "TRIP-RUNTIME-001",
+  "reason_code": "experiment_restarted_after_integration_fix",
+  "stage": "experiment_control",
+  "category": "runtime",
+  "message": "该次试跑由实验控制主动中止，以修复新组计数初始化错误并在新目录重跑；不作为超时、不可行或效果比较结果。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "evidence": {
+      "worker_log_ends_with": "KeyboardInterrupt",
+      "replacement": "P005_trip_recall_v2"
+    }
+  },
+  "request": {
+    "id": "personalized_live_pair",
+    "trip": {
+      "origin_city": "南京",
+      "destination_city": "上海",
+      "days": 2,
+      "people": 2,
+      "start_date": null
+    },
+    "money_budget": null
+  },
+  "lesson_ids": [],
+  "signature": "d7c049973ddb3428a896",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P005_trip_recall\\museum__baseline",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

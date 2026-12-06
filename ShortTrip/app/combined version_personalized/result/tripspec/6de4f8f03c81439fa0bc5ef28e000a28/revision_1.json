@@ -1,0 +1,192 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "当前位置北京。我和两位朋友打算去深圳玩两天，选择飞机出行，开一间双床房，预算7000元。请给我一个旅行规划。",
+  "form": {
+    "start_date": "2026-11-22"
+  },
+  "items": [
+    {
+      "field": "start_date",
+      "label": "出发日期",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "2026-11-22",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "北京",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置北京",
+        "start": 0,
+        "end": 6
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "深圳",
+      "source": {
+        "type": "original_text",
+        "text": "去深圳",
+        "start": 15,
+        "end": 18
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "打算去深圳玩两天",
+          "start": 13,
+          "end": 21
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "我和两位朋友",
+        "start": 7,
+        "end": 13
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "玩两天",
+        "start": 18,
+        "end": 21
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "打算去深圳玩两天",
+          "start": 13,
+          "end": 21
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "budget",
+      "label": "预算上限",
+      "operator": "lte",
+      "unit": "CNY/group",
+      "scope": "total_trip",
+      "strength": "hard",
+      "value": 7000,
+      "source": {
+        "type": "original_text",
+        "text": "预算7000元",
+        "start": 36,
+        "end": 43
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "intercity_mode",
+      "label": "城际交通方式",
+      "operator": "select",
+      "unit": null,
+      "scope": "intercity_trip",
+      "strength": "hard",
+      "value": "飞机",
+      "source": {
+        "type": "original_text",
+        "text": "选择飞机出行",
+        "start": 22,
+        "end": 28
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "room_count",
+      "label": "房间数量",
+      "operator": "eq",
+      "unit": "room",
+      "scope": "lodging",
+      "strength": "hard",
+      "value": 1,
+      "source": {
+        "type": "original_text",
+        "text": "开一间双床房",
+        "start": 29,
+        "end": 35
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "room_type",
+      "label": "房型意向",
+      "operator": "record",
+      "unit": null,
+      "scope": "lodging",
+      "strength": "fact",
+      "value": "双床房",
+      "source": {
+        "type": "original_text",
+        "text": "开一间双床房",
+        "start": 29,
+        "end": 35
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.91051,
+    "usage": {
+      "prompt_tokens": 1527,
+      "completion_tokens": 343,
+      "total_tokens": 1870,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 247
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "6de4f8f03c81439fa0bc5ef28e000a28"
+}

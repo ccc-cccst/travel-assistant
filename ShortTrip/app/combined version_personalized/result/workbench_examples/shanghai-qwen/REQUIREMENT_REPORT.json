@@ -1,0 +1,132 @@
+{
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "origin_city",
+      "value": "杭州",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置杭州",
+        "start": 0,
+        "end": 6
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-2",
+      "field": "destination_city",
+      "value": "上海",
+      "source": {
+        "type": "original_text",
+        "text": "去上海",
+        "start": 12,
+        "end": 15
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-3",
+      "field": "people",
+      "value": 1,
+      "source": {
+        "type": "original_text",
+        "text": "一个人",
+        "start": 8,
+        "end": 11
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-4",
+      "field": "days",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "玩2天",
+        "start": 15,
+        "end": 18
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-5",
+      "field": "cuisine",
+      "value": "当地特色菜",
+      "source": {
+        "type": "original_text",
+        "text": "想尝试当地的特色菜",
+        "start": 19,
+        "end": 28
+      },
+      "strength": "soft",
+      "treatment": "preference",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    }
+  ],
+  "issues": [],
+  "hard_pins": {},
+  "candidate_id": "202c3b2c05de84f76db2a487",
+  "hard_checks": [],
+  "goals": [
+    {
+      "requirement_id": "requirement-5",
+      "field": "cuisine",
+      "operator": "prefer",
+      "value": "当地特色菜",
+      "source": {
+        "type": "original_text",
+        "text": "想尝试当地的特色菜",
+        "start": 19,
+        "end": 28
+      },
+      "status": "matched",
+      "reason": null,
+      "matched_places": [
+        {
+          "day": 1,
+          "name": "上海王宝和大酒店·上海餐厅",
+          "id": "restaurant:shanghai:4",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 4,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "本帮菜"
+          ],
+          "start_time": "12:52",
+          "end_time": "13:52"
+        }
+      ],
+      "metric": null,
+      "direction": null,
+      "observed": null,
+      "primary": false,
+      "maximize_matches": false,
+      "resolved_tags": [
+        "本帮菜"
+      ],
+      "literal_terms": []
+    }
+  ]
+}

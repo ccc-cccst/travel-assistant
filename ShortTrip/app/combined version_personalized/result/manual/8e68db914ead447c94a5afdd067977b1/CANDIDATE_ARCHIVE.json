@@ -1,0 +1,2494 @@
+{
+  "schema_version": "sketch_trial_v1",
+  "state": "complete",
+  "snapshot_id": "6f855bce494d245d351a070b6dd996f5e5fef7135a888be093b85a105dd004bc",
+  "message": "已产生快照下通过核验的候选。",
+  "stop_reason": "trial_completed",
+  "archive": [
+    {
+      "id": "79286d5982217403c187ac52",
+      "sketch_id": "e49a3df7e60bb7d146b46112",
+      "source": "program",
+      "itinerary": {
+        "people_number": 3,
+        "start_city": "武汉",
+        "target_city": "广州",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "07:25",
+                "end_time": "11:32",
+                "start": "武汉站",
+                "end": "广州南站",
+                "price": 543.6,
+                "cost": 1630.8,
+                "tickets": 3,
+                "transports": [],
+                "TrainID": "G1001"
+              },
+              {
+                "position": "党公糖水铺(鹭江店)",
+                "type": "lunch",
+                "price": 11.0,
+                "cost": 33.0,
+                "start_time": "12:48",
+                "end_time": "13:48",
+                "transports": [
+                  {
+                    "start": "广州南站",
+                    "end": "广州南站-地铁站",
+                    "mode": "walk",
+                    "start_time": "11:32",
+                    "end_time": "11:34",
+                    "cost": 0.0,
+                    "distance": 0.19,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "广州南站-地铁站",
+                    "end": "鹭江-地铁站",
+                    "mode": "metro",
+                    "start_time": "11:34",
+                    "end_time": "12:46",
+                    "cost": 21.0,
+                    "distance": 36.12,
+                    "price": 7.0,
+                    "tickets": 3
+                  },
+                  {
+                    "start": "鹭江-地铁站",
+                    "end": "党公糖水铺(鹭江店)",
+                    "mode": "walk",
+                    "start_time": "12:46",
+                    "end_time": "12:48",
+                    "cost": 0.0,
+                    "distance": 0.18,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "帷幕开啦（广州塔）蜡像馆",
+                "type": "attraction",
+                "price": 98.0,
+                "cost": 294.0,
+                "start_time": "14:07",
+                "end_time": "15:07",
+                "transports": [
+                  {
+                    "start": "党公糖水铺(鹭江店)",
+                    "end": "鹭江-地铁站",
+                    "mode": "walk",
+                    "start_time": "13:48",
+                    "end_time": "13:50",
+                    "cost": 0.0,
+                    "distance": 0.18,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "鹭江-地铁站",
+                    "end": "猎德-地铁站",
+                    "mode": "metro",
+                    "start_time": "13:50",
+                    "end_time": "13:59",
+                    "cost": 9.0,
+                    "distance": 4.99,
+                    "price": 3.0,
+                    "tickets": 3
+                  },
+                  {
+                    "start": "猎德-地铁站",
+                    "end": "帷幕开啦（广州塔）蜡像馆",
+                    "mode": "walk",
+                    "start_time": "13:59",
+                    "end_time": "14:07",
+                    "cost": 0.0,
+                    "distance": 0.7,
+                    "price": 0.0
+                  }
+                ],
+                "tickets": 3
+              },
+              {
+                "position": "成裕雪糕店(士多店)",
+                "type": "dinner",
+                "price": 12.0,
+                "cost": 36.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "帷幕开啦（广州塔）蜡像馆",
+                    "end": "猎德-地铁站",
+                    "mode": "walk",
+                    "start_time": "16:25",
+                    "end_time": "16:33",
+                    "cost": 0.0,
+                    "distance": 0.7,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "猎德-地铁站",
+                    "end": "长寿路-地铁站",
+                    "mode": "metro",
+                    "start_time": "16:33",
+                    "end_time": "16:53",
+                    "cost": 12.0,
+                    "distance": 10.35,
+                    "price": 4.0,
+                    "tickets": 3
+                  },
+                  {
+                    "start": "长寿路-地铁站",
+                    "end": "成裕雪糕店(士多店)",
+                    "mode": "walk",
+                    "start_time": "16:53",
+                    "end_time": "17:00",
+                    "cost": 0.0,
+                    "distance": 0.59,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "骏业国际公寓",
+                "type": "accommodation",
+                "price": 168.0,
+                "cost": 336.0,
+                "rooms": 2,
+                "start_time": "20:07",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "成裕雪糕店(士多店)",
+                    "end": "长寿路-地铁站",
+                    "mode": "walk",
+                    "start_time": "18:00",
+                    "end_time": "18:07",
+                    "cost": 0.0,
+                    "distance": 0.59,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "长寿路-地铁站",
+                    "end": "南岗-地铁站",
+                    "mode": "metro",
+                    "start_time": "18:07",
+                    "end_time": "19:13",
+                    "cost": 21.0,
+                    "distance": 33.0,
+                    "price": 7.0,
+                    "tickets": 3
+                  },
+                  {
+                    "start": "南岗-地铁站",
+                    "end": "骏业国际公寓",
+                    "mode": "walk",
+                    "start_time": "19:13",
+                    "end_time": "20:07",
+                    "cost": 0.0,
+                    "distance": 4.58,
+                    "price": 0.0
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "琶洲港澳客运口岸",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "10:11",
+                "end_time": "11:11",
+                "transports": [
+                  {
+                    "start": "骏业国际公寓",
+                    "end": "南岗-地铁站",
+                    "mode": "walk",
+                    "start_time": "08:30",
+                    "end_time": "09:24",
+                    "cost": 0.0,
+                    "distance": 4.58,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "南岗-地铁站",
+                    "end": "科韵路-地铁站",
+                    "mode": "metro",
+                    "start_time": "09:24",
+                    "end_time": "09:59",
+                    "cost": 15.0,
+                    "distance": 17.97,
+                    "price": 5.0,
+                    "tickets": 3
+                  },
+                  {
+                    "start": "科韵路-地铁站",
+                    "end": "琶洲港澳客运口岸",
+                    "mode": "walk",
+                    "start_time": "09:59",
+                    "end_time": "10:11",
+                    "cost": 0.0,
+                    "distance": 1.06,
+                    "price": 0.0
+                  }
+                ],
+                "tickets": 3
+              },
+              {
+                "position": "陈茶馆",
+                "type": "lunch",
+                "price": 12.0,
+                "cost": 36.0,
+                "start_time": "13:30",
+                "end_time": "14:30",
+                "transports": [
+                  {
+                    "start": "琶洲港澳客运口岸",
+                    "end": "科韵路-地铁站",
+                    "mode": "walk",
+                    "start_time": "11:11",
+                    "end_time": "11:23",
+                    "cost": 0.0,
+                    "distance": 1.06,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "科韵路-地铁站",
+                    "end": "市桥-地铁站",
+                    "mode": "metro",
+                    "start_time": "11:23",
+                    "end_time": "12:15",
+                    "cost": 18.0,
+                    "distance": 26.19,
+                    "price": 6.0,
+                    "tickets": 3
+                  },
+                  {
+                    "start": "市桥-地铁站",
+                    "end": "陈茶馆",
+                    "mode": "walk",
+                    "start_time": "12:15",
+                    "end_time": "12:37",
+                    "cost": 0.0,
+                    "distance": 1.85,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "南沙天后宫",
+                "type": "attraction",
+                "price": 14.9,
+                "cost": 44.7,
+                "start_time": "15:19",
+                "end_time": "16:19",
+                "transports": [
+                  {
+                    "start": "陈茶馆",
+                    "end": "南沙天后宫",
+                    "mode": "taxi",
+                    "start_time": "14:30",
+                    "end_time": "15:19",
+                    "cost": 141.83,
+                    "distance": 32.7,
+                    "price": 141.83,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 3
+              },
+              {
+                "position": "永记沙湾甜品(诗书路店)",
+                "type": "dinner",
+                "price": 17.0,
+                "cost": 51.0,
+                "start_time": "18:57",
+                "end_time": "19:57",
+                "transports": [
+                  {
+                    "start": "南沙天后宫",
+                    "end": "南沙客运港-地铁站",
+                    "mode": "walk",
+                    "start_time": "16:19",
+                    "end_time": "16:37",
+                    "cost": 0.0,
+                    "distance": 1.54,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "南沙客运港-地铁站",
+                    "end": "西门口-地铁站",
+                    "mode": "metro",
+                    "start_time": "16:37",
+                    "end_time": "18:51",
+                    "cost": 30.0,
+                    "distance": 67.13,
+                    "price": 10.0,
+                    "tickets": 3
+                  },
+                  {
+                    "start": "西门口-地铁站",
+                    "end": "永记沙湾甜品(诗书路店)",
+                    "mode": "walk",
+                    "start_time": "18:51",
+                    "end_time": "18:57",
+                    "cost": 0.0,
+                    "distance": 0.54,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "骏业国际公寓",
+                "type": "accommodation",
+                "price": 168.0,
+                "cost": 336.0,
+                "rooms": 2,
+                "start_time": "21:59",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "永记沙湾甜品(诗书路店)",
+                    "end": "西门口-地铁站",
+                    "mode": "walk",
+                    "start_time": "19:57",
+                    "end_time": "20:03",
+                    "cost": 0.0,
+                    "distance": 0.54,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "西门口-地铁站",
+                    "end": "南岗-地铁站",
+                    "mode": "metro",
+                    "start_time": "20:03",
+                    "end_time": "21:05",
+                    "cost": 21.0,
+                    "distance": 31.12,
+                    "price": 7.0,
+                    "tickets": 3
+                  },
+                  {
+                    "start": "南岗-地铁站",
+                    "end": "骏业国际公寓",
+                    "mode": "walk",
+                    "start_time": "21:05",
+                    "end_time": "21:59",
+                    "cost": 0.0,
+                    "distance": 4.58,
+                    "price": 0.0
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 3,
+            "activities": [
+              {
+                "position": "珠江夜游广州塔·中大码头",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "10:29",
+                "end_time": "11:29",
+                "transports": [
+                  {
+                    "start": "骏业国际公寓",
+                    "end": "南岗-地铁站",
+                    "mode": "walk",
+                    "start_time": "08:30",
+                    "end_time": "09:24",
+                    "cost": 0.0,
+                    "distance": 4.58,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "南岗-地铁站",
+                    "end": "五羊邨-地铁站",
+                    "mode": "metro",
+                    "start_time": "09:24",
+                    "end_time": "10:12",
+                    "cost": 18.0,
+                    "distance": 24.49,
+                    "price": 6.0,
+                    "tickets": 3
+                  },
+                  {
+                    "start": "五羊邨-地铁站",
+                    "end": "珠江夜游广州塔·中大码头",
+                    "mode": "walk",
+                    "start_time": "10:12",
+                    "end_time": "10:29",
+                    "cost": 0.0,
+                    "distance": 1.42,
+                    "price": 0.0
+                  }
+                ],
+                "tickets": 3
+              },
+              {
+                "position": "穗银肠粉店(东川路店)",
+                "type": "lunch",
+                "price": 22.0,
+                "cost": 66.0,
+                "start_time": "11:32",
+                "end_time": "12:32",
+                "transports": [
+                  {
+                    "start": "珠江夜游广州塔·中大码头",
+                    "end": "穗银肠粉店(东川路店)",
+                    "mode": "taxi",
+                    "start_time": "11:29",
+                    "end_time": "11:32",
+                    "cost": 13.6,
+                    "distance": 2.54,
+                    "price": 13.6,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "type": "airplane",
+                "start_time": "15:15",
+                "end_time": "16:18",
+                "start": "广州白云国际机场",
+                "end": "武汉天河国际机场",
+                "price": 417.29,
+                "cost": 1251.87,
+                "tickets": 3,
+                "transports": [
+                  {
+                    "start": "穗银肠粉店(东川路店)",
+                    "end": "广州白云国际机场",
+                    "mode": "taxi",
+                    "start_time": "12:32",
+                    "end_time": "13:15",
+                    "cost": 125.77,
+                    "distance": 29.13,
+                    "price": 125.77,
+                    "cars": 1
+                  }
+                ],
+                "FlightID": "FL310"
+              }
+            ]
+          }
+        ]
+      },
+      "validation": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 4561.57,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "G1001",
+              "records": [
+                {
+                  "id": "武汉:广州:train:1:G1001",
+                  "mode": "train",
+                  "service": "G1001",
+                  "train_type": "高铁",
+                  "from": "武汉站",
+                  "to": "广州南站",
+                  "departure": "07:25",
+                  "arrival": "11:32",
+                  "source_duration_hours": 4.12,
+                  "duration_minutes": 247,
+                  "fare": {
+                    "value": 543.6,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_武汉_to_广州.json",
+                    "sha256": "04048a0fba4fdb8bec6914fdbe5e84581cab323d76482afaec7746be2952ed6a",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "G1001",
+                      "From": "武汉站",
+                      "To": "广州南站",
+                      "BeginTime": "07:25"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "FL310",
+              "records": [
+                {
+                  "id": "广州:武汉:airplane:14:FL310",
+                  "mode": "airplane",
+                  "service": "FL310",
+                  "train_type": null,
+                  "from": "广州白云国际机场",
+                  "to": "武汉天河国际机场",
+                  "departure": "15:15",
+                  "arrival": "16:18",
+                  "source_duration_hours": 1.05,
+                  "duration_minutes": 63,
+                  "fare": {
+                    "value": 417.29,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL310",
+                      "From": "广州白云国际机场",
+                      "To": "武汉天河国际机场",
+                      "BeginTime": "15:15"
+                    }
+                  },
+                  "extra_evidence": {}
+                },
+                {
+                  "id": "广州:武汉:airplane:15:FL310",
+                  "mode": "airplane",
+                  "service": "FL310",
+                  "train_type": null,
+                  "from": "广州白云国际机场",
+                  "to": "武汉天河国际机场",
+                  "departure": "15:15",
+                  "arrival": "16:18",
+                  "source_duration_hours": 1.05,
+                  "duration_minutes": 63,
+                  "fare": {
+                    "value": 417.29,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL310",
+                      "From": "广州白云国际机场",
+                      "To": "武汉天河国际机场",
+                      "BeginTime": "15:15"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:guangzhou:373",
+              "name": "骏业国际公寓",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/guangzhou/accommodations.csv",
+                "sha256": "de1a55285ae8944c9bb190315545ae5b4c58e13cfe32f5db9e08fc7e1b3e1b51",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 373,
+                "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+              },
+              "features": {
+                "values": [
+                  "免费停车"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "免费停车"
+              },
+              "rooms": 2,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            },
+            {
+              "day": 2,
+              "id": "accommodation:guangzhou:373",
+              "name": "骏业国际公寓",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/guangzhou/accommodations.csv",
+                "sha256": "de1a55285ae8944c9bb190315545ae5b4c58e13cfe32f5db9e08fc7e1b3e1b51",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 373,
+                "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+              },
+              "features": {
+                "values": [
+                  "免费停车"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "免费停车"
+              },
+              "rooms": 2,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:guangzhou:128",
+            "attraction:guangzhou:35",
+            "attraction:guangzhou:56",
+            "attraction:guangzhou:66"
+          ]
+        }
+      },
+      "quality": {
+        "total_cost_cny": 4561.57,
+        "city_transit_minutes": 938,
+        "access_walk_minutes": 345,
+        "visit_minutes": 240,
+        "distinct_attractions": 4
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "党公糖水铺(鹭江店)",
+          "id": "restaurant:guangzhou:291",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/guangzhou/restaurants_guangzhou.csv",
+            "sha256": "0fa94fac3d7f19e03f894d0c0d3c92256150a65654eba50370b32327c2043bf7",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 291,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "面包甜点"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "帷幕开啦（广州塔）蜡像馆",
+          "id": "attraction:guangzhou:66",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/guangzhou/attractions.csv",
+            "sha256": "ebf26275bc67a59f4d6c5b72ba2425dabc0ccb381220a4dabe929a12b9ca2dd3",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 66,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "成裕雪糕店(士多店)",
+          "id": "restaurant:guangzhou:119",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/guangzhou/restaurants_guangzhou.csv",
+            "sha256": "0fa94fac3d7f19e03f894d0c0d3c92256150a65654eba50370b32327c2043bf7",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 119,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "面包甜点"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "骏业国际公寓",
+          "id": "accommodation:guangzhou:373",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/guangzhou/accommodations.csv",
+            "sha256": "de1a55285ae8944c9bb190315545ae5b4c58e13cfe32f5db9e08fc7e1b3e1b51",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 373,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "免费停车"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "琶洲港澳客运口岸",
+          "id": "attraction:guangzhou:128",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/guangzhou/attractions.csv",
+            "sha256": "ebf26275bc67a59f4d6c5b72ba2425dabc0ccb381220a4dabe929a12b9ca2dd3",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 128,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "陈茶馆",
+          "id": "restaurant:guangzhou:329",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/guangzhou/restaurants_guangzhou.csv",
+            "sha256": "0fa94fac3d7f19e03f894d0c0d3c92256150a65654eba50370b32327c2043bf7",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 329,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "面包甜点"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "南沙天后宫",
+          "id": "attraction:guangzhou:35",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/guangzhou/attractions.csv",
+            "sha256": "ebf26275bc67a59f4d6c5b72ba2425dabc0ccb381220a4dabe929a12b9ca2dd3",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 35,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "永记沙湾甜品(诗书路店)",
+          "id": "restaurant:guangzhou:237",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/guangzhou/restaurants_guangzhou.csv",
+            "sha256": "0fa94fac3d7f19e03f894d0c0d3c92256150a65654eba50370b32327c2043bf7",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 237,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "面包甜点"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "骏业国际公寓",
+          "id": "accommodation:guangzhou:373",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/guangzhou/accommodations.csv",
+            "sha256": "de1a55285ae8944c9bb190315545ae5b4c58e13cfe32f5db9e08fc7e1b3e1b51",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 373,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "免费停车"
+          ]
+        },
+        {
+          "day": 3,
+          "name": "珠江夜游广州塔·中大码头",
+          "id": "attraction:guangzhou:56",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/guangzhou/attractions.csv",
+            "sha256": "ebf26275bc67a59f4d6c5b72ba2425dabc0ccb381220a4dabe929a12b9ca2dd3",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 56,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        },
+        {
+          "day": 3,
+          "name": "穗银肠粉店(东川路店)",
+          "id": "restaurant:guangzhou:69",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/guangzhou/restaurants_guangzhou.csv",
+            "sha256": "0fa94fac3d7f19e03f894d0c0d3c92256150a65654eba50370b32327c2043bf7",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 69,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "小吃"
+          ]
+        }
+      ],
+      "adoption": [
+        {
+          "day": 1,
+          "proposed_core": [
+            "attraction:guangzhou:2",
+            "attraction:guangzhou:66"
+          ],
+          "adopted_core": [
+            "attraction:guangzhou:66"
+          ]
+        },
+        {
+          "day": 2,
+          "proposed_core": [
+            "attraction:guangzhou:35",
+            "attraction:guangzhou:128"
+          ],
+          "adopted_core": [
+            "attraction:guangzhou:35",
+            "attraction:guangzhou:128"
+          ]
+        },
+        {
+          "day": 3,
+          "proposed_core": [
+            "attraction:guangzhou:56"
+          ],
+          "adopted_core": [
+            "attraction:guangzhou:56"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "908e0e62bd6c44a27f562441",
+      "sketch_id": "e154fb5eae8bb17744d0c9c1",
+      "source": "model",
+      "itinerary": {
+        "people_number": 3,
+        "start_city": "武汉",
+        "target_city": "广州",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "07:25",
+                "end_time": "11:32",
+                "start": "武汉站",
+                "end": "广州南站",
+                "price": 543.6,
+                "cost": 1630.8,
+                "tickets": 3,
+                "transports": [],
+                "TrainID": "G1001"
+              },
+              {
+                "position": "党公糖水铺(鹭江店)",
+                "type": "lunch",
+                "price": 11.0,
+                "cost": 33.0,
+                "start_time": "12:48",
+                "end_time": "13:48",
+                "transports": [
+                  {
+                    "start": "广州南站",
+                    "end": "广州南站-地铁站",
+                    "mode": "walk",
+                    "start_time": "11:32",
+                    "end_time": "11:34",
+                    "cost": 0.0,
+                    "distance": 0.19,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "广州南站-地铁站",
+                    "end": "鹭江-地铁站",
+                    "mode": "metro",
+                    "start_time": "11:34",
+                    "end_time": "12:46",
+                    "cost": 21.0,
+                    "distance": 36.12,
+                    "price": 7.0,
+                    "tickets": 3
+                  },
+                  {
+                    "start": "鹭江-地铁站",
+                    "end": "党公糖水铺(鹭江店)",
+                    "mode": "walk",
+                    "start_time": "12:46",
+                    "end_time": "12:48",
+                    "cost": 0.0,
+                    "distance": 0.18,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "珠江夜游广州塔·中大码头",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "14:06",
+                "end_time": "15:06",
+                "transports": [
+                  {
+                    "start": "党公糖水铺(鹭江店)",
+                    "end": "珠江夜游广州塔·中大码头",
+                    "mode": "walk",
+                    "start_time": "13:48",
+                    "end_time": "14:06",
+                    "cost": 0.0,
+                    "distance": 1.5662584719430903,
+                    "price": 0.0
+                  }
+                ],
+                "tickets": 3
+              },
+              {
+                "position": "成裕雪糕店(士多店)",
+                "type": "dinner",
+                "price": 12.0,
+                "cost": 36.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "珠江夜游广州塔·中大码头",
+                    "end": "五羊邨-地铁站",
+                    "mode": "walk",
+                    "start_time": "16:19",
+                    "end_time": "16:36",
+                    "cost": 0.0,
+                    "distance": 1.42,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "五羊邨-地铁站",
+                    "end": "长寿路-地铁站",
+                    "mode": "metro",
+                    "start_time": "16:36",
+                    "end_time": "16:53",
+                    "cost": 9.0,
+                    "distance": 8.51,
+                    "price": 3.0,
+                    "tickets": 3
+                  },
+                  {
+                    "start": "长寿路-地铁站",
+                    "end": "成裕雪糕店(士多店)",
+                    "mode": "walk",
+                    "start_time": "16:53",
+                    "end_time": "17:00",
+                    "cost": 0.0,
+                    "distance": 0.59,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "骏业国际公寓",
+                "type": "accommodation",
+                "price": 168.0,
+                "cost": 336.0,
+                "rooms": 2,
+                "start_time": "20:07",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "成裕雪糕店(士多店)",
+                    "end": "长寿路-地铁站",
+                    "mode": "walk",
+                    "start_time": "18:00",
+                    "end_time": "18:07",
+                    "cost": 0.0,
+                    "distance": 0.59,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "长寿路-地铁站",
+                    "end": "南岗-地铁站",
+                    "mode": "metro",
+                    "start_time": "18:07",
+                    "end_time": "19:13",
+                    "cost": 21.0,
+                    "distance": 33.0,
+                    "price": 7.0,
+                    "tickets": 3
+                  },
+                  {
+                    "start": "南岗-地铁站",
+                    "end": "骏业国际公寓",
+                    "mode": "walk",
+                    "start_time": "19:13",
+                    "end_time": "20:07",
+                    "cost": 0.0,
+                    "distance": 4.58,
+                    "price": 0.0
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "五羊石雕",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "10:35",
+                "end_time": "11:35",
+                "transports": [
+                  {
+                    "start": "骏业国际公寓",
+                    "end": "南岗-地铁站",
+                    "mode": "walk",
+                    "start_time": "08:30",
+                    "end_time": "09:24",
+                    "cost": 0.0,
+                    "distance": 4.58,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "南岗-地铁站",
+                    "end": "小北-地铁站",
+                    "mode": "metro",
+                    "start_time": "09:24",
+                    "end_time": "10:24",
+                    "cost": 21.0,
+                    "distance": 30.3,
+                    "price": 7.0,
+                    "tickets": 3
+                  },
+                  {
+                    "start": "小北-地铁站",
+                    "end": "五羊石雕",
+                    "mode": "walk",
+                    "start_time": "10:24",
+                    "end_time": "10:35",
+                    "cost": 0.0,
+                    "distance": 0.93,
+                    "price": 0.0
+                  }
+                ],
+                "tickets": 3
+              },
+              {
+                "position": "陈茶馆",
+                "type": "lunch",
+                "price": 12.0,
+                "cost": 36.0,
+                "start_time": "13:30",
+                "end_time": "14:30",
+                "transports": [
+                  {
+                    "start": "五羊石雕",
+                    "end": "小北-地铁站",
+                    "mode": "walk",
+                    "start_time": "11:35",
+                    "end_time": "11:46",
+                    "cost": 0.0,
+                    "distance": 0.93,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "小北-地铁站",
+                    "end": "市桥-地铁站",
+                    "mode": "metro",
+                    "start_time": "11:46",
+                    "end_time": "12:39",
+                    "cost": 18.0,
+                    "distance": 26.52,
+                    "price": 6.0,
+                    "tickets": 3
+                  },
+                  {
+                    "start": "市桥-地铁站",
+                    "end": "陈茶馆",
+                    "mode": "walk",
+                    "start_time": "12:39",
+                    "end_time": "13:01",
+                    "cost": 0.0,
+                    "distance": 1.85,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "荔枝湾涌",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "15:07",
+                "end_time": "16:07",
+                "transports": [
+                  {
+                    "start": "陈茶馆",
+                    "end": "荔枝湾涌",
+                    "mode": "taxi",
+                    "start_time": "14:30",
+                    "end_time": "15:07",
+                    "cost": 106.04,
+                    "distance": 24.74,
+                    "price": 106.04,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 3
+              },
+              {
+                "position": "容记猪脚姜醋",
+                "type": "dinner",
+                "price": 16.0,
+                "cost": 48.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "荔枝湾涌",
+                    "end": "陈家祠-地铁站",
+                    "mode": "walk",
+                    "start_time": "16:07",
+                    "end_time": "16:13",
+                    "cost": 0.0,
+                    "distance": 0.51,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "陈家祠-地铁站",
+                    "end": "农讲所-地铁站",
+                    "mode": "metro",
+                    "start_time": "16:13",
+                    "end_time": "16:18",
+                    "cost": 6.0,
+                    "distance": 3.0,
+                    "price": 2.0,
+                    "tickets": 3
+                  },
+                  {
+                    "start": "农讲所-地铁站",
+                    "end": "容记猪脚姜醋",
+                    "mode": "walk",
+                    "start_time": "16:18",
+                    "end_time": "16:19",
+                    "cost": 0.0,
+                    "distance": 0.1,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "骏业国际公寓",
+                "type": "accommodation",
+                "price": 168.0,
+                "cost": 336.0,
+                "rooms": 2,
+                "start_time": "19:53",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "容记猪脚姜醋",
+                    "end": "农讲所-地铁站",
+                    "mode": "walk",
+                    "start_time": "18:00",
+                    "end_time": "18:01",
+                    "cost": 0.0,
+                    "distance": 0.1,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "农讲所-地铁站",
+                    "end": "南岗-地铁站",
+                    "mode": "metro",
+                    "start_time": "18:01",
+                    "end_time": "18:59",
+                    "cost": 21.0,
+                    "distance": 29.09,
+                    "price": 7.0,
+                    "tickets": 3
+                  },
+                  {
+                    "start": "南岗-地铁站",
+                    "end": "骏业国际公寓",
+                    "mode": "walk",
+                    "start_time": "18:59",
+                    "end_time": "19:53",
+                    "cost": 0.0,
+                    "distance": 4.58,
+                    "price": 0.0
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 3,
+            "activities": [
+              {
+                "position": "步步高昇钵仔糕",
+                "type": "lunch",
+                "price": 13.0,
+                "cost": 39.0,
+                "start_time": "11:00",
+                "end_time": "12:00",
+                "transports": [
+                  {
+                    "start": "骏业国际公寓",
+                    "end": "南岗-地铁站",
+                    "mode": "walk",
+                    "start_time": "08:30",
+                    "end_time": "09:24",
+                    "cost": 0.0,
+                    "distance": 4.58,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "南岗-地铁站",
+                    "end": "北京路-地铁站",
+                    "mode": "metro",
+                    "start_time": "09:24",
+                    "end_time": "10:24",
+                    "cost": 21.0,
+                    "distance": 30.15,
+                    "price": 7.0,
+                    "tickets": 3
+                  },
+                  {
+                    "start": "北京路-地铁站",
+                    "end": "步步高昇钵仔糕",
+                    "mode": "walk",
+                    "start_time": "10:24",
+                    "end_time": "10:27",
+                    "cost": 0.0,
+                    "distance": 0.31,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "type": "airplane",
+                "start_time": "14:54",
+                "end_time": "15:57",
+                "start": "广州白云国际机场",
+                "end": "武汉天河国际机场",
+                "price": 391.11,
+                "cost": 1173.33,
+                "tickets": 3,
+                "transports": [
+                  {
+                    "start": "步步高昇钵仔糕",
+                    "end": "广州白云国际机场",
+                    "mode": "taxi",
+                    "start_time": "12:10",
+                    "end_time": "12:54",
+                    "cost": 128.24,
+                    "distance": 29.67,
+                    "price": 128.24,
+                    "cars": 1
+                  }
+                ],
+                "FlightID": "FL307"
+              }
+            ]
+          }
+        ]
+      },
+      "validation": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 4040.41,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "G1001",
+              "records": [
+                {
+                  "id": "武汉:广州:train:1:G1001",
+                  "mode": "train",
+                  "service": "G1001",
+                  "train_type": "高铁",
+                  "from": "武汉站",
+                  "to": "广州南站",
+                  "departure": "07:25",
+                  "arrival": "11:32",
+                  "source_duration_hours": 4.12,
+                  "duration_minutes": 247,
+                  "fare": {
+                    "value": 543.6,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_武汉_to_广州.json",
+                    "sha256": "04048a0fba4fdb8bec6914fdbe5e84581cab323d76482afaec7746be2952ed6a",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "G1001",
+                      "From": "武汉站",
+                      "To": "广州南站",
+                      "BeginTime": "07:25"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "FL307",
+              "records": [
+                {
+                  "id": "广州:武汉:airplane:12:FL307",
+                  "mode": "airplane",
+                  "service": "FL307",
+                  "train_type": null,
+                  "from": "广州白云国际机场",
+                  "to": "武汉天河国际机场",
+                  "departure": "14:54",
+                  "arrival": "15:57",
+                  "source_duration_hours": 1.05,
+                  "duration_minutes": 63,
+                  "fare": {
+                    "value": 391.11,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL307",
+                      "From": "广州白云国际机场",
+                      "To": "武汉天河国际机场",
+                      "BeginTime": "14:54"
+                    }
+                  },
+                  "extra_evidence": {}
+                },
+                {
+                  "id": "广州:武汉:airplane:13:FL307",
+                  "mode": "airplane",
+                  "service": "FL307",
+                  "train_type": null,
+                  "from": "广州白云国际机场",
+                  "to": "武汉天河国际机场",
+                  "departure": "14:54",
+                  "arrival": "15:57",
+                  "source_duration_hours": 1.05,
+                  "duration_minutes": 63,
+                  "fare": {
+                    "value": 391.11,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL307",
+                      "From": "广州白云国际机场",
+                      "To": "武汉天河国际机场",
+                      "BeginTime": "14:54"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:guangzhou:373",
+              "name": "骏业国际公寓",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/guangzhou/accommodations.csv",
+                "sha256": "de1a55285ae8944c9bb190315545ae5b4c58e13cfe32f5db9e08fc7e1b3e1b51",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 373,
+                "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+              },
+              "features": {
+                "values": [
+                  "免费停车"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "免费停车"
+              },
+              "rooms": 2,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            },
+            {
+              "day": 2,
+              "id": "accommodation:guangzhou:373",
+              "name": "骏业国际公寓",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/guangzhou/accommodations.csv",
+                "sha256": "de1a55285ae8944c9bb190315545ae5b4c58e13cfe32f5db9e08fc7e1b3e1b51",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 373,
+                "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+              },
+              "features": {
+                "values": [
+                  "免费停车"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "免费停车"
+              },
+              "rooms": 2,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:guangzhou:114",
+            "attraction:guangzhou:56",
+            "attraction:guangzhou:59"
+          ]
+        }
+      },
+      "quality": {
+        "total_cost_cny": 4040.41,
+        "city_transit_minutes": 796,
+        "access_walk_minutes": 324,
+        "visit_minutes": 180,
+        "distinct_attractions": 3
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "党公糖水铺(鹭江店)",
+          "id": "restaurant:guangzhou:291",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/guangzhou/restaurants_guangzhou.csv",
+            "sha256": "0fa94fac3d7f19e03f894d0c0d3c92256150a65654eba50370b32327c2043bf7",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 291,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "面包甜点"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "珠江夜游广州塔·中大码头",
+          "id": "attraction:guangzhou:56",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/guangzhou/attractions.csv",
+            "sha256": "ebf26275bc67a59f4d6c5b72ba2425dabc0ccb381220a4dabe929a12b9ca2dd3",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 56,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "成裕雪糕店(士多店)",
+          "id": "restaurant:guangzhou:119",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/guangzhou/restaurants_guangzhou.csv",
+            "sha256": "0fa94fac3d7f19e03f894d0c0d3c92256150a65654eba50370b32327c2043bf7",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 119,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "面包甜点"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "骏业国际公寓",
+          "id": "accommodation:guangzhou:373",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/guangzhou/accommodations.csv",
+            "sha256": "de1a55285ae8944c9bb190315545ae5b4c58e13cfe32f5db9e08fc7e1b3e1b51",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 373,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "免费停车"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "五羊石雕",
+          "id": "attraction:guangzhou:114",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/guangzhou/attractions.csv",
+            "sha256": "ebf26275bc67a59f4d6c5b72ba2425dabc0ccb381220a4dabe929a12b9ca2dd3",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 114,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "陈茶馆",
+          "id": "restaurant:guangzhou:329",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/guangzhou/restaurants_guangzhou.csv",
+            "sha256": "0fa94fac3d7f19e03f894d0c0d3c92256150a65654eba50370b32327c2043bf7",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 329,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "面包甜点"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "荔枝湾涌",
+          "id": "attraction:guangzhou:59",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/guangzhou/attractions.csv",
+            "sha256": "ebf26275bc67a59f4d6c5b72ba2425dabc0ccb381220a4dabe929a12b9ca2dd3",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 59,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "容记猪脚姜醋",
+          "id": "restaurant:guangzhou:229",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/guangzhou/restaurants_guangzhou.csv",
+            "sha256": "0fa94fac3d7f19e03f894d0c0d3c92256150a65654eba50370b32327c2043bf7",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 229,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "小吃"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "骏业国际公寓",
+          "id": "accommodation:guangzhou:373",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/guangzhou/accommodations.csv",
+            "sha256": "de1a55285ae8944c9bb190315545ae5b4c58e13cfe32f5db9e08fc7e1b3e1b51",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 373,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "免费停车"
+          ]
+        },
+        {
+          "day": 3,
+          "name": "步步高昇钵仔糕",
+          "id": "restaurant:guangzhou:300",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/guangzhou/restaurants_guangzhou.csv",
+            "sha256": "0fa94fac3d7f19e03f894d0c0d3c92256150a65654eba50370b32327c2043bf7",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 300,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "面包甜点"
+          ]
+        }
+      ],
+      "adoption": [
+        {
+          "day": 1,
+          "proposed_core": [
+            "attraction:guangzhou:2",
+            "attraction:guangzhou:66",
+            "attraction:guangzhou:56"
+          ],
+          "adopted_core": [
+            "attraction:guangzhou:56"
+          ]
+        },
+        {
+          "day": 2,
+          "proposed_core": [
+            "attraction:guangzhou:114",
+            "attraction:guangzhou:59"
+          ],
+          "adopted_core": [
+            "attraction:guangzhou:114",
+            "attraction:guangzhou:59"
+          ]
+        },
+        {
+          "day": 3,
+          "proposed_core": [],
+          "adopted_core": []
+        }
+      ]
+    },
+    {
+      "id": "117110d467e62f9c916485b9",
+      "sketch_id": "8a60928c52a57f2619dbb83c",
+      "source": "nearby_regions",
+      "itinerary": {
+        "people_number": 3,
+        "start_city": "武汉",
+        "target_city": "广州",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "07:25",
+                "end_time": "11:32",
+                "start": "武汉站",
+                "end": "广州南站",
+                "price": 543.6,
+                "cost": 1630.8,
+                "tickets": 3,
+                "transports": [],
+                "TrainID": "G1001"
+              },
+              {
+                "position": "健民牛奶甜品店(解放路店)",
+                "type": "lunch",
+                "price": 28.0,
+                "cost": 84.0,
+                "start_time": "11:39",
+                "end_time": "12:39",
+                "transports": [
+                  {
+                    "start": "广州南站",
+                    "end": "健民牛奶甜品店(解放路店)",
+                    "mode": "taxi",
+                    "start_time": "11:32",
+                    "end_time": "11:39",
+                    "cost": 22.95,
+                    "distance": 5.21,
+                    "price": 22.95,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "猎德大桥",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "13:03",
+                "end_time": "15:33",
+                "transports": [
+                  {
+                    "start": "健民牛奶甜品店(解放路店)",
+                    "end": "猎德大桥",
+                    "mode": "taxi",
+                    "start_time": "12:39",
+                    "end_time": "13:03",
+                    "cost": 67.15,
+                    "distance": 16.1,
+                    "price": 67.15,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 3
+              },
+              {
+                "position": "GODIVA(新鸿基IGC店)",
+                "type": "dinner",
+                "price": 56.0,
+                "cost": 168.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "猎德大桥",
+                    "end": "GODIVA(新鸿基IGC店)",
+                    "mode": "taxi",
+                    "start_time": "16:59",
+                    "end_time": "17:00",
+                    "cost": 11.0,
+                    "distance": 0.84,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "梵源酒店(广州珠江新城店)",
+                "type": "accommodation",
+                "price": 357.0,
+                "cost": 714.0,
+                "rooms": 2,
+                "start_time": "18:01",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "GODIVA(新鸿基IGC店)",
+                    "end": "梵源酒店(广州珠江新城店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:01",
+                    "cost": 11.0,
+                    "distance": 1.22,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "广州图书馆",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "09:00",
+                "end_time": "11:30",
+                "transports": [
+                  {
+                    "start": "梵源酒店(广州珠江新城店)",
+                    "end": "广州图书馆",
+                    "mode": "taxi",
+                    "start_time": "08:30",
+                    "end_time": "08:30",
+                    "cost": 11.0,
+                    "distance": 0.56,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 3
+              },
+              {
+                "position": "彬妈糖水(侨鑫国际店)",
+                "type": "lunch",
+                "price": 27.0,
+                "cost": 81.0,
+                "start_time": "12:00",
+                "end_time": "13:00",
+                "transports": [
+                  {
+                    "start": "广州图书馆",
+                    "end": "彬妈糖水(侨鑫国际店)",
+                    "mode": "taxi",
+                    "start_time": "11:30",
+                    "end_time": "11:31",
+                    "cost": 11.0,
+                    "distance": 0.97,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "广州塔",
+                "type": "attraction",
+                "price": 149.0,
+                "cost": 447.0,
+                "start_time": "13:02",
+                "end_time": "14:02",
+                "transports": [
+                  {
+                    "start": "彬妈糖水(侨鑫国际店)",
+                    "end": "广州塔",
+                    "mode": "taxi",
+                    "start_time": "13:00",
+                    "end_time": "13:02",
+                    "cost": 11.0,
+                    "distance": 1.46,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 3
+              },
+              {
+                "position": "康莱德酒店·Gem玲栊酒廊",
+                "type": "dinner",
+                "price": 88.0,
+                "cost": 264.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "广州塔",
+                    "end": "康莱德酒店·Gem玲栊酒廊",
+                    "mode": "walk",
+                    "start_time": "16:56",
+                    "end_time": "17:00",
+                    "cost": 0.0,
+                    "distance": 0.377550798562995,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "梵源酒店(广州珠江新城店)",
+                "type": "accommodation",
+                "price": 357.0,
+                "cost": 714.0,
+                "rooms": 2,
+                "start_time": "18:01",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "康莱德酒店·Gem玲栊酒廊",
+                    "end": "梵源酒店(广州珠江新城店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:01",
+                    "cost": 11.0,
+                    "distance": 1.31,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 3,
+            "activities": [
+              {
+                "position": "帷幕开啦（广州塔）蜡像馆",
+                "type": "attraction",
+                "price": 98.0,
+                "cost": 294.0,
+                "start_time": "10:00",
+                "end_time": "11:00",
+                "transports": [
+                  {
+                    "start": "梵源酒店(广州珠江新城店)",
+                    "end": "帷幕开啦（广州塔）蜡像馆",
+                    "mode": "taxi",
+                    "start_time": "09:58",
+                    "end_time": "10:00",
+                    "cost": 11.0,
+                    "distance": 1.68,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 3
+              },
+              {
+                "position": "gaga(天汇igc店)",
+                "type": "lunch",
+                "price": 103.0,
+                "cost": 309.0,
+                "start_time": "11:04",
+                "end_time": "12:04",
+                "transports": [
+                  {
+                    "start": "帷幕开啦（广州塔）蜡像馆",
+                    "end": "gaga(天汇igc店)",
+                    "mode": "walk",
+                    "start_time": "11:00",
+                    "end_time": "11:04",
+                    "cost": 0.0,
+                    "distance": 0.39401445424783976,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "type": "airplane",
+                "start_time": "14:54",
+                "end_time": "15:57",
+                "start": "广州白云国际机场",
+                "end": "武汉天河国际机场",
+                "price": 391.11,
+                "cost": 1173.33,
+                "tickets": 3,
+                "transports": [
+                  {
+                    "start": "gaga(天汇igc店)",
+                    "end": "广州白云国际机场",
+                    "mode": "taxi",
+                    "start_time": "12:09",
+                    "end_time": "12:54",
+                    "cost": 130.33,
+                    "distance": 30.14,
+                    "price": 130.33,
+                    "cars": 1
+                  }
+                ],
+                "FlightID": "FL307"
+              }
+            ]
+          }
+        ]
+      },
+      "validation": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 6176.56,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "G1001",
+              "records": [
+                {
+                  "id": "武汉:广州:train:1:G1001",
+                  "mode": "train",
+                  "service": "G1001",
+                  "train_type": "高铁",
+                  "from": "武汉站",
+                  "to": "广州南站",
+                  "departure": "07:25",
+                  "arrival": "11:32",
+                  "source_duration_hours": 4.12,
+                  "duration_minutes": 247,
+                  "fare": {
+                    "value": 543.6,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_武汉_to_广州.json",
+                    "sha256": "04048a0fba4fdb8bec6914fdbe5e84581cab323d76482afaec7746be2952ed6a",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "G1001",
+                      "From": "武汉站",
+                      "To": "广州南站",
+                      "BeginTime": "07:25"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "FL307",
+              "records": [
+                {
+                  "id": "广州:武汉:airplane:12:FL307",
+                  "mode": "airplane",
+                  "service": "FL307",
+                  "train_type": null,
+                  "from": "广州白云国际机场",
+                  "to": "武汉天河国际机场",
+                  "departure": "14:54",
+                  "arrival": "15:57",
+                  "source_duration_hours": 1.05,
+                  "duration_minutes": 63,
+                  "fare": {
+                    "value": 391.11,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL307",
+                      "From": "广州白云国际机场",
+                      "To": "武汉天河国际机场",
+                      "BeginTime": "14:54"
+                    }
+                  },
+                  "extra_evidence": {}
+                },
+                {
+                  "id": "广州:武汉:airplane:13:FL307",
+                  "mode": "airplane",
+                  "service": "FL307",
+                  "train_type": null,
+                  "from": "广州白云国际机场",
+                  "to": "武汉天河国际机场",
+                  "departure": "14:54",
+                  "arrival": "15:57",
+                  "source_duration_hours": 1.05,
+                  "duration_minutes": 63,
+                  "fare": {
+                    "value": 391.11,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                    "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "FlightID": "FL307",
+                      "From": "广州白云国际机场",
+                      "To": "武汉天河国际机场",
+                      "BeginTime": "14:54"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:guangzhou:246",
+              "name": "梵源酒店(广州珠江新城店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/guangzhou/accommodations.csv",
+                "sha256": "de1a55285ae8944c9bb190315545ae5b4c58e13cfe32f5db9e08fc7e1b3e1b51",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 246,
+                "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+              },
+              "features": {
+                "values": [
+                  "管家服务"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "管家服务"
+              },
+              "rooms": 2,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            },
+            {
+              "day": 2,
+              "id": "accommodation:guangzhou:246",
+              "name": "梵源酒店(广州珠江新城店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/guangzhou/accommodations.csv",
+                "sha256": "de1a55285ae8944c9bb190315545ae5b4c58e13cfe32f5db9e08fc7e1b3e1b51",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 246,
+                "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+              },
+              "features": {
+                "values": [
+                  "管家服务"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "管家服务"
+              },
+              "rooms": 2,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:guangzhou:2",
+            "attraction:guangzhou:66",
+            "attraction:guangzhou:91",
+            "attraction:guangzhou:93"
+          ]
+        }
+      },
+      "quality": {
+        "total_cost_cny": 6176.56,
+        "city_transit_minutes": 92,
+        "access_walk_minutes": 8,
+        "visit_minutes": 420,
+        "distinct_attractions": 4
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "健民牛奶甜品店(解放路店)",
+          "id": "restaurant:guangzhou:196",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/guangzhou/restaurants_guangzhou.csv",
+            "sha256": "0fa94fac3d7f19e03f894d0c0d3c92256150a65654eba50370b32327c2043bf7",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 196,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "面包甜点"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "猎德大桥",
+          "id": "attraction:guangzhou:93",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/guangzhou/attractions.csv",
+            "sha256": "ebf26275bc67a59f4d6c5b72ba2425dabc0ccb381220a4dabe929a12b9ca2dd3",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 93,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "GODIVA(新鸿基IGC店)",
+          "id": "restaurant:guangzhou:391",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/guangzhou/restaurants_guangzhou.csv",
+            "sha256": "0fa94fac3d7f19e03f894d0c0d3c92256150a65654eba50370b32327c2043bf7",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 391,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "面包甜点"
+          ]
+        },
+        {
+          "day": 1,
+          "name": "梵源酒店(广州珠江新城店)",
+          "id": "accommodation:guangzhou:246",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/guangzhou/accommodations.csv",
+            "sha256": "de1a55285ae8944c9bb190315545ae5b4c58e13cfe32f5db9e08fc7e1b3e1b51",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 246,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "管家服务"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "广州图书馆",
+          "id": "attraction:guangzhou:91",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/guangzhou/attractions.csv",
+            "sha256": "ebf26275bc67a59f4d6c5b72ba2425dabc0ccb381220a4dabe929a12b9ca2dd3",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 91,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "彬妈糖水(侨鑫国际店)",
+          "id": "restaurant:guangzhou:364",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/guangzhou/restaurants_guangzhou.csv",
+            "sha256": "0fa94fac3d7f19e03f894d0c0d3c92256150a65654eba50370b32327c2043bf7",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 364,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "面包甜点"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "广州塔",
+          "id": "attraction:guangzhou:2",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/guangzhou/attractions.csv",
+            "sha256": "ebf26275bc67a59f4d6c5b72ba2425dabc0ccb381220a4dabe929a12b9ca2dd3",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "康莱德酒店·Gem玲栊酒廊",
+          "id": "restaurant:guangzhou:394",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/guangzhou/restaurants_guangzhou.csv",
+            "sha256": "0fa94fac3d7f19e03f894d0c0d3c92256150a65654eba50370b32327c2043bf7",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 394,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "面包甜点"
+          ]
+        },
+        {
+          "day": 2,
+          "name": "梵源酒店(广州珠江新城店)",
+          "id": "accommodation:guangzhou:246",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/guangzhou/accommodations.csv",
+            "sha256": "de1a55285ae8944c9bb190315545ae5b4c58e13cfe32f5db9e08fc7e1b3e1b51",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 246,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "管家服务"
+          ]
+        },
+        {
+          "day": 3,
+          "name": "帷幕开啦（广州塔）蜡像馆",
+          "id": "attraction:guangzhou:66",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/guangzhou/attractions.csv",
+            "sha256": "ebf26275bc67a59f4d6c5b72ba2425dabc0ccb381220a4dabe929a12b9ca2dd3",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 66,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        },
+        {
+          "day": 3,
+          "name": "gaga(天汇igc店)",
+          "id": "restaurant:guangzhou:393",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/guangzhou/restaurants_guangzhou.csv",
+            "sha256": "0fa94fac3d7f19e03f894d0c0d3c92256150a65654eba50370b32327c2043bf7",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 393,
+            "poi_file_sha256": "a9bf0675c9dc95c792f30fc069ae6f1c6645f0197a783a9b8964fe25a0d61ded"
+          },
+          "tags": [
+            "西餐"
+          ]
+        }
+      ],
+      "adoption": [
+        {
+          "day": 1,
+          "proposed_core": [
+            "attraction:guangzhou:93"
+          ],
+          "adopted_core": [
+            "attraction:guangzhou:93"
+          ]
+        },
+        {
+          "day": 2,
+          "proposed_core": [
+            "attraction:guangzhou:91",
+            "attraction:guangzhou:2"
+          ],
+          "adopted_core": [
+            "attraction:guangzhou:91",
+            "attraction:guangzhou:2"
+          ]
+        },
+        {
+          "day": 3,
+          "proposed_core": [
+            "attraction:guangzhou:66"
+          ],
+          "adopted_core": [
+            "attraction:guangzhou:66"
+          ]
+        }
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "sketch_id": "e49a3df7e60bb7d146b46112",
+      "passed": true,
+      "issues": [],
+      "seconds": 0.5411698000098113
+    },
+    {
+      "sketch_id": "e154fb5eae8bb17744d0c9c1",
+      "passed": true,
+      "issues": [],
+      "seconds": 0.1321955000021262
+    },
+    {
+      "sketch_id": "7374cb81d73c7ba8303dc6da",
+      "passed": true,
+      "issues": [],
+      "seconds": 0.06704599999648053
+    }
+  ],
+  "diagnostics": [
+    {
+      "sketch_id": "e49a3df7e60bb7d146b46112",
+      "source": "program",
+      "slice_seconds": 4.8,
+      "metrics": {
+        "seconds": 1.4435663000040222,
+        "route_calls": 397,
+        "attempts": 15,
+        "candidates": 1,
+        "budget_exhausted": false
+      },
+      "reasons": {
+        "meal_access": 14
+      },
+      "meal_rejections": {
+        "meal_to_next_required_stop": 154,
+        "arrival_misses_meal_window": 42
+      },
+      "first_meal_failure": {
+        "day": 3,
+        "meal": "lunch",
+        "from": "珠江夜游广州塔·中大码头",
+        "previous_end": "11:29",
+        "window_end": "12:54",
+        "next_required_stop": "广州白云国际机场",
+        "next_deadline": "12:54",
+        "restaurant_rejections": {
+          "meal_to_next_required_stop": 11,
+          "arrival_misses_meal_window": 3
+        }
+      }
+    },
+    {
+      "sketch_id": "78a2701ebcb4513b8fac2b3e",
+      "source": "program",
+      "slice_seconds": 5.639,
+      "metrics": {
+        "seconds": 1.3915121000027284,
+        "route_calls": 834,
+        "attempts": 54,
+        "candidates": 0,
+        "budget_exhausted": false
+      },
+      "reasons": {
+        "meal_access": 36,
+        "actual_budget": 18
+      },
+      "meal_rejections": {
+        "meal_to_next_required_stop": 404,
+        "arrival_misses_meal_window": 100
+      },
+      "first_meal_failure": {
+        "day": 3,
+        "meal": "lunch",
+        "from": "荔枝湾涌",
+        "previous_end": "11:34",
+        "window_end": "12:54",
+        "next_required_stop": "广州白云国际机场",
+        "next_deadline": "12:54",
+        "restaurant_rejections": {
+          "meal_to_next_required_stop": 11,
+          "arrival_misses_meal_window": 3
+        }
+      }
+    },
+    {
+      "sketch_id": "e154fb5eae8bb17744d0c9c1",
+      "source": "model",
+      "slice_seconds": 6.0,
+      "metrics": {
+        "seconds": 0.2946308999962639,
+        "route_calls": 70,
+        "attempts": 1,
+        "candidates": 1,
+        "budget_exhausted": false
+      },
+      "reasons": {},
+      "meal_rejections": {},
+      "first_meal_failure": null
+    },
+    {
+      "sketch_id": "7374cb81d73c7ba8303dc6da",
+      "source": "model",
+      "slice_seconds": 6.0,
+      "metrics": {
+        "seconds": 0.12355809999280609,
+        "route_calls": 4,
+        "attempts": 1,
+        "candidates": 1,
+        "budget_exhausted": false
+      },
+      "reasons": {},
+      "meal_rejections": {},
+      "first_meal_failure": null
+    }
+  ],
+  "first_verified_seconds": 3.8368835000001127,
+  "planning_seconds": 5.7333095999929355,
+  "preparation_seconds": 2.4789683999988483,
+  "search_seconds": 3.552585099998396,
+  "verification_seconds": 0.740411300008418,
+  "route_calls": 1466,
+  "model_calls": 0,
+  "regional_trial": {
+    "diagnostics": [
+      {
+        "sketch_id": "8a60928c52a57f2619dbb83c",
+        "source": "nearby_regions",
+        "slice_seconds": 6.0,
+        "metrics": {
+          "seconds": 0.29804280000098515,
+          "route_calls": 161,
+          "attempts": 1,
+          "candidates": 1,
+          "budget_exhausted": false
+        },
+        "reasons": {},
+        "meal_rejections": {},
+        "first_meal_failure": null
+      }
+    ],
+    "new_candidates": 1
+  }
+}

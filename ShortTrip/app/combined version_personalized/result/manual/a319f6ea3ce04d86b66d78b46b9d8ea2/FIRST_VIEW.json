@@ -1,0 +1,225 @@
+{
+  "candidate": {
+    "id": "9a2d1d9721592b79fc3b0e2d",
+    "source": "program",
+    "days": [
+      {
+        "day": 1,
+        "activities": [
+          {
+            "name": "重庆江北国际机场 → 南京禄口国际机场",
+            "kind": "airplane",
+            "service": "FL395",
+            "time": "12:37–14:07",
+            "incoming_minutes": 0,
+            "incoming_modes": [],
+            "group_cost_cny": 2227.76
+          },
+          {
+            "name": "夫子庙秦淮风光带",
+            "kind": "attraction",
+            "incoming_minutes": 80,
+            "incoming_modes": [
+              "walk",
+              "metro"
+            ],
+            "group_cost_cny": 0.0,
+            "stay_minutes": 60,
+            "tags": [
+              "文化旅游区"
+            ],
+            "location": {
+              "lat": 32.026208,
+              "lon": 118.795961,
+              "basis": "snapshot_reference"
+            },
+            "reference_stay_hours": [
+              1.0,
+              2.5
+            ],
+            "opening_windows": [
+              [
+                0,
+                1440
+              ]
+            ]
+          },
+          {
+            "name": "朱氏梅花糕",
+            "kind": "dinner",
+            "incoming_minutes": 5,
+            "incoming_modes": [
+              "taxi"
+            ],
+            "group_cost_cny": 24.0,
+            "stay_minutes": 60,
+            "tags": [
+              "小吃"
+            ],
+            "location": {
+              "lat": 32.0546692,
+              "lon": 118.7741784,
+              "basis": "snapshot_reference"
+            },
+            "reference_dishes": [
+              "紫薯梅花糕",
+              "素鸡热干面",
+              "梅干菜杂粮煎饼"
+            ],
+            "opening_windows": [
+              [
+                420,
+                1230
+              ]
+            ]
+          },
+          {
+            "name": "筑梦家酒店公寓(弘阳广场店)",
+            "kind": "accommodation",
+            "rooms": 2,
+            "estimated_rooms": false,
+            "incoming_minutes": 47,
+            "incoming_modes": [
+              "walk",
+              "metro"
+            ],
+            "group_cost_cny": 152.0,
+            "tags": [
+              "24小时前台"
+            ],
+            "location": {
+              "lat": 32.137819,
+              "lon": 118.720862,
+              "basis": "snapshot_reference"
+            }
+          }
+        ],
+        "ordered": true,
+        "visit_minutes": 60,
+        "transit_minutes": 132,
+        "group_cost_cny": 2469.65
+      },
+      {
+        "day": 2,
+        "activities": [
+          {
+            "name": "夫子庙",
+            "kind": "attraction",
+            "incoming_minutes": 55,
+            "incoming_modes": [
+              "walk",
+              "metro"
+            ],
+            "group_cost_cny": 0.0,
+            "stay_minutes": 60,
+            "tags": [
+              "文化旅游区"
+            ],
+            "location": {
+              "lat": 32.026937,
+              "lon": 118.795273,
+              "basis": "snapshot_reference"
+            },
+            "reference_stay_hours": [
+              1.0,
+              2.5
+            ],
+            "opening_windows": [
+              [
+                0,
+                1440
+              ]
+            ]
+          },
+          {
+            "name": "左师傅梅花糕(童家巷店)",
+            "kind": "lunch",
+            "incoming_minutes": 27,
+            "incoming_modes": [
+              "walk",
+              "metro"
+            ],
+            "group_cost_cny": 24.0,
+            "stay_minutes": 60,
+            "tags": [
+              "面包甜点"
+            ],
+            "location": {
+              "lat": 32.0704492,
+              "lon": 118.7758115,
+              "basis": "snapshot_reference"
+            },
+            "reference_dishes": [
+              "豆沙梅花糕",
+              "紫薯梅花糕",
+              "黑芝麻梅花糕"
+            ],
+            "opening_windows": [
+              [
+                480,
+                1200
+              ]
+            ]
+          },
+          {
+            "name": "南京禄口国际机场 → 重庆江北国际机场",
+            "kind": "airplane",
+            "service": "FL683",
+            "time": "18:45–20:15",
+            "incoming_minutes": 99,
+            "incoming_modes": [
+              "walk",
+              "metro"
+            ],
+            "group_cost_cny": 2220.24
+          }
+        ],
+        "ordered": true,
+        "visit_minutes": 60,
+        "transit_minutes": 181,
+        "group_cost_cny": 2312.24
+      }
+    ],
+    "city": "南京",
+    "guide_version": 1,
+    "metrics": {
+      "total_cost_cny": 4781.89,
+      "city_transit_minutes": 313,
+      "access_walk_minutes": 61,
+      "visit_minutes": 120,
+      "cost_breakdown_cny": {
+        "intercity": 4448.0,
+        "admission": 0.0,
+        "meals": 48.0,
+        "lodging": 152.0,
+        "city_transit": 133.89
+      },
+      "longest_transfer_minutes": 99
+    },
+    "goals": [
+      {
+        "field": "cuisine",
+        "operator": "prefer",
+        "value": "清真菜",
+        "status": "unmet",
+        "reason": null,
+        "primary": false,
+        "preferred_start": null,
+        "full_visit_days": null,
+        "matched_count": null
+      }
+    ],
+    "delivery_status": "complete",
+    "room_notes": [
+      "开两间双床房"
+    ],
+    "pending": [
+      "current_ticket_and_room_availability",
+      "date_specific_prices_and_opening",
+      "inside_attraction_walking",
+      "actual_room_type_and_occupancy"
+    ],
+    "budget_checks": []
+  },
+  "elapsed_seconds": 8.473202900000615
+}

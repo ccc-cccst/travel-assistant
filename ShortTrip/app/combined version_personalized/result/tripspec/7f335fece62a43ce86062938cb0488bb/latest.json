@@ -1,0 +1,166 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "",
+  "form": {
+    "start_city": "南京",
+    "target_city": "上海",
+    "days": 4,
+    "people_number": 2,
+    "intercity_modes": [
+      "train"
+    ],
+    "profile": {
+      "interests": [
+        "museum"
+      ],
+      "pace": "relaxed"
+    },
+    "appointments": [
+      {
+        "name": "上海博物馆",
+        "day": 3,
+        "start_time": "15:00",
+        "duration_minutes": 60
+      }
+    ]
+  },
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "上海",
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 4,
+      "source": {
+        "type": "form",
+        "path": "days"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "intercity_mode",
+      "label": "城际交通方式",
+      "operator": "select",
+      "unit": null,
+      "scope": "round_trip",
+      "strength": "hard",
+      "value": "火车",
+      "source": {
+        "type": "form",
+        "path": "intercity_modes"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "pace",
+      "label": "节奏",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "local_experience",
+      "strength": "soft",
+      "value": "舒缓",
+      "source": {
+        "type": "form",
+        "path": "profile.pace"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "experience_theme",
+      "label": "体验主题",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "local_experience",
+      "strength": "soft",
+      "value": "博物馆",
+      "source": {
+        "type": "form",
+        "path": "profile.interests"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "appointment",
+      "label": "已预约",
+      "operator": "include",
+      "unit": null,
+      "scope": "appointment",
+      "strength": "hard",
+      "value": {
+        "name": "上海博物馆",
+        "day": 3,
+        "start_time": "15:00",
+        "duration_minutes": 60
+      },
+      "source": {
+        "type": "form",
+        "path": "appointments[0]"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 0,
+    "elapsed_seconds": 0,
+    "usage": {},
+    "error": null,
+    "name": null
+  },
+  "request_id": "7f335fece62a43ce86062938cb0488bb"
+}

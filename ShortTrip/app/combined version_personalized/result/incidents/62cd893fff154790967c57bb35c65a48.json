@@ -1,0 +1,64 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "62cd893fff154790967c57bb35c65a48",
+  "incident_file": "result/incidents/62cd893fff154790967c57bb35c65a48.json",
+  "occurred_at": "2026-11-20T10:41:21.982357+00:00",
+  "error_code": "TRIP-INPUT-001",
+  "reason_code": "needs_confirmation",
+  "stage": "p009_pilot",
+  "category": "input",
+  "message": "试跑构造器尚无法逐项核验这些要求。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "evidence": {
+      "items": [
+        {
+          "field": "room_type",
+          "label": "房型",
+          "operator": "select",
+          "unit": null,
+          "scope": "lodging",
+          "strength": "hard",
+          "value": "大床房",
+          "source": {
+            "type": "original_text",
+            "text": "单间大床房",
+            "start": 52,
+            "end": 57
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        },
+        {
+          "field": "hotel_feature",
+          "label": "酒店设施",
+          "operator": "require",
+          "unit": null,
+          "scope": "lodging",
+          "strength": "hard",
+          "value": "管家服务",
+          "source": {
+            "type": "original_text",
+            "text": "有管家服务的酒店",
+            "start": 42,
+            "end": 50
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        }
+      ]
+    }
+  },
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L006"
+  ],
+  "signature": "acee17534f6738e5e371",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P009_stable_planning\\run_02\\medium_140",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

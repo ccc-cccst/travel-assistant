@@ -1,0 +1,119 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "[当前位置南京,目标位置上海,旅行人数2,旅行天数3] 想和对象一起去上海迪士尼玩久一点，顺便逛一下附近的景点，请帮我们安排三天行程，总预算5000元。",
+  "form": {
+    "budget": 5000
+  },
+  "items": [
+    {
+      "field": "budget",
+      "label": "预算上限",
+      "operator": "lte",
+      "unit": "CNY/group",
+      "scope": "total_trip",
+      "strength": "hard",
+      "value": 5000,
+      "source": {
+        "type": "form",
+        "path": "budget"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "总预算5000元",
+          "start": 67,
+          "end": 75
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置南京",
+        "start": 1,
+        "end": 7
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "上海",
+      "source": {
+        "type": "original_text",
+        "text": "目标位置上海",
+        "start": 8,
+        "end": 14
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "旅行人数2",
+        "start": 15,
+        "end": 20
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "旅行天数3",
+        "start": 21,
+        "end": 26
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [
+    {
+      "code": "APITimeoutError",
+      "field": "unmapped",
+      "message": "理解需求超时，已填写的信息保留，可以重试。",
+      "blocking": true,
+      "id": "q1"
+    }
+  ],
+  "state": "needs_confirmation",
+  "ready": false,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 0,
+    "usage": {},
+    "error": "APITimeoutError",
+    "name": null
+  },
+  "request_id": "cc54160c21b74da5847bd5f2a373607e"
+}

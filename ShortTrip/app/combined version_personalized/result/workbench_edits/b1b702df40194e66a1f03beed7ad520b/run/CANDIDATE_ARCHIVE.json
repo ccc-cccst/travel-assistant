@@ -1,0 +1,554 @@
+{
+  "schema_version": "sketch_trial_v1",
+  "snapshot_id": "ce6c02af1a9c32b5e2a52ad54e55cc030da7cb5bf10b680563e17bd2599e7464",
+  "archive": [
+    {
+      "id": "ec61c2ad75e7098d38721ba9",
+      "source": "workbench_edit",
+      "itinerary": {
+        "people_number": 2,
+        "start_city": "广州",
+        "target_city": "杭州",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "airplane",
+                "start_time": "08:18",
+                "end_time": "09:36",
+                "start": "广州白云国际机场",
+                "end": "杭州萧山国际机场",
+                "price": 488.94,
+                "cost": 977.88,
+                "tickets": 2,
+                "transports": [],
+                "FlightID": "FL297"
+              },
+              {
+                "position": "西湖游船",
+                "type": "attraction",
+                "price": 55.0,
+                "cost": 110.0,
+                "start_time": "10:49",
+                "end_time": "12:49",
+                "transports": [
+                  {
+                    "start": "杭州萧山国际机场",
+                    "end": "萧山国际机场-地铁站",
+                    "mode": "walk",
+                    "start_time": "09:36",
+                    "end_time": "09:37",
+                    "cost": 0.0,
+                    "distance": 0.12,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "萧山国际机场-地铁站",
+                    "end": "龙翔桥-地铁站",
+                    "mode": "metro",
+                    "start_time": "09:37",
+                    "end_time": "10:40",
+                    "cost": 14.0,
+                    "distance": 31.56,
+                    "price": 7.0,
+                    "tickets": 2
+                  },
+                  {
+                    "start": "龙翔桥-地铁站",
+                    "end": "西湖游船",
+                    "mode": "walk",
+                    "start_time": "10:40",
+                    "end_time": "10:49",
+                    "cost": 0.0,
+                    "distance": 0.8,
+                    "price": 0.0
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "绿茶餐厅(龙井路店)",
+                "type": "lunch",
+                "price": 104.0,
+                "cost": 208.0,
+                "start_time": "12:54",
+                "end_time": "13:54",
+                "transports": [
+                  {
+                    "start": "西湖游船",
+                    "end": "绿茶餐厅(龙井路店)",
+                    "mode": "taxi",
+                    "start_time": "12:49",
+                    "end_time": "12:54",
+                    "cost": 18.33,
+                    "distance": 3.89,
+                    "price": 18.33,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "西湖风景名胜区",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "13:54",
+                "end_time": "14:54",
+                "transports": [
+                  {
+                    "start": "绿茶餐厅(龙井路店)",
+                    "end": "西湖风景名胜区",
+                    "mode": "taxi",
+                    "start_time": "13:54",
+                    "end_time": "13:54",
+                    "cost": 11.0,
+                    "distance": 0.52,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "兰桂坊·花园餐厅(西湖店)",
+                "type": "dinner",
+                "price": 90.0,
+                "cost": 180.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "西湖风景名胜区",
+                    "end": "兰桂坊·花园餐厅(西湖店)",
+                    "mode": "taxi",
+                    "start_time": "14:54",
+                    "end_time": "14:56",
+                    "cost": 11.0,
+                    "distance": 1.43,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "白也民宿(西湖店)",
+                "type": "accommodation",
+                "price": 149.0,
+                "cost": 149.0,
+                "rooms": 1,
+                "start_time": "18:02",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "兰桂坊·花园餐厅(西湖店)",
+                    "end": "白也民宿(西湖店)",
+                    "mode": "walk",
+                    "start_time": "18:00",
+                    "end_time": "18:00",
+                    "cost": 0.0,
+                    "distance": 0.049918871307610725,
+                    "price": 0.0
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "灵隐飞来峰景区",
+                "type": "attraction",
+                "price": 45.0,
+                "cost": 90.0,
+                "start_time": "08:35",
+                "end_time": "09:35",
+                "transports": [
+                  {
+                    "start": "白也民宿(西湖店)",
+                    "end": "灵隐飞来峰景区",
+                    "mode": "taxi",
+                    "start_time": "08:30",
+                    "end_time": "08:35",
+                    "cost": 18.64,
+                    "distance": 3.98,
+                    "price": 18.64,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "知竹(天竺路店)",
+                "type": "lunch",
+                "price": 58.0,
+                "cost": 116.0,
+                "start_time": "11:00",
+                "end_time": "12:00",
+                "transports": [
+                  {
+                    "start": "灵隐飞来峰景区",
+                    "end": "知竹(天竺路店)",
+                    "mode": "taxi",
+                    "start_time": "09:35",
+                    "end_time": "09:36",
+                    "cost": 11.0,
+                    "distance": 0.72,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "灵隐寺",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "12:01",
+                "end_time": "13:01",
+                "transports": [
+                  {
+                    "start": "知竹(天竺路店)",
+                    "end": "灵隐寺",
+                    "mode": "taxi",
+                    "start_time": "12:00",
+                    "end_time": "12:01",
+                    "cost": 11.0,
+                    "distance": 0.89,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "弄堂里(西湖龙井店)",
+                "type": "dinner",
+                "price": 76.0,
+                "cost": 152.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "灵隐寺",
+                    "end": "弄堂里(西湖龙井店)",
+                    "mode": "taxi",
+                    "start_time": "13:01",
+                    "end_time": "13:03",
+                    "cost": 11.0,
+                    "distance": 1.77,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "白也民宿(西湖店)",
+                "type": "accommodation",
+                "price": 149.0,
+                "cost": 149.0,
+                "rooms": 1,
+                "start_time": "18:03",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "弄堂里(西湖龙井店)",
+                    "end": "白也民宿(西湖店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:03",
+                    "cost": 13.86,
+                    "distance": 2.62,
+                    "price": 13.86,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 3,
+            "activities": [
+              {
+                "position": "西溪国家湿地公园",
+                "type": "attraction",
+                "price": 70.0,
+                "cost": 140.0,
+                "start_time": "08:42",
+                "end_time": "09:42",
+                "transports": [
+                  {
+                    "start": "白也民宿(西湖店)",
+                    "end": "西溪国家湿地公园",
+                    "mode": "taxi",
+                    "start_time": "08:30",
+                    "end_time": "08:42",
+                    "cost": 34.98,
+                    "distance": 8.65,
+                    "price": 34.98,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "素食堂(解放路店)",
+                "type": "lunch",
+                "price": 29.0,
+                "cost": 58.0,
+                "start_time": "11:00",
+                "end_time": "12:00",
+                "transports": [
+                  {
+                    "start": "西溪国家湿地公园",
+                    "end": "素食堂(解放路店)",
+                    "mode": "taxi",
+                    "start_time": "09:42",
+                    "end_time": "09:57",
+                    "cost": 42.47,
+                    "distance": 10.62,
+                    "price": 42.47,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "type": "airplane",
+                "start_time": "17:12",
+                "end_time": "18:30",
+                "start": "杭州萧山国际机场",
+                "end": "广州白云国际机场",
+                "price": 491.36,
+                "cost": 982.72,
+                "tickets": 2,
+                "transports": [
+                  {
+                    "start": "素食堂(解放路店)",
+                    "end": "杭州萧山国际机场",
+                    "mode": "taxi",
+                    "start_time": "12:00",
+                    "end_time": "12:36",
+                    "cost": 104.93,
+                    "distance": 24.5,
+                    "price": 104.93,
+                    "cars": 1
+                  }
+                ],
+                "FlightID": "FL512"
+              }
+            ]
+          }
+        ]
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "西湖游船",
+          "id": "attraction:hangzhou:3",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 3,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "自然风光"
+          ],
+          "start_time": "10:49",
+          "end_time": "12:49"
+        },
+        {
+          "day": 1,
+          "name": "绿茶餐厅(龙井路店)",
+          "id": "restaurant:hangzhou:391",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 391,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "江浙菜"
+          ],
+          "start_time": "12:54",
+          "end_time": "13:54"
+        },
+        {
+          "day": 1,
+          "name": "西湖风景名胜区",
+          "id": "attraction:hangzhou:2",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "自然风光"
+          ],
+          "start_time": "13:54",
+          "end_time": "14:54"
+        },
+        {
+          "day": 1,
+          "name": "兰桂坊·花园餐厅(西湖店)",
+          "id": "restaurant:hangzhou:229",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 229,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "江浙菜"
+          ],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 1,
+          "name": "白也民宿(西湖店)",
+          "id": "accommodation:hangzhou:377",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+            "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 377,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "影音房"
+          ],
+          "start_time": "18:02",
+          "end_time": "24:00"
+        },
+        {
+          "day": 2,
+          "name": "灵隐飞来峰景区",
+          "id": "attraction:hangzhou:6",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 6,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "文化旅游区"
+          ],
+          "start_time": "08:35",
+          "end_time": "09:35"
+        },
+        {
+          "day": 2,
+          "name": "知竹(天竺路店)",
+          "id": "restaurant:hangzhou:392",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 392,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "素食"
+          ],
+          "start_time": "11:00",
+          "end_time": "12:00"
+        },
+        {
+          "day": 2,
+          "name": "灵隐寺",
+          "id": "attraction:hangzhou:0",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 0,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "历史古迹"
+          ],
+          "start_time": "12:01",
+          "end_time": "13:01"
+        },
+        {
+          "day": 2,
+          "name": "弄堂里(西湖龙井店)",
+          "id": "restaurant:hangzhou:160",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 160,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "江浙菜"
+          ],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 2,
+          "name": "白也民宿(西湖店)",
+          "id": "accommodation:hangzhou:377",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/hangzhou/accommodations.csv",
+            "sha256": "bb10816d9826874844fa97a800ba1a8b083578c52ecfac5c72a2070e8e8a3304",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 377,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "影音房"
+          ],
+          "start_time": "18:03",
+          "end_time": "24:00"
+        },
+        {
+          "day": 3,
+          "name": "西溪国家湿地公园",
+          "id": "attraction:hangzhou:5",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+            "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 5,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "公园"
+          ],
+          "start_time": "08:42",
+          "end_time": "09:42"
+        },
+        {
+          "day": 3,
+          "name": "素食堂(解放路店)",
+          "id": "restaurant:hangzhou:88",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+            "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 88,
+            "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+          },
+          "tags": [
+            "素食"
+          ],
+          "start_time": "11:00",
+          "end_time": "12:00"
+        }
+      ]
+    }
+  ]
+}

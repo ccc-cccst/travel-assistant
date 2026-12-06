@@ -1,0 +1,55 @@
+{
+  "id": "forest_intervals",
+  "title": "群体效应与区间",
+  "intents": [
+    "uncertainty",
+    "comparison"
+  ],
+  "module": "ccfa_analysis_panels",
+  "function": "forest_intervals",
+  "required": [
+    "labels",
+    "estimates",
+    "lower",
+    "upper"
+  ],
+  "signature": "(ax, labels, estimates, lower, upper, *, colors=None, reference=0, xlabel='Effect')",
+  "why": "水平区间围绕共同参考线展开，正负方向和跨参考线情况容易辨认。",
+  "avoid_when": "区间类型由输入定义；不推断显著性。",
+  "fusion_role": "接总体效应或群体样本量",
+  "adaptation_controls": [
+    "panel width and aspect ratio",
+    "final-size typography",
+    "shared entity colors",
+    "axis meaning and units",
+    "selective annotations"
+  ],
+  "terms": [
+    "群体效应",
+    "森林"
+  ],
+  "source_ids": [
+    "figstudy-cvpr2025-image-generation-diversity-issues-and-how-to-tame-them",
+    "nmi-2025-identity-flattening"
+  ],
+  "study_ids": [
+    "vision-diversity-paired-intervals",
+    "nmi25-group-diversity-forest-atlas",
+    "nmi25-hyperparameter-cohort-ladder"
+  ],
+  "basis": "Adaptable statistical grammar; linked source cards describe inspected designs and explicit adaptations.",
+  "data_requirements": {
+    "intervals_supplied": true
+  },
+  "horizontal_labels": true,
+  "input_types": [
+    "estimates_intervals"
+  ],
+  "chart_types": [
+    "interval"
+  ],
+  "analysis_elements": [
+    "estimates",
+    "supplied_intervals"
+  ]
+}

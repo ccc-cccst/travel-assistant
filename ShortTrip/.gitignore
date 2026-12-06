@@ -1,0 +1,13 @@
+config/config.env
+config.env
+.secrets/
+**/.venv/
+**/__pycache__/
+/runtime/
+*.log
+*.pid
+
+# Losslessly restored on first start; keep the compressed seed in Git.
+/app/ShortTrip/artifacts/data/5e0ee8a/catalog_v1_1_20261022/catalog.sqlite3
+*.gguf
+/app/ShortTrip/artifacts/local/llama-b12211-cuda12.4/

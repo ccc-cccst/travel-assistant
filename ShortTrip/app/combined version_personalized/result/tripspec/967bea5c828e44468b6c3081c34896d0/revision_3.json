@@ -1,0 +1,133 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 3,
+  "raw_text": "",
+  "form": {
+    "start_city": "上海",
+    "target_city": "杭州",
+    "days": 3,
+    "people_number": 2,
+    "start_date": "2026-11-23"
+  },
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "上海",
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "杭州",
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "form",
+        "path": "days"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "start_date",
+      "label": "出发日期",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "2026-11-23",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "attraction",
+      "label": "想去景点",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "local_experience",
+      "strength": "soft",
+      "value": "柳浪闻莺",
+      "source": {
+        "type": "map_selection",
+        "place_id": "attraction:hangzhou:86",
+        "choice": "want"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "attraction",
+      "label": "必去景点",
+      "operator": "include",
+      "unit": null,
+      "scope": "local_experience",
+      "strength": "hard",
+      "value": "西溪国家湿地公园",
+      "source": {
+        "type": "map_selection",
+        "place_id": "attraction:hangzhou:5",
+        "choice": "must"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 0,
+    "elapsed_seconds": 0,
+    "usage": {},
+    "error": null,
+    "name": null
+  },
+  "model_provider": "program",
+  "request_id": "967bea5c828e44468b6c3081c34896d0"
+}

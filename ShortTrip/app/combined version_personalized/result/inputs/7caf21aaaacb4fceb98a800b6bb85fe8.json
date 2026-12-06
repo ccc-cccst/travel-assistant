@@ -1,0 +1,117 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "[当前位置南京,目标位置杭州,旅行人数1,旅行天数1] 单人去杭州旅游，当天去当天返回，请帮我规划出行方案",
+  "form": {
+    "start_date": "2026-11-22"
+  },
+  "items": [
+    {
+      "field": "start_date",
+      "label": "出发日期",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "2026-11-22",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置南京",
+        "start": 1,
+        "end": 7
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "杭州",
+      "source": {
+        "type": "original_text",
+        "text": "目标位置杭州",
+        "start": 8,
+        "end": 14
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "去杭州",
+          "start": 30,
+          "end": 33
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 1,
+      "source": {
+        "type": "original_text",
+        "text": "旅行人数1",
+        "start": 15,
+        "end": 20
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 1,
+      "source": {
+        "type": "original_text",
+        "text": "旅行天数1",
+        "start": 21,
+        "end": 26
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.58531,
+    "usage": {
+      "prompt_tokens": 1525,
+      "completion_tokens": 305,
+      "total_tokens": 1830,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 245
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "5db8d8791a754c17beb1962c9ca16f20"
+}

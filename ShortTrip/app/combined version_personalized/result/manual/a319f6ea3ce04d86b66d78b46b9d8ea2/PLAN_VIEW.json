@@ -1,0 +1,690 @@
+{
+  "recommended_id": "c60572ca322874af01066e1e",
+  "alternatives": [
+    {
+      "id": "3c7c8ecbcc511b267eff3102",
+      "delta_from_recommended": {
+        "total_cost_cny": -119.87,
+        "city_transit_minutes": 25,
+        "access_walk_minutes": 3,
+        "visit_minutes": -90
+      },
+      "improvements": [
+        "total_cost_cny"
+      ],
+      "matched_named_goal_delta": 0
+    },
+    {
+      "id": "b4670e2e2bdb5c377de3124a",
+      "delta_from_recommended": {
+        "total_cost_cny": -174.82,
+        "city_transit_minutes": 74,
+        "access_walk_minutes": 32,
+        "visit_minutes": -180
+      },
+      "improvements": [
+        "total_cost_cny"
+      ],
+      "matched_named_goal_delta": 0
+    }
+  ],
+  "candidates": [
+    {
+      "id": "c60572ca322874af01066e1e",
+      "source": "nearby_regions",
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "name": "重庆江北国际机场 → 南京禄口国际机场",
+              "kind": "airplane",
+              "service": "FL395",
+              "time": "12:37–14:07",
+              "incoming_minutes": 0,
+              "incoming_modes": [],
+              "group_cost_cny": 2227.76
+            },
+            {
+              "name": "南京博物院",
+              "kind": "attraction",
+              "incoming_minutes": 52,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 90,
+              "tags": [
+                "博物馆/纪念馆"
+              ],
+              "location": {
+                "lat": 32.046791,
+                "lon": 118.831617,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                1.5,
+                3.0
+              ],
+              "opening_windows": [
+                [
+                  540,
+                  1020
+                ]
+              ]
+            },
+            {
+              "name": "古南都·清真绿柳居菜馆(太平南路店)",
+              "kind": "dinner",
+              "incoming_minutes": 5,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 192.0,
+              "stay_minutes": 60,
+              "tags": [
+                "清真菜"
+              ],
+              "location": {
+                "lat": 32.0345026,
+                "lon": 118.7922593,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "绿柳素菜包",
+                "牛肉锅贴",
+                "牛肉汤包"
+              ],
+              "opening_windows": [
+                [
+                  420,
+                  1230
+                ]
+              ]
+            },
+            {
+              "name": "我得家酒店(南京东部军区总院总统府店)",
+              "kind": "accommodation",
+              "rooms": 2,
+              "estimated_rooms": false,
+              "incoming_minutes": 2,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 204.0,
+              "tags": [
+                "充电桩"
+              ],
+              "location": {
+                "lat": 32.046808,
+                "lon": 118.802186,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 90,
+          "transit_minutes": 59,
+          "group_cost_cny": 2806.25
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "name": "明孝陵",
+              "kind": "attraction",
+              "incoming_minutes": 5,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 260.0,
+              "stay_minutes": 180,
+              "tags": [
+                "历史古迹"
+              ],
+              "location": {
+                "lat": 32.052625,
+                "lon": 118.841221,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                3.0,
+                4.0
+              ],
+              "opening_windows": [
+                [
+                  390,
+                  1110
+                ]
+              ]
+            },
+            {
+              "name": "清真·金同記 JinTongJi(夫子庙站店)",
+              "kind": "lunch",
+              "incoming_minutes": 8,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 140.0,
+              "stay_minutes": 60,
+              "tags": [
+                "清真菜"
+              ],
+              "location": {
+                "lat": 32.0246451,
+                "lon": 118.790985,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "牛肉锅贴",
+                "牛肉馄饨",
+                "红柳羊肉串"
+              ],
+              "opening_windows": [
+                [
+                  360,
+                  1200
+                ]
+              ]
+            },
+            {
+              "name": "雨花台",
+              "kind": "attraction",
+              "incoming_minutes": 3,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 90,
+              "tags": [
+                "红色景点"
+              ],
+              "location": {
+                "lat": 32.00299,
+                "lon": 118.788107,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                1.5,
+                3.0
+              ],
+              "opening_windows": [
+                [
+                  480,
+                  1020
+                ]
+              ]
+            },
+            {
+              "name": "南京禄口国际机场 → 重庆江北国际机场",
+              "kind": "airplane",
+              "service": "FL683",
+              "time": "18:45–20:15",
+              "incoming_minutes": 46,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 2220.24
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 270,
+          "transit_minutes": 62,
+          "group_cost_cny": 2810.45
+        }
+      ],
+      "city": "南京",
+      "guide_version": 1,
+      "metrics": {
+        "total_cost_cny": 5616.7,
+        "city_transit_minutes": 121,
+        "access_walk_minutes": 0,
+        "visit_minutes": 360,
+        "cost_breakdown_cny": {
+          "intercity": 4448.0,
+          "admission": 260.0,
+          "meals": 332.0,
+          "lodging": 204.0,
+          "city_transit": 372.7
+        },
+        "longest_transfer_minutes": 52
+      },
+      "goals": [
+        {
+          "field": "cuisine",
+          "operator": "prefer",
+          "value": "清真菜",
+          "status": "matched",
+          "reason": null,
+          "primary": false,
+          "preferred_start": null,
+          "full_visit_days": null,
+          "matched_count": null
+        }
+      ],
+      "delivery_status": "complete",
+      "room_notes": [
+        "开两间双床房"
+      ],
+      "pending": [
+        "current_ticket_and_room_availability",
+        "date_specific_prices_and_opening",
+        "inside_attraction_walking",
+        "actual_room_type_and_occupancy"
+      ],
+      "budget_checks": []
+    },
+    {
+      "id": "3c7c8ecbcc511b267eff3102",
+      "source": "nearby_regions",
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "name": "重庆江北国际机场 → 南京禄口国际机场",
+              "kind": "airplane",
+              "service": "FL395",
+              "time": "12:37–14:07",
+              "incoming_minutes": 0,
+              "incoming_modes": [],
+              "group_cost_cny": 2227.76
+            },
+            {
+              "name": "南京博物院",
+              "kind": "attraction",
+              "incoming_minutes": 52,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 90,
+              "tags": [
+                "博物馆/纪念馆"
+              ],
+              "location": {
+                "lat": 32.046791,
+                "lon": 118.831617,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                1.5,
+                3.0
+              ],
+              "opening_windows": [
+                [
+                  540,
+                  1020
+                ]
+              ]
+            },
+            {
+              "name": "古南都·清真绿柳居菜馆(太平南路店)",
+              "kind": "dinner",
+              "incoming_minutes": 5,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 192.0,
+              "stay_minutes": 60,
+              "tags": [
+                "清真菜"
+              ],
+              "location": {
+                "lat": 32.0345026,
+                "lon": 118.7922593,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "绿柳素菜包",
+                "牛肉锅贴",
+                "牛肉汤包"
+              ],
+              "opening_windows": [
+                [
+                  420,
+                  1230
+                ]
+              ]
+            },
+            {
+              "name": "我得家酒店(南京东部军区总院总统府店)",
+              "kind": "accommodation",
+              "rooms": 2,
+              "estimated_rooms": false,
+              "incoming_minutes": 2,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 204.0,
+              "tags": [
+                "充电桩"
+              ],
+              "location": {
+                "lat": 32.046808,
+                "lon": 118.802186,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 90,
+          "transit_minutes": 59,
+          "group_cost_cny": 2806.25
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "name": "明孝陵",
+              "kind": "attraction",
+              "incoming_minutes": 5,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 260.0,
+              "stay_minutes": 180,
+              "tags": [
+                "历史古迹"
+              ],
+              "location": {
+                "lat": 32.052625,
+                "lon": 118.841221,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                3.0,
+                4.0
+              ],
+              "opening_windows": [
+                [
+                  390,
+                  1110
+                ]
+              ]
+            },
+            {
+              "name": "清真·金同記 JinTongJi(夫子庙站店)",
+              "kind": "lunch",
+              "incoming_minutes": 8,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 140.0,
+              "stay_minutes": 60,
+              "tags": [
+                "清真菜"
+              ],
+              "location": {
+                "lat": 32.0246451,
+                "lon": 118.790985,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "牛肉锅贴",
+                "牛肉馄饨",
+                "红柳羊肉串"
+              ],
+              "opening_windows": [
+                [
+                  360,
+                  1200
+                ]
+              ]
+            },
+            {
+              "name": "南京禄口国际机场 → 重庆江北国际机场",
+              "kind": "airplane",
+              "service": "FL683",
+              "time": "18:45–20:15",
+              "incoming_minutes": 74,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 2220.24
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 180,
+          "transit_minutes": 87,
+          "group_cost_cny": 2690.58
+        }
+      ],
+      "city": "南京",
+      "guide_version": 1,
+      "metrics": {
+        "total_cost_cny": 5496.83,
+        "city_transit_minutes": 146,
+        "access_walk_minutes": 3,
+        "visit_minutes": 270,
+        "cost_breakdown_cny": {
+          "intercity": 4448.0,
+          "admission": 260.0,
+          "meals": 332.0,
+          "lodging": 204.0,
+          "city_transit": 252.83
+        },
+        "longest_transfer_minutes": 74
+      },
+      "goals": [
+        {
+          "field": "cuisine",
+          "operator": "prefer",
+          "value": "清真菜",
+          "status": "matched",
+          "reason": null,
+          "primary": false,
+          "preferred_start": null,
+          "full_visit_days": null,
+          "matched_count": null
+        }
+      ],
+      "delivery_status": "complete",
+      "room_notes": [
+        "开两间双床房"
+      ],
+      "pending": [
+        "current_ticket_and_room_availability",
+        "date_specific_prices_and_opening",
+        "inside_attraction_walking",
+        "actual_room_type_and_occupancy"
+      ],
+      "budget_checks": []
+    },
+    {
+      "id": "b4670e2e2bdb5c377de3124a",
+      "source": "nearby_regions",
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "name": "重庆江北国际机场 → 南京禄口国际机场",
+              "kind": "airplane",
+              "service": "FL400",
+              "time": "15:02–16:32",
+              "incoming_minutes": 0,
+              "incoming_modes": [],
+              "group_cost_cny": 2331.84
+            },
+            {
+              "name": "清真·金同記 JinTongJi(夫子庙站店)",
+              "kind": "dinner",
+              "incoming_minutes": 74,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 140.0,
+              "stay_minutes": 60,
+              "tags": [
+                "清真菜"
+              ],
+              "location": {
+                "lat": 32.0246451,
+                "lon": 118.790985,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "牛肉锅贴",
+                "牛肉馄饨",
+                "红柳羊肉串"
+              ],
+              "opening_windows": [
+                [
+                  360,
+                  1200
+                ]
+              ]
+            },
+            {
+              "name": "我得家酒店(南京东部军区总院总统府店)",
+              "kind": "accommodation",
+              "rooms": 2,
+              "estimated_rooms": false,
+              "incoming_minutes": 12,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 204.0,
+              "tags": [
+                "充电桩"
+              ],
+              "location": {
+                "lat": 32.046808,
+                "lon": 118.802186,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 0,
+          "transit_minutes": 86,
+          "group_cost_cny": 2711.84
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "name": "明孝陵",
+              "kind": "attraction",
+              "incoming_minutes": 5,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 260.0,
+              "stay_minutes": 180,
+              "tags": [
+                "历史古迹"
+              ],
+              "location": {
+                "lat": 32.052625,
+                "lon": 118.841221,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                3.0,
+                4.0
+              ],
+              "opening_windows": [
+                [
+                  390,
+                  1110
+                ]
+              ]
+            },
+            {
+              "name": "古南都·清真绿柳居菜馆(太平南路店)",
+              "kind": "lunch",
+              "incoming_minutes": 27,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 192.0,
+              "stay_minutes": 60,
+              "tags": [
+                "清真菜"
+              ],
+              "location": {
+                "lat": 32.0345026,
+                "lon": 118.7922593,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "绿柳素菜包",
+                "牛肉锅贴",
+                "牛肉汤包"
+              ],
+              "opening_windows": [
+                [
+                  420,
+                  1230
+                ]
+              ]
+            },
+            {
+              "name": "南京禄口国际机场 → 重庆江北国际机场",
+              "kind": "airplane",
+              "service": "FL683",
+              "time": "18:45–20:15",
+              "incoming_minutes": 77,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 2220.24
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 180,
+          "transit_minutes": 109,
+          "group_cost_cny": 2730.04
+        }
+      ],
+      "city": "南京",
+      "guide_version": 1,
+      "metrics": {
+        "total_cost_cny": 5441.88,
+        "city_transit_minutes": 195,
+        "access_walk_minutes": 32,
+        "visit_minutes": 180,
+        "cost_breakdown_cny": {
+          "intercity": 4552.08,
+          "admission": 260.0,
+          "meals": 332.0,
+          "lodging": 204.0,
+          "city_transit": 93.8
+        },
+        "longest_transfer_minutes": 77
+      },
+      "goals": [
+        {
+          "field": "cuisine",
+          "operator": "prefer",
+          "value": "清真菜",
+          "status": "matched",
+          "reason": null,
+          "primary": false,
+          "preferred_start": null,
+          "full_visit_days": null,
+          "matched_count": null
+        }
+      ],
+      "delivery_status": "complete",
+      "room_notes": [
+        "开两间双床房"
+      ],
+      "pending": [
+        "current_ticket_and_room_availability",
+        "date_specific_prices_and_opening",
+        "inside_attraction_walking",
+        "actual_room_type_and_occupancy"
+      ],
+      "budget_checks": []
+    }
+  ],
+  "verified_count": 11
+}

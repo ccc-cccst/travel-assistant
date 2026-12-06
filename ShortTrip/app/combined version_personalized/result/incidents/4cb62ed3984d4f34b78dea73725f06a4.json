@@ -1,0 +1,23 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "4cb62ed3984d4f34b78dea73725f06a4",
+  "incident_file": "result/incidents/4cb62ed3984d4f34b78dea73725f06a4.json",
+  "occurred_at": "2026-11-20T08:00:58.453595+00:00",
+  "error_code": "TRIP-INPUT-003",
+  "reason_code": "invalid_input",
+  "stage": "world_facts",
+  "category": "input",
+  "message": "查询参数有误：missing a required argument: 'start'",
+  "diagnosis_status": "confirmed",
+  "evidence": {},
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [],
+  "signature": "8a6984e33128ad829966",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\api_errors\\a9f37c36c0254007865b94cead6672bc",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

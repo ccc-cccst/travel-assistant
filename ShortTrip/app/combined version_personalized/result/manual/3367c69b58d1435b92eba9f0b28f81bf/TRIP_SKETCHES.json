@@ -1,0 +1,474 @@
+{
+  "schema_version": "trip_sketch_v1",
+  "snapshot_id": "e71bacf1389030d43dfcc90c8f85c6eae3f209faac7162c09b2487f69d751a5d",
+  "request_id": "1db00044c9484473a8b161294828054c",
+  "request_revision": 1,
+  "state": "ready_for_trial",
+  "fixed_appointments": [],
+  "issues": [],
+  "sketches": [
+    {
+      "id": "45cd8ca17fa900e5ec8d8a7c",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:chengdu:0",
+            "attraction:chengdu:9"
+          ],
+          "alternative_ids": [
+            "attraction:chengdu:6",
+            "attraction:chengdu:10"
+          ],
+          "restaurant_ids": [
+            "restaurant:chengdu:4",
+            "restaurant:chengdu:6"
+          ],
+          "lodging_ids": [
+            "accommodation:chengdu:312",
+            "accommodation:chengdu:1"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:chengdu:1",
+            "attraction:chengdu:11"
+          ],
+          "alternative_ids": [
+            "attraction:chengdu:4",
+            "attraction:chengdu:8"
+          ],
+          "restaurant_ids": [
+            "restaurant:chengdu:7",
+            "restaurant:chengdu:10"
+          ],
+          "lodging_ids": [
+            "accommodation:chengdu:312",
+            "accommodation:chengdu:0"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [
+            "attraction:chengdu:2"
+          ],
+          "alternative_ids": [
+            "attraction:chengdu:7",
+            "attraction:chengdu:6"
+          ],
+          "restaurant_ids": [
+            "restaurant:chengdu:0",
+            "restaurant:chengdu:3"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "named_goals_and_geographic_proximity",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-6",
+          "status": "proposed",
+          "places": [
+            {
+              "id": "accommodation:chengdu:312",
+              "days": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc75a962b102660bcb222ccb",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:chengdu:1",
+            "attraction:chengdu:11"
+          ],
+          "alternative_ids": [
+            "attraction:chengdu:4",
+            "attraction:chengdu:8"
+          ],
+          "restaurant_ids": [
+            "restaurant:chengdu:7",
+            "restaurant:chengdu:10"
+          ],
+          "lodging_ids": [
+            "accommodation:chengdu:312",
+            "accommodation:chengdu:0"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:chengdu:2",
+            "attraction:chengdu:7"
+          ],
+          "alternative_ids": [
+            "attraction:chengdu:6",
+            "attraction:chengdu:10"
+          ],
+          "restaurant_ids": [
+            "restaurant:chengdu:0",
+            "restaurant:chengdu:3"
+          ],
+          "lodging_ids": [
+            "accommodation:chengdu:312",
+            "accommodation:chengdu:10"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [
+            "attraction:chengdu:3"
+          ],
+          "alternative_ids": [
+            "attraction:chengdu:5",
+            "attraction:chengdu:6"
+          ],
+          "restaurant_ids": [
+            "restaurant:chengdu:7",
+            "restaurant:chengdu:10"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "named_goals_and_geographic_proximity",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-6",
+          "status": "proposed",
+          "places": [
+            {
+              "id": "accommodation:chengdu:312",
+              "days": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc07eb9e98c45b8cf56aaef3",
+      "source": "model",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:chengdu:0"
+          ],
+          "alternative_ids": [
+            "attraction:chengdu:9"
+          ],
+          "restaurant_ids": [
+            "restaurant:chengdu:7"
+          ],
+          "lodging_ids": [
+            "accommodation:chengdu:312"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:chengdu:2",
+            "attraction:chengdu:3",
+            "attraction:chengdu:7"
+          ],
+          "alternative_ids": [
+            "attraction:chengdu:6"
+          ],
+          "restaurant_ids": [
+            "restaurant:chengdu:9",
+            "restaurant:chengdu:10"
+          ],
+          "lodging_ids": [
+            "accommodation:chengdu:312"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [
+            "attraction:chengdu:5"
+          ],
+          "alternative_ids": [
+            "attraction:chengdu:6"
+          ],
+          "restaurant_ids": [
+            "restaurant:chengdu:0"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "model_proposal",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-6",
+          "status": "proposed",
+          "places": [
+            {
+              "id": "accommodation:chengdu:312",
+              "days": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "37fde863a6d2d6b62638f77c",
+      "source": "model",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:chengdu:0"
+          ],
+          "alternative_ids": [
+            "attraction:chengdu:9"
+          ],
+          "restaurant_ids": [
+            "restaurant:chengdu:7"
+          ],
+          "lodging_ids": [
+            "accommodation:chengdu:312"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:chengdu:1",
+            "attraction:chengdu:8"
+          ],
+          "alternative_ids": [
+            "attraction:chengdu:4"
+          ],
+          "restaurant_ids": [
+            "restaurant:chengdu:9"
+          ],
+          "lodging_ids": [
+            "accommodation:chengdu:312"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [
+            "attraction:chengdu:6",
+            "attraction:chengdu:10"
+          ],
+          "alternative_ids": [
+            "attraction:chengdu:2"
+          ],
+          "restaurant_ids": [
+            "restaurant:chengdu:2",
+            "restaurant:chengdu:0"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "model_proposal",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-6",
+          "status": "proposed",
+          "places": [
+            {
+              "id": "accommodation:chengdu:312",
+              "days": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 2.87212,
+    "usage": {
+      "prompt_tokens": 1741,
+      "completion_tokens": 421,
+      "total_tokens": 2162,
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 205
+    },
+    "error": null,
+    "name": "deepseek-flash",
+    "draft": {
+      "layouts": [
+        [
+          {
+            "day": 1,
+            "core_ids": [
+              "attraction:chengdu:0"
+            ],
+            "alternative_ids": [
+              "attraction:chengdu:9"
+            ],
+            "restaurant_ids": [
+              "restaurant:chengdu:7"
+            ],
+            "lodging_ids": [
+              "accommodation:chengdu:312"
+            ]
+          },
+          {
+            "day": 2,
+            "core_ids": [
+              "attraction:chengdu:2",
+              "attraction:chengdu:3",
+              "attraction:chengdu:7"
+            ],
+            "alternative_ids": [
+              "attraction:chengdu:6"
+            ],
+            "restaurant_ids": [
+              "restaurant:chengdu:9",
+              "restaurant:chengdu:10"
+            ],
+            "lodging_ids": [
+              "accommodation:chengdu:312"
+            ]
+          },
+          {
+            "day": 3,
+            "core_ids": [
+              "attraction:chengdu:5"
+            ],
+            "alternative_ids": [
+              "attraction:chengdu:6"
+            ],
+            "restaurant_ids": [
+              "restaurant:chengdu:0"
+            ],
+            "lodging_ids": []
+          }
+        ],
+        [
+          {
+            "day": 1,
+            "core_ids": [
+              "attraction:chengdu:0"
+            ],
+            "alternative_ids": [
+              "attraction:chengdu:9"
+            ],
+            "restaurant_ids": [
+              "restaurant:chengdu:7"
+            ],
+            "lodging_ids": [
+              "accommodation:chengdu:312"
+            ]
+          },
+          {
+            "day": 2,
+            "core_ids": [
+              "attraction:chengdu:1",
+              "attraction:chengdu:8"
+            ],
+            "alternative_ids": [
+              "attraction:chengdu:4"
+            ],
+            "restaurant_ids": [
+              "restaurant:chengdu:9"
+            ],
+            "lodging_ids": [
+              "accommodation:chengdu:312"
+            ]
+          },
+          {
+            "day": 3,
+            "core_ids": [
+              "attraction:chengdu:6",
+              "attraction:chengdu:10"
+            ],
+            "alternative_ids": [
+              "attraction:chengdu:2"
+            ],
+            "restaurant_ids": [
+              "restaurant:chengdu:2",
+              "restaurant:chengdu:0"
+            ],
+            "lodging_ids": []
+          }
+        ]
+      ]
+    },
+    "rejected": []
+  },
+  "regional_alternative": {
+    "id": "968c31fa26d0862523d278bb",
+    "source": "nearby_regions",
+    "days": [
+      {
+        "day": 1,
+        "core_ids": [
+          "attraction:chengdu:0"
+        ],
+        "alternative_ids": [
+          "attraction:chengdu:9",
+          "attraction:chengdu:6"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:chengdu:312"
+        ]
+      },
+      {
+        "day": 2,
+        "core_ids": [
+          "attraction:chengdu:9",
+          "attraction:chengdu:6"
+        ],
+        "alternative_ids": [
+          "attraction:chengdu:10",
+          "attraction:chengdu:7"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:chengdu:312"
+        ]
+      },
+      {
+        "day": 3,
+        "core_ids": [
+          "attraction:chengdu:7"
+        ],
+        "alternative_ids": [
+          "attraction:chengdu:2",
+          "attraction:chengdu:3"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": []
+      }
+    ],
+    "basis": "daily_visit_clusters_and_shared_lodging",
+    "goal_evidence": [
+      {
+        "requirement_id": "requirement-6",
+        "status": "proposed",
+        "places": [
+          {
+            "id": "accommodation:chengdu:312",
+            "days": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "candidate": {
+    "id": "79286d5982217403c187ac52",
+    "source": "program",
+    "days": [
+      {
+        "day": 1,
+        "activities": [
+          {
+            "name": "武汉站 → 广州南站",
+            "kind": "train",
+            "service": "G1001",
+            "time": "07:25–11:32"
+          },
+          {
+            "name": "帷幕开啦（广州塔）蜡像馆",
+            "kind": "attraction"
+          },
+          {
+            "name": "成裕雪糕店(士多店)",
+            "kind": "dinner"
+          },
+          {
+            "name": "党公糖水铺(鹭江店)",
+            "kind": "lunch"
+          },
+          {
+            "name": "骏业国际公寓",
+            "kind": "accommodation",
+            "rooms": 2,
+            "estimated_rooms": false
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "activities": [
+          {
+            "name": "南沙天后宫",
+            "kind": "attraction"
+          },
+          {
+            "name": "琶洲港澳客运口岸",
+            "kind": "attraction"
+          },
+          {
+            "name": "永记沙湾甜品(诗书路店)",
+            "kind": "dinner"
+          },
+          {
+            "name": "陈茶馆",
+            "kind": "lunch"
+          },
+          {
+            "name": "骏业国际公寓",
+            "kind": "accommodation",
+            "rooms": 2,
+            "estimated_rooms": false
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "activities": [
+          {
+            "name": "广州白云国际机场 → 武汉天河国际机场",
+            "kind": "airplane",
+            "service": "FL310",
+            "time": "15:15–16:18"
+          },
+          {
+            "name": "珠江夜游广州塔·中大码头",
+            "kind": "attraction"
+          },
+          {
+            "name": "穗银肠粉店(东川路店)",
+            "kind": "lunch"
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "total_cost_cny": 4561.57,
+      "city_transit_minutes": 938,
+      "access_walk_minutes": 345,
+      "visit_minutes": 240,
+      "cost_breakdown_cny": {
+        "intercity": 2882.67,
+        "admission": 338.7,
+        "meals": 222.0,
+        "lodging": 672.0,
+        "city_transit": 446.2
+      },
+      "longest_transfer_minutes": 158
+    },
+    "goals": [
+      {
+        "field": "experience_example",
+        "operator": "example_of",
+        "value": "广州塔",
+        "status": "matched",
+        "reason": null,
+        "primary": false,
+        "matched_count": null
+      }
+    ],
+    "delivery_status": "complete",
+    "room_notes": [],
+    "pending": [
+      "current_ticket_and_room_availability",
+      "date_specific_prices_and_opening",
+      "inside_attraction_walking",
+      "actual_room_type_and_occupancy"
+    ],
+    "budget_checks": []
+  },
+  "elapsed_seconds": 8.238768300012453
+}

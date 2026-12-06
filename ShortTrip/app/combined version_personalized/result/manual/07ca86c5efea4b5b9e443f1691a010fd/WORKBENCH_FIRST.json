@@ -1,0 +1,1625 @@
+{
+  "snapshot_id": "fbaf274b477326852f4a883c15210d0dafca84b2ca5bf0914e2d31a7b38c4c6d",
+  "candidate": {
+    "id": "3215f5db3f0488d284c78666",
+    "sketch_id": "f442417cbedd33ed4fe72d6b",
+    "source": "program",
+    "itinerary": {
+      "people_number": 1,
+      "start_city": "广州",
+      "target_city": "武汉",
+      "itinerary": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "type": "airplane",
+              "start_time": "14:54",
+              "end_time": "15:57",
+              "start": "广州白云国际机场",
+              "end": "武汉天河国际机场",
+              "price": 391.11,
+              "cost": 391.11,
+              "tickets": 1,
+              "transports": [],
+              "FlightID": "FL307"
+            },
+            {
+              "position": "喜舍(江滩店)",
+              "type": "dinner",
+              "price": 317.0,
+              "cost": 317.0,
+              "start_time": "17:00",
+              "end_time": "18:00",
+              "transports": [
+                {
+                  "start": "武汉天河国际机场",
+                  "end": "天河机场-地铁站",
+                  "mode": "walk",
+                  "start_time": "15:57",
+                  "end_time": "16:03",
+                  "cost": 0.0,
+                  "distance": 0.55,
+                  "price": 0.0
+                },
+                {
+                  "start": "天河机场-地铁站",
+                  "end": "大智路-地铁站",
+                  "mode": "metro",
+                  "start_time": "16:03",
+                  "end_time": "16:48",
+                  "cost": 6.0,
+                  "distance": 22.95,
+                  "price": 6.0,
+                  "tickets": 1
+                },
+                {
+                  "start": "大智路-地铁站",
+                  "end": "喜舍(江滩店)",
+                  "mode": "walk",
+                  "start_time": "16:48",
+                  "end_time": "16:59",
+                  "cost": 0.0,
+                  "distance": 0.98,
+                  "price": 0.0
+                }
+              ]
+            },
+            {
+              "position": "咸安坊",
+              "type": "attraction",
+              "price": 0.0,
+              "cost": 0.0,
+              "start_time": "18:02",
+              "end_time": "19:32",
+              "transports": [
+                {
+                  "start": "喜舍(江滩店)",
+                  "end": "咸安坊",
+                  "mode": "walk",
+                  "start_time": "18:00",
+                  "end_time": "18:02",
+                  "cost": 0.0,
+                  "distance": 0.24942216940730197,
+                  "price": 0.0
+                }
+              ],
+              "tickets": 1
+            },
+            {
+              "position": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+              "type": "accommodation",
+              "price": 37.0,
+              "cost": 37.0,
+              "rooms": 1,
+              "start_time": "20:06",
+              "end_time": "24:00",
+              "transports": [
+                {
+                  "start": "咸安坊",
+                  "end": "大智路-地铁站",
+                  "mode": "walk",
+                  "start_time": "19:32",
+                  "end_time": "19:42",
+                  "cost": 0.0,
+                  "distance": 0.85,
+                  "price": 0.0
+                },
+                {
+                  "start": "大智路-地铁站",
+                  "end": "广埠屯-地铁站",
+                  "mode": "metro",
+                  "start_time": "19:42",
+                  "end_time": "20:05",
+                  "cost": 4.0,
+                  "distance": 11.72,
+                  "price": 4.0,
+                  "tickets": 1
+                },
+                {
+                  "start": "广埠屯-地铁站",
+                  "end": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+                  "mode": "walk",
+                  "start_time": "20:05",
+                  "end_time": "20:06",
+                  "cost": 0.0,
+                  "distance": 0.1,
+                  "price": 0.0
+                }
+              ],
+              "room_type": 2
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "position": "户部巷",
+              "type": "attraction",
+              "price": 0.0,
+              "cost": 0.0,
+              "start_time": "08:49",
+              "end_time": "10:49",
+              "transports": [
+                {
+                  "start": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+                  "end": "广埠屯-地铁站",
+                  "mode": "walk",
+                  "start_time": "08:30",
+                  "end_time": "08:31",
+                  "cost": 0.0,
+                  "distance": 0.1,
+                  "price": 0.0
+                },
+                {
+                  "start": "广埠屯-地铁站",
+                  "end": "昙华林武胜门-地铁站",
+                  "mode": "metro",
+                  "start_time": "08:31",
+                  "end_time": "08:48",
+                  "cost": 3.0,
+                  "distance": 8.54,
+                  "price": 3.0,
+                  "tickets": 1
+                },
+                {
+                  "start": "昙华林武胜门-地铁站",
+                  "end": "户部巷",
+                  "mode": "walk",
+                  "start_time": "08:48",
+                  "end_time": "08:49",
+                  "cost": 0.0,
+                  "distance": 0.15,
+                  "price": 0.0
+                }
+              ],
+              "tickets": 1
+            },
+            {
+              "position": "百分之五洋房餐厅",
+              "type": "lunch",
+              "price": 298.0,
+              "cost": 298.0,
+              "start_time": "11:30",
+              "end_time": "12:30",
+              "transports": [
+                {
+                  "start": "户部巷",
+                  "end": "百分之五洋房餐厅",
+                  "mode": "taxi",
+                  "start_time": "10:49",
+                  "end_time": "10:53",
+                  "cost": 15.92,
+                  "distance": 3.21,
+                  "price": 15.92,
+                  "cars": 1
+                }
+              ]
+            },
+            {
+              "position": "晴川阁",
+              "type": "attraction",
+              "price": 0.0,
+              "cost": 0.0,
+              "start_time": "12:33",
+              "end_time": "14:33",
+              "transports": [
+                {
+                  "start": "百分之五洋房餐厅",
+                  "end": "晴川阁",
+                  "mode": "taxi",
+                  "start_time": "12:30",
+                  "end_time": "12:33",
+                  "cost": 13.08,
+                  "distance": 2.39,
+                  "price": 13.08,
+                  "cars": 1
+                }
+              ],
+              "tickets": 1
+            },
+            {
+              "position": "三胖腰子粉(中华路店)",
+              "type": "dinner",
+              "price": 21.0,
+              "cost": 21.0,
+              "start_time": "17:00",
+              "end_time": "18:00",
+              "transports": [
+                {
+                  "start": "晴川阁",
+                  "end": "三胖腰子粉(中华路店)",
+                  "mode": "taxi",
+                  "start_time": "16:58",
+                  "end_time": "17:00",
+                  "cost": 11.0,
+                  "distance": 1.7,
+                  "price": 11.0,
+                  "cars": 1
+                }
+              ]
+            },
+            {
+              "position": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+              "type": "accommodation",
+              "price": 37.0,
+              "cost": 37.0,
+              "rooms": 1,
+              "start_time": "18:19",
+              "end_time": "24:00",
+              "transports": [
+                {
+                  "start": "三胖腰子粉(中华路店)",
+                  "end": "司门口黄鹤楼-地铁站",
+                  "mode": "walk",
+                  "start_time": "18:00",
+                  "end_time": "18:02",
+                  "cost": 0.0,
+                  "distance": 0.23,
+                  "price": 0.0
+                },
+                {
+                  "start": "司门口黄鹤楼-地铁站",
+                  "end": "广埠屯-地铁站",
+                  "mode": "metro",
+                  "start_time": "18:02",
+                  "end_time": "18:18",
+                  "cost": 3.0,
+                  "distance": 8.35,
+                  "price": 3.0,
+                  "tickets": 1
+                },
+                {
+                  "start": "广埠屯-地铁站",
+                  "end": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+                  "mode": "walk",
+                  "start_time": "18:18",
+                  "end_time": "18:19",
+                  "cost": 0.0,
+                  "distance": 0.1,
+                  "price": 0.0
+                }
+              ],
+              "room_type": 2
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "activities": [
+            {
+              "position": "武汉大学",
+              "type": "attraction",
+              "price": 0.0,
+              "cost": 0.0,
+              "start_time": "08:33",
+              "end_time": "10:03",
+              "transports": [
+                {
+                  "start": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+                  "end": "武汉大学",
+                  "mode": "taxi",
+                  "start_time": "08:30",
+                  "end_time": "08:33",
+                  "cost": 13.55,
+                  "distance": 2.53,
+                  "price": 13.55,
+                  "cars": 1
+                }
+              ],
+              "tickets": 1
+            },
+            {
+              "position": "青禾餐厅(东湖店)",
+              "type": "lunch",
+              "price": 306.0,
+              "cost": 306.0,
+              "start_time": "11:00",
+              "end_time": "12:00",
+              "transports": [
+                {
+                  "start": "武汉大学",
+                  "end": "青禾餐厅(东湖店)",
+                  "mode": "taxi",
+                  "start_time": "10:03",
+                  "end_time": "10:09",
+                  "cost": 20.75,
+                  "distance": 4.59,
+                  "price": 20.75,
+                  "cars": 1
+                }
+              ]
+            },
+            {
+              "position": "湖北省博物馆",
+              "type": "attraction",
+              "price": 0.0,
+              "cost": 0.0,
+              "start_time": "12:03",
+              "end_time": "14:03",
+              "transports": [
+                {
+                  "start": "青禾餐厅(东湖店)",
+                  "end": "湖北省博物馆",
+                  "mode": "taxi",
+                  "start_time": "12:00",
+                  "end_time": "12:03",
+                  "cost": 12.3,
+                  "distance": 2.17,
+                  "price": 12.3,
+                  "cars": 1
+                }
+              ],
+              "tickets": 1
+            },
+            {
+              "position": "水樂棠江景餐厅(绿地江滩店)",
+              "type": "dinner",
+              "price": 297.0,
+              "cost": 297.0,
+              "start_time": "17:00",
+              "end_time": "18:00",
+              "transports": [
+                {
+                  "start": "湖北省博物馆",
+                  "end": "水樂棠江景餐厅(绿地江滩店)",
+                  "mode": "taxi",
+                  "start_time": "16:53",
+                  "end_time": "17:00",
+                  "cost": 22.94,
+                  "distance": 5.21,
+                  "price": 22.94,
+                  "cars": 1
+                }
+              ]
+            },
+            {
+              "position": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+              "type": "accommodation",
+              "price": 37.0,
+              "cost": 37.0,
+              "rooms": 1,
+              "start_time": "18:27",
+              "end_time": "24:00",
+              "transports": [
+                {
+                  "start": "水樂棠江景餐厅(绿地江滩店)",
+                  "end": "三角路-地铁站",
+                  "mode": "walk",
+                  "start_time": "18:00",
+                  "end_time": "18:06",
+                  "cost": 0.0,
+                  "distance": 0.58,
+                  "price": 0.0
+                },
+                {
+                  "start": "三角路-地铁站",
+                  "end": "广埠屯-地铁站",
+                  "mode": "metro",
+                  "start_time": "18:06",
+                  "end_time": "18:26",
+                  "cost": 4.0,
+                  "distance": 10.43,
+                  "price": 4.0,
+                  "tickets": 1
+                },
+                {
+                  "start": "广埠屯-地铁站",
+                  "end": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+                  "mode": "walk",
+                  "start_time": "18:26",
+                  "end_time": "18:27",
+                  "cost": 0.0,
+                  "distance": 0.1,
+                  "price": 0.0
+                }
+              ],
+              "room_type": 2
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "activities": [
+            {
+              "position": "武汉欢乐谷",
+              "type": "attraction",
+              "price": 200.0,
+              "cost": 200.0,
+              "start_time": "09:30",
+              "end_time": "12:00",
+              "transports": [
+                {
+                  "start": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+                  "end": "武汉欢乐谷",
+                  "mode": "taxi",
+                  "start_time": "08:30",
+                  "end_time": "08:43",
+                  "cost": 36.38,
+                  "distance": 9.05,
+                  "price": 36.38,
+                  "cars": 1
+                }
+              ],
+              "tickets": 1
+            },
+            {
+              "position": "老方沔阳三蒸(通达社区店)",
+              "type": "lunch",
+              "price": 62.0,
+              "cost": 62.0,
+              "start_time": "12:03",
+              "end_time": "13:03",
+              "transports": [
+                {
+                  "start": "武汉欢乐谷",
+                  "end": "老方沔阳三蒸(通达社区店)",
+                  "mode": "taxi",
+                  "start_time": "12:00",
+                  "end_time": "12:03",
+                  "cost": 14.03,
+                  "distance": 2.66,
+                  "price": 14.03,
+                  "cars": 1
+                }
+              ]
+            },
+            {
+              "type": "airplane",
+              "start_time": "19:10",
+              "end_time": "20:13",
+              "start": "武汉天河国际机场",
+              "end": "广州白云国际机场",
+              "price": 449.77,
+              "cost": 449.77,
+              "tickets": 1,
+              "transports": [
+                {
+                  "start": "老方沔阳三蒸(通达社区店)",
+                  "end": "和平公园-地铁站",
+                  "mode": "walk",
+                  "start_time": "15:45",
+                  "end_time": "16:02",
+                  "cost": 0.0,
+                  "distance": 1.47,
+                  "price": 0.0
+                },
+                {
+                  "start": "和平公园-地铁站",
+                  "end": "天河机场-地铁站",
+                  "mode": "metro",
+                  "start_time": "16:02",
+                  "end_time": "17:04",
+                  "cost": 7.0,
+                  "distance": 31.09,
+                  "price": 7.0,
+                  "tickets": 1
+                },
+                {
+                  "start": "天河机场-地铁站",
+                  "end": "武汉天河国际机场",
+                  "mode": "walk",
+                  "start_time": "17:04",
+                  "end_time": "17:10",
+                  "cost": 0.0,
+                  "distance": 0.55,
+                  "price": 0.0
+                }
+              ],
+              "FlightID": "FL593"
+            }
+          ]
+        }
+      ]
+    },
+    "validation": {
+      "passed": true,
+      "issues": [],
+      "total_cost": 2639.83,
+      "protocol": "typed_request_v2",
+      "scope": "same_day_intercity_tickets",
+      "snapshot_evidence": {
+        "tickets": [
+          {
+            "direction": "outbound",
+            "service": "FL307",
+            "records": [
+              {
+                "id": "广州:武汉:airplane:12:FL307",
+                "mode": "airplane",
+                "service": "FL307",
+                "train_type": null,
+                "from": "广州白云国际机场",
+                "to": "武汉天河国际机场",
+                "departure": "14:54",
+                "arrival": "15:57",
+                "source_duration_hours": 1.05,
+                "duration_minutes": 63,
+                "fare": {
+                  "value": 391.11,
+                  "unit": "CNY/person",
+                  "source_status": null,
+                  "usable_for_snapshot_budget": true,
+                  "verified_for_date": false
+                },
+                "status": "static_benchmark_snapshot",
+                "availability": "unknown",
+                "source": {
+                  "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                  "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                  "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                  "record_key": {
+                    "FlightID": "FL307",
+                    "From": "广州白云国际机场",
+                    "To": "武汉天河国际机场",
+                    "BeginTime": "14:54"
+                  }
+                },
+                "extra_evidence": {}
+              },
+              {
+                "id": "广州:武汉:airplane:13:FL307",
+                "mode": "airplane",
+                "service": "FL307",
+                "train_type": null,
+                "from": "广州白云国际机场",
+                "to": "武汉天河国际机场",
+                "departure": "14:54",
+                "arrival": "15:57",
+                "source_duration_hours": 1.05,
+                "duration_minutes": 63,
+                "fare": {
+                  "value": 391.11,
+                  "unit": "CNY/person",
+                  "source_status": null,
+                  "usable_for_snapshot_budget": true,
+                  "verified_for_date": false
+                },
+                "status": "static_benchmark_snapshot",
+                "availability": "unknown",
+                "source": {
+                  "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                  "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                  "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                  "record_key": {
+                    "FlightID": "FL307",
+                    "From": "广州白云国际机场",
+                    "To": "武汉天河国际机场",
+                    "BeginTime": "14:54"
+                  }
+                },
+                "extra_evidence": {}
+              }
+            ]
+          },
+          {
+            "direction": "return",
+            "service": "FL593",
+            "records": [
+              {
+                "id": "武汉:广州:airplane:16:FL593",
+                "mode": "airplane",
+                "service": "FL593",
+                "train_type": null,
+                "from": "武汉天河国际机场",
+                "to": "广州白云国际机场",
+                "departure": "19:10",
+                "arrival": "20:13",
+                "source_duration_hours": 1.05,
+                "duration_minutes": 63,
+                "fare": {
+                  "value": 449.77,
+                  "unit": "CNY/person",
+                  "source_status": null,
+                  "usable_for_snapshot_budget": true,
+                  "verified_for_date": false
+                },
+                "status": "static_benchmark_snapshot",
+                "availability": "unknown",
+                "source": {
+                  "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                  "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                  "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                  "record_key": {
+                    "FlightID": "FL593",
+                    "From": "武汉天河国际机场",
+                    "To": "广州白云国际机场",
+                    "BeginTime": "19:10"
+                  }
+                },
+                "extra_evidence": {}
+              },
+              {
+                "id": "武汉:广州:airplane:17:FL593",
+                "mode": "airplane",
+                "service": "FL593",
+                "train_type": null,
+                "from": "武汉天河国际机场",
+                "to": "广州白云国际机场",
+                "departure": "19:10",
+                "arrival": "20:13",
+                "source_duration_hours": 1.05,
+                "duration_minutes": 63,
+                "fare": {
+                  "value": 449.77,
+                  "unit": "CNY/person",
+                  "source_status": null,
+                  "usable_for_snapshot_budget": true,
+                  "verified_for_date": false
+                },
+                "status": "static_benchmark_snapshot",
+                "availability": "unknown",
+                "source": {
+                  "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                  "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                  "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                  "record_key": {
+                    "FlightID": "FL593",
+                    "From": "武汉天河国际机场",
+                    "To": "广州白云国际机场",
+                    "BeginTime": "19:10"
+                  }
+                },
+                "extra_evidence": {}
+              }
+            ]
+          }
+        ],
+        "overnight_stays": [
+          {
+            "day": 1,
+            "id": "accommodation:wuhan:336",
+            "name": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/wuhan/accommodations.csv",
+              "sha256": "4acc911ef27ac9205ff1a9e02643554c456a87a0a56abebbe71d94435bcd9b42",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "row_index_0based": 336,
+              "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+            },
+            "features": {
+              "values": [
+                "24小时前台"
+              ],
+              "source_field": "featurehoteltype",
+              "raw": "24小时前台"
+            },
+            "rooms": 1,
+            "benchmark_bed_count": 2.0,
+            "actual_room_type_and_occupancy_verified": false
+          },
+          {
+            "day": 2,
+            "id": "accommodation:wuhan:336",
+            "name": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/wuhan/accommodations.csv",
+              "sha256": "4acc911ef27ac9205ff1a9e02643554c456a87a0a56abebbe71d94435bcd9b42",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "row_index_0based": 336,
+              "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+            },
+            "features": {
+              "values": [
+                "24小时前台"
+              ],
+              "source_field": "featurehoteltype",
+              "raw": "24小时前台"
+            },
+            "rooms": 1,
+            "benchmark_bed_count": 2.0,
+            "actual_room_type_and_occupancy_verified": false
+          },
+          {
+            "day": 3,
+            "id": "accommodation:wuhan:336",
+            "name": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/wuhan/accommodations.csv",
+              "sha256": "4acc911ef27ac9205ff1a9e02643554c456a87a0a56abebbe71d94435bcd9b42",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "row_index_0based": 336,
+              "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+            },
+            "features": {
+              "values": [
+                "24小时前台"
+              ],
+              "source_field": "featurehoteltype",
+              "raw": "24小时前台"
+            },
+            "rooms": 1,
+            "benchmark_bed_count": 2.0,
+            "actual_room_type_and_occupancy_verified": false
+          }
+        ],
+        "attraction_ids": [
+          "attraction:wuhan:1",
+          "attraction:wuhan:109",
+          "attraction:wuhan:11",
+          "attraction:wuhan:2",
+          "attraction:wuhan:3",
+          "attraction:wuhan:8"
+        ]
+      }
+    },
+    "quality": {
+      "total_cost_cny": 2639.83,
+      "city_transit_minutes": 292,
+      "access_walk_minutes": 65,
+      "visit_minutes": 690,
+      "distinct_attractions": 6
+    },
+    "places": [
+      {
+        "day": 1,
+        "name": "喜舍(江滩店)",
+        "id": "restaurant:wuhan:6",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/wuhan/restaurants_wuhan.csv",
+          "sha256": "dee38f4a23efab5292dc36db6c17fda149b2ffa93f40727b7fba33e7797dc725",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "创意菜"
+        ],
+        "start_time": "17:00",
+        "end_time": "18:00"
+      },
+      {
+        "day": 1,
+        "name": "咸安坊",
+        "id": "attraction:wuhan:109",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+          "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 109,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "历史古迹"
+        ],
+        "start_time": "18:02",
+        "end_time": "19:32"
+      },
+      {
+        "day": 1,
+        "name": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+        "id": "accommodation:wuhan:336",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/wuhan/accommodations.csv",
+          "sha256": "4acc911ef27ac9205ff1a9e02643554c456a87a0a56abebbe71d94435bcd9b42",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 336,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "24小时前台"
+        ],
+        "start_time": "20:06",
+        "end_time": "24:00"
+      },
+      {
+        "day": 2,
+        "name": "户部巷",
+        "id": "attraction:wuhan:11",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+          "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 11,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "商业街区"
+        ],
+        "start_time": "08:49",
+        "end_time": "10:49"
+      },
+      {
+        "day": 2,
+        "name": "百分之五洋房餐厅",
+        "id": "restaurant:wuhan:0",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/wuhan/restaurants_wuhan.csv",
+          "sha256": "dee38f4a23efab5292dc36db6c17fda149b2ffa93f40727b7fba33e7797dc725",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "融合菜"
+        ],
+        "start_time": "11:30",
+        "end_time": "12:30"
+      },
+      {
+        "day": 2,
+        "name": "晴川阁",
+        "id": "attraction:wuhan:1",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+          "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "历史古迹"
+        ],
+        "start_time": "12:33",
+        "end_time": "14:33"
+      },
+      {
+        "day": 2,
+        "name": "三胖腰子粉(中华路店)",
+        "id": "restaurant:wuhan:61",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/wuhan/restaurants_wuhan.csv",
+          "sha256": "dee38f4a23efab5292dc36db6c17fda149b2ffa93f40727b7fba33e7797dc725",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 61,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "小吃"
+        ],
+        "start_time": "17:00",
+        "end_time": "18:00"
+      },
+      {
+        "day": 2,
+        "name": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+        "id": "accommodation:wuhan:336",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/wuhan/accommodations.csv",
+          "sha256": "4acc911ef27ac9205ff1a9e02643554c456a87a0a56abebbe71d94435bcd9b42",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 336,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "24小时前台"
+        ],
+        "start_time": "18:19",
+        "end_time": "24:00"
+      },
+      {
+        "day": 3,
+        "name": "武汉大学",
+        "id": "attraction:wuhan:8",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+          "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "大学校园"
+        ],
+        "start_time": "08:33",
+        "end_time": "10:03"
+      },
+      {
+        "day": 3,
+        "name": "青禾餐厅(东湖店)",
+        "id": "restaurant:wuhan:1",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/wuhan/restaurants_wuhan.csv",
+          "sha256": "dee38f4a23efab5292dc36db6c17fda149b2ffa93f40727b7fba33e7797dc725",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "湖北菜"
+        ],
+        "start_time": "11:00",
+        "end_time": "12:00"
+      },
+      {
+        "day": 3,
+        "name": "湖北省博物馆",
+        "id": "attraction:wuhan:2",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+          "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "博物馆/纪念馆"
+        ],
+        "start_time": "12:03",
+        "end_time": "14:03"
+      },
+      {
+        "day": 3,
+        "name": "水樂棠江景餐厅(绿地江滩店)",
+        "id": "restaurant:wuhan:7",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/wuhan/restaurants_wuhan.csv",
+          "sha256": "dee38f4a23efab5292dc36db6c17fda149b2ffa93f40727b7fba33e7797dc725",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "湖北菜"
+        ],
+        "start_time": "17:00",
+        "end_time": "18:00"
+      },
+      {
+        "day": 3,
+        "name": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+        "id": "accommodation:wuhan:336",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/wuhan/accommodations.csv",
+          "sha256": "4acc911ef27ac9205ff1a9e02643554c456a87a0a56abebbe71d94435bcd9b42",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 336,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "24小时前台"
+        ],
+        "start_time": "18:27",
+        "end_time": "24:00"
+      },
+      {
+        "day": 4,
+        "name": "武汉欢乐谷",
+        "id": "attraction:wuhan:3",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+          "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "游乐园/体育娱乐"
+        ],
+        "start_time": "09:30",
+        "end_time": "12:00"
+      },
+      {
+        "day": 4,
+        "name": "老方沔阳三蒸(通达社区店)",
+        "id": "restaurant:wuhan:70",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/wuhan/restaurants_wuhan.csv",
+          "sha256": "dee38f4a23efab5292dc36db6c17fda149b2ffa93f40727b7fba33e7797dc725",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 70,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "湖北菜"
+        ],
+        "start_time": "12:03",
+        "end_time": "13:03"
+      }
+    ],
+    "adoption": [
+      {
+        "day": 1,
+        "proposed_core": [
+          "attraction:wuhan:0",
+          "attraction:wuhan:10"
+        ],
+        "adopted_core": []
+      },
+      {
+        "day": 2,
+        "proposed_core": [
+          "attraction:wuhan:1",
+          "attraction:wuhan:11"
+        ],
+        "adopted_core": [
+          "attraction:wuhan:1",
+          "attraction:wuhan:11"
+        ]
+      },
+      {
+        "day": 3,
+        "proposed_core": [
+          "attraction:wuhan:2",
+          "attraction:wuhan:8"
+        ],
+        "adopted_core": [
+          "attraction:wuhan:2",
+          "attraction:wuhan:8"
+        ]
+      },
+      {
+        "day": 4,
+        "proposed_core": [
+          "attraction:wuhan:3"
+        ],
+        "adopted_core": [
+          "attraction:wuhan:3"
+        ]
+      }
+    ]
+  },
+  "assessment": {
+    "id": "3215f5db3f0488d284c78666",
+    "source": "program",
+    "validation_report": {
+      "passed": true,
+      "issues": [],
+      "total_cost": 2639.83,
+      "protocol": "typed_request_v2",
+      "scope": "same_day_intercity_tickets",
+      "snapshot_evidence": {
+        "tickets": [
+          {
+            "direction": "outbound",
+            "service": "FL307",
+            "records": [
+              {
+                "id": "广州:武汉:airplane:12:FL307",
+                "mode": "airplane",
+                "service": "FL307",
+                "train_type": null,
+                "from": "广州白云国际机场",
+                "to": "武汉天河国际机场",
+                "departure": "14:54",
+                "arrival": "15:57",
+                "source_duration_hours": 1.05,
+                "duration_minutes": 63,
+                "fare": {
+                  "value": 391.11,
+                  "unit": "CNY/person",
+                  "source_status": null,
+                  "usable_for_snapshot_budget": true,
+                  "verified_for_date": false
+                },
+                "status": "static_benchmark_snapshot",
+                "availability": "unknown",
+                "source": {
+                  "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                  "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                  "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                  "record_key": {
+                    "FlightID": "FL307",
+                    "From": "广州白云国际机场",
+                    "To": "武汉天河国际机场",
+                    "BeginTime": "14:54"
+                  }
+                },
+                "extra_evidence": {}
+              },
+              {
+                "id": "广州:武汉:airplane:13:FL307",
+                "mode": "airplane",
+                "service": "FL307",
+                "train_type": null,
+                "from": "广州白云国际机场",
+                "to": "武汉天河国际机场",
+                "departure": "14:54",
+                "arrival": "15:57",
+                "source_duration_hours": 1.05,
+                "duration_minutes": 63,
+                "fare": {
+                  "value": 391.11,
+                  "unit": "CNY/person",
+                  "source_status": null,
+                  "usable_for_snapshot_budget": true,
+                  "verified_for_date": false
+                },
+                "status": "static_benchmark_snapshot",
+                "availability": "unknown",
+                "source": {
+                  "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                  "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                  "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                  "record_key": {
+                    "FlightID": "FL307",
+                    "From": "广州白云国际机场",
+                    "To": "武汉天河国际机场",
+                    "BeginTime": "14:54"
+                  }
+                },
+                "extra_evidence": {}
+              }
+            ]
+          },
+          {
+            "direction": "return",
+            "service": "FL593",
+            "records": [
+              {
+                "id": "武汉:广州:airplane:16:FL593",
+                "mode": "airplane",
+                "service": "FL593",
+                "train_type": null,
+                "from": "武汉天河国际机场",
+                "to": "广州白云国际机场",
+                "departure": "19:10",
+                "arrival": "20:13",
+                "source_duration_hours": 1.05,
+                "duration_minutes": 63,
+                "fare": {
+                  "value": 449.77,
+                  "unit": "CNY/person",
+                  "source_status": null,
+                  "usable_for_snapshot_budget": true,
+                  "verified_for_date": false
+                },
+                "status": "static_benchmark_snapshot",
+                "availability": "unknown",
+                "source": {
+                  "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                  "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                  "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                  "record_key": {
+                    "FlightID": "FL593",
+                    "From": "武汉天河国际机场",
+                    "To": "广州白云国际机场",
+                    "BeginTime": "19:10"
+                  }
+                },
+                "extra_evidence": {}
+              },
+              {
+                "id": "武汉:广州:airplane:17:FL593",
+                "mode": "airplane",
+                "service": "FL593",
+                "train_type": null,
+                "from": "武汉天河国际机场",
+                "to": "广州白云国际机场",
+                "departure": "19:10",
+                "arrival": "20:13",
+                "source_duration_hours": 1.05,
+                "duration_minutes": 63,
+                "fare": {
+                  "value": 449.77,
+                  "unit": "CNY/person",
+                  "source_status": null,
+                  "usable_for_snapshot_budget": true,
+                  "verified_for_date": false
+                },
+                "status": "static_benchmark_snapshot",
+                "availability": "unknown",
+                "source": {
+                  "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/airplane.jsonl",
+                  "sha256": "fb1100f3df2ecba102f820a495cb913490c013c57b9a97ae2ba7141406eeb0b7",
+                  "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                  "record_key": {
+                    "FlightID": "FL593",
+                    "From": "武汉天河国际机场",
+                    "To": "广州白云国际机场",
+                    "BeginTime": "19:10"
+                  }
+                },
+                "extra_evidence": {}
+              }
+            ]
+          }
+        ],
+        "overnight_stays": [
+          {
+            "day": 1,
+            "id": "accommodation:wuhan:336",
+            "name": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/wuhan/accommodations.csv",
+              "sha256": "4acc911ef27ac9205ff1a9e02643554c456a87a0a56abebbe71d94435bcd9b42",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "row_index_0based": 336,
+              "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+            },
+            "features": {
+              "values": [
+                "24小时前台"
+              ],
+              "source_field": "featurehoteltype",
+              "raw": "24小时前台"
+            },
+            "rooms": 1,
+            "benchmark_bed_count": 2.0,
+            "actual_room_type_and_occupancy_verified": false
+          },
+          {
+            "day": 2,
+            "id": "accommodation:wuhan:336",
+            "name": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/wuhan/accommodations.csv",
+              "sha256": "4acc911ef27ac9205ff1a9e02643554c456a87a0a56abebbe71d94435bcd9b42",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "row_index_0based": 336,
+              "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+            },
+            "features": {
+              "values": [
+                "24小时前台"
+              ],
+              "source_field": "featurehoteltype",
+              "raw": "24小时前台"
+            },
+            "rooms": 1,
+            "benchmark_bed_count": 2.0,
+            "actual_room_type_and_occupancy_verified": false
+          },
+          {
+            "day": 3,
+            "id": "accommodation:wuhan:336",
+            "name": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/wuhan/accommodations.csv",
+              "sha256": "4acc911ef27ac9205ff1a9e02643554c456a87a0a56abebbe71d94435bcd9b42",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "row_index_0based": 336,
+              "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+            },
+            "features": {
+              "values": [
+                "24小时前台"
+              ],
+              "source_field": "featurehoteltype",
+              "raw": "24小时前台"
+            },
+            "rooms": 1,
+            "benchmark_bed_count": 2.0,
+            "actual_room_type_and_occupancy_verified": false
+          }
+        ],
+        "attraction_ids": [
+          "attraction:wuhan:1",
+          "attraction:wuhan:109",
+          "attraction:wuhan:11",
+          "attraction:wuhan:2",
+          "attraction:wuhan:3",
+          "attraction:wuhan:8"
+        ]
+      },
+      "hard_requirements": []
+    },
+    "quality_vector": {
+      "total_cost_cny": 2639.83,
+      "city_transit_minutes": 292,
+      "access_walk_minutes": 65,
+      "visit_minutes": 690,
+      "distinct_attractions": 6,
+      "cost_breakdown_cny": {
+        "intercity": 840.88,
+        "admission": 200.0,
+        "meals": 1301.0,
+        "lodging": 111.0,
+        "city_transit": 186.95
+      },
+      "meal_cost_cny": 1301.0,
+      "lodging_cost_cny": 111.0,
+      "meal_share": 0.4928,
+      "meal_access_minutes": 14.0,
+      "highest_cost_meal": {
+        "day": 1,
+        "name": "喜舍(江滩店)",
+        "cost_cny": 317.0,
+        "pax_cny": 317.0,
+        "approach_minutes": 62
+      },
+      "peak_daily_city_transit_minutes": 101,
+      "terminal_access_minutes": 147,
+      "other_city_transit_minutes": 145,
+      "longest_transfer_minutes": 85,
+      "full_visit_days": 2,
+      "days": [
+        {
+          "day": 1,
+          "visit_minutes": 90,
+          "city_transit_minutes": 98,
+          "access_walk_minutes": 30,
+          "attractions": 1,
+          "longest_transfer_minutes": 62,
+          "terminal_access_minutes": 62,
+          "other_city_transit_minutes": 36
+        },
+        {
+          "day": 2,
+          "visit_minutes": 240,
+          "city_transit_minutes": 47,
+          "access_walk_minutes": 5,
+          "attractions": 2,
+          "longest_transfer_minutes": 19,
+          "terminal_access_minutes": 0,
+          "other_city_transit_minutes": 47
+        },
+        {
+          "day": 3,
+          "visit_minutes": 210,
+          "city_transit_minutes": 46,
+          "access_walk_minutes": 7,
+          "attractions": 2,
+          "longest_transfer_minutes": 27,
+          "terminal_access_minutes": 0,
+          "other_city_transit_minutes": 46
+        },
+        {
+          "day": 4,
+          "visit_minutes": 150,
+          "city_transit_minutes": 101,
+          "access_walk_minutes": 23,
+          "attractions": 1,
+          "longest_transfer_minutes": 85,
+          "terminal_access_minutes": 85,
+          "other_city_transit_minutes": 16
+        }
+      ]
+    },
+    "goals": [],
+    "places": [
+      {
+        "day": 1,
+        "name": "喜舍(江滩店)",
+        "id": "restaurant:wuhan:6",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/wuhan/restaurants_wuhan.csv",
+          "sha256": "dee38f4a23efab5292dc36db6c17fda149b2ffa93f40727b7fba33e7797dc725",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "创意菜"
+        ],
+        "start_time": "17:00",
+        "end_time": "18:00"
+      },
+      {
+        "day": 1,
+        "name": "咸安坊",
+        "id": "attraction:wuhan:109",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+          "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 109,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "历史古迹"
+        ],
+        "start_time": "18:02",
+        "end_time": "19:32"
+      },
+      {
+        "day": 1,
+        "name": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+        "id": "accommodation:wuhan:336",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/wuhan/accommodations.csv",
+          "sha256": "4acc911ef27ac9205ff1a9e02643554c456a87a0a56abebbe71d94435bcd9b42",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 336,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "24小时前台"
+        ],
+        "start_time": "20:06",
+        "end_time": "24:00"
+      },
+      {
+        "day": 2,
+        "name": "户部巷",
+        "id": "attraction:wuhan:11",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+          "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 11,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "商业街区"
+        ],
+        "start_time": "08:49",
+        "end_time": "10:49"
+      },
+      {
+        "day": 2,
+        "name": "百分之五洋房餐厅",
+        "id": "restaurant:wuhan:0",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/wuhan/restaurants_wuhan.csv",
+          "sha256": "dee38f4a23efab5292dc36db6c17fda149b2ffa93f40727b7fba33e7797dc725",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "融合菜"
+        ],
+        "start_time": "11:30",
+        "end_time": "12:30"
+      },
+      {
+        "day": 2,
+        "name": "晴川阁",
+        "id": "attraction:wuhan:1",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+          "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "历史古迹"
+        ],
+        "start_time": "12:33",
+        "end_time": "14:33"
+      },
+      {
+        "day": 2,
+        "name": "三胖腰子粉(中华路店)",
+        "id": "restaurant:wuhan:61",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/wuhan/restaurants_wuhan.csv",
+          "sha256": "dee38f4a23efab5292dc36db6c17fda149b2ffa93f40727b7fba33e7797dc725",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 61,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "小吃"
+        ],
+        "start_time": "17:00",
+        "end_time": "18:00"
+      },
+      {
+        "day": 2,
+        "name": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+        "id": "accommodation:wuhan:336",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/wuhan/accommodations.csv",
+          "sha256": "4acc911ef27ac9205ff1a9e02643554c456a87a0a56abebbe71d94435bcd9b42",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 336,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "24小时前台"
+        ],
+        "start_time": "18:19",
+        "end_time": "24:00"
+      },
+      {
+        "day": 3,
+        "name": "武汉大学",
+        "id": "attraction:wuhan:8",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+          "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "大学校园"
+        ],
+        "start_time": "08:33",
+        "end_time": "10:03"
+      },
+      {
+        "day": 3,
+        "name": "青禾餐厅(东湖店)",
+        "id": "restaurant:wuhan:1",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/wuhan/restaurants_wuhan.csv",
+          "sha256": "dee38f4a23efab5292dc36db6c17fda149b2ffa93f40727b7fba33e7797dc725",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "湖北菜"
+        ],
+        "start_time": "11:00",
+        "end_time": "12:00"
+      },
+      {
+        "day": 3,
+        "name": "湖北省博物馆",
+        "id": "attraction:wuhan:2",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+          "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "博物馆/纪念馆"
+        ],
+        "start_time": "12:03",
+        "end_time": "14:03"
+      },
+      {
+        "day": 3,
+        "name": "水樂棠江景餐厅(绿地江滩店)",
+        "id": "restaurant:wuhan:7",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/wuhan/restaurants_wuhan.csv",
+          "sha256": "dee38f4a23efab5292dc36db6c17fda149b2ffa93f40727b7fba33e7797dc725",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "湖北菜"
+        ],
+        "start_time": "17:00",
+        "end_time": "18:00"
+      },
+      {
+        "day": 3,
+        "name": "象牙国际青年旅舍(武汉大学华中师范大学店)",
+        "id": "accommodation:wuhan:336",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/wuhan/accommodations.csv",
+          "sha256": "4acc911ef27ac9205ff1a9e02643554c456a87a0a56abebbe71d94435bcd9b42",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 336,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "24小时前台"
+        ],
+        "start_time": "18:27",
+        "end_time": "24:00"
+      },
+      {
+        "day": 4,
+        "name": "武汉欢乐谷",
+        "id": "attraction:wuhan:3",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+          "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "游乐园/体育娱乐"
+        ],
+        "start_time": "09:30",
+        "end_time": "12:00"
+      },
+      {
+        "day": 4,
+        "name": "老方沔阳三蒸(通达社区店)",
+        "id": "restaurant:wuhan:70",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/wuhan/restaurants_wuhan.csv",
+          "sha256": "dee38f4a23efab5292dc36db6c17fda149b2ffa93f40727b7fba33e7797dc725",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 70,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "tags": [
+          "湖北菜"
+        ],
+        "start_time": "12:03",
+        "end_time": "13:03"
+      }
+    ],
+    "pending_verifications": [
+      "current_ticket_and_room_availability",
+      "date_specific_prices_and_opening",
+      "inside_attraction_walking",
+      "actual_room_type_and_occupancy"
+    ]
+  }
+}

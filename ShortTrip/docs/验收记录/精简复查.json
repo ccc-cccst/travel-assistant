@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-06",
+  "resource_restore_tests": 5,
+  "existing_tests": {
+    "tripspec": 20,
+    "sketch": 9,
+    "geometry": 4
+  },
+  "catalog_restored_sha256": "f686ebb254101ec201403859098fd10dd717ec3bb2216304dadefa278f47cd74",
+  "archives": 18,
+  "days": 55,
+  "roads": 250,
+  "missing_roads": 0,
+  "ui_checks": [
+    "四种出行方式分别核对耗时、切换高德原生地图和外链（地铁原图为公交）",
+    "地点编辑菜单与时间修改表单",
+    "更换景点入口",
+    "每日添加地点入口",
+    "方案比较面板",
+    "预订管理",
+    "AI 修改对话入口",
+    "地图的景点酒店美食筛选入口",
+    "出发前核对面板"
+  ],
+  "native_checks": [
+    "四种外部选择传入正确原生地图类型和起终点",
+    "真实高德页面含路线卡、更多选项和地图canvas",
+    "路线弹窗没有本地Leaflet绘图",
+    "390px手机弹窗无横向溢出且保留高德原生地图",
+    "关闭弹窗清理iframe"
+  ],
+  "mobile": {
+    "width": 357,
+    "scrollWidth": 357
+  },
+  "missing_model_startup": "normal Start.cmd succeeded and printed download guidance; no binary download attempted",
+  "regression_fixture_recovery": "initial trimming omitted test-only fixtures; restored five original files (962155 bytes), then 20+9 tests passed",
+  "new_planning_calls": 0,
+  "dependency_environment": "temporary copy of previously verified dependencies, not a fresh install in this round"
+}

@@ -1,0 +1,36 @@
+{
+  "state": "complete",
+  "message": "行程已根据旅行快照核验。",
+  "stage": "extended_search",
+  "protocol": "integrated_planning_v1",
+  "timings": {
+    "world_facts": 1.6879650999908336,
+    "trip_sketch": 14.864815300010378,
+    "search": 7.711181099992245,
+    "assessment": 0.4727965999918524,
+    "meal_refinement": 0.8302589999802876,
+    "visit_refinement": 0.34525260000373237,
+    "extended_search": 3.529441199993016
+  },
+  "elapsed_seconds": 29.58605740001076,
+  "request_id": "6aa109f6b2384ae5913636d217b2c991",
+  "request_revision": 1,
+  "model_provider": "qwen",
+  "candidate_limit": 15,
+  "model": {
+    "requests": 1,
+    "source": "live",
+    "error": null,
+    "usage": {
+      "completion_tokens": 569,
+      "prompt_tokens": 1562,
+      "total_tokens": 2131
+    },
+    "name": "qwen3.5-4b-q8",
+    "accepted_layouts": 0
+  },
+  "delivery_status": "complete",
+  "stop_reason": "candidate_limit",
+  "candidate_count": 15,
+  "first_visible_seconds": 22.89629900001455
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "134f7a51580a446a9ed6148c7eb3c677",
+  "incident_file": "result/incidents/134f7a51580a446a9ed6148c7eb3c677.json",
+  "occurred_at": "2026-11-21T02:35:24.694013+00:00",
+  "error_code": "TRIP-SEARCH-002",
+  "reason_code": "search_exhausted",
+  "stage": "search",
+  "category": "search_result",
+  "message": "本轮试排没有得到通过核验的候选。试排的班次留给市内活动和返程进站的时间不足。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "stop_reason": "trial_completed",
+    "evidence": {
+      "search_diagnostics": [
+        {
+          "sketch_id": "9dd980ba78f8af14cc736558",
+          "source": "program",
+          "slice_seconds": 6.0,
+          "metrics": {
+            "seconds": 0.03506300000299234,
+            "route_calls": 0,
+            "attempts": 54,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "arrival_return_window": 54
+          },
+          "meal_rejections": {},
+          "first_meal_failure": null
+        },
+        {
+          "sketch_id": "bd32c4de64e97b15287237a5",
+          "source": "program",
+          "slice_seconds": 6.0,
+          "metrics": {
+            "seconds": 0.033676700011710636,
+            "route_calls": 0,
+            "attempts": 54,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "arrival_return_window": 54
+          },
+          "meal_rejections": {},
+          "first_meal_failure": null
+        },
+        {
+          "sketch_id": null,
+          "source": "fallback",
+          "slice_seconds": 23.9309,
+          "metrics": {
+            "seconds": 0.0345765000092797,
+            "route_calls": 0,
+            "attempts": 54,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "arrival_return_window": 54
+          },
+          "meal_rejections": {},
+          "first_meal_failure": null
+        }
+      ],
+      "issues": [],
+      "verification_rejections": {}
+    }
+  },
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L001",
+    "L007"
+  ],
+  "signature": "04fc5f9fbc484f32471a",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P031_first_plan\\regression_01\\easy_24",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

@@ -1,0 +1,199 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "当前位置南京。我两个人想去成都玩3天，预算6000人民币，住一间大床房，想去成都大熊猫繁育研究基地以及一些自然风光景点，请给我一个旅行规划。",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置南京",
+        "start": 0,
+        "end": 6
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "成都",
+      "source": {
+        "type": "original_text",
+        "text": "去成都",
+        "start": 12,
+        "end": 15
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "想去成都玩3天",
+          "start": 11,
+          "end": 18
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "两个人",
+        "start": 8,
+        "end": 11
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我两个人",
+          "start": 7,
+          "end": 11
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "玩3天",
+        "start": 15,
+        "end": 18
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "想去成都玩3天",
+          "start": 11,
+          "end": 18
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "budget",
+      "label": "预算上限",
+      "operator": "lte",
+      "unit": "CNY/group",
+      "scope": "total_trip",
+      "strength": "hard",
+      "value": 6000,
+      "source": {
+        "type": "original_text",
+        "text": "预算6000人民币",
+        "start": 19,
+        "end": 28
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "room_count",
+      "label": "房间数量",
+      "operator": "eq",
+      "unit": "room",
+      "scope": "lodging",
+      "strength": "hard",
+      "value": 1,
+      "source": {
+        "type": "original_text",
+        "text": "住一间大床房",
+        "start": 29,
+        "end": 35
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "room_type",
+      "label": "房型意向",
+      "operator": "record",
+      "unit": null,
+      "scope": "lodging",
+      "strength": "fact",
+      "value": "大床房",
+      "source": {
+        "type": "original_text",
+        "text": "住一间大床房",
+        "start": 29,
+        "end": 35
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "attraction",
+      "label": "景点",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "成都大熊猫繁育研究基地",
+      "source": {
+        "type": "original_text",
+        "text": "想去成都大熊猫繁育研究基地",
+        "start": 36,
+        "end": 49
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "experience_theme",
+      "label": "体验主题",
+      "operator": "include",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "自然风光",
+      "source": {
+        "type": "original_text",
+        "text": "以及一些自然风光景点",
+        "start": 49,
+        "end": 59
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.73022,
+    "usage": {
+      "prompt_tokens": 1525,
+      "completion_tokens": 343,
+      "total_tokens": 1868,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 245
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "e8372f10835b43cf88c93207af1252ab"
+}

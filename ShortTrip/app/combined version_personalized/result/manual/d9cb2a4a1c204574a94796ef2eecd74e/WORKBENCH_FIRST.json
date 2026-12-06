@@ -1,0 +1,428 @@
+{
+  "snapshot_id": "9f7b1bbc98cc726cdc61b7d9b4e2c76d26c2271c9da635d980e61603d53eee9a",
+  "candidate": {
+    "id": "4a103bd10a6590313727f4ae",
+    "sketch_id": "bff8ae63ac9b7c6bbc2b4214",
+    "source": "program",
+    "itinerary": {
+      "people_number": 1,
+      "start_city": "南京",
+      "target_city": "杭州",
+      "itinerary": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "type": "train",
+              "start_time": "07:00",
+              "end_time": "09:32",
+              "start": "南京南站",
+              "end": "杭州东站",
+              "price": 154.02,
+              "cost": 154.02,
+              "tickets": 1,
+              "transports": [],
+              "TrainID": "G1509"
+            },
+            {
+              "position": "灵隐寺",
+              "type": "attraction",
+              "price": 0.0,
+              "cost": 0.0,
+              "start_time": "09:50",
+              "end_time": "10:50",
+              "transports": [
+                {
+                  "start": "杭州东站",
+                  "end": "灵隐寺",
+                  "mode": "taxi",
+                  "start_time": "09:32",
+                  "end_time": "09:50",
+                  "cost": 49.12,
+                  "distance": 12.09,
+                  "price": 49.12,
+                  "cars": 1
+                }
+              ],
+              "tickets": 1
+            },
+            {
+              "position": "杭州西子湖四季酒店·WL BISTRO西湖餐厅",
+              "type": "lunch",
+              "price": 460.0,
+              "cost": 460.0,
+              "start_time": "11:00",
+              "end_time": "12:00",
+              "transports": [
+                {
+                  "start": "灵隐寺",
+                  "end": "杭州西子湖四季酒店·WL BISTRO西湖餐厅",
+                  "mode": "taxi",
+                  "start_time": "10:50",
+                  "end_time": "10:52",
+                  "cost": 11.6,
+                  "distance": 1.97,
+                  "price": 11.6,
+                  "cars": 1
+                }
+              ]
+            },
+            {
+              "type": "train",
+              "start_time": "18:58",
+              "end_time": "20:03",
+              "start": "杭州西站",
+              "end": "南京南站",
+              "price": 154.02,
+              "cost": 154.02,
+              "tickets": 1,
+              "transports": [
+                {
+                  "start": "杭州西子湖四季酒店·WL BISTRO西湖餐厅",
+                  "end": "杭州西站",
+                  "mode": "taxi",
+                  "start_time": "17:37",
+                  "end_time": "17:58",
+                  "cost": 60.33,
+                  "distance": 14.59,
+                  "price": 60.33,
+                  "cars": 1
+                }
+              ],
+              "TrainID": "G40"
+            }
+          ]
+        }
+      ]
+    },
+    "validation": {
+      "passed": true,
+      "issues": [],
+      "total_cost": 889.09,
+      "protocol": "typed_request_v2",
+      "scope": "same_day_intercity_tickets",
+      "snapshot_evidence": {
+        "tickets": [
+          {
+            "direction": "outbound",
+            "service": "G1509",
+            "records": [
+              {
+                "id": "南京:杭州:train:20:G1509",
+                "mode": "train",
+                "service": "G1509",
+                "train_type": "高铁",
+                "from": "南京南站",
+                "to": "杭州东站",
+                "departure": "07:00",
+                "arrival": "09:32",
+                "source_duration_hours": 2.5300000000000002,
+                "duration_minutes": 152,
+                "fare": {
+                  "value": 154.02,
+                  "unit": "CNY/person",
+                  "source_status": null,
+                  "usable_for_snapshot_budget": true,
+                  "verified_for_date": false
+                },
+                "status": "static_benchmark_snapshot",
+                "availability": "unknown",
+                "source": {
+                  "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_杭州.json",
+                  "sha256": "6cdf052fbec5c5a09b833aafe68f76d2d7bbc176978f5ae720b503b00af03c2c",
+                  "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                  "record_key": {
+                    "TrainID": "G1509",
+                    "From": "南京南站",
+                    "To": "杭州东站",
+                    "BeginTime": "07:00"
+                  }
+                },
+                "extra_evidence": {}
+              }
+            ]
+          },
+          {
+            "direction": "return",
+            "service": "G40",
+            "records": [
+              {
+                "id": "杭州:南京:train:141:G40",
+                "mode": "train",
+                "service": "G40",
+                "train_type": "高铁",
+                "from": "杭州西站",
+                "to": "南京南站",
+                "departure": "18:58",
+                "arrival": "20:03",
+                "source_duration_hours": 1.2,
+                "duration_minutes": 72,
+                "fare": {
+                  "value": 154.02,
+                  "unit": "CNY/person",
+                  "source_status": null,
+                  "usable_for_snapshot_budget": true,
+                  "verified_for_date": false
+                },
+                "status": "static_benchmark_snapshot",
+                "availability": "unknown",
+                "source": {
+                  "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_杭州_to_南京.json",
+                  "sha256": "b766f78eb6aaa59328aea018cb10d2550994d77ef021ed7ff184ab037d720ddd",
+                  "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                  "record_key": {
+                    "TrainID": "G40",
+                    "From": "杭州西站",
+                    "To": "南京南站",
+                    "BeginTime": "18:58"
+                  }
+                },
+                "extra_evidence": {}
+              }
+            ]
+          }
+        ],
+        "overnight_stays": [],
+        "attraction_ids": [
+          "attraction:hangzhou:0"
+        ]
+      }
+    },
+    "quality": {
+      "total_cost_cny": 889.09,
+      "city_transit_minutes": 41,
+      "access_walk_minutes": 0,
+      "visit_minutes": 60,
+      "distinct_attractions": 1
+    },
+    "places": [
+      {
+        "day": 1,
+        "name": "灵隐寺",
+        "id": "attraction:hangzhou:0",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+          "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "tags": [
+          "历史古迹"
+        ],
+        "start_time": "09:50",
+        "end_time": "10:50"
+      },
+      {
+        "day": 1,
+        "name": "杭州西子湖四季酒店·WL BISTRO西湖餐厅",
+        "id": "restaurant:hangzhou:5",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+          "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "tags": [
+          "西餐"
+        ],
+        "start_time": "11:00",
+        "end_time": "12:00"
+      }
+    ],
+    "adoption": [
+      {
+        "day": 1,
+        "proposed_core": [
+          "attraction:hangzhou:0"
+        ],
+        "adopted_core": [
+          "attraction:hangzhou:0"
+        ]
+      }
+    ]
+  },
+  "assessment": {
+    "id": "4a103bd10a6590313727f4ae",
+    "source": "program",
+    "validation_report": {
+      "passed": true,
+      "issues": [],
+      "total_cost": 889.09,
+      "protocol": "typed_request_v2",
+      "scope": "same_day_intercity_tickets",
+      "snapshot_evidence": {
+        "tickets": [
+          {
+            "direction": "outbound",
+            "service": "G1509",
+            "records": [
+              {
+                "id": "南京:杭州:train:20:G1509",
+                "mode": "train",
+                "service": "G1509",
+                "train_type": "高铁",
+                "from": "南京南站",
+                "to": "杭州东站",
+                "departure": "07:00",
+                "arrival": "09:32",
+                "source_duration_hours": 2.5300000000000002,
+                "duration_minutes": 152,
+                "fare": {
+                  "value": 154.02,
+                  "unit": "CNY/person",
+                  "source_status": null,
+                  "usable_for_snapshot_budget": true,
+                  "verified_for_date": false
+                },
+                "status": "static_benchmark_snapshot",
+                "availability": "unknown",
+                "source": {
+                  "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_杭州.json",
+                  "sha256": "6cdf052fbec5c5a09b833aafe68f76d2d7bbc176978f5ae720b503b00af03c2c",
+                  "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                  "record_key": {
+                    "TrainID": "G1509",
+                    "From": "南京南站",
+                    "To": "杭州东站",
+                    "BeginTime": "07:00"
+                  }
+                },
+                "extra_evidence": {}
+              }
+            ]
+          },
+          {
+            "direction": "return",
+            "service": "G40",
+            "records": [
+              {
+                "id": "杭州:南京:train:141:G40",
+                "mode": "train",
+                "service": "G40",
+                "train_type": "高铁",
+                "from": "杭州西站",
+                "to": "南京南站",
+                "departure": "18:58",
+                "arrival": "20:03",
+                "source_duration_hours": 1.2,
+                "duration_minutes": 72,
+                "fare": {
+                  "value": 154.02,
+                  "unit": "CNY/person",
+                  "source_status": null,
+                  "usable_for_snapshot_budget": true,
+                  "verified_for_date": false
+                },
+                "status": "static_benchmark_snapshot",
+                "availability": "unknown",
+                "source": {
+                  "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_杭州_to_南京.json",
+                  "sha256": "b766f78eb6aaa59328aea018cb10d2550994d77ef021ed7ff184ab037d720ddd",
+                  "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                  "record_key": {
+                    "TrainID": "G40",
+                    "From": "杭州西站",
+                    "To": "南京南站",
+                    "BeginTime": "18:58"
+                  }
+                },
+                "extra_evidence": {}
+              }
+            ]
+          }
+        ],
+        "overnight_stays": [],
+        "attraction_ids": [
+          "attraction:hangzhou:0"
+        ]
+      },
+      "hard_requirements": []
+    },
+    "quality_vector": {
+      "total_cost_cny": 889.09,
+      "city_transit_minutes": 41,
+      "access_walk_minutes": 0,
+      "visit_minutes": 60,
+      "distinct_attractions": 1,
+      "cost_breakdown_cny": {
+        "intercity": 308.04,
+        "admission": 0.0,
+        "meals": 460.0,
+        "lodging": 0.0,
+        "city_transit": 121.05
+      },
+      "meal_cost_cny": 460.0,
+      "lodging_cost_cny": 0.0,
+      "meal_share": 0.5174,
+      "meal_access_minutes": 2.0,
+      "highest_cost_meal": {
+        "day": 1,
+        "name": "杭州西子湖四季酒店·WL BISTRO西湖餐厅",
+        "cost_cny": 460.0,
+        "pax_cny": 460.0,
+        "approach_minutes": 2
+      },
+      "peak_daily_city_transit_minutes": 41,
+      "terminal_access_minutes": 39,
+      "other_city_transit_minutes": 2,
+      "longest_transfer_minutes": 21,
+      "full_visit_days": 0,
+      "days": [
+        {
+          "day": 1,
+          "visit_minutes": 60,
+          "city_transit_minutes": 41,
+          "access_walk_minutes": 0,
+          "attractions": 1,
+          "longest_transfer_minutes": 21,
+          "terminal_access_minutes": 39,
+          "other_city_transit_minutes": 2
+        }
+      ]
+    },
+    "goals": [],
+    "places": [
+      {
+        "day": 1,
+        "name": "灵隐寺",
+        "id": "attraction:hangzhou:0",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/hangzhou/attractions.csv",
+          "sha256": "6f00ea2e5d7cf8a4e5b470909e7db4c003a0ee5bce865f54baf242d325ebc8f6",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "tags": [
+          "历史古迹"
+        ],
+        "start_time": "09:50",
+        "end_time": "10:50"
+      },
+      {
+        "day": 1,
+        "name": "杭州西子湖四季酒店·WL BISTRO西湖餐厅",
+        "id": "restaurant:hangzhou:5",
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/hangzhou/restaurants_hangzhou.csv",
+          "sha256": "080947d58b474eb75391da7ae2e45480d05d597eb075a92ce467b8a0975eba73",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "1651eb0aed1dc228355c7bf1539847bdfafa4d33d883f25b2eff2ad1682cba3a"
+        },
+        "tags": [
+          "西餐"
+        ],
+        "start_time": "11:00",
+        "end_time": "12:00"
+      }
+    ],
+    "pending_verifications": [
+      "current_ticket_and_room_availability",
+      "date_specific_prices_and_opening",
+      "inside_attraction_walking"
+    ]
+  }
+}

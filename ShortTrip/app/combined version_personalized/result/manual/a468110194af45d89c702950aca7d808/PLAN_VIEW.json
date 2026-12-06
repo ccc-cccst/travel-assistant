@@ -1,0 +1,829 @@
+{
+  "recommended_id": "1e5cff76a048d0d78a8c16e0",
+  "alternatives": [
+    {
+      "id": "9d783c25fbbf30e888aa5dc2",
+      "delta_from_recommended": {
+        "total_cost_cny": 470.37,
+        "city_transit_minutes": 57,
+        "access_walk_minutes": 15,
+        "visit_minutes": 180
+      },
+      "improvements": [
+        "visit_minutes"
+      ],
+      "matched_named_goal_delta": 0
+    },
+    {
+      "id": "74959a381288ee5d397d179a",
+      "delta_from_recommended": {
+        "total_cost_cny": -332.65,
+        "city_transit_minutes": 48,
+        "access_walk_minutes": 24,
+        "visit_minutes": 0
+      },
+      "improvements": [
+        "total_cost_cny"
+      ],
+      "matched_named_goal_delta": 0
+    }
+  ],
+  "candidates": [
+    {
+      "id": "1e5cff76a048d0d78a8c16e0",
+      "source": "nearby_regions",
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "name": "广州站 → 深圳东站",
+              "kind": "train",
+              "service": "K951",
+              "time": "07:00–09:08",
+              "incoming_minutes": 0,
+              "incoming_modes": [],
+              "group_cost_cny": 83.36
+            },
+            {
+              "name": "大梅沙海滨公园",
+              "kind": "attraction",
+              "incoming_minutes": 69,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 120,
+              "tags": [
+                "公园"
+              ],
+              "location": {
+                "lat": 22.598129,
+                "lon": 114.313955,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                2.0,
+                2.5
+              ],
+              "opening_windows": [
+                [
+                  420,
+                  1320
+                ]
+              ]
+            },
+            {
+              "name": "深圳大梅沙京基洲际度假酒店·大堂吧",
+              "kind": "lunch",
+              "incoming_minutes": 0,
+              "incoming_modes": [
+                "walk"
+              ],
+              "group_cost_cny": 278.0,
+              "stay_minutes": 60,
+              "tags": [
+                "面包甜点"
+              ],
+              "location": {
+                "lat": 22.597515,
+                "lon": 114.314266,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [],
+              "opening_windows": [
+                [
+                  600,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "森记潮州砂锅粥(大梅沙店)",
+              "kind": "dinner",
+              "incoming_minutes": 1,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 158.0,
+              "stay_minutes": 60,
+              "tags": [
+                "粤菜"
+              ],
+              "location": {
+                "lat": 22.5953309,
+                "lon": 114.3050317,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "虾蟹砂锅粥",
+                "红烧乳鸽",
+                "白灼青口"
+              ],
+              "opening_windows": [
+                [
+                  960,
+                  1560
+                ]
+              ]
+            },
+            {
+              "name": "深圳大梅沙京基洲际度假酒店",
+              "kind": "accommodation",
+              "rooms": 1,
+              "estimated_rooms": true,
+              "incoming_minutes": 1,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 1418.0,
+              "tags": [
+                "私人泳池"
+              ],
+              "location": {
+                "lat": 22.597504,
+                "lon": 114.314252,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 120,
+          "transit_minutes": 71,
+          "group_cost_cny": 1973.36
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "name": "东部华侨城",
+              "kind": "attraction",
+              "incoming_minutes": 6,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 400.0,
+              "stay_minutes": 60,
+              "tags": [
+                "游乐园/体育娱乐"
+              ],
+              "location": {
+                "lat": 22.632382,
+                "lon": 114.294208,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                1.0,
+                2.0
+              ],
+              "opening_windows": [
+                [
+                  570,
+                  1080
+                ]
+              ]
+            },
+            {
+              "name": "五谷芳乳鸽王(海景店)",
+              "kind": "lunch",
+              "incoming_minutes": 6,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 256.0,
+              "stay_minutes": 60,
+              "tags": [
+                "粤菜"
+              ],
+              "location": {
+                "lat": 22.5947608,
+                "lon": 114.3074493,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "五谷芳红烧乳鸽",
+                "美极吹鱿筒",
+                "椒盐白濑尿虾"
+              ],
+              "opening_windows": [
+                [
+                  600,
+                  1290
+                ]
+              ]
+            },
+            {
+              "name": "锦航酒店·桃园盛宴",
+              "kind": "dinner",
+              "incoming_minutes": 23,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 250.0,
+              "stay_minutes": 60,
+              "tags": [
+                "粤菜"
+              ],
+              "location": {
+                "lat": 22.6062521,
+                "lon": 114.154253,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [],
+              "opening_windows": [
+                [
+                  630,
+                  1320
+                ]
+              ]
+            },
+            {
+              "name": "深圳东站 → 广州站",
+              "kind": "train",
+              "service": "K1232",
+              "time": "19:16–21:12",
+              "incoming_minutes": 5,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 83.36
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 60,
+          "transit_minutes": 40,
+          "group_cost_cny": 1112.49
+        }
+      ],
+      "city": "深圳",
+      "guide_version": 1,
+      "metrics": {
+        "total_cost_cny": 3085.85,
+        "city_transit_minutes": 111,
+        "access_walk_minutes": 12,
+        "visit_minutes": 180,
+        "cost_breakdown_cny": {
+          "intercity": 166.72,
+          "admission": 400.0,
+          "meals": 942.0,
+          "lodging": 1418.0,
+          "city_transit": 159.13
+        },
+        "longest_transfer_minutes": 69
+      },
+      "goals": [],
+      "delivery_status": "complete",
+      "room_notes": [],
+      "pending": [
+        "current_ticket_and_room_availability",
+        "date_specific_prices_and_opening",
+        "inside_attraction_walking",
+        "actual_room_type_and_occupancy"
+      ],
+      "budget_checks": []
+    },
+    {
+      "id": "9d783c25fbbf30e888aa5dc2",
+      "source": "model",
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "name": "广州站 → 深圳东站",
+              "kind": "train",
+              "service": "K951",
+              "time": "07:00–09:08",
+              "incoming_minutes": 0,
+              "incoming_modes": [],
+              "group_cost_cny": 83.36
+            },
+            {
+              "name": "大梅沙海滨公园",
+              "kind": "attraction",
+              "incoming_minutes": 69,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 120,
+              "tags": [
+                "公园"
+              ],
+              "location": {
+                "lat": 22.598129,
+                "lon": 114.313955,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                2.0,
+                2.5
+              ],
+              "opening_windows": [
+                [
+                  420,
+                  1320
+                ]
+              ]
+            },
+            {
+              "name": "粤菜王府·海鲜·茶市·海景餐厅(大梅沙店)",
+              "kind": "lunch",
+              "incoming_minutes": 0,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 536.0,
+              "stay_minutes": 60,
+              "tags": [
+                "粤菜"
+              ],
+              "location": {
+                "lat": 22.5976801,
+                "lon": 114.3147575,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "家烧野生黄鱼",
+                "烫手乳鸭",
+                "日禾酱煎焗澳洲牛扒"
+              ],
+              "opening_windows": [
+                [
+                  630,
+                  1320
+                ]
+              ]
+            },
+            {
+              "name": "东部华侨城",
+              "kind": "attraction",
+              "incoming_minutes": 6,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 400.0,
+              "stay_minutes": 60,
+              "tags": [
+                "游乐园/体育娱乐"
+              ],
+              "location": {
+                "lat": 22.632382,
+                "lon": 114.294208,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                1.0,
+                2.0
+              ],
+              "opening_windows": [
+                [
+                  570,
+                  1080
+                ]
+              ]
+            },
+            {
+              "name": "森记潮州砂锅粥(大梅沙店)",
+              "kind": "dinner",
+              "incoming_minutes": 6,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 158.0,
+              "stay_minutes": 60,
+              "tags": [
+                "粤菜"
+              ],
+              "location": {
+                "lat": 22.5953309,
+                "lon": 114.3050317,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "虾蟹砂锅粥",
+                "红烧乳鸽",
+                "白灼青口"
+              ],
+              "opening_windows": [
+                [
+                  960,
+                  1560
+                ]
+              ]
+            },
+            {
+              "name": "深圳大梅沙京基洲际度假酒店",
+              "kind": "accommodation",
+              "rooms": 1,
+              "estimated_rooms": true,
+              "incoming_minutes": 1,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 1418.0,
+              "tags": [
+                "私人泳池"
+              ],
+              "location": {
+                "lat": 22.597504,
+                "lon": 114.314252,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 180,
+          "transit_minutes": 82,
+          "group_cost_cny": 2670.99
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "name": "地王观光·深港之窗",
+              "kind": "attraction",
+              "incoming_minutes": 66,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 158.0,
+              "stay_minutes": 120,
+              "tags": [
+                "人文景观"
+              ],
+              "location": {
+                "lat": 22.54878,
+                "lon": 114.116522,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                2.0,
+                3.0
+              ],
+              "opening_windows": [
+                [
+                  480,
+                  1350
+                ]
+              ]
+            },
+            {
+              "name": "翠华餐厅(华强北店)",
+              "kind": "lunch",
+              "incoming_minutes": 4,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 124.0,
+              "stay_minutes": 60,
+              "tags": [
+                "粤菜"
+              ],
+              "location": {
+                "lat": 22.5452831,
+                "lon": 114.0862144,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [],
+              "opening_windows": [
+                [
+                  630,
+                  1200
+                ]
+              ]
+            },
+            {
+              "name": "深圳平安金融中心云际观光层",
+              "kind": "attraction",
+              "incoming_minutes": 3,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 360.0,
+              "stay_minutes": 60,
+              "tags": [
+                "人文景观"
+              ],
+              "location": {
+                "lat": 22.538844,
+                "lon": 114.062186,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                0.5,
+                1.5
+              ],
+              "opening_windows": [
+                [
+                  600,
+                  1200
+                ]
+              ]
+            },
+            {
+              "name": "老碗会·陕西手工面(群星店)",
+              "kind": "dinner",
+              "incoming_minutes": 4,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 76.0,
+              "stay_minutes": 60,
+              "tags": [
+                "西北菜"
+              ],
+              "location": {
+                "lat": 22.5479991,
+                "lon": 114.087371,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [],
+              "opening_windows": [
+                [
+                  600,
+                  1290
+                ]
+              ]
+            },
+            {
+              "name": "深圳东站 → 广州站",
+              "kind": "train",
+              "service": "K1232",
+              "time": "19:16–21:12",
+              "incoming_minutes": 9,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 83.36
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 180,
+          "transit_minutes": 86,
+          "group_cost_cny": 885.23
+        }
+      ],
+      "city": "深圳",
+      "guide_version": 1,
+      "metrics": {
+        "total_cost_cny": 3556.22,
+        "city_transit_minutes": 168,
+        "access_walk_minutes": 27,
+        "visit_minutes": 360,
+        "cost_breakdown_cny": {
+          "intercity": 166.72,
+          "admission": 918.0,
+          "meals": 894.0,
+          "lodging": 1418.0,
+          "city_transit": 159.5
+        },
+        "longest_transfer_minutes": 69
+      },
+      "goals": [],
+      "delivery_status": "complete",
+      "room_notes": [],
+      "pending": [
+        "current_ticket_and_room_availability",
+        "date_specific_prices_and_opening",
+        "inside_attraction_walking",
+        "actual_room_type_and_occupancy"
+      ],
+      "budget_checks": []
+    },
+    {
+      "id": "74959a381288ee5d397d179a",
+      "source": "nearby_regions",
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "name": "广州站 → 深圳东站",
+              "kind": "train",
+              "service": "K951",
+              "time": "07:00–09:08",
+              "incoming_minutes": 0,
+              "incoming_modes": [],
+              "group_cost_cny": 83.36
+            },
+            {
+              "name": "大梅沙海滨公园",
+              "kind": "attraction",
+              "incoming_minutes": 69,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 120,
+              "tags": [
+                "公园"
+              ],
+              "location": {
+                "lat": 22.598129,
+                "lon": 114.313955,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                2.0,
+                2.5
+              ],
+              "opening_windows": [
+                [
+                  420,
+                  1320
+                ]
+              ]
+            },
+            {
+              "name": "深圳大梅沙京基洲际度假酒店·大堂吧",
+              "kind": "lunch",
+              "incoming_minutes": 0,
+              "incoming_modes": [
+                "walk"
+              ],
+              "group_cost_cny": 278.0,
+              "stay_minutes": 60,
+              "tags": [
+                "面包甜点"
+              ],
+              "location": {
+                "lat": 22.597515,
+                "lon": 114.314266,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [],
+              "opening_windows": [
+                [
+                  600,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "森记潮州砂锅粥(大梅沙店)",
+              "kind": "dinner",
+              "incoming_minutes": 11,
+              "incoming_modes": [
+                "walk"
+              ],
+              "group_cost_cny": 158.0,
+              "stay_minutes": 60,
+              "tags": [
+                "粤菜"
+              ],
+              "location": {
+                "lat": 22.5953309,
+                "lon": 114.3050317,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "虾蟹砂锅粥",
+                "红烧乳鸽",
+                "白灼青口"
+              ],
+              "opening_windows": [
+                [
+                  960,
+                  1560
+                ]
+              ]
+            },
+            {
+              "name": "深圳大梅沙京基洲际度假酒店",
+              "kind": "accommodation",
+              "rooms": 1,
+              "estimated_rooms": true,
+              "incoming_minutes": 11,
+              "incoming_modes": [
+                "walk"
+              ],
+              "group_cost_cny": 1418.0,
+              "tags": [
+                "私人泳池"
+              ],
+              "location": {
+                "lat": 22.597504,
+                "lon": 114.314252,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 120,
+          "transit_minutes": 91,
+          "group_cost_cny": 1951.36
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "name": "东部华侨城",
+              "kind": "attraction",
+              "incoming_minutes": 6,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 400.0,
+              "stay_minutes": 60,
+              "tags": [
+                "游乐园/体育娱乐"
+              ],
+              "location": {
+                "lat": 22.632382,
+                "lon": 114.294208,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                1.0,
+                2.0
+              ],
+              "opening_windows": [
+                [
+                  570,
+                  1080
+                ]
+              ]
+            },
+            {
+              "name": "五谷芳乳鸽王(海景店)",
+              "kind": "lunch",
+              "incoming_minutes": 6,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 256.0,
+              "stay_minutes": 60,
+              "tags": [
+                "粤菜"
+              ],
+              "location": {
+                "lat": 22.5947608,
+                "lon": 114.3074493,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "五谷芳红烧乳鸽",
+                "美极吹鱿筒",
+                "椒盐白濑尿虾"
+              ],
+              "opening_windows": [
+                [
+                  600,
+                  1290
+                ]
+              ]
+            },
+            {
+              "name": "深圳站 → 广州东站",
+              "kind": "train",
+              "service": "C7108",
+              "time": "14:48–16:17",
+              "incoming_minutes": 56,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 93.78
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 60,
+          "transit_minutes": 68,
+          "group_cost_cny": 801.84
+        }
+      ],
+      "city": "深圳",
+      "guide_version": 1,
+      "metrics": {
+        "total_cost_cny": 2753.2,
+        "city_transit_minutes": 159,
+        "access_walk_minutes": 36,
+        "visit_minutes": 180,
+        "cost_breakdown_cny": {
+          "intercity": 177.14,
+          "admission": 400.0,
+          "meals": 692.0,
+          "lodging": 1418.0,
+          "city_transit": 66.06
+        },
+        "longest_transfer_minutes": 69
+      },
+      "goals": [],
+      "delivery_status": "complete",
+      "room_notes": [],
+      "pending": [
+        "current_ticket_and_room_availability",
+        "date_specific_prices_and_opening",
+        "inside_attraction_walking",
+        "actual_room_type_and_occupancy"
+      ],
+      "budget_checks": []
+    }
+  ],
+  "verified_count": 15
+}

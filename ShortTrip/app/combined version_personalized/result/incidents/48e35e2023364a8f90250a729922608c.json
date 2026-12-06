@@ -1,0 +1,42 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "48e35e2023364a8f90250a729922608c",
+  "incident_file": "result/incidents/48e35e2023364a8f90250a729922608c.json",
+  "occurred_at": "2026-11-21T03:30:38.929775+00:00",
+  "error_code": "TRIP-INPUT-001",
+  "reason_code": "needs_confirmation",
+  "stage": "input",
+  "category": "input",
+  "message": "请先确认需求中的待处理事项。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "issues": [
+      {
+        "code": "unverified_requirement",
+        "field": "people",
+        "message": "请检查同行人数的来源或值。",
+        "blocking": true,
+        "id": "q1"
+      },
+      {
+        "code": "unverified_requirement",
+        "field": "start_date",
+        "message": "请检查出发日期的来源或值。",
+        "blocking": true,
+        "id": "q2"
+      }
+    ]
+  },
+  "request": {
+    "id": "cd933db66c404b9fadbcd59e95245d4a",
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L006"
+  ],
+  "signature": "88eac6b493d89cf5856f",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\manual\\b02342cad8ad4521841d2ba04408dff3",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

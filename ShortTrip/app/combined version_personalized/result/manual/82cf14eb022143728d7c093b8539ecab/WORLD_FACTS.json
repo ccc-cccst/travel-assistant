@@ -1,0 +1,3581 @@
+{
+  "schema_version": "world_snapshot_v1",
+  "selection_policy": "confirmed_trip_v1",
+  "data": {
+    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+    "profile": "xiamen12_historical_v20_completion",
+    "source": "installed_snapshot",
+    "live_lookup": false
+  },
+  "request_id": "6417f4f1fe864e9a9e29d4d41b2651bd",
+  "request_revision": 1,
+  "origin": "北京",
+  "destination": "苏州",
+  "days": 5,
+  "people": 3,
+  "requested_start_date": null,
+  "requested_return_date": null,
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "origin_city",
+      "value": "北京",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      }
+    },
+    {
+      "id": "requirement-2",
+      "field": "destination_city",
+      "value": "苏州",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      }
+    },
+    {
+      "id": "requirement-3",
+      "field": "days",
+      "value": 5,
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": "day",
+      "source": {
+        "type": "form",
+        "path": "days"
+      }
+    },
+    {
+      "id": "requirement-4",
+      "field": "people",
+      "value": 3,
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": "person",
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      }
+    }
+  ],
+  "place_groundings": [],
+  "candidates": {
+    "attraction": [
+      {
+        "id": "attraction:suzhou:0",
+        "kind": "attraction",
+        "name": "拙政园",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Humble Administrator's Garden",
+            "source_id": "359",
+            "source_row_index": 359,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "拙政园",
+            "native_id": "0",
+            "source_zh_sha256": "2f6300639a75a8a3594fa1ed68597dfdcf7274c51f9799a2d2d90f1db964f079",
+            "source_en_sha256": "f62d1917809a4fe2790e441489277d59dff7e0383eb88fe2c0147e520090b1c4"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+          "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.330247,
+          "lon": 120.63571,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "园林"
+          ],
+          "source_field": "type",
+          "raw": "园林"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              450,
+              1050
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "07:30",
+            "close": "17:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 80.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.5,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:suzhou:1",
+        "kind": "attraction",
+        "name": "寒山寺",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Hanshan Temple",
+            "source_id": "360",
+            "source_row_index": 360,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "寒山寺",
+            "native_id": "1",
+            "source_zh_sha256": "2f6300639a75a8a3594fa1ed68597dfdcf7274c51f9799a2d2d90f1db964f079",
+            "source_en_sha256": "f62d1917809a4fe2790e441489277d59dff7e0383eb88fe2c0147e520090b1c4"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+          "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.316432,
+          "lon": 120.574955,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "历史古迹"
+          ],
+          "source_field": "type",
+          "raw": "历史古迹"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              450,
+              1050
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "07:30",
+            "close": "17:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 18.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.0,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:suzhou:2",
+        "kind": "attraction",
+        "name": "枫桥景区",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Maple Bridge Scenic Area",
+            "source_id": "361",
+            "source_row_index": 361,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "枫桥景区",
+            "native_id": "2",
+            "source_zh_sha256": "2f6300639a75a8a3594fa1ed68597dfdcf7274c51f9799a2d2d90f1db964f079",
+            "source_en_sha256": "f62d1917809a4fe2790e441489277d59dff7e0383eb88fe2c0147e520090b1c4"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+          "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.315726,
+          "lon": 120.573506,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "文化旅游区"
+          ],
+          "source_field": "type",
+          "raw": "文化旅游区"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              450,
+              1050
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "07:30",
+            "close": "17:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.5,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:suzhou:3",
+        "kind": "attraction",
+        "name": "周庄",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Zhouzhuang",
+            "source_id": "362",
+            "source_row_index": 362,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "周庄",
+            "native_id": "3",
+            "source_zh_sha256": "2f6300639a75a8a3594fa1ed68597dfdcf7274c51f9799a2d2d90f1db964f079",
+            "source_en_sha256": "f62d1917809a4fe2790e441489277d59dff7e0383eb88fe2c0147e520090b1c4"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+          "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.121635,
+          "lon": 120.857425,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "历史古迹"
+          ],
+          "source_field": "type",
+          "raw": "历史古迹"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              450,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "07:30",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 100.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          2.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:suzhou:4",
+        "kind": "attraction",
+        "name": "狮子林",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Lion Grove Garden",
+            "source_id": "363",
+            "source_row_index": 363,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "狮子林",
+            "native_id": "4",
+            "source_zh_sha256": "2f6300639a75a8a3594fa1ed68597dfdcf7274c51f9799a2d2d90f1db964f079",
+            "source_en_sha256": "f62d1917809a4fe2790e441489277d59dff7e0383eb88fe2c0147e520090b1c4"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+          "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.327124,
+          "lon": 120.63561,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "园林"
+          ],
+          "source_field": "type",
+          "raw": "园林"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              450,
+              1050
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "07:30",
+            "close": "17:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 40.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          1.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:suzhou:5",
+        "kind": "attraction",
+        "name": "虎丘山风景名胜区",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Tiger Hill Scenic Area",
+            "source_id": "364",
+            "source_row_index": 364,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "虎丘山风景名胜区",
+            "native_id": "5",
+            "source_zh_sha256": "2f6300639a75a8a3594fa1ed68597dfdcf7274c51f9799a2d2d90f1db964f079",
+            "source_en_sha256": "f62d1917809a4fe2790e441489277d59dff7e0383eb88fe2c0147e520090b1c4"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+          "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.341612,
+          "lon": 120.587391,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "自然风光"
+          ],
+          "source_field": "type",
+          "raw": "自然风光"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              450,
+              1080
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "07:30",
+            "close": "18:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 70.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:suzhou:6",
+        "kind": "attraction",
+        "name": "留园",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Lingering Garden",
+            "source_id": "365",
+            "source_row_index": 365,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "留园",
+            "native_id": "6",
+            "source_zh_sha256": "2f6300639a75a8a3594fa1ed68597dfdcf7274c51f9799a2d2d90f1db964f079",
+            "source_en_sha256": "f62d1917809a4fe2790e441489277d59dff7e0383eb88fe2c0147e520090b1c4"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+          "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.321729,
+          "lon": 120.598973,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "园林"
+          ],
+          "source_field": "type",
+          "raw": "园林"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              450,
+              1050
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "07:30",
+            "close": "17:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 55.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          3.0,
+          4.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:suzhou:7",
+        "kind": "attraction",
+        "name": "苏州博物馆",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Suzhou Museum",
+            "source_id": "366",
+            "source_row_index": 366,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "苏州博物馆",
+            "native_id": "7",
+            "source_zh_sha256": "2f6300639a75a8a3594fa1ed68597dfdcf7274c51f9799a2d2d90f1db964f079",
+            "source_en_sha256": "f62d1917809a4fe2790e441489277d59dff7e0383eb88fe2c0147e520090b1c4"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+          "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.329059,
+          "lon": 120.634317,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "博物馆/纪念馆"
+          ],
+          "source_field": "type",
+          "raw": "博物馆/纪念馆"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              540,
+              1020
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:00",
+            "close": "17:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.5,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:suzhou:8",
+        "kind": "attraction",
+        "name": "同里古镇",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Tongli Ancient Town",
+            "source_id": "367",
+            "source_row_index": 367,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "同里古镇",
+            "native_id": "8",
+            "source_zh_sha256": "2f6300639a75a8a3594fa1ed68597dfdcf7274c51f9799a2d2d90f1db964f079",
+            "source_en_sha256": "f62d1917809a4fe2790e441489277d59dff7e0383eb88fe2c0147e520090b1c4"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+          "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.162629,
+          "lon": 120.727691,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "历史古迹"
+          ],
+          "source_field": "type",
+          "raw": "历史古迹"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              480,
+              1035
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:00",
+            "close": "17:15"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 80.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:suzhou:9",
+        "kind": "attraction",
+        "name": "山塘街",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Shantang Street",
+            "source_id": "368",
+            "source_row_index": 368,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "山塘街",
+            "native_id": "9",
+            "source_zh_sha256": "2f6300639a75a8a3594fa1ed68597dfdcf7274c51f9799a2d2d90f1db964f079",
+            "source_en_sha256": "f62d1917809a4fe2790e441489277d59dff7e0383eb88fe2c0147e520090b1c4"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+          "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 9,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.32316,
+          "lon": 120.609569,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "商业街区"
+          ],
+          "source_field": "type",
+          "raw": "商业街区"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              0,
+              1440
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "00:00",
+            "close": "24:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          1.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:suzhou:10",
+        "kind": "attraction",
+        "name": "平江路历史街区",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Pingjiang Road Historic District",
+            "source_id": "369",
+            "source_row_index": 369,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "平江路历史街区",
+            "native_id": "10",
+            "source_zh_sha256": "2f6300639a75a8a3594fa1ed68597dfdcf7274c51f9799a2d2d90f1db964f079",
+            "source_en_sha256": "f62d1917809a4fe2790e441489277d59dff7e0383eb88fe2c0147e520090b1c4"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+          "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.319908,
+          "lon": 120.641291,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "历史古迹"
+          ],
+          "source_field": "type",
+          "raw": "历史古迹"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              0,
+              1440
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "00:00",
+            "close": "24:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.5,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:suzhou:11",
+        "kind": "attraction",
+        "name": "金鸡湖",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Golden Rooster Lake",
+            "source_id": "370",
+            "source_row_index": 370,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "金鸡湖",
+            "native_id": "11",
+            "source_zh_sha256": "2f6300639a75a8a3594fa1ed68597dfdcf7274c51f9799a2d2d90f1db964f079",
+            "source_en_sha256": "f62d1917809a4fe2790e441489277d59dff7e0383eb88fe2c0147e520090b1c4"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+          "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 11,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.317298,
+          "lon": 120.70789,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "公园"
+          ],
+          "source_field": "type",
+          "raw": "公园"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              0,
+              1440
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "00:00",
+            "close": "24:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.0,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      }
+    ],
+    "restaurant": [
+      {
+        "id": "restaurant:suzhou:0",
+        "kind": "restaurant",
+        "name": "苏州金鸡湖托尼洛·兰博基尼书苑酒店·苏面坊",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Suzhou Jinji Lake Tonino Lamborghini Bookstore Hotel · Su Noodle Workshop",
+            "source_id": "469",
+            "source_row_index": 469,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "苏州金鸡湖托尼洛·兰博基尼书苑酒店·苏面坊",
+            "native_id": "0",
+            "source_zh_sha256": "f66071954604f1f9318f3bb6b7ac7fba051783279abf4a8c6e9d723106653ff1",
+            "source_en_sha256": "0292ef6fff31980832c7582af78589720816250b637764ccfcf34ea2d9fea9ff"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+          "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.3205644,
+          "lon": 120.6824666,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "小吃"
+          ],
+          "source_field": "cuisine",
+          "raw": "小吃"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              450,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "07:30",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 168.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:suzhou:1",
+        "kind": "restaurant",
+        "name": "苏州香格里拉大酒店·香宫",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Shangri-La Hotel Suzhou · Shang Palace",
+            "source_id": "470",
+            "source_row_index": 470,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "苏州香格里拉大酒店·香宫",
+            "native_id": "1",
+            "source_zh_sha256": "f66071954604f1f9318f3bb6b7ac7fba051783279abf4a8c6e9d723106653ff1",
+            "source_en_sha256": "0292ef6fff31980832c7582af78589720816250b637764ccfcf34ea2d9fea9ff"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+          "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.2925698,
+          "lon": 120.5587863,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 231.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:suzhou:2",
+        "kind": "restaurant",
+        "name": "得月楼(观前店)",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Moon Pavilion (Guanqian Branch)",
+            "source_id": "471",
+            "source_row_index": 471,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "得月楼(观前店)",
+            "native_id": "2",
+            "source_zh_sha256": "f66071954604f1f9318f3bb6b7ac7fba051783279abf4a8c6e9d723106653ff1",
+            "source_en_sha256": "0292ef6fff31980832c7582af78589720816250b637764ccfcf34ea2d9fea9ff"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+          "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.3103672,
+          "lon": 120.6254894,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              630,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:30",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 153.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:suzhou:3",
+        "kind": "restaurant",
+        "name": "苏州W酒店·苏滟中餐厅",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Suyan Chinese Restaurant at W Suzhou",
+            "source_id": "472",
+            "source_row_index": 472,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "苏州W酒店·苏滟中餐厅",
+            "native_id": "3",
+            "source_zh_sha256": "f66071954604f1f9318f3bb6b7ac7fba051783279abf4a8c6e9d723106653ff1",
+            "source_en_sha256": "0292ef6fff31980832c7582af78589720816250b637764ccfcf34ea2d9fea9ff"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+          "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.3137961,
+          "lon": 120.6795015,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 450.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:suzhou:4",
+        "kind": "restaurant",
+        "name": "苏州凯悦酒店·华池88中餐厅",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Suzhou Hyatt Hotel · Huachi 88 Chinese Restaurant",
+            "source_id": "473",
+            "source_row_index": 473,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "苏州凯悦酒店·华池88中餐厅",
+            "native_id": "4",
+            "source_zh_sha256": "f66071954604f1f9318f3bb6b7ac7fba051783279abf4a8c6e9d723106653ff1",
+            "source_en_sha256": "0292ef6fff31980832c7582af78589720816250b637764ccfcf34ea2d9fea9ff"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+          "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.3236925,
+          "lon": 120.7134433,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 438.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:suzhou:5",
+        "kind": "restaurant",
+        "name": "苏州柏悦酒店·西洲轩",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Suzhou Park Hyatt Hotel · Xizhou Xuan",
+            "source_id": "474",
+            "source_row_index": 474,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "苏州柏悦酒店·西洲轩",
+            "native_id": "5",
+            "source_zh_sha256": "f66071954604f1f9318f3bb6b7ac7fba051783279abf4a8c6e9d723106653ff1",
+            "source_en_sha256": "0292ef6fff31980832c7582af78589720816250b637764ccfcf34ea2d9fea9ff"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+          "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.3137271,
+          "lon": 120.7188496,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              390,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "06:30",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 520.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:suzhou:6",
+        "kind": "restaurant",
+        "name": "裕面堂·精品苏式面馆(石路店)",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Yumiantang Premium Suzhou-Style Noodle House (Shilu Branch)",
+            "source_id": "475",
+            "source_row_index": 475,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "裕面堂·精品苏式面馆(石路店)",
+            "native_id": "6",
+            "source_zh_sha256": "f66071954604f1f9318f3bb6b7ac7fba051783279abf4a8c6e9d723106653ff1",
+            "source_en_sha256": "0292ef6fff31980832c7582af78589720816250b637764ccfcf34ea2d9fea9ff"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+          "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.3127907,
+          "lon": 120.6057527,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "小吃"
+          ],
+          "source_field": "cuisine",
+          "raw": "小吃"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              480,
+              1200
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:00",
+            "close": "20:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 128.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:suzhou:7",
+        "kind": "restaurant",
+        "name": "孙盛兴奥灶面馆(山塘街店)",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Sun Shengxing Aozao Noodle House (Shantang Street Branch)",
+            "source_id": "476",
+            "source_row_index": 476,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "孙盛兴奥灶面馆(山塘街店)",
+            "native_id": "7",
+            "source_zh_sha256": "f66071954604f1f9318f3bb6b7ac7fba051783279abf4a8c6e9d723106653ff1",
+            "source_en_sha256": "0292ef6fff31980832c7582af78589720816250b637764ccfcf34ea2d9fea9ff"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+          "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.3150572,
+          "lon": 120.6038128,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "小吃"
+          ],
+          "source_field": "cuisine",
+          "raw": "小吃"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              480,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:00",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 57.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:suzhou:8",
+        "kind": "restaurant",
+        "name": "新聚丰菜馆(太监弄店)",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Xin Ju Feng Restaurant (Taijian Lane Branch)",
+            "source_id": "477",
+            "source_row_index": 477,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "新聚丰菜馆(太监弄店)",
+            "native_id": "8",
+            "source_zh_sha256": "f66071954604f1f9318f3bb6b7ac7fba051783279abf4a8c6e9d723106653ff1",
+            "source_en_sha256": "0292ef6fff31980832c7582af78589720816250b637764ccfcf34ea2d9fea9ff"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+          "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.3104895,
+          "lon": 120.6261014,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1230
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "20:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 192.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:suzhou:9",
+        "kind": "restaurant",
+        "name": "伴园私房菜(平江路总店)",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Ban Yuan Private Kitchen (Pingjiang Road Main Store)",
+            "source_id": "478",
+            "source_row_index": 478,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "伴园私房菜(平江路总店)",
+            "native_id": "9",
+            "source_zh_sha256": "f66071954604f1f9318f3bb6b7ac7fba051783279abf4a8c6e9d723106653ff1",
+            "source_en_sha256": "0292ef6fff31980832c7582af78589720816250b637764ccfcf34ea2d9fea9ff"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+          "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 9,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.3208081,
+          "lon": 120.6332861,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 255.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:suzhou:10",
+        "kind": "restaurant",
+        "name": "江南雅厨(李公堤店)",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Jiangnan Elegant Kitchen (Ligongdi Branch)",
+            "source_id": "479",
+            "source_row_index": 479,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "江南雅厨(李公堤店)",
+            "native_id": "10",
+            "source_zh_sha256": "f66071954604f1f9318f3bb6b7ac7fba051783279abf4a8c6e9d723106653ff1",
+            "source_en_sha256": "0292ef6fff31980832c7582af78589720816250b637764ccfcf34ea2d9fea9ff"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+          "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.2987243,
+          "lon": 120.6943041,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1230
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "20:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 266.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:suzhou:11",
+        "kind": "restaurant",
+        "name": "苏州书香府邸平江府·木香中餐厅",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Suzhou Scholar's Mansion Pingjiangfu · Muxiang Chinese Restaurant",
+            "source_id": "480",
+            "source_row_index": 480,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "苏州书香府邸平江府·木香中餐厅",
+            "native_id": "11",
+            "source_zh_sha256": "f66071954604f1f9318f3bb6b7ac7fba051783279abf4a8c6e9d723106653ff1",
+            "source_en_sha256": "0292ef6fff31980832c7582af78589720816250b637764ccfcf34ea2d9fea9ff"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/suzhou/restaurants_suzhou.csv",
+          "sha256": "42210cf442b90dc3e7cea8b80cc0fcfefb15122a886eb15a8533786e6b333afd",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 11,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.3194472,
+          "lon": 120.633166,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1200
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "20:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 125.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      }
+    ],
+    "accommodation": [
+      {
+        "id": "accommodation:suzhou:0",
+        "kind": "accommodation",
+        "name": "苏州东太湖智选假日酒店",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Holiday Inn Express Suzhou East Taihu",
+            "source_id": "293",
+            "source_row_index": 293,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "苏州东太湖智选假日酒店",
+            "native_id": "0",
+            "source_zh_sha256": "e3c6a68e12e03b55737fb7b45828fe46efa6912217d3de12f71decd0b438e41d",
+            "source_en_sha256": "29971b6523d95efc59902e53a57dd0628c8a7d55ed41070a7593e3558d1bca45"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/suzhou/accommodations.csv",
+          "sha256": "94ea0c421cef50b1c7a869d8e389ef935b160aa94d5721fdec82443f6cd83088",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.135196,
+          "lon": 120.609697,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "窗外好景"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "窗外好景"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 446.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:suzhou:1",
+        "kind": "accommodation",
+        "name": "苏州王府金科大酒店",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Wangfu Jinke Grand Hotel",
+            "source_id": "294",
+            "source_row_index": 294,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "苏州王府金科大酒店",
+            "native_id": "1",
+            "source_zh_sha256": "e3c6a68e12e03b55737fb7b45828fe46efa6912217d3de12f71decd0b438e41d",
+            "source_en_sha256": "29971b6523d95efc59902e53a57dd0628c8a7d55ed41070a7593e3558d1bca45"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/suzhou/accommodations.csv",
+          "sha256": "94ea0c421cef50b1c7a869d8e389ef935b160aa94d5721fdec82443f6cd83088",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.311184,
+          "lon": 120.56302,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "泳池"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "泳池"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 475.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:suzhou:2",
+        "kind": "accommodation",
+        "name": "金海华LOHAS 华屿东方酒店",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "LOHAS Boutique Hotel",
+            "source_id": "295",
+            "source_row_index": 295,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "金海华LOHAS 华屿东方酒店",
+            "native_id": "2",
+            "source_zh_sha256": "e3c6a68e12e03b55737fb7b45828fe46efa6912217d3de12f71decd0b438e41d",
+            "source_en_sha256": "29971b6523d95efc59902e53a57dd0628c8a7d55ed41070a7593e3558d1bca45"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/suzhou/accommodations.csv",
+          "sha256": "94ea0c421cef50b1c7a869d8e389ef935b160aa94d5721fdec82443f6cd83088",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.369784,
+          "lon": 120.612686,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "桑拿"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "桑拿"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 537.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:suzhou:3",
+        "kind": "accommodation",
+        "name": "苏州新城花园丽呈华廷酒店",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "New City Grand Rezen Hotel",
+            "source_id": "296",
+            "source_row_index": 296,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "苏州新城花园丽呈华廷酒店",
+            "native_id": "3",
+            "source_zh_sha256": "e3c6a68e12e03b55737fb7b45828fe46efa6912217d3de12f71decd0b438e41d",
+            "source_en_sha256": "29971b6523d95efc59902e53a57dd0628c8a7d55ed41070a7593e3558d1bca45"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/suzhou/accommodations.csv",
+          "sha256": "94ea0c421cef50b1c7a869d8e389ef935b160aa94d5721fdec82443f6cd83088",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.29382,
+          "lon": 120.571776,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "泳池"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "泳池"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 612.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:suzhou:4",
+        "kind": "accommodation",
+        "name": "苏州平江华府酒店",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Hovle Mansion Club & Hotel",
+            "source_id": "297",
+            "source_row_index": 297,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "苏州平江华府酒店",
+            "native_id": "4",
+            "source_zh_sha256": "e3c6a68e12e03b55737fb7b45828fe46efa6912217d3de12f71decd0b438e41d",
+            "source_en_sha256": "29971b6523d95efc59902e53a57dd0628c8a7d55ed41070a7593e3558d1bca45"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/suzhou/accommodations.csv",
+          "sha256": "94ea0c421cef50b1c7a869d8e389ef935b160aa94d5721fdec82443f6cd83088",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.315502,
+          "lon": 120.632191,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "管家服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "管家服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 657.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:suzhou:5",
+        "kind": "accommodation",
+        "name": "嘉宝酒店(苏州观前街十全街店)",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Garbo Hotel (Suzhou Guanqian Street Shiquan Street Branch)",
+            "source_id": "298",
+            "source_row_index": 298,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "嘉宝酒店(苏州观前街十全街店)",
+            "native_id": "5",
+            "source_zh_sha256": "e3c6a68e12e03b55737fb7b45828fe46efa6912217d3de12f71decd0b438e41d",
+            "source_en_sha256": "29971b6523d95efc59902e53a57dd0628c8a7d55ed41070a7593e3558d1bca45"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/suzhou/accommodations.csv",
+          "sha256": "94ea0c421cef50b1c7a869d8e389ef935b160aa94d5721fdec82443f6cd83088",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.292336,
+          "lon": 120.635666,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 277.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:suzhou:6",
+        "kind": "accommodation",
+        "name": "苏州金鸡湖希尔顿欢朋酒店",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Hampton by Hilton Suzhou Jinji Lake",
+            "source_id": "299",
+            "source_row_index": 299,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "苏州金鸡湖希尔顿欢朋酒店",
+            "native_id": "6",
+            "source_zh_sha256": "e3c6a68e12e03b55737fb7b45828fe46efa6912217d3de12f71decd0b438e41d",
+            "source_en_sha256": "29971b6523d95efc59902e53a57dd0628c8a7d55ed41070a7593e3558d1bca45"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/suzhou/accommodations.csv",
+          "sha256": "94ea0c421cef50b1c7a869d8e389ef935b160aa94d5721fdec82443f6cd83088",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.317061,
+          "lon": 120.64897,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 538.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:suzhou:7",
+        "kind": "accommodation",
+        "name": "苏州金鸡湖馨乐庭公寓酒店",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Citadines Suzhou Jinji Lake",
+            "source_id": "300",
+            "source_row_index": 300,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "苏州金鸡湖馨乐庭公寓酒店",
+            "native_id": "7",
+            "source_zh_sha256": "e3c6a68e12e03b55737fb7b45828fe46efa6912217d3de12f71decd0b438e41d",
+            "source_en_sha256": "29971b6523d95efc59902e53a57dd0628c8a7d55ed41070a7593e3558d1bca45"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/suzhou/accommodations.csv",
+          "sha256": "94ea0c421cef50b1c7a869d8e389ef935b160aa94d5721fdec82443f6cd83088",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.304919,
+          "lon": 120.652643,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "泳池"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "泳池"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 458.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:suzhou:8",
+        "kind": "accommodation",
+        "name": "苏州吴中希尔顿欢朋酒店",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Hampton by Hilton Hotel Wuzhong Suzhou",
+            "source_id": "301",
+            "source_row_index": 301,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "苏州吴中希尔顿欢朋酒店",
+            "native_id": "8",
+            "source_zh_sha256": "e3c6a68e12e03b55737fb7b45828fe46efa6912217d3de12f71decd0b438e41d",
+            "source_en_sha256": "29971b6523d95efc59902e53a57dd0628c8a7d55ed41070a7593e3558d1bca45"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/suzhou/accommodations.csv",
+          "sha256": "94ea0c421cef50b1c7a869d8e389ef935b160aa94d5721fdec82443f6cd83088",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.266496,
+          "lon": 120.640027,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 498.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:suzhou:9",
+        "kind": "accommodation",
+        "name": "苏州金鸡湖美居酒店",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Mercure Hotel Suzhou Jinji Lake",
+            "source_id": "302",
+            "source_row_index": 302,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "苏州金鸡湖美居酒店",
+            "native_id": "9",
+            "source_zh_sha256": "e3c6a68e12e03b55737fb7b45828fe46efa6912217d3de12f71decd0b438e41d",
+            "source_en_sha256": "29971b6523d95efc59902e53a57dd0628c8a7d55ed41070a7593e3558d1bca45"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/suzhou/accommodations.csv",
+          "sha256": "94ea0c421cef50b1c7a869d8e389ef935b160aa94d5721fdec82443f6cd83088",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 9,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.314154,
+          "lon": 120.666695,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "机器人服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "机器人服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 514.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:suzhou:10",
+        "kind": "accommodation",
+        "name": "苏州吴宫泛太平洋酒店",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Pan Pacific Suzhou",
+            "source_id": "303",
+            "source_row_index": 303,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "苏州吴宫泛太平洋酒店",
+            "native_id": "10",
+            "source_zh_sha256": "e3c6a68e12e03b55737fb7b45828fe46efa6912217d3de12f71decd0b438e41d",
+            "source_en_sha256": "29971b6523d95efc59902e53a57dd0628c8a7d55ed41070a7593e3558d1bca45"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/suzhou/accommodations.csv",
+          "sha256": "94ea0c421cef50b1c7a869d8e389ef935b160aa94d5721fdec82443f6cd83088",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.290418,
+          "lon": 120.617053,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "泳池"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "泳池"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 539.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:suzhou:11",
+        "kind": "accommodation",
+        "name": "苏州新区希尔顿欢朋酒店",
+        "city": "苏州",
+        "aliases": [
+          {
+            "name": "Hampton by Hilton Suzhou New District",
+            "source_id": "304",
+            "source_row_index": 304,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "苏州新区希尔顿欢朋酒店",
+            "native_id": "11",
+            "source_zh_sha256": "e3c6a68e12e03b55737fb7b45828fe46efa6912217d3de12f71decd0b438e41d",
+            "source_en_sha256": "29971b6523d95efc59902e53a57dd0628c8a7d55ed41070a7593e3558d1bca45"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/suzhou/accommodations.csv",
+          "sha256": "94ea0c421cef50b1c7a869d8e389ef935b160aa94d5721fdec82443f6cd83088",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 11,
+          "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.308035,
+          "lon": 120.55284,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 488.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      }
+    ]
+  },
+  "coverage": {
+    "attraction": {
+      "discoverable": 359,
+      "planning_catalog": 359,
+      "matched": 359,
+      "returned": 12
+    },
+    "restaurant": {
+      "discoverable": 469,
+      "planning_catalog": 469,
+      "matched": 469,
+      "returned": 12
+    },
+    "accommodation": {
+      "discoverable": 293,
+      "planning_catalog": 293,
+      "matched": 293,
+      "returned": 12
+    }
+  },
+  "intercity": {
+    "outbound": [
+      {
+        "origin": "北京",
+        "destination": "苏州",
+        "requested_date": null,
+        "status": "evidence_found",
+        "counts": {
+          "snapshot_records": 23,
+          "dated_observations": 0,
+          "conditional_records": 1,
+          "other_references": 1
+        },
+        "records": [
+          {
+            "id": "北京:苏州:train:0:G101",
+            "mode": "train",
+            "service": "G101",
+            "train_type": "高铁",
+            "from": "北京南站",
+            "to": "苏州北站",
+            "departure": "06:10",
+            "arrival": "11:43",
+            "source_duration_hours": 5.55,
+            "duration_minutes": 333,
+            "fare": {
+              "value": 668.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_苏州.json",
+              "sha256": "cc79c03696d49e0b7c184e095289eaa0c5f9e54f154045ef90137b9dcf11d38a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G101",
+                "From": "北京南站",
+                "To": "苏州北站",
+                "BeginTime": "06:10"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:苏州:train:1:G109",
+            "mode": "train",
+            "service": "G109",
+            "train_type": "高铁",
+            "from": "北京南站",
+            "to": "苏州北站",
+            "departure": "07:45",
+            "arrival": "13:16",
+            "source_duration_hours": 5.52,
+            "duration_minutes": 331,
+            "fare": {
+              "value": 668.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_苏州.json",
+              "sha256": "cc79c03696d49e0b7c184e095289eaa0c5f9e54f154045ef90137b9dcf11d38a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G109",
+                "From": "北京南站",
+                "To": "苏州北站",
+                "BeginTime": "07:45"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:苏州:train:2:G111",
+            "mode": "train",
+            "service": "G111",
+            "train_type": "高铁",
+            "from": "北京南站",
+            "to": "苏州北站",
+            "departure": "08:16",
+            "arrival": "13:46",
+            "source_duration_hours": 5.5,
+            "duration_minutes": 330,
+            "fare": {
+              "value": 668.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_苏州.json",
+              "sha256": "cc79c03696d49e0b7c184e095289eaa0c5f9e54f154045ef90137b9dcf11d38a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G111",
+                "From": "北京南站",
+                "To": "苏州北站",
+                "BeginTime": "08:16"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:苏州:train:3:G5",
+            "mode": "train",
+            "service": "G5",
+            "train_type": "高铁",
+            "from": "北京南站",
+            "to": "苏州北站",
+            "departure": "09:00",
+            "arrival": "13:10",
+            "source_duration_hours": 4.17,
+            "duration_minutes": 250,
+            "fare": {
+              "value": 668.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_苏州.json",
+              "sha256": "cc79c03696d49e0b7c184e095289eaa0c5f9e54f154045ef90137b9dcf11d38a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G5",
+                "From": "北京南站",
+                "To": "苏州北站",
+                "BeginTime": "09:00"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:苏州:train:4:G115",
+            "mode": "train",
+            "service": "G115",
+            "train_type": "高铁",
+            "from": "北京南站",
+            "to": "苏州北站",
+            "departure": "09:10",
+            "arrival": "14:23",
+            "source_duration_hours": 5.22,
+            "duration_minutes": 313,
+            "fare": {
+              "value": 668.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_苏州.json",
+              "sha256": "cc79c03696d49e0b7c184e095289eaa0c5f9e54f154045ef90137b9dcf11d38a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G115",
+                "From": "北京南站",
+                "To": "苏州北站",
+                "BeginTime": "09:10"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:苏州:train:5:G119",
+            "mode": "train",
+            "service": "G119",
+            "train_type": "高铁",
+            "from": "北京南站",
+            "to": "苏州北站",
+            "departure": "09:24",
+            "arrival": "14:59",
+            "source_duration_hours": 5.58,
+            "duration_minutes": 335,
+            "fare": {
+              "value": 668.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_苏州.json",
+              "sha256": "cc79c03696d49e0b7c184e095289eaa0c5f9e54f154045ef90137b9dcf11d38a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G119",
+                "From": "北京南站",
+                "To": "苏州北站",
+                "BeginTime": "09:24"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:苏州:train:6:G121",
+            "mode": "train",
+            "service": "G121",
+            "train_type": "高铁",
+            "from": "北京南站",
+            "to": "苏州北站",
+            "departure": "10:05",
+            "arrival": "15:05",
+            "source_duration_hours": 5.0,
+            "duration_minutes": 300,
+            "fare": {
+              "value": 668.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_苏州.json",
+              "sha256": "cc79c03696d49e0b7c184e095289eaa0c5f9e54f154045ef90137b9dcf11d38a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G121",
+                "From": "北京南站",
+                "To": "苏州北站",
+                "BeginTime": "10:05"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:苏州:train:7:G129",
+            "mode": "train",
+            "service": "G129",
+            "train_type": "高铁",
+            "from": "北京南站",
+            "to": "苏州北站",
+            "departure": "11:18",
+            "arrival": "17:09",
+            "source_duration_hours": 5.85,
+            "duration_minutes": 351,
+            "fare": {
+              "value": 668.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_苏州.json",
+              "sha256": "cc79c03696d49e0b7c184e095289eaa0c5f9e54f154045ef90137b9dcf11d38a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G129",
+                "From": "北京南站",
+                "To": "苏州北站",
+                "BeginTime": "11:18"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:苏州:train:8:G131",
+            "mode": "train",
+            "service": "G131",
+            "train_type": "高铁",
+            "from": "北京南站",
+            "to": "苏州北站",
+            "departure": "11:27",
+            "arrival": "16:57",
+            "source_duration_hours": 5.5,
+            "duration_minutes": 330,
+            "fare": {
+              "value": 668.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_苏州.json",
+              "sha256": "cc79c03696d49e0b7c184e095289eaa0c5f9e54f154045ef90137b9dcf11d38a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G131",
+                "From": "北京南站",
+                "To": "苏州北站",
+                "BeginTime": "11:27"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:苏州:train:9:G133",
+            "mode": "train",
+            "service": "G133",
+            "train_type": "高铁",
+            "from": "北京南站",
+            "to": "苏州北站",
+            "departure": "11:49",
+            "arrival": "17:33",
+            "source_duration_hours": 5.73,
+            "duration_minutes": 344,
+            "fare": {
+              "value": 668.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_苏州.json",
+              "sha256": "cc79c03696d49e0b7c184e095289eaa0c5f9e54f154045ef90137b9dcf11d38a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G133",
+                "From": "北京南站",
+                "To": "苏州北站",
+                "BeginTime": "11:49"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:苏州:train:10:G135",
+            "mode": "train",
+            "service": "G135",
+            "train_type": "高铁",
+            "from": "北京南站",
+            "to": "苏州北站",
+            "departure": "12:12",
+            "arrival": "17:56",
+            "source_duration_hours": 5.73,
+            "duration_minutes": 344,
+            "fare": {
+              "value": 668.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_苏州.json",
+              "sha256": "cc79c03696d49e0b7c184e095289eaa0c5f9e54f154045ef90137b9dcf11d38a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G135",
+                "From": "北京南站",
+                "To": "苏州北站",
+                "BeginTime": "12:12"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "北京:苏州:train:11:G137",
+            "mode": "train",
+            "service": "G137",
+            "train_type": "高铁",
+            "from": "北京南站",
+            "to": "苏州北站",
+            "departure": "12:47",
+            "arrival": "18:31",
+            "source_duration_hours": 5.73,
+            "duration_minutes": 344,
+            "fare": {
+              "value": 668.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_苏州.json",
+              "sha256": "cc79c03696d49e0b7c184e095289eaa0c5f9e54f154045ef90137b9dcf11d38a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G137",
+                "From": "北京南站",
+                "To": "苏州北站",
+                "BeginTime": "12:47"
+              }
+            },
+            "extra_evidence": {}
+          }
+        ],
+        "dated_observations": [],
+        "conditional_records": [
+          {
+            "mode": "train",
+            "name": "1461",
+            "data": {
+              "TrainID": "1461",
+              "TrainType": "快速",
+              "From": "北京站",
+              "To": "苏州站",
+              "BeginTime": "11:56",
+              "EndTime": "05:37",
+              "Duration": 17.68,
+              "Cost": null
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_苏州.json",
+              "sha256": "cc79c03696d49e0b7c184e095289eaa0c5f9e54f154045ef90137b9dcf11d38a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          }
+        ],
+        "other_references": [
+          {
+            "mode": "train",
+            "name": "1461",
+            "from": "北京站",
+            "to": "苏州站",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          }
+        ],
+        "errors": [],
+        "current_availability": "unknown"
+      }
+    ],
+    "return": [
+      {
+        "origin": "苏州",
+        "destination": "北京",
+        "requested_date": null,
+        "status": "evidence_found",
+        "counts": {
+          "snapshot_records": 21,
+          "dated_observations": 0,
+          "conditional_records": 1,
+          "other_references": 1
+        },
+        "records": [
+          {
+            "id": "苏州:北京:train:0:G4",
+            "mode": "train",
+            "service": "G4",
+            "train_type": "高铁",
+            "from": "苏州北站",
+            "to": "北京南站",
+            "departure": "07:24",
+            "arrival": "11:40",
+            "source_duration_hours": 4.27,
+            "duration_minutes": 256,
+            "fare": {
+              "value": 668.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_苏州_to_北京.json",
+              "sha256": "10d5426e138cee37125cd0e3fcaec8b23e3252bb3d2e0bffecabd71d6adb843a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G4",
+                "From": "苏州北站",
+                "To": "北京南站",
+                "BeginTime": "07:24"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "苏州:北京:train:1:G112",
+            "mode": "train",
+            "service": "G112",
+            "train_type": "高铁",
+            "from": "苏州北站",
+            "to": "北京南站",
+            "departure": "08:31",
+            "arrival": "14:07",
+            "source_duration_hours": 5.63,
+            "duration_minutes": 338,
+            "fare": {
+              "value": 668.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_苏州_to_北京.json",
+              "sha256": "10d5426e138cee37125cd0e3fcaec8b23e3252bb3d2e0bffecabd71d6adb843a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G112",
+                "From": "苏州北站",
+                "To": "北京南站",
+                "BeginTime": "08:31"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "苏州:北京:train:2:G116",
+            "mode": "train",
+            "service": "G116",
+            "train_type": "高铁",
+            "from": "苏州北站",
+            "to": "北京南站",
+            "departure": "09:53",
+            "arrival": "15:22",
+            "source_duration_hours": 5.52,
+            "duration_minutes": 331,
+            "fare": {
+              "value": 668.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_苏州_to_北京.json",
+              "sha256": "10d5426e138cee37125cd0e3fcaec8b23e3252bb3d2e0bffecabd71d6adb843a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G116",
+                "From": "苏州北站",
+                "To": "北京南站",
+                "BeginTime": "09:53"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "苏州:北京:train:3:G118",
+            "mode": "train",
+            "service": "G118",
+            "train_type": "高铁",
+            "from": "苏州北站",
+            "to": "北京南站",
+            "departure": "10:08",
+            "arrival": "15:47",
+            "source_duration_hours": 5.68,
+            "duration_minutes": 341,
+            "fare": {
+              "value": 668.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_苏州_to_北京.json",
+              "sha256": "10d5426e138cee37125cd0e3fcaec8b23e3252bb3d2e0bffecabd71d6adb843a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G118",
+                "From": "苏州北站",
+                "To": "北京南站",
+                "BeginTime": "10:08"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "苏州:北京:train:4:G124",
+            "mode": "train",
+            "service": "G124",
+            "train_type": "高铁",
+            "from": "苏州北站",
+            "to": "北京南站",
+            "departure": "11:09",
+            "arrival": "16:43",
+            "source_duration_hours": 5.6,
+            "duration_minutes": 336,
+            "fare": {
+              "value": 668.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_苏州_to_北京.json",
+              "sha256": "10d5426e138cee37125cd0e3fcaec8b23e3252bb3d2e0bffecabd71d6adb843a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G124",
+                "From": "苏州北站",
+                "To": "北京南站",
+                "BeginTime": "11:09"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "苏州:北京:train:5:G128",
+            "mode": "train",
+            "service": "G128",
+            "train_type": "高铁",
+            "from": "苏州北站",
+            "to": "北京南站",
+            "departure": "11:45",
+            "arrival": "17:22",
+            "source_duration_hours": 5.65,
+            "duration_minutes": 339,
+            "fare": {
+              "value": 668.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_苏州_to_北京.json",
+              "sha256": "10d5426e138cee37125cd0e3fcaec8b23e3252bb3d2e0bffecabd71d6adb843a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G128",
+                "From": "苏州北站",
+                "To": "北京南站",
+                "BeginTime": "11:45"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "苏州:北京:train:6:G130",
+            "mode": "train",
+            "service": "G130",
+            "train_type": "高铁",
+            "from": "苏州北站",
+            "to": "北京南站",
+            "departure": "12:41",
+            "arrival": "18:21",
+            "source_duration_hours": 5.7,
+            "duration_minutes": 342,
+            "fare": {
+              "value": 668.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_苏州_to_北京.json",
+              "sha256": "10d5426e138cee37125cd0e3fcaec8b23e3252bb3d2e0bffecabd71d6adb843a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G130",
+                "From": "苏州北站",
+                "To": "北京南站",
+                "BeginTime": "12:41"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "苏州:北京:train:7:G132",
+            "mode": "train",
+            "service": "G132",
+            "train_type": "高铁",
+            "from": "苏州北站",
+            "to": "北京南站",
+            "departure": "12:46",
+            "arrival": "18:25",
+            "source_duration_hours": 5.68,
+            "duration_minutes": 341,
+            "fare": {
+              "value": 668.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_苏州_to_北京.json",
+              "sha256": "10d5426e138cee37125cd0e3fcaec8b23e3252bb3d2e0bffecabd71d6adb843a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G132",
+                "From": "苏州北站",
+                "To": "北京南站",
+                "BeginTime": "12:46"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "苏州:北京:train:8:G136",
+            "mode": "train",
+            "service": "G136",
+            "train_type": "高铁",
+            "from": "苏州北站",
+            "to": "北京南站",
+            "departure": "13:12",
+            "arrival": "18:49",
+            "source_duration_hours": 5.65,
+            "duration_minutes": 339,
+            "fare": {
+              "value": 668.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_苏州_to_北京.json",
+              "sha256": "10d5426e138cee37125cd0e3fcaec8b23e3252bb3d2e0bffecabd71d6adb843a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G136",
+                "From": "苏州北站",
+                "To": "北京南站",
+                "BeginTime": "13:12"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "苏州:北京:train:9:G16",
+            "mode": "train",
+            "service": "G16",
+            "train_type": "高铁",
+            "from": "苏州北站",
+            "to": "北京南站",
+            "departure": "13:22",
+            "arrival": "17:36",
+            "source_duration_hours": 4.27,
+            "duration_minutes": 256,
+            "fare": {
+              "value": 668.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_苏州_to_北京.json",
+              "sha256": "10d5426e138cee37125cd0e3fcaec8b23e3252bb3d2e0bffecabd71d6adb843a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G16",
+                "From": "苏州北站",
+                "To": "北京南站",
+                "BeginTime": "13:22"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "苏州:北京:train:10:G142",
+            "mode": "train",
+            "service": "G142",
+            "train_type": "高铁",
+            "from": "苏州北站",
+            "to": "北京南站",
+            "departure": "14:47",
+            "arrival": "20:10",
+            "source_duration_hours": 5.52,
+            "duration_minutes": 331,
+            "fare": {
+              "value": 668.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_苏州_to_北京.json",
+              "sha256": "10d5426e138cee37125cd0e3fcaec8b23e3252bb3d2e0bffecabd71d6adb843a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G142",
+                "From": "苏州北站",
+                "To": "北京南站",
+                "BeginTime": "14:47"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "苏州:北京:train:11:G150",
+            "mode": "train",
+            "service": "G150",
+            "train_type": "高铁",
+            "from": "苏州北站",
+            "to": "北京南站",
+            "departure": "16:29",
+            "arrival": "21:56",
+            "source_duration_hours": 5.48,
+            "duration_minutes": 329,
+            "fare": {
+              "value": 668.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_苏州_to_北京.json",
+              "sha256": "10d5426e138cee37125cd0e3fcaec8b23e3252bb3d2e0bffecabd71d6adb843a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G150",
+                "From": "苏州北站",
+                "To": "北京南站",
+                "BeginTime": "16:29"
+              }
+            },
+            "extra_evidence": {}
+          }
+        ],
+        "dated_observations": [],
+        "conditional_records": [
+          {
+            "mode": "train",
+            "name": "1462",
+            "data": {
+              "TrainID": "1462",
+              "TrainType": "快速",
+              "From": "苏州站",
+              "To": "北京站",
+              "BeginTime": "13:25",
+              "EndTime": "10:46",
+              "Duration": 21.43,
+              "Cost": null
+            },
+            "status": "visible_but_fields_unresolved",
+            "missing_fields": [
+              "Cost"
+            ],
+            "notice": "Known fields remain visible; missing fields cannot be used as verified values.",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_苏州_to_北京.json",
+              "sha256": "10d5426e138cee37125cd0e3fcaec8b23e3252bb3d2e0bffecabd71d6adb843a",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc"
+            },
+            "availability": "unknown",
+            "strict_budget_eligible": false
+          }
+        ],
+        "other_references": [
+          {
+            "mode": "train",
+            "name": "1462",
+            "from": "苏州站",
+            "to": "北京站",
+            "status": "reference_only",
+            "missing_fields": [
+              "Cost"
+            ],
+            "dynamic_needed": true,
+            "dynamic_lookup": "not_run_frozen_sandbox"
+          }
+        ],
+        "errors": [],
+        "current_availability": "unknown"
+      }
+    ]
+  },
+  "unapplied_fact_filters": [],
+  "verification_scope": {
+    "kind": "snapshot_reference",
+    "current_inventory": "unknown",
+    "actual_room_type_and_occupancy_verified": false,
+    "room_type_policy": "booking_note"
+  },
+  "snapshot_id": "3c61357892b1df47697d4a4bc7c1e2e0d336fc9bbac33b35c1274bb824eff8f1"
+}

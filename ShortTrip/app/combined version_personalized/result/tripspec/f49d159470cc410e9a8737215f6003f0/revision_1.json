@@ -1,0 +1,225 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "从广州出发去杭州玩3天，要求要去西湖",
+  "form": {
+    "start_city": "北京",
+    "target_city": "上海",
+    "days": 5,
+    "people_number": 2,
+    "profile": {
+      "pace": "full"
+    }
+  },
+  "items": [
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "pace",
+      "label": "节奏",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "local_experience",
+      "strength": "soft",
+      "value": "充实",
+      "source": {
+        "type": "form",
+        "path": "profile.pace"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "attraction",
+      "label": "景点",
+      "operator": "include",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "hard",
+      "value": "西湖",
+      "source": {
+        "type": "original_text",
+        "text": "要求要去西湖",
+        "start": 12,
+        "end": 18
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [
+    {
+      "code": "conflicting_values",
+      "field": "origin_city",
+      "message": "请确认出发地采用哪一项。",
+      "blocking": true,
+      "choices": [
+        {
+          "field": "origin_city",
+          "label": "出发地",
+          "operator": "eq",
+          "unit": null,
+          "scope": "total_trip",
+          "strength": "fact",
+          "value": "北京",
+          "source": {
+            "type": "form",
+            "path": "start_city"
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        },
+        {
+          "field": "origin_city",
+          "label": "出发地",
+          "operator": "eq",
+          "unit": null,
+          "scope": "total_trip",
+          "strength": "fact",
+          "value": "广州",
+          "source": {
+            "type": "original_text",
+            "text": "从广州",
+            "start": 0,
+            "end": 3
+          },
+          "additional_sources": [
+            {
+              "type": "original_text",
+              "text": "从广州出发",
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "expected_action": "record"
+        }
+      ],
+      "id": "q1"
+    },
+    {
+      "code": "conflicting_values",
+      "field": "destination_city",
+      "message": "请确认目的地采用哪一项。",
+      "blocking": true,
+      "choices": [
+        {
+          "field": "destination_city",
+          "label": "目的地",
+          "operator": "eq",
+          "unit": null,
+          "scope": "total_trip",
+          "strength": "fact",
+          "value": "上海",
+          "source": {
+            "type": "form",
+            "path": "target_city"
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        },
+        {
+          "field": "destination_city",
+          "label": "目的地",
+          "operator": "eq",
+          "unit": null,
+          "scope": "total_trip",
+          "strength": "fact",
+          "value": "杭州",
+          "source": {
+            "type": "original_text",
+            "text": "去杭州",
+            "start": 5,
+            "end": 8
+          },
+          "additional_sources": [
+            {
+              "type": "original_text",
+              "text": "去杭州玩3天",
+              "start": 5,
+              "end": 11
+            }
+          ],
+          "expected_action": "record"
+        }
+      ],
+      "id": "q2"
+    },
+    {
+      "code": "conflicting_values",
+      "field": "days",
+      "message": "请确认旅行天数采用哪一项。",
+      "blocking": true,
+      "choices": [
+        {
+          "field": "days",
+          "label": "旅行天数",
+          "operator": "eq",
+          "unit": "day",
+          "scope": "total_trip",
+          "strength": "fact",
+          "value": 5,
+          "source": {
+            "type": "form",
+            "path": "days"
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        },
+        {
+          "field": "days",
+          "label": "旅行天数",
+          "operator": "eq",
+          "unit": "day",
+          "scope": "total_trip",
+          "strength": "fact",
+          "value": 3,
+          "source": {
+            "type": "original_text",
+            "text": "玩3天",
+            "start": 8,
+            "end": 11
+          },
+          "additional_sources": [
+            {
+              "type": "original_text",
+              "text": "去杭州玩3天",
+              "start": 5,
+              "end": 11
+            }
+          ],
+          "expected_action": "record"
+        }
+      ],
+      "id": "q3"
+    }
+  ],
+  "state": "needs_confirmation",
+  "ready": false,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.9146,
+    "usage": {
+      "prompt_tokens": 1532,
+      "completion_tokens": 443,
+      "total_tokens": 1975,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 252
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "f49d159470cc410e9a8737215f6003f0"
+}

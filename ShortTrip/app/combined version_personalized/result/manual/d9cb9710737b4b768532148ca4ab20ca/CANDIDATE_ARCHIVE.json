@@ -1,0 +1,5487 @@
+{
+  "schema_version": "sketch_trial_v1",
+  "state": "complete",
+  "snapshot_id": "061688b288a1d07689165440fcbee8da345720f15ec370c7ee7b321eefac7f61",
+  "message": "已产生快照下通过核验的候选。",
+  "stop_reason": "trial_completed",
+  "archive": [
+    {
+      "id": "39490331977d1a2afb2b1ef6",
+      "sketch_id": "37f28df60fa8142ae2eb9763",
+      "source": "program",
+      "itinerary": {
+        "people_number": 2,
+        "start_city": "北京",
+        "target_city": "西安",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "07:00",
+                "end_time": "11:20",
+                "start": "北京西",
+                "end": "西安北",
+                "price": 618.0,
+                "cost": 1236.0,
+                "tickets": 2,
+                "transports": [],
+                "TrainID": "G321"
+              },
+              {
+                "position": "大兴善寺",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "11:44",
+                "end_time": "12:44",
+                "transports": [
+                  {
+                    "start": "西安北",
+                    "end": "大兴善寺",
+                    "mode": "taxi",
+                    "start_time": "11:20",
+                    "end_time": "11:44",
+                    "cost": 69.35,
+                    "distance": 16.59,
+                    "price": 69.35,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "雷记绿豆馅饼(中贸广场店)",
+                "type": "lunch",
+                "price": 14.0,
+                "cost": 28.0,
+                "start_time": "12:47",
+                "end_time": "13:47",
+                "transports": [
+                  {
+                    "start": "大兴善寺",
+                    "end": "雷记绿豆馅饼(中贸广场店)",
+                    "mode": "taxi",
+                    "start_time": "12:44",
+                    "end_time": "12:47",
+                    "cost": 12.37,
+                    "distance": 2.19,
+                    "price": 12.37,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "陕西历史博物馆",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "13:50",
+                "end_time": "16:20",
+                "transports": [
+                  {
+                    "start": "雷记绿豆馅饼(中贸广场店)",
+                    "end": "陕西历史博物馆",
+                    "mode": "taxi",
+                    "start_time": "13:47",
+                    "end_time": "13:50",
+                    "cost": 13.56,
+                    "distance": 2.53,
+                    "price": 13.56,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "壹览江南花雕酒馆(西荷花园店)",
+                "type": "dinner",
+                "price": 98.0,
+                "cost": 196.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "陕西历史博物馆",
+                    "end": "壹览江南花雕酒馆(西荷花园店)",
+                    "mode": "taxi",
+                    "start_time": "16:20",
+                    "end_time": "16:24",
+                    "cost": 14.1,
+                    "distance": 2.68,
+                    "price": 14.1,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "自在森林青年旅社(大雁塔大唐不夜城店)",
+                "type": "accommodation",
+                "price": 25.0,
+                "cost": 25.0,
+                "rooms": 1,
+                "start_time": "18:05",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "壹览江南花雕酒馆(西荷花园店)",
+                    "end": "自在森林青年旅社(大雁塔大唐不夜城店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:05",
+                    "cost": 18.0,
+                    "distance": 3.8,
+                    "price": 18.0,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "华清宫",
+                "type": "attraction",
+                "price": 120.0,
+                "cost": 240.0,
+                "start_time": "09:11",
+                "end_time": "11:11",
+                "transports": [
+                  {
+                    "start": "自在森林青年旅社(大雁塔大唐不夜城店)",
+                    "end": "华清宫",
+                    "mode": "taxi",
+                    "start_time": "08:30",
+                    "end_time": "09:11",
+                    "cost": 118.73,
+                    "distance": 27.56,
+                    "price": 118.73,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "阿晴煲仔饭(交大店)",
+                "type": "lunch",
+                "price": 26.0,
+                "cost": 52.0,
+                "start_time": "11:47",
+                "end_time": "12:47",
+                "transports": [
+                  {
+                    "start": "华清宫",
+                    "end": "阿晴煲仔饭(交大店)",
+                    "mode": "taxi",
+                    "start_time": "11:11",
+                    "end_time": "11:47",
+                    "cost": 102.87,
+                    "distance": 24.04,
+                    "price": 102.87,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "秦始皇兵马俑",
+                "type": "attraction",
+                "price": 120.0,
+                "cost": 240.0,
+                "start_time": "13:32",
+                "end_time": "16:02",
+                "transports": [
+                  {
+                    "start": "阿晴煲仔饭(交大店)",
+                    "end": "秦始皇兵马俑",
+                    "mode": "taxi",
+                    "start_time": "12:47",
+                    "end_time": "13:32",
+                    "cost": 131.33,
+                    "distance": 30.36,
+                    "price": 131.33,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "捞一碗biangbiang面(交大店)",
+                "type": "dinner",
+                "price": 14.0,
+                "cost": 28.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "秦始皇兵马俑",
+                    "end": "捞一碗biangbiang面(交大店)",
+                    "mode": "taxi",
+                    "start_time": "16:02",
+                    "end_time": "16:48",
+                    "cost": 133.15,
+                    "distance": 30.77,
+                    "price": 133.15,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "自在森林青年旅社(大雁塔大唐不夜城店)",
+                "type": "accommodation",
+                "price": 25.0,
+                "cost": 25.0,
+                "rooms": 1,
+                "start_time": "18:04",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "捞一碗biangbiang面(交大店)",
+                    "end": "自在森林青年旅社(大雁塔大唐不夜城店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:04",
+                    "cost": 16.28,
+                    "distance": 3.31,
+                    "price": 16.28,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 3,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "06:05",
+                "end_time": "21:38",
+                "start": "西安东",
+                "end": "北京西",
+                "price": 152.5,
+                "cost": 305.0,
+                "tickets": 2,
+                "transports": [
+                  {
+                    "start": "自在森林青年旅社(大雁塔大唐不夜城店)",
+                    "end": "西安东",
+                    "mode": "taxi",
+                    "start_time": "04:52",
+                    "end_time": "05:05",
+                    "cost": 35.97,
+                    "distance": 8.93,
+                    "price": 35.97,
+                    "cars": 1
+                  }
+                ],
+                "TrainID": "K508"
+              }
+            ]
+          }
+        ]
+      },
+      "validation": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 3040.71,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "G321",
+              "records": [
+                {
+                  "id": "北京:西安:train:1:G321",
+                  "mode": "train",
+                  "service": "G321",
+                  "train_type": "高铁",
+                  "from": "北京西",
+                  "to": "西安北",
+                  "departure": "07:00",
+                  "arrival": "11:20",
+                  "source_duration_hours": 4.33,
+                  "duration_minutes": 260,
+                  "fare": {
+                    "value": 618.0,
+                    "unit": "CNY/person",
+                    "source_status": "12306_historical_benchmark_reference",
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "historical_conditional_benchmark",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+                    "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "G321",
+                      "From": "北京西",
+                      "To": "西安北",
+                      "BeginTime": "07:00"
+                    }
+                  },
+                  "extra_evidence": {
+                    "CostSource": "12306_historical_benchmark_reference",
+                    "CostDate": "2026-11-16",
+                    "CostSeatCode": "O"
+                  }
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "K508",
+              "records": [
+                {
+                  "id": "西安:北京:train:3:K508",
+                  "mode": "train",
+                  "service": "K508",
+                  "train_type": "普速",
+                  "from": "西安东",
+                  "to": "北京西",
+                  "departure": "06:05",
+                  "arrival": "21:38",
+                  "source_duration_hours": 15.55,
+                  "duration_minutes": 933,
+                  "fare": {
+                    "value": 152.5,
+                    "unit": "CNY/person",
+                    "source_status": "12306_historical_benchmark_reference",
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "historical_conditional_benchmark",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+                    "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K508",
+                      "From": "西安东",
+                      "To": "北京西",
+                      "BeginTime": "06:05"
+                    }
+                  },
+                  "extra_evidence": {
+                    "CostSource": "12306_historical_benchmark_reference",
+                    "CostDate": "2026-11-16",
+                    "CostSeatCode": "1"
+                  }
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:xian:686",
+              "name": "自在森林青年旅社(大雁塔大唐不夜城店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+                "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 631,
+                "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+              },
+              "features": {
+                "values": [
+                  "青年旅舍"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "青年旅舍"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            },
+            {
+              "day": 2,
+              "id": "accommodation:xian:686",
+              "name": "自在森林青年旅社(大雁塔大唐不夜城店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+                "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 631,
+                "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+              },
+              "features": {
+                "values": [
+                  "青年旅舍"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "青年旅舍"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:xian:1",
+            "attraction:xian:11",
+            "attraction:xian:3",
+            "attraction:xian:5"
+          ]
+        }
+      },
+      "quality": {
+        "total_cost_cny": 3040.71,
+        "city_transit_minutes": 224,
+        "access_walk_minutes": 0,
+        "visit_minutes": 480,
+        "distinct_attractions": 4
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "大兴善寺",
+          "id": "attraction:xian:1",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 0,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "monument"
+          ],
+          "start_time": "11:44",
+          "end_time": "12:44"
+        },
+        {
+          "day": 1,
+          "name": "雷记绿豆馅饼(中贸广场店)",
+          "id": "restaurant:xian:26",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 13,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "12:47",
+          "end_time": "13:47"
+        },
+        {
+          "day": 1,
+          "name": "陕西历史博物馆",
+          "id": "attraction:xian:5",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 4,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "13:50",
+          "end_time": "16:20"
+        },
+        {
+          "day": 1,
+          "name": "壹览江南花雕酒馆(西荷花园店)",
+          "id": "restaurant:xian:27",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 14,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "江浙菜"
+          ],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 1,
+          "name": "自在森林青年旅社(大雁塔大唐不夜城店)",
+          "id": "accommodation:xian:686",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+            "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 631,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "青年旅舍"
+          ],
+          "start_time": "18:05",
+          "end_time": "24:00"
+        },
+        {
+          "day": 2,
+          "name": "华清宫",
+          "id": "attraction:xian:11",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 9,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "09:11",
+          "end_time": "11:11"
+        },
+        {
+          "day": 2,
+          "name": "阿晴煲仔饭(交大店)",
+          "id": "restaurant:xian:33",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 20,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "11:47",
+          "end_time": "12:47"
+        },
+        {
+          "day": 2,
+          "name": "秦始皇兵马俑",
+          "id": "attraction:xian:3",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "13:32",
+          "end_time": "16:02"
+        },
+        {
+          "day": 2,
+          "name": "捞一碗biangbiang面(交大店)",
+          "id": "restaurant:xian:29",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 16,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "面馆"
+          ],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 2,
+          "name": "自在森林青年旅社(大雁塔大唐不夜城店)",
+          "id": "accommodation:xian:686",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+            "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 631,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "青年旅舍"
+          ],
+          "start_time": "18:04",
+          "end_time": "24:00"
+        }
+      ],
+      "adoption": [
+        {
+          "day": 1,
+          "proposed_core": [
+            "attraction:xian:1",
+            "attraction:xian:5"
+          ],
+          "adopted_core": [
+            "attraction:xian:1",
+            "attraction:xian:5"
+          ]
+        },
+        {
+          "day": 2,
+          "proposed_core": [
+            "attraction:xian:3",
+            "attraction:xian:11"
+          ],
+          "adopted_core": [
+            "attraction:xian:3",
+            "attraction:xian:11"
+          ]
+        },
+        {
+          "day": 3,
+          "proposed_core": [
+            "attraction:xian:4"
+          ],
+          "adopted_core": []
+        }
+      ]
+    },
+    {
+      "id": "99afb670db33c5f55453c498",
+      "sketch_id": "548f5dc1ec3814f23814bebb",
+      "source": "program",
+      "itinerary": {
+        "people_number": 2,
+        "start_city": "北京",
+        "target_city": "西安",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "07:00",
+                "end_time": "11:20",
+                "start": "北京西",
+                "end": "西安北",
+                "price": 618.0,
+                "cost": 1236.0,
+                "tickets": 2,
+                "transports": [],
+                "TrainID": "G321"
+              },
+              {
+                "position": "汉长安城未央宫遗址公园",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "11:36",
+                "end_time": "12:36",
+                "transports": [
+                  {
+                    "start": "西安北",
+                    "end": "汉长安城未央宫遗址公园",
+                    "mode": "taxi",
+                    "start_time": "11:20",
+                    "end_time": "11:36",
+                    "cost": 42.74,
+                    "distance": 10.68,
+                    "price": 42.74,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "捞一碗biangbiang面(交大店)",
+                "type": "lunch",
+                "price": 14.0,
+                "cost": 28.0,
+                "start_time": "12:56",
+                "end_time": "13:56",
+                "transports": [
+                  {
+                    "start": "汉长安城未央宫遗址公园",
+                    "end": "捞一碗biangbiang面(交大店)",
+                    "mode": "taxi",
+                    "start_time": "12:36",
+                    "end_time": "12:56",
+                    "cost": 54.78,
+                    "distance": 13.35,
+                    "price": 54.78,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "大明宫国家遗址公园",
+                "type": "attraction",
+                "price": 60.0,
+                "cost": 120.0,
+                "start_time": "14:04",
+                "end_time": "16:04",
+                "transports": [
+                  {
+                    "start": "捞一碗biangbiang面(交大店)",
+                    "end": "大明宫国家遗址公园",
+                    "mode": "taxi",
+                    "start_time": "13:56",
+                    "end_time": "14:04",
+                    "cost": 24.04,
+                    "distance": 5.53,
+                    "price": 24.04,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "阿晴煲仔饭(交大店)",
+                "type": "dinner",
+                "price": 26.0,
+                "cost": 52.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "大明宫国家遗址公园",
+                    "end": "阿晴煲仔饭(交大店)",
+                    "mode": "taxi",
+                    "start_time": "16:04",
+                    "end_time": "16:12",
+                    "cost": 24.09,
+                    "distance": 5.54,
+                    "price": 24.09,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "易休太空舱宾馆(西安咸宁店)",
+                "type": "accommodation",
+                "price": 25.0,
+                "cost": 25.0,
+                "rooms": 1,
+                "start_time": "18:02",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "阿晴煲仔饭(交大店)",
+                    "end": "易休太空舱宾馆(西安咸宁店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:02",
+                    "cost": 11.0,
+                    "distance": 1.65,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "陕西历史博物馆",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "08:35",
+                "end_time": "11:05",
+                "transports": [
+                  {
+                    "start": "易休太空舱宾馆(西安咸宁店)",
+                    "end": "陕西历史博物馆",
+                    "mode": "taxi",
+                    "start_time": "08:30",
+                    "end_time": "08:35",
+                    "cost": 17.38,
+                    "distance": 3.62,
+                    "price": 17.38,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "雷记绿豆馅饼(中贸广场店)",
+                "type": "lunch",
+                "price": 14.0,
+                "cost": 28.0,
+                "start_time": "11:08",
+                "end_time": "12:08",
+                "transports": [
+                  {
+                    "start": "陕西历史博物馆",
+                    "end": "雷记绿豆馅饼(中贸广场店)",
+                    "mode": "taxi",
+                    "start_time": "11:05",
+                    "end_time": "11:08",
+                    "cost": 13.56,
+                    "distance": 2.53,
+                    "price": 13.56,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "大雁塔",
+                "type": "attraction",
+                "price": 10.0,
+                "cost": 20.0,
+                "start_time": "12:13",
+                "end_time": "13:43",
+                "transports": [
+                  {
+                    "start": "雷记绿豆馅饼(中贸广场店)",
+                    "end": "大雁塔",
+                    "mode": "taxi",
+                    "start_time": "12:08",
+                    "end_time": "12:13",
+                    "cost": 16.56,
+                    "distance": 3.39,
+                    "price": 16.56,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "咪咪小面",
+                "type": "dinner",
+                "price": 28.0,
+                "cost": 56.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "大雁塔",
+                    "end": "咪咪小面",
+                    "mode": "taxi",
+                    "start_time": "16:57",
+                    "end_time": "17:00",
+                    "cost": 13.83,
+                    "distance": 2.61,
+                    "price": 13.83,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "易休太空舱宾馆(西安咸宁店)",
+                "type": "accommodation",
+                "price": 25.0,
+                "cost": 25.0,
+                "rooms": 1,
+                "start_time": "18:01",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "咪咪小面",
+                    "end": "易休太空舱宾馆(西安咸宁店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:01",
+                    "cost": 11.0,
+                    "distance": 1.22,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 3,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "06:05",
+                "end_time": "21:38",
+                "start": "西安东",
+                "end": "北京西",
+                "price": 152.5,
+                "cost": 305.0,
+                "tickets": 2,
+                "transports": [
+                  {
+                    "start": "易休太空舱宾馆(西安咸宁店)",
+                    "end": "西安东",
+                    "mode": "taxi",
+                    "start_time": "04:52",
+                    "end_time": "05:05",
+                    "cost": 36.54,
+                    "distance": 9.1,
+                    "price": 36.54,
+                    "cars": 1
+                  }
+                ],
+                "TrainID": "K508"
+              }
+            ]
+          }
+        ]
+      },
+      "validation": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 2160.52,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "G321",
+              "records": [
+                {
+                  "id": "北京:西安:train:1:G321",
+                  "mode": "train",
+                  "service": "G321",
+                  "train_type": "高铁",
+                  "from": "北京西",
+                  "to": "西安北",
+                  "departure": "07:00",
+                  "arrival": "11:20",
+                  "source_duration_hours": 4.33,
+                  "duration_minutes": 260,
+                  "fare": {
+                    "value": 618.0,
+                    "unit": "CNY/person",
+                    "source_status": "12306_historical_benchmark_reference",
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "historical_conditional_benchmark",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+                    "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "G321",
+                      "From": "北京西",
+                      "To": "西安北",
+                      "BeginTime": "07:00"
+                    }
+                  },
+                  "extra_evidence": {
+                    "CostSource": "12306_historical_benchmark_reference",
+                    "CostDate": "2026-11-16",
+                    "CostSeatCode": "O"
+                  }
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "K508",
+              "records": [
+                {
+                  "id": "西安:北京:train:3:K508",
+                  "mode": "train",
+                  "service": "K508",
+                  "train_type": "普速",
+                  "from": "西安东",
+                  "to": "北京西",
+                  "departure": "06:05",
+                  "arrival": "21:38",
+                  "source_duration_hours": 15.55,
+                  "duration_minutes": 933,
+                  "fare": {
+                    "value": 152.5,
+                    "unit": "CNY/person",
+                    "source_status": "12306_historical_benchmark_reference",
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "historical_conditional_benchmark",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+                    "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K508",
+                      "From": "西安东",
+                      "To": "北京西",
+                      "BeginTime": "06:05"
+                    }
+                  },
+                  "extra_evidence": {
+                    "CostSource": "12306_historical_benchmark_reference",
+                    "CostDate": "2026-11-16",
+                    "CostSeatCode": "1"
+                  }
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:xian:94",
+              "name": "易休太空舱宾馆(西安咸宁店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+                "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 39,
+                "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+              },
+              "features": {
+                "values": [
+                  "旅馆"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "旅馆"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            },
+            {
+              "day": 2,
+              "id": "accommodation:xian:94",
+              "name": "易休太空舱宾馆(西安咸宁店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+                "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 39,
+                "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+              },
+              "features": {
+                "values": [
+                  "旅馆"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "旅馆"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:xian:15",
+            "attraction:xian:22",
+            "attraction:xian:4",
+            "attraction:xian:5"
+          ]
+        }
+      },
+      "quality": {
+        "total_cost_cny": 2160.52,
+        "city_transit_minutes": 84,
+        "access_walk_minutes": 0,
+        "visit_minutes": 420,
+        "distinct_attractions": 4
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "汉长安城未央宫遗址公园",
+          "id": "attraction:xian:22",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 19,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "11:36",
+          "end_time": "12:36"
+        },
+        {
+          "day": 1,
+          "name": "捞一碗biangbiang面(交大店)",
+          "id": "restaurant:xian:29",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 16,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "面馆"
+          ],
+          "start_time": "12:56",
+          "end_time": "13:56"
+        },
+        {
+          "day": 1,
+          "name": "大明宫国家遗址公园",
+          "id": "attraction:xian:15",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 13,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "14:04",
+          "end_time": "16:04"
+        },
+        {
+          "day": 1,
+          "name": "阿晴煲仔饭(交大店)",
+          "id": "restaurant:xian:33",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 20,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 1,
+          "name": "易休太空舱宾馆(西安咸宁店)",
+          "id": "accommodation:xian:94",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+            "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 39,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "旅馆"
+          ],
+          "start_time": "18:02",
+          "end_time": "24:00"
+        },
+        {
+          "day": 2,
+          "name": "陕西历史博物馆",
+          "id": "attraction:xian:5",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 4,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "08:35",
+          "end_time": "11:05"
+        },
+        {
+          "day": 2,
+          "name": "雷记绿豆馅饼(中贸广场店)",
+          "id": "restaurant:xian:26",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 13,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "11:08",
+          "end_time": "12:08"
+        },
+        {
+          "day": 2,
+          "name": "大雁塔",
+          "id": "attraction:xian:4",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 3,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "12:13",
+          "end_time": "13:43"
+        },
+        {
+          "day": 2,
+          "name": "咪咪小面",
+          "id": "restaurant:xian:30",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 17,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "川菜"
+          ],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 2,
+          "name": "易休太空舱宾馆(西安咸宁店)",
+          "id": "accommodation:xian:94",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+            "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 39,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "旅馆"
+          ],
+          "start_time": "18:01",
+          "end_time": "24:00"
+        }
+      ],
+      "adoption": [
+        {
+          "day": 1,
+          "proposed_core": [
+            "attraction:xian:3",
+            "attraction:xian:11"
+          ],
+          "adopted_core": []
+        },
+        {
+          "day": 2,
+          "proposed_core": [
+            "attraction:xian:4",
+            "attraction:xian:5"
+          ],
+          "adopted_core": [
+            "attraction:xian:4",
+            "attraction:xian:5"
+          ]
+        },
+        {
+          "day": 3,
+          "proposed_core": [
+            "attraction:xian:6"
+          ],
+          "adopted_core": []
+        }
+      ]
+    },
+    {
+      "id": "9f3fe8f14eeb1de45c114ec3",
+      "sketch_id": "548f5dc1ec3814f23814bebb",
+      "source": "program",
+      "itinerary": {
+        "people_number": 2,
+        "start_city": "北京",
+        "target_city": "西安",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "07:00",
+                "end_time": "11:20",
+                "start": "北京西",
+                "end": "西安北",
+                "price": 618.0,
+                "cost": 1236.0,
+                "tickets": 2,
+                "transports": [],
+                "TrainID": "G321"
+              },
+              {
+                "position": "汉长安城未央宫遗址公园",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "11:36",
+                "end_time": "12:36",
+                "transports": [
+                  {
+                    "start": "西安北",
+                    "end": "汉长安城未央宫遗址公园",
+                    "mode": "taxi",
+                    "start_time": "11:20",
+                    "end_time": "11:36",
+                    "cost": 42.74,
+                    "distance": 10.68,
+                    "price": 42.74,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "杨凌蘸水面(农兴路24号院店)",
+                "type": "lunch",
+                "price": 10.0,
+                "cost": 20.0,
+                "start_time": "12:47",
+                "end_time": "13:47",
+                "transports": [
+                  {
+                    "start": "汉长安城未央宫遗址公园",
+                    "end": "杨凌蘸水面(农兴路24号院店)",
+                    "mode": "taxi",
+                    "start_time": "12:36",
+                    "end_time": "12:47",
+                    "cost": 31.1,
+                    "distance": 7.54,
+                    "price": 31.1,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "大明宫国家遗址公园",
+                "type": "attraction",
+                "price": 60.0,
+                "cost": 120.0,
+                "start_time": "14:04",
+                "end_time": "16:04",
+                "transports": [
+                  {
+                    "start": "杨凌蘸水面(农兴路24号院店)",
+                    "end": "大明宫国家遗址公园",
+                    "mode": "taxi",
+                    "start_time": "13:47",
+                    "end_time": "13:50",
+                    "cost": 11.75,
+                    "distance": 2.01,
+                    "price": 11.75,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "兰州正宗牛肉拉面(大新巷小区店)",
+                "type": "dinner",
+                "price": 13.0,
+                "cost": 26.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "大明宫国家遗址公园",
+                    "end": "兰州正宗牛肉拉面(大新巷小区店)",
+                    "mode": "taxi",
+                    "start_time": "16:04",
+                    "end_time": "16:09",
+                    "cost": 18.0,
+                    "distance": 3.8,
+                    "price": 18.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "易休太空舱宾馆(西安咸宁店)",
+                "type": "accommodation",
+                "price": 25.0,
+                "cost": 25.0,
+                "rooms": 1,
+                "start_time": "18:02",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "兰州正宗牛肉拉面(大新巷小区店)",
+                    "end": "易休太空舱宾馆(西安咸宁店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:00",
+                    "cost": 11.0,
+                    "distance": 0.62,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "陕西历史博物馆",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "08:35",
+                "end_time": "11:05",
+                "transports": [
+                  {
+                    "start": "易休太空舱宾馆(西安咸宁店)",
+                    "end": "陕西历史博物馆",
+                    "mode": "taxi",
+                    "start_time": "08:30",
+                    "end_time": "08:35",
+                    "cost": 17.38,
+                    "distance": 3.62,
+                    "price": 17.38,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "杨凌蘸水面(八里村店)",
+                "type": "lunch",
+                "price": 13.0,
+                "cost": 26.0,
+                "start_time": "11:07",
+                "end_time": "12:07",
+                "transports": [
+                  {
+                    "start": "陕西历史博物馆",
+                    "end": "杨凌蘸水面(八里村店)",
+                    "mode": "taxi",
+                    "start_time": "11:05",
+                    "end_time": "11:07",
+                    "cost": 11.0,
+                    "distance": 1.52,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "大雁塔",
+                "type": "attraction",
+                "price": 10.0,
+                "cost": 20.0,
+                "start_time": "12:13",
+                "end_time": "13:43",
+                "transports": [
+                  {
+                    "start": "杨凌蘸水面(八里村店)",
+                    "end": "大雁塔",
+                    "mode": "taxi",
+                    "start_time": "12:07",
+                    "end_time": "12:09",
+                    "cost": 11.35,
+                    "distance": 1.9,
+                    "price": 11.35,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "蘸水裤带面",
+                "type": "dinner",
+                "price": 17.0,
+                "cost": 34.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "大雁塔",
+                    "end": "蘸水裤带面",
+                    "mode": "taxi",
+                    "start_time": "13:43",
+                    "end_time": "13:47",
+                    "cost": 16.04,
+                    "distance": 3.24,
+                    "price": 16.04,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "易休太空舱宾馆(西安咸宁店)",
+                "type": "accommodation",
+                "price": 25.0,
+                "cost": 25.0,
+                "rooms": 1,
+                "start_time": "18:01",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "蘸水裤带面",
+                    "end": "易休太空舱宾馆(西安咸宁店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:00",
+                    "cost": 11.0,
+                    "distance": 0.59,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 3,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "06:05",
+                "end_time": "21:38",
+                "start": "西安东",
+                "end": "北京西",
+                "price": 152.5,
+                "cost": 305.0,
+                "tickets": 2,
+                "transports": [
+                  {
+                    "start": "易休太空舱宾馆(西安咸宁店)",
+                    "end": "西安东",
+                    "mode": "taxi",
+                    "start_time": "04:52",
+                    "end_time": "05:05",
+                    "cost": 36.54,
+                    "distance": 9.1,
+                    "price": 36.54,
+                    "cars": 1
+                  }
+                ],
+                "TrainID": "K508"
+              }
+            ]
+          }
+        ]
+      },
+      "validation": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 2054.9,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "G321",
+              "records": [
+                {
+                  "id": "北京:西安:train:1:G321",
+                  "mode": "train",
+                  "service": "G321",
+                  "train_type": "高铁",
+                  "from": "北京西",
+                  "to": "西安北",
+                  "departure": "07:00",
+                  "arrival": "11:20",
+                  "source_duration_hours": 4.33,
+                  "duration_minutes": 260,
+                  "fare": {
+                    "value": 618.0,
+                    "unit": "CNY/person",
+                    "source_status": "12306_historical_benchmark_reference",
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "historical_conditional_benchmark",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+                    "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "G321",
+                      "From": "北京西",
+                      "To": "西安北",
+                      "BeginTime": "07:00"
+                    }
+                  },
+                  "extra_evidence": {
+                    "CostSource": "12306_historical_benchmark_reference",
+                    "CostDate": "2026-11-16",
+                    "CostSeatCode": "O"
+                  }
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "K508",
+              "records": [
+                {
+                  "id": "西安:北京:train:3:K508",
+                  "mode": "train",
+                  "service": "K508",
+                  "train_type": "普速",
+                  "from": "西安东",
+                  "to": "北京西",
+                  "departure": "06:05",
+                  "arrival": "21:38",
+                  "source_duration_hours": 15.55,
+                  "duration_minutes": 933,
+                  "fare": {
+                    "value": 152.5,
+                    "unit": "CNY/person",
+                    "source_status": "12306_historical_benchmark_reference",
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "historical_conditional_benchmark",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+                    "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K508",
+                      "From": "西安东",
+                      "To": "北京西",
+                      "BeginTime": "06:05"
+                    }
+                  },
+                  "extra_evidence": {
+                    "CostSource": "12306_historical_benchmark_reference",
+                    "CostDate": "2026-11-16",
+                    "CostSeatCode": "1"
+                  }
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:xian:94",
+              "name": "易休太空舱宾馆(西安咸宁店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+                "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 39,
+                "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+              },
+              "features": {
+                "values": [
+                  "旅馆"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "旅馆"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            },
+            {
+              "day": 2,
+              "id": "accommodation:xian:94",
+              "name": "易休太空舱宾馆(西安咸宁店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+                "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 39,
+                "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+              },
+              "features": {
+                "values": [
+                  "旅馆"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "旅馆"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:xian:15",
+            "attraction:xian:22",
+            "attraction:xian:4",
+            "attraction:xian:5"
+          ]
+        },
+        "hard_requirements": [
+          {
+            "requirement_id": "requirement-6",
+            "field": "budget",
+            "label": "整团参考总费用",
+            "status": "passed",
+            "reason": null,
+            "expected": 9000,
+            "observed": {
+              "cny_per_group": 2054.9,
+              "limit": 9000
+            },
+            "unit": "CNY/group",
+            "scope": "total_trip",
+            "source": {
+              "type": "form",
+              "path": "budget"
+            }
+          },
+          {
+            "requirement_id": "requirement-7",
+            "field": "intercity_mode",
+            "label": "往返班次类型",
+            "status": "passed",
+            "reason": null,
+            "expected": "火车",
+            "observed": {
+              "outbound": [
+                {
+                  "id": "北京:西安:train:1:G321",
+                  "mode": "train",
+                  "service": "G321",
+                  "train_type": "高铁",
+                  "from": "北京西",
+                  "to": "西安北",
+                  "departure": "07:00",
+                  "arrival": "11:20",
+                  "source_duration_hours": 4.33,
+                  "duration_minutes": 260,
+                  "fare": {
+                    "value": 618.0,
+                    "unit": "CNY/person",
+                    "source_status": "12306_historical_benchmark_reference",
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "historical_conditional_benchmark",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+                    "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "G321",
+                      "From": "北京西",
+                      "To": "西安北",
+                      "BeginTime": "07:00"
+                    }
+                  },
+                  "extra_evidence": {
+                    "CostSource": "12306_historical_benchmark_reference",
+                    "CostDate": "2026-11-16",
+                    "CostSeatCode": "O"
+                  }
+                }
+              ],
+              "return": [
+                {
+                  "id": "西安:北京:train:3:K508",
+                  "mode": "train",
+                  "service": "K508",
+                  "train_type": "普速",
+                  "from": "西安东",
+                  "to": "北京西",
+                  "departure": "06:05",
+                  "arrival": "21:38",
+                  "source_duration_hours": 15.55,
+                  "duration_minutes": 933,
+                  "fare": {
+                    "value": 152.5,
+                    "unit": "CNY/person",
+                    "source_status": "12306_historical_benchmark_reference",
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "historical_conditional_benchmark",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+                    "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K508",
+                      "From": "西安东",
+                      "To": "北京西",
+                      "BeginTime": "06:05"
+                    }
+                  },
+                  "extra_evidence": {
+                    "CostSource": "12306_historical_benchmark_reference",
+                    "CostDate": "2026-11-16",
+                    "CostSeatCode": "1"
+                  }
+                }
+              ]
+            },
+            "unit": null,
+            "scope": "round_trip",
+            "source": {
+              "type": "form",
+              "path": "intercity_modes"
+            }
+          }
+        ]
+      },
+      "quality": {
+        "total_cost_cny": 2054.9,
+        "city_transit_minutes": 61,
+        "access_walk_minutes": 0,
+        "visit_minutes": 420,
+        "distinct_attractions": 4,
+        "cost_breakdown_cny": {
+          "intercity": 1541.0,
+          "admission": 140.0,
+          "meals": 106.0,
+          "lodging": 50.0,
+          "city_transit": 217.9
+        },
+        "meal_cost_cny": 106.0,
+        "lodging_cost_cny": 50.0,
+        "meal_share": 0.0516,
+        "meal_access_minutes": 5.5,
+        "highest_cost_meal": {
+          "day": 2,
+          "name": "蘸水裤带面",
+          "cost_cny": 34.0,
+          "pax_cny": 17.0,
+          "approach_minutes": 4
+        },
+        "peak_daily_city_transit_minutes": 35,
+        "terminal_access_minutes": 29,
+        "other_city_transit_minutes": 32,
+        "longest_transfer_minutes": 16,
+        "full_visit_days": 2,
+        "days": [
+          {
+            "day": 1,
+            "visit_minutes": 180,
+            "city_transit_minutes": 35,
+            "access_walk_minutes": 0,
+            "attractions": 2,
+            "longest_transfer_minutes": 16,
+            "terminal_access_minutes": 16,
+            "other_city_transit_minutes": 19
+          },
+          {
+            "day": 2,
+            "visit_minutes": 240,
+            "city_transit_minutes": 13,
+            "access_walk_minutes": 0,
+            "attractions": 2,
+            "longest_transfer_minutes": 5,
+            "terminal_access_minutes": 0,
+            "other_city_transit_minutes": 13
+          },
+          {
+            "day": 3,
+            "visit_minutes": 0,
+            "city_transit_minutes": 13,
+            "access_walk_minutes": 0,
+            "attractions": 0,
+            "longest_transfer_minutes": 13,
+            "terminal_access_minutes": 13,
+            "other_city_transit_minutes": 0
+          }
+        ]
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "汉长安城未央宫遗址公园",
+          "id": "attraction:xian:22",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 19,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "11:36",
+          "end_time": "12:36"
+        },
+        {
+          "day": 1,
+          "name": "杨凌蘸水面(农兴路24号院店)",
+          "id": "restaurant:xian:221",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 188,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "面馆"
+          ],
+          "start_time": "12:47",
+          "end_time": "13:47"
+        },
+        {
+          "day": 1,
+          "name": "大明宫国家遗址公园",
+          "id": "attraction:xian:15",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 13,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "14:04",
+          "end_time": "16:04"
+        },
+        {
+          "day": 1,
+          "name": "兰州正宗牛肉拉面(大新巷小区店)",
+          "id": "restaurant:xian:211",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 179,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "面馆"
+          ],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 1,
+          "name": "易休太空舱宾馆(西安咸宁店)",
+          "id": "accommodation:xian:94",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+            "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 39,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "旅馆"
+          ],
+          "start_time": "18:02",
+          "end_time": "24:00"
+        },
+        {
+          "day": 2,
+          "name": "陕西历史博物馆",
+          "id": "attraction:xian:5",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 4,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "08:35",
+          "end_time": "11:05"
+        },
+        {
+          "day": 2,
+          "name": "杨凌蘸水面(八里村店)",
+          "id": "restaurant:xian:537",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 471,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "小吃快餐店"
+          ],
+          "start_time": "11:07",
+          "end_time": "12:07"
+        },
+        {
+          "day": 2,
+          "name": "大雁塔",
+          "id": "attraction:xian:4",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 3,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "12:13",
+          "end_time": "13:43"
+        },
+        {
+          "day": 2,
+          "name": "蘸水裤带面",
+          "id": "restaurant:xian:180",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 149,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "小吃快餐店"
+          ],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 2,
+          "name": "易休太空舱宾馆(西安咸宁店)",
+          "id": "accommodation:xian:94",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+            "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 39,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "旅馆"
+          ],
+          "start_time": "18:01",
+          "end_time": "24:00"
+        }
+      ],
+      "adoption": [
+        {
+          "day": 1,
+          "proposed_core": [
+            "attraction:xian:3",
+            "attraction:xian:11"
+          ],
+          "adopted_core": []
+        },
+        {
+          "day": 2,
+          "proposed_core": [
+            "attraction:xian:4",
+            "attraction:xian:5"
+          ],
+          "adopted_core": [
+            "attraction:xian:4",
+            "attraction:xian:5"
+          ]
+        },
+        {
+          "day": 3,
+          "proposed_core": [
+            "attraction:xian:6"
+          ],
+          "adopted_core": []
+        }
+      ],
+      "meal_refined_from": "99afb670db33c5f55453c498"
+    },
+    {
+      "id": "b6dbc7c9c4486558d65a5972",
+      "sketch_id": "94f80e2417fd66edfe524cdb",
+      "source": "nearby_regions",
+      "itinerary": {
+        "people_number": 2,
+        "start_city": "北京",
+        "target_city": "西安",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "07:00",
+                "end_time": "11:20",
+                "start": "北京西",
+                "end": "西安北",
+                "price": 618.0,
+                "cost": 1236.0,
+                "tickets": 2,
+                "transports": [],
+                "TrainID": "G321"
+              },
+              {
+                "position": "西安鼓楼",
+                "type": "attraction",
+                "price": 30.0,
+                "cost": 60.0,
+                "start_time": "11:39",
+                "end_time": "12:39",
+                "transports": [
+                  {
+                    "start": "西安北",
+                    "end": "西安鼓楼",
+                    "mode": "taxi",
+                    "start_time": "11:20",
+                    "end_time": "11:39",
+                    "cost": 52.05,
+                    "distance": 12.74,
+                    "price": 52.05,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "马军爆辣牛筋丸(高家大院店)",
+                "type": "lunch",
+                "price": 12.0,
+                "cost": 24.0,
+                "start_time": "12:42",
+                "end_time": "13:42",
+                "transports": [
+                  {
+                    "start": "西安鼓楼",
+                    "end": "马军爆辣牛筋丸(高家大院店)",
+                    "mode": "walk",
+                    "start_time": "12:39",
+                    "end_time": "12:42",
+                    "cost": 0.0,
+                    "distance": 0.32471256086941375,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "老安家德富园精细糕点(回民街店)",
+                "type": "dinner",
+                "price": 25.0,
+                "cost": 50.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "马军爆辣牛筋丸(高家大院店)",
+                    "end": "老安家德富园精细糕点(回民街店)",
+                    "mode": "walk",
+                    "start_time": "17:00",
+                    "end_time": "17:00",
+                    "cost": 0.0,
+                    "distance": 0.07911888829461566,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "西安三木凯撒青年旅舍(钟鼓楼回民街店)",
+                "type": "accommodation",
+                "price": 38.0,
+                "cost": 38.0,
+                "rooms": 1,
+                "start_time": "18:00",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "老安家德富园精细糕点(回民街店)",
+                    "end": "西安三木凯撒青年旅舍(钟鼓楼回民街店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:00",
+                    "cost": 11.0,
+                    "distance": 0.52,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "回民街",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "10:00",
+                "end_time": "11:30",
+                "transports": [
+                  {
+                    "start": "西安三木凯撒青年旅舍(钟鼓楼回民街店)",
+                    "end": "回民街",
+                    "mode": "walk",
+                    "start_time": "09:57",
+                    "end_time": "10:00",
+                    "cost": 0.0,
+                    "distance": 0.29005861639255087,
+                    "price": 0.0
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "阿里锅盔馍店(回民街店)",
+                "type": "lunch",
+                "price": 6.0,
+                "cost": 12.0,
+                "start_time": "11:33",
+                "end_time": "12:33",
+                "transports": [
+                  {
+                    "start": "回民街",
+                    "end": "阿里锅盔馍店(回民街店)",
+                    "mode": "walk",
+                    "start_time": "11:30",
+                    "end_time": "11:33",
+                    "cost": 0.0,
+                    "distance": 0.3219877051773285,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "西安钟楼",
+                "type": "attraction",
+                "price": 30.0,
+                "cost": 60.0,
+                "start_time": "12:34",
+                "end_time": "13:34",
+                "transports": [
+                  {
+                    "start": "阿里锅盔馍店(回民街店)",
+                    "end": "西安钟楼",
+                    "mode": "taxi",
+                    "start_time": "12:33",
+                    "end_time": "12:34",
+                    "cost": 11.0,
+                    "distance": 0.99,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "正新鸡排",
+                "type": "dinner",
+                "price": 13.0,
+                "cost": 26.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "西安钟楼",
+                    "end": "正新鸡排",
+                    "mode": "walk",
+                    "start_time": "16:58",
+                    "end_time": "17:00",
+                    "cost": 0.0,
+                    "distance": 0.19914983849024404,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "西安三木凯撒青年旅舍(钟鼓楼回民街店)",
+                "type": "accommodation",
+                "price": 38.0,
+                "cost": 38.0,
+                "rooms": 1,
+                "start_time": "18:01",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "正新鸡排",
+                    "end": "西安三木凯撒青年旅舍(钟鼓楼回民街店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:01",
+                    "cost": 11.0,
+                    "distance": 0.96,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 3,
+            "activities": [
+              {
+                "position": "西安碑林博物馆",
+                "type": "attraction",
+                "price": 85.0,
+                "cost": 170.0,
+                "start_time": "09:00",
+                "end_time": "10:30",
+                "transports": [
+                  {
+                    "start": "西安三木凯撒青年旅舍(钟鼓楼回民街店)",
+                    "end": "西安碑林博物馆",
+                    "mode": "taxi",
+                    "start_time": "08:30",
+                    "end_time": "08:32",
+                    "cost": 11.0,
+                    "distance": 1.54,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "小杨大包(东羊市店)",
+                "type": "lunch",
+                "price": 8.0,
+                "cost": 16.0,
+                "start_time": "11:00",
+                "end_time": "12:00",
+                "transports": [
+                  {
+                    "start": "西安碑林博物馆",
+                    "end": "小杨大包(东羊市店)",
+                    "mode": "walk",
+                    "start_time": "10:30",
+                    "end_time": "10:35",
+                    "cost": 0.0,
+                    "distance": 0.43802380421362197,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "type": "train",
+                "start_time": "15:15",
+                "end_time": "22:00",
+                "start": "西安北",
+                "end": "北京北",
+                "price": 513.0,
+                "cost": 1026.0,
+                "tickets": 2,
+                "transports": [
+                  {
+                    "start": "小杨大包(东羊市店)",
+                    "end": "西安北",
+                    "mode": "taxi",
+                    "start_time": "13:56",
+                    "end_time": "14:15",
+                    "cost": 54.57,
+                    "distance": 13.3,
+                    "price": 54.57,
+                    "cars": 1
+                  }
+                ],
+                "TrainID": "G2456"
+              }
+            ]
+          }
+        ]
+      },
+      "validation": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 2906.62,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "G321",
+              "records": [
+                {
+                  "id": "北京:西安:train:1:G321",
+                  "mode": "train",
+                  "service": "G321",
+                  "train_type": "高铁",
+                  "from": "北京西",
+                  "to": "西安北",
+                  "departure": "07:00",
+                  "arrival": "11:20",
+                  "source_duration_hours": 4.33,
+                  "duration_minutes": 260,
+                  "fare": {
+                    "value": 618.0,
+                    "unit": "CNY/person",
+                    "source_status": "12306_historical_benchmark_reference",
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "historical_conditional_benchmark",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+                    "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "G321",
+                      "From": "北京西",
+                      "To": "西安北",
+                      "BeginTime": "07:00"
+                    }
+                  },
+                  "extra_evidence": {
+                    "CostSource": "12306_historical_benchmark_reference",
+                    "CostDate": "2026-11-16",
+                    "CostSeatCode": "O"
+                  }
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "G2456",
+              "records": [
+                {
+                  "id": "西安:北京:train:22:G2456",
+                  "mode": "train",
+                  "service": "G2456",
+                  "train_type": "高铁",
+                  "from": "西安北",
+                  "to": "北京北",
+                  "departure": "15:15",
+                  "arrival": "22:00",
+                  "source_duration_hours": 6.75,
+                  "duration_minutes": 405,
+                  "fare": {
+                    "value": 513.0,
+                    "unit": "CNY/person",
+                    "source_status": "12306_historical_benchmark_reference",
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "historical_conditional_benchmark",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+                    "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "G2456",
+                      "From": "西安北",
+                      "To": "北京北",
+                      "BeginTime": "15:15"
+                    }
+                  },
+                  "extra_evidence": {
+                    "CostSource": "12306_historical_benchmark_reference",
+                    "CostDate": "2026-11-16",
+                    "CostSeatCode": "O"
+                  }
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:xian:148",
+              "name": "西安三木凯撒青年旅舍(钟鼓楼回民街店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+                "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 93,
+                "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+              },
+              "features": {
+                "values": [],
+                "source_field": "featurehoteltype",
+                "raw": null
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            },
+            {
+              "day": 2,
+              "id": "accommodation:xian:148",
+              "name": "西安三木凯撒青年旅舍(钟鼓楼回民街店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+                "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 93,
+                "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+              },
+              "features": {
+                "values": [],
+                "source_field": "featurehoteltype",
+                "raw": null
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:xian:12",
+            "attraction:xian:6",
+            "attraction:xian:7",
+            "attraction:xian:8"
+          ]
+        }
+      },
+      "quality": {
+        "total_cost_cny": 2906.62,
+        "city_transit_minutes": 58,
+        "access_walk_minutes": 16,
+        "visit_minutes": 300,
+        "distinct_attractions": 4
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "西安鼓楼",
+          "id": "attraction:xian:7",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 6,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "11:39",
+          "end_time": "12:39"
+        },
+        {
+          "day": 1,
+          "name": "马军爆辣牛筋丸(高家大院店)",
+          "id": "restaurant:xian:45",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 31,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "小吃"
+          ],
+          "start_time": "12:42",
+          "end_time": "13:42"
+        },
+        {
+          "day": 1,
+          "name": "老安家德富园精细糕点(回民街店)",
+          "id": "restaurant:xian:228",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 194,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 1,
+          "name": "西安三木凯撒青年旅舍(钟鼓楼回民街店)",
+          "id": "accommodation:xian:148",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+            "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 93,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "18:00",
+          "end_time": "24:00"
+        },
+        {
+          "day": 2,
+          "name": "回民街",
+          "id": "attraction:xian:8",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 7,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "10:00",
+          "end_time": "11:30"
+        },
+        {
+          "day": 2,
+          "name": "阿里锅盔馍店(回民街店)",
+          "id": "restaurant:xian:60",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 43,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "11:33",
+          "end_time": "12:33"
+        },
+        {
+          "day": 2,
+          "name": "西安钟楼",
+          "id": "attraction:xian:6",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 5,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "12:34",
+          "end_time": "13:34"
+        },
+        {
+          "day": 2,
+          "name": "正新鸡排",
+          "id": "restaurant:xian:200",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 168,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 2,
+          "name": "西安三木凯撒青年旅舍(钟鼓楼回民街店)",
+          "id": "accommodation:xian:148",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+            "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 93,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "18:01",
+          "end_time": "24:00"
+        },
+        {
+          "day": 3,
+          "name": "西安碑林博物馆",
+          "id": "attraction:xian:12",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 10,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "09:00",
+          "end_time": "10:30"
+        },
+        {
+          "day": 3,
+          "name": "小杨大包(东羊市店)",
+          "id": "restaurant:xian:206",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 174,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "小吃快餐"
+          ],
+          "start_time": "11:00",
+          "end_time": "12:00"
+        }
+      ],
+      "adoption": [
+        {
+          "day": 1,
+          "proposed_core": [
+            "attraction:xian:7"
+          ],
+          "adopted_core": [
+            "attraction:xian:7"
+          ]
+        },
+        {
+          "day": 2,
+          "proposed_core": [
+            "attraction:xian:6",
+            "attraction:xian:8"
+          ],
+          "adopted_core": [
+            "attraction:xian:6",
+            "attraction:xian:8"
+          ]
+        },
+        {
+          "day": 3,
+          "proposed_core": [
+            "attraction:xian:12"
+          ],
+          "adopted_core": [
+            "attraction:xian:12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "301a598a08dae03e2d767df2",
+      "sketch_id": "94f80e2417fd66edfe524cdb",
+      "source": "nearby_regions",
+      "itinerary": {
+        "people_number": 2,
+        "start_city": "北京",
+        "target_city": "西安",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "08:08",
+                "end_time": "14:51",
+                "start": "北京北",
+                "end": "西安北",
+                "price": 513.0,
+                "cost": 1026.0,
+                "tickets": 2,
+                "transports": [],
+                "TrainID": "G2455"
+              },
+              {
+                "position": "西安鼓楼",
+                "type": "attraction",
+                "price": 30.0,
+                "cost": 60.0,
+                "start_time": "15:10",
+                "end_time": "16:10",
+                "transports": [
+                  {
+                    "start": "西安北",
+                    "end": "西安鼓楼",
+                    "mode": "taxi",
+                    "start_time": "14:51",
+                    "end_time": "15:10",
+                    "cost": 52.05,
+                    "distance": 12.74,
+                    "price": 52.05,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "马军爆辣牛筋丸(高家大院店)",
+                "type": "dinner",
+                "price": 12.0,
+                "cost": 24.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "西安鼓楼",
+                    "end": "马军爆辣牛筋丸(高家大院店)",
+                    "mode": "walk",
+                    "start_time": "16:10",
+                    "end_time": "16:13",
+                    "cost": 0.0,
+                    "distance": 0.32471256086941375,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "西安三木凯撒青年旅舍(钟鼓楼回民街店)",
+                "type": "accommodation",
+                "price": 38.0,
+                "cost": 38.0,
+                "rooms": 1,
+                "start_time": "18:05",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "马军爆辣牛筋丸(高家大院店)",
+                    "end": "西安三木凯撒青年旅舍(钟鼓楼回民街店)",
+                    "mode": "walk",
+                    "start_time": "18:00",
+                    "end_time": "18:05",
+                    "cost": 0.0,
+                    "distance": 0.4619008538058298,
+                    "price": 0.0
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "回民街",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "10:00",
+                "end_time": "11:30",
+                "transports": [
+                  {
+                    "start": "西安三木凯撒青年旅舍(钟鼓楼回民街店)",
+                    "end": "回民街",
+                    "mode": "walk",
+                    "start_time": "09:57",
+                    "end_time": "10:00",
+                    "cost": 0.0,
+                    "distance": 0.29005861639255087,
+                    "price": 0.0
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "阿里锅盔馍店(回民街店)",
+                "type": "lunch",
+                "price": 6.0,
+                "cost": 12.0,
+                "start_time": "11:33",
+                "end_time": "12:33",
+                "transports": [
+                  {
+                    "start": "回民街",
+                    "end": "阿里锅盔馍店(回民街店)",
+                    "mode": "walk",
+                    "start_time": "11:30",
+                    "end_time": "11:33",
+                    "cost": 0.0,
+                    "distance": 0.3219877051773285,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "西安钟楼",
+                "type": "attraction",
+                "price": 30.0,
+                "cost": 60.0,
+                "start_time": "12:44",
+                "end_time": "13:44",
+                "transports": [
+                  {
+                    "start": "阿里锅盔馍店(回民街店)",
+                    "end": "西安钟楼",
+                    "mode": "walk",
+                    "start_time": "12:33",
+                    "end_time": "12:44",
+                    "cost": 0.0,
+                    "distance": 0.9929478559304016,
+                    "price": 0.0
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "正新鸡排",
+                "type": "dinner",
+                "price": 13.0,
+                "cost": 26.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "西安钟楼",
+                    "end": "正新鸡排",
+                    "mode": "walk",
+                    "start_time": "16:58",
+                    "end_time": "17:00",
+                    "cost": 0.0,
+                    "distance": 0.19914983849024404,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "西安三木凯撒青年旅舍(钟鼓楼回民街店)",
+                "type": "accommodation",
+                "price": 38.0,
+                "cost": 38.0,
+                "rooms": 1,
+                "start_time": "18:11",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "正新鸡排",
+                    "end": "西安三木凯撒青年旅舍(钟鼓楼回民街店)",
+                    "mode": "walk",
+                    "start_time": "18:00",
+                    "end_time": "18:11",
+                    "cost": 0.0,
+                    "distance": 0.9555461340273065,
+                    "price": 0.0
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 3,
+            "activities": [
+              {
+                "position": "西安碑林博物馆",
+                "type": "attraction",
+                "price": 85.0,
+                "cost": 170.0,
+                "start_time": "09:00",
+                "end_time": "10:30",
+                "transports": [
+                  {
+                    "start": "西安三木凯撒青年旅舍(钟鼓楼回民街店)",
+                    "end": "西安碑林博物馆",
+                    "mode": "walk",
+                    "start_time": "08:30",
+                    "end_time": "08:48",
+                    "cost": 0.0,
+                    "distance": 1.5436494989747358,
+                    "price": 0.0
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "小杨大包(东羊市店)",
+                "type": "lunch",
+                "price": 8.0,
+                "cost": 16.0,
+                "start_time": "11:00",
+                "end_time": "12:00",
+                "transports": [
+                  {
+                    "start": "西安碑林博物馆",
+                    "end": "小杨大包(东羊市店)",
+                    "mode": "walk",
+                    "start_time": "10:30",
+                    "end_time": "10:35",
+                    "cost": 0.0,
+                    "distance": 0.43802380421362197,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "type": "train",
+                "start_time": "15:15",
+                "end_time": "22:00",
+                "start": "西安北",
+                "end": "北京北",
+                "price": 513.0,
+                "cost": 1026.0,
+                "tickets": 2,
+                "transports": [
+                  {
+                    "start": "小杨大包(东羊市店)",
+                    "end": "大差市地铁站E口",
+                    "mode": "walk",
+                    "start_time": "12:49",
+                    "end_time": "12:56",
+                    "cost": 0.0,
+                    "distance": 0.62,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "大差市地铁站E口",
+                    "end": "西安北站(地铁站)",
+                    "mode": "metro",
+                    "start_time": "12:56",
+                    "end_time": "14:10",
+                    "cost": 16.0,
+                    "distance": 37.34,
+                    "price": 8.0,
+                    "tickets": 2
+                  },
+                  {
+                    "start": "西安北站(地铁站)",
+                    "end": "西安北",
+                    "mode": "walk",
+                    "start_time": "14:10",
+                    "end_time": "14:15",
+                    "cost": 0.0,
+                    "distance": 0.48,
+                    "price": 0.0
+                  }
+                ],
+                "TrainID": "G2456"
+              }
+            ]
+          }
+        ]
+      },
+      "validation": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 2564.05,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "G2455",
+              "records": [
+                {
+                  "id": "北京:西安:train:5:G2455",
+                  "mode": "train",
+                  "service": "G2455",
+                  "train_type": "高铁",
+                  "from": "北京北",
+                  "to": "西安北",
+                  "departure": "08:08",
+                  "arrival": "14:51",
+                  "source_duration_hours": 6.72,
+                  "duration_minutes": 403,
+                  "fare": {
+                    "value": 513.0,
+                    "unit": "CNY/person",
+                    "source_status": "12306_historical_benchmark_reference",
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "historical_conditional_benchmark",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+                    "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "G2455",
+                      "From": "北京北",
+                      "To": "西安北",
+                      "BeginTime": "08:08"
+                    }
+                  },
+                  "extra_evidence": {
+                    "CostSource": "12306_historical_benchmark_reference",
+                    "CostDate": "2026-11-16",
+                    "CostSeatCode": "O"
+                  }
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "G2456",
+              "records": [
+                {
+                  "id": "西安:北京:train:22:G2456",
+                  "mode": "train",
+                  "service": "G2456",
+                  "train_type": "高铁",
+                  "from": "西安北",
+                  "to": "北京北",
+                  "departure": "15:15",
+                  "arrival": "22:00",
+                  "source_duration_hours": 6.75,
+                  "duration_minutes": 405,
+                  "fare": {
+                    "value": 513.0,
+                    "unit": "CNY/person",
+                    "source_status": "12306_historical_benchmark_reference",
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "historical_conditional_benchmark",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+                    "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "G2456",
+                      "From": "西安北",
+                      "To": "北京北",
+                      "BeginTime": "15:15"
+                    }
+                  },
+                  "extra_evidence": {
+                    "CostSource": "12306_historical_benchmark_reference",
+                    "CostDate": "2026-11-16",
+                    "CostSeatCode": "O"
+                  }
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:xian:148",
+              "name": "西安三木凯撒青年旅舍(钟鼓楼回民街店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+                "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 93,
+                "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+              },
+              "features": {
+                "values": [],
+                "source_field": "featurehoteltype",
+                "raw": null
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            },
+            {
+              "day": 2,
+              "id": "accommodation:xian:148",
+              "name": "西安三木凯撒青年旅舍(钟鼓楼回民街店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+                "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 93,
+                "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+              },
+              "features": {
+                "values": [],
+                "source_field": "featurehoteltype",
+                "raw": null
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:xian:12",
+            "attraction:xian:6",
+            "attraction:xian:7",
+            "attraction:xian:8"
+          ]
+        }
+      },
+      "quality": {
+        "total_cost_cny": 2564.05,
+        "city_transit_minutes": 166,
+        "access_walk_minutes": 73,
+        "visit_minutes": 300,
+        "distinct_attractions": 4
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "西安鼓楼",
+          "id": "attraction:xian:7",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 6,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "15:10",
+          "end_time": "16:10"
+        },
+        {
+          "day": 1,
+          "name": "马军爆辣牛筋丸(高家大院店)",
+          "id": "restaurant:xian:45",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 31,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "小吃"
+          ],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 1,
+          "name": "西安三木凯撒青年旅舍(钟鼓楼回民街店)",
+          "id": "accommodation:xian:148",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+            "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 93,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "18:05",
+          "end_time": "24:00"
+        },
+        {
+          "day": 2,
+          "name": "回民街",
+          "id": "attraction:xian:8",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 7,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "10:00",
+          "end_time": "11:30"
+        },
+        {
+          "day": 2,
+          "name": "阿里锅盔馍店(回民街店)",
+          "id": "restaurant:xian:60",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 43,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "11:33",
+          "end_time": "12:33"
+        },
+        {
+          "day": 2,
+          "name": "西安钟楼",
+          "id": "attraction:xian:6",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 5,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "12:44",
+          "end_time": "13:44"
+        },
+        {
+          "day": 2,
+          "name": "正新鸡排",
+          "id": "restaurant:xian:200",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 168,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 2,
+          "name": "西安三木凯撒青年旅舍(钟鼓楼回民街店)",
+          "id": "accommodation:xian:148",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+            "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 93,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "18:11",
+          "end_time": "24:00"
+        },
+        {
+          "day": 3,
+          "name": "西安碑林博物馆",
+          "id": "attraction:xian:12",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 10,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "09:00",
+          "end_time": "10:30"
+        },
+        {
+          "day": 3,
+          "name": "小杨大包(东羊市店)",
+          "id": "restaurant:xian:206",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 174,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "小吃快餐"
+          ],
+          "start_time": "11:00",
+          "end_time": "12:00"
+        }
+      ],
+      "adoption": [
+        {
+          "day": 1,
+          "proposed_core": [
+            "attraction:xian:7"
+          ],
+          "adopted_core": [
+            "attraction:xian:7"
+          ]
+        },
+        {
+          "day": 2,
+          "proposed_core": [
+            "attraction:xian:6",
+            "attraction:xian:8"
+          ],
+          "adopted_core": [
+            "attraction:xian:6",
+            "attraction:xian:8"
+          ]
+        },
+        {
+          "day": 3,
+          "proposed_core": [
+            "attraction:xian:12"
+          ],
+          "adopted_core": [
+            "attraction:xian:12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e1f3fe25d901640282c7aeb8",
+      "sketch_id": "079dc289edc67c2be1f43937",
+      "source": "program",
+      "itinerary": {
+        "people_number": 2,
+        "start_city": "北京",
+        "target_city": "西安",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "07:00",
+                "end_time": "11:20",
+                "start": "北京西",
+                "end": "西安北",
+                "price": 618.0,
+                "cost": 1236.0,
+                "tickets": 2,
+                "transports": [],
+                "TrainID": "G321"
+              },
+              {
+                "position": "大兴善寺",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "11:44",
+                "end_time": "12:44",
+                "transports": [
+                  {
+                    "start": "西安北",
+                    "end": "大兴善寺",
+                    "mode": "taxi",
+                    "start_time": "11:20",
+                    "end_time": "11:44",
+                    "cost": 69.35,
+                    "distance": 16.59,
+                    "price": 69.35,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "雷记绿豆馅饼(中贸广场店)",
+                "type": "lunch",
+                "price": 14.0,
+                "cost": 28.0,
+                "start_time": "12:47",
+                "end_time": "13:47",
+                "transports": [
+                  {
+                    "start": "大兴善寺",
+                    "end": "雷记绿豆馅饼(中贸广场店)",
+                    "mode": "taxi",
+                    "start_time": "12:44",
+                    "end_time": "12:47",
+                    "cost": 12.37,
+                    "distance": 2.19,
+                    "price": 12.37,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "西安碑林博物馆",
+                "type": "attraction",
+                "price": 85.0,
+                "cost": 170.0,
+                "start_time": "13:48",
+                "end_time": "15:18",
+                "transports": [
+                  {
+                    "start": "雷记绿豆馅饼(中贸广场店)",
+                    "end": "西安碑林博物馆",
+                    "mode": "taxi",
+                    "start_time": "13:47",
+                    "end_time": "13:48",
+                    "cost": 11.0,
+                    "distance": 1.09,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "壹览江南花雕酒馆(西荷花园店)",
+                "type": "dinner",
+                "price": 98.0,
+                "cost": 196.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "西安碑林博物馆",
+                    "end": "壹览江南花雕酒馆(西荷花园店)",
+                    "mode": "taxi",
+                    "start_time": "16:56",
+                    "end_time": "17:00",
+                    "cost": 14.86,
+                    "distance": 2.9,
+                    "price": 14.86,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "易休太空舱宾馆(西安咸宁店)",
+                "type": "accommodation",
+                "price": 25.0,
+                "cost": 25.0,
+                "rooms": 1,
+                "start_time": "18:06",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "壹览江南花雕酒馆(西荷花园店)",
+                    "end": "易休太空舱宾馆(西安咸宁店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:06",
+                    "cost": 20.72,
+                    "distance": 4.58,
+                    "price": 20.72,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "华清宫",
+                "type": "attraction",
+                "price": 120.0,
+                "cost": 240.0,
+                "start_time": "09:07",
+                "end_time": "11:07",
+                "transports": [
+                  {
+                    "start": "易休太空舱宾馆(西安咸宁店)",
+                    "end": "华清宫",
+                    "mode": "taxi",
+                    "start_time": "08:30",
+                    "end_time": "09:07",
+                    "cost": 107.33,
+                    "distance": 25.03,
+                    "price": 107.33,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "阿晴煲仔饭(交大店)",
+                "type": "lunch",
+                "price": 26.0,
+                "cost": 52.0,
+                "start_time": "11:43",
+                "end_time": "12:43",
+                "transports": [
+                  {
+                    "start": "华清宫",
+                    "end": "阿晴煲仔饭(交大店)",
+                    "mode": "taxi",
+                    "start_time": "11:07",
+                    "end_time": "11:43",
+                    "cost": 102.87,
+                    "distance": 24.04,
+                    "price": 102.87,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "秦始皇兵马俑",
+                "type": "attraction",
+                "price": 120.0,
+                "cost": 240.0,
+                "start_time": "13:28",
+                "end_time": "15:58",
+                "transports": [
+                  {
+                    "start": "阿晴煲仔饭(交大店)",
+                    "end": "秦始皇兵马俑",
+                    "mode": "taxi",
+                    "start_time": "12:43",
+                    "end_time": "13:28",
+                    "cost": 131.33,
+                    "distance": 30.36,
+                    "price": 131.33,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "捞一碗biangbiang面(交大店)",
+                "type": "dinner",
+                "price": 14.0,
+                "cost": 28.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "秦始皇兵马俑",
+                    "end": "捞一碗biangbiang面(交大店)",
+                    "mode": "taxi",
+                    "start_time": "15:58",
+                    "end_time": "16:44",
+                    "cost": 133.15,
+                    "distance": 30.77,
+                    "price": 133.15,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "易休太空舱宾馆(西安咸宁店)",
+                "type": "accommodation",
+                "price": 25.0,
+                "cost": 25.0,
+                "rooms": 1,
+                "start_time": "18:02",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "捞一碗biangbiang面(交大店)",
+                    "end": "易休太空舱宾馆(西安咸宁店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:02",
+                    "cost": 11.0,
+                    "distance": 1.4,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 3,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "06:05",
+                "end_time": "21:38",
+                "start": "西安东",
+                "end": "北京西",
+                "price": 152.5,
+                "cost": 305.0,
+                "tickets": 2,
+                "transports": [
+                  {
+                    "start": "易休太空舱宾馆(西安咸宁店)",
+                    "end": "西安东",
+                    "mode": "taxi",
+                    "start_time": "04:52",
+                    "end_time": "05:05",
+                    "cost": 36.54,
+                    "distance": 9.1,
+                    "price": 36.54,
+                    "cars": 1
+                  }
+                ],
+                "TrainID": "K508"
+              }
+            ]
+          }
+        ]
+      },
+      "validation": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 3195.52,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "G321",
+              "records": [
+                {
+                  "id": "北京:西安:train:1:G321",
+                  "mode": "train",
+                  "service": "G321",
+                  "train_type": "高铁",
+                  "from": "北京西",
+                  "to": "西安北",
+                  "departure": "07:00",
+                  "arrival": "11:20",
+                  "source_duration_hours": 4.33,
+                  "duration_minutes": 260,
+                  "fare": {
+                    "value": 618.0,
+                    "unit": "CNY/person",
+                    "source_status": "12306_historical_benchmark_reference",
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "historical_conditional_benchmark",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+                    "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "G321",
+                      "From": "北京西",
+                      "To": "西安北",
+                      "BeginTime": "07:00"
+                    }
+                  },
+                  "extra_evidence": {
+                    "CostSource": "12306_historical_benchmark_reference",
+                    "CostDate": "2026-11-16",
+                    "CostSeatCode": "O"
+                  }
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "K508",
+              "records": [
+                {
+                  "id": "西安:北京:train:3:K508",
+                  "mode": "train",
+                  "service": "K508",
+                  "train_type": "普速",
+                  "from": "西安东",
+                  "to": "北京西",
+                  "departure": "06:05",
+                  "arrival": "21:38",
+                  "source_duration_hours": 15.55,
+                  "duration_minutes": 933,
+                  "fare": {
+                    "value": 152.5,
+                    "unit": "CNY/person",
+                    "source_status": "12306_historical_benchmark_reference",
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "historical_conditional_benchmark",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+                    "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K508",
+                      "From": "西安东",
+                      "To": "北京西",
+                      "BeginTime": "06:05"
+                    }
+                  },
+                  "extra_evidence": {
+                    "CostSource": "12306_historical_benchmark_reference",
+                    "CostDate": "2026-11-16",
+                    "CostSeatCode": "1"
+                  }
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:xian:94",
+              "name": "易休太空舱宾馆(西安咸宁店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+                "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 39,
+                "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+              },
+              "features": {
+                "values": [
+                  "旅馆"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "旅馆"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            },
+            {
+              "day": 2,
+              "id": "accommodation:xian:94",
+              "name": "易休太空舱宾馆(西安咸宁店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+                "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 39,
+                "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+              },
+              "features": {
+                "values": [
+                  "旅馆"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "旅馆"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:xian:1",
+            "attraction:xian:11",
+            "attraction:xian:12",
+            "attraction:xian:3"
+          ]
+        }
+      },
+      "quality": {
+        "total_cost_cny": 3195.52,
+        "city_transit_minutes": 217,
+        "access_walk_minutes": 0,
+        "visit_minutes": 420,
+        "distinct_attractions": 4
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "大兴善寺",
+          "id": "attraction:xian:1",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 0,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "monument"
+          ],
+          "start_time": "11:44",
+          "end_time": "12:44"
+        },
+        {
+          "day": 1,
+          "name": "雷记绿豆馅饼(中贸广场店)",
+          "id": "restaurant:xian:26",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 13,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "12:47",
+          "end_time": "13:47"
+        },
+        {
+          "day": 1,
+          "name": "西安碑林博物馆",
+          "id": "attraction:xian:12",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 10,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "13:48",
+          "end_time": "15:18"
+        },
+        {
+          "day": 1,
+          "name": "壹览江南花雕酒馆(西荷花园店)",
+          "id": "restaurant:xian:27",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 14,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "江浙菜"
+          ],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 1,
+          "name": "易休太空舱宾馆(西安咸宁店)",
+          "id": "accommodation:xian:94",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+            "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 39,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "旅馆"
+          ],
+          "start_time": "18:06",
+          "end_time": "24:00"
+        },
+        {
+          "day": 2,
+          "name": "华清宫",
+          "id": "attraction:xian:11",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 9,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "09:07",
+          "end_time": "11:07"
+        },
+        {
+          "day": 2,
+          "name": "阿晴煲仔饭(交大店)",
+          "id": "restaurant:xian:33",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 20,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "11:43",
+          "end_time": "12:43"
+        },
+        {
+          "day": 2,
+          "name": "秦始皇兵马俑",
+          "id": "attraction:xian:3",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "13:28",
+          "end_time": "15:58"
+        },
+        {
+          "day": 2,
+          "name": "捞一碗biangbiang面(交大店)",
+          "id": "restaurant:xian:29",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 16,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "面馆"
+          ],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 2,
+          "name": "易休太空舱宾馆(西安咸宁店)",
+          "id": "accommodation:xian:94",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+            "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 39,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "旅馆"
+          ],
+          "start_time": "18:02",
+          "end_time": "24:00"
+        }
+      ],
+      "adoption": [
+        {
+          "day": 1,
+          "proposed_core": [
+            "attraction:xian:1",
+            "attraction:xian:12"
+          ],
+          "adopted_core": [
+            "attraction:xian:1",
+            "attraction:xian:12"
+          ]
+        },
+        {
+          "day": 2,
+          "proposed_core": [
+            "attraction:xian:3",
+            "attraction:xian:11"
+          ],
+          "adopted_core": [
+            "attraction:xian:3",
+            "attraction:xian:11"
+          ]
+        },
+        {
+          "day": 3,
+          "proposed_core": [
+            "attraction:xian:4"
+          ],
+          "adopted_core": []
+        }
+      ]
+    },
+    {
+      "id": "5ece61cc8c982e235344b6cc",
+      "sketch_id": "ddaad335b1d5c7c6cced72c3",
+      "source": "program",
+      "itinerary": {
+        "people_number": 2,
+        "start_city": "北京",
+        "target_city": "西安",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "07:00",
+                "end_time": "11:20",
+                "start": "北京西",
+                "end": "西安北",
+                "price": 618.0,
+                "cost": 1236.0,
+                "tickets": 2,
+                "transports": [],
+                "TrainID": "G321"
+              },
+              {
+                "position": "大兴善寺",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "11:44",
+                "end_time": "12:44",
+                "transports": [
+                  {
+                    "start": "西安北",
+                    "end": "大兴善寺",
+                    "mode": "taxi",
+                    "start_time": "11:20",
+                    "end_time": "11:44",
+                    "cost": 69.35,
+                    "distance": 16.59,
+                    "price": 69.35,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "雷记绿豆馅饼(中贸广场店)",
+                "type": "lunch",
+                "price": 14.0,
+                "cost": 28.0,
+                "start_time": "12:47",
+                "end_time": "13:47",
+                "transports": [
+                  {
+                    "start": "大兴善寺",
+                    "end": "雷记绿豆馅饼(中贸广场店)",
+                    "mode": "taxi",
+                    "start_time": "12:44",
+                    "end_time": "12:47",
+                    "cost": 12.37,
+                    "distance": 2.19,
+                    "price": 12.37,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "陕西历史博物馆",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "13:50",
+                "end_time": "16:20",
+                "transports": [
+                  {
+                    "start": "雷记绿豆馅饼(中贸广场店)",
+                    "end": "陕西历史博物馆",
+                    "mode": "taxi",
+                    "start_time": "13:47",
+                    "end_time": "13:50",
+                    "cost": 13.56,
+                    "distance": 2.53,
+                    "price": 13.56,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "壹览江南花雕酒馆(西荷花园店)",
+                "type": "dinner",
+                "price": 98.0,
+                "cost": 196.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "陕西历史博物馆",
+                    "end": "壹览江南花雕酒馆(西荷花园店)",
+                    "mode": "taxi",
+                    "start_time": "16:20",
+                    "end_time": "16:24",
+                    "cost": 14.1,
+                    "distance": 2.68,
+                    "price": 14.1,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "自在森林青年旅社(大雁塔大唐不夜城店)",
+                "type": "accommodation",
+                "price": 25.0,
+                "cost": 25.0,
+                "rooms": 1,
+                "start_time": "18:05",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "壹览江南花雕酒馆(西荷花园店)",
+                    "end": "自在森林青年旅社(大雁塔大唐不夜城店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:05",
+                    "cost": 18.0,
+                    "distance": 3.8,
+                    "price": 18.0,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "大明宫国家遗址公园",
+                "type": "attraction",
+                "price": 60.0,
+                "cost": 120.0,
+                "start_time": "08:41",
+                "end_time": "10:41",
+                "transports": [
+                  {
+                    "start": "自在森林青年旅社(大雁塔大唐不夜城店)",
+                    "end": "大明宫国家遗址公园",
+                    "mode": "taxi",
+                    "start_time": "08:30",
+                    "end_time": "08:41",
+                    "cost": 31.66,
+                    "distance": 7.7,
+                    "price": 31.66,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "捞一碗biangbiang面(交大店)",
+                "type": "lunch",
+                "price": 14.0,
+                "cost": 28.0,
+                "start_time": "11:00",
+                "end_time": "12:00",
+                "transports": [
+                  {
+                    "start": "大明宫国家遗址公园",
+                    "end": "捞一碗biangbiang面(交大店)",
+                    "mode": "taxi",
+                    "start_time": "10:41",
+                    "end_time": "10:49",
+                    "cost": 24.04,
+                    "distance": 5.53,
+                    "price": 24.04,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "秦始皇兵马俑",
+                "type": "attraction",
+                "price": 120.0,
+                "cost": 240.0,
+                "start_time": "12:46",
+                "end_time": "15:16",
+                "transports": [
+                  {
+                    "start": "捞一碗biangbiang面(交大店)",
+                    "end": "秦始皇兵马俑",
+                    "mode": "taxi",
+                    "start_time": "12:00",
+                    "end_time": "12:46",
+                    "cost": 133.15,
+                    "distance": 30.77,
+                    "price": 133.15,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "阿晴煲仔饭(交大店)",
+                "type": "dinner",
+                "price": 26.0,
+                "cost": 52.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "秦始皇兵马俑",
+                    "end": "阿晴煲仔饭(交大店)",
+                    "mode": "taxi",
+                    "start_time": "15:16",
+                    "end_time": "16:01",
+                    "cost": 131.33,
+                    "distance": 30.36,
+                    "price": 131.33,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "自在森林青年旅社(大雁塔大唐不夜城店)",
+                "type": "accommodation",
+                "price": 25.0,
+                "cost": 25.0,
+                "rooms": 1,
+                "start_time": "18:05",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "阿晴煲仔饭(交大店)",
+                    "end": "自在森林青年旅社(大雁塔大唐不夜城店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:05",
+                    "cost": 17.54,
+                    "distance": 3.67,
+                    "price": 17.54,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 3,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "06:05",
+                "end_time": "21:38",
+                "start": "西安东",
+                "end": "北京西",
+                "price": 152.5,
+                "cost": 305.0,
+                "tickets": 2,
+                "transports": [
+                  {
+                    "start": "自在森林青年旅社(大雁塔大唐不夜城店)",
+                    "end": "西安东",
+                    "mode": "taxi",
+                    "start_time": "04:52",
+                    "end_time": "05:05",
+                    "cost": 35.97,
+                    "distance": 8.93,
+                    "price": 35.97,
+                    "cars": 1
+                  }
+                ],
+                "TrainID": "K508"
+              }
+            ]
+          }
+        ]
+      },
+      "validation": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 2756.07,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "G321",
+              "records": [
+                {
+                  "id": "北京:西安:train:1:G321",
+                  "mode": "train",
+                  "service": "G321",
+                  "train_type": "高铁",
+                  "from": "北京西",
+                  "to": "西安北",
+                  "departure": "07:00",
+                  "arrival": "11:20",
+                  "source_duration_hours": 4.33,
+                  "duration_minutes": 260,
+                  "fare": {
+                    "value": 618.0,
+                    "unit": "CNY/person",
+                    "source_status": "12306_historical_benchmark_reference",
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "historical_conditional_benchmark",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+                    "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "G321",
+                      "From": "北京西",
+                      "To": "西安北",
+                      "BeginTime": "07:00"
+                    }
+                  },
+                  "extra_evidence": {
+                    "CostSource": "12306_historical_benchmark_reference",
+                    "CostDate": "2026-11-16",
+                    "CostSeatCode": "O"
+                  }
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "K508",
+              "records": [
+                {
+                  "id": "西安:北京:train:3:K508",
+                  "mode": "train",
+                  "service": "K508",
+                  "train_type": "普速",
+                  "from": "西安东",
+                  "to": "北京西",
+                  "departure": "06:05",
+                  "arrival": "21:38",
+                  "source_duration_hours": 15.55,
+                  "duration_minutes": 933,
+                  "fare": {
+                    "value": 152.5,
+                    "unit": "CNY/person",
+                    "source_status": "12306_historical_benchmark_reference",
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "historical_conditional_benchmark",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+                    "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K508",
+                      "From": "西安东",
+                      "To": "北京西",
+                      "BeginTime": "06:05"
+                    }
+                  },
+                  "extra_evidence": {
+                    "CostSource": "12306_historical_benchmark_reference",
+                    "CostDate": "2026-11-16",
+                    "CostSeatCode": "1"
+                  }
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:xian:686",
+              "name": "自在森林青年旅社(大雁塔大唐不夜城店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+                "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 631,
+                "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+              },
+              "features": {
+                "values": [
+                  "青年旅舍"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "青年旅舍"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            },
+            {
+              "day": 2,
+              "id": "accommodation:xian:686",
+              "name": "自在森林青年旅社(大雁塔大唐不夜城店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+                "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 631,
+                "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+              },
+              "features": {
+                "values": [
+                  "青年旅舍"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "青年旅舍"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:xian:1",
+            "attraction:xian:15",
+            "attraction:xian:3",
+            "attraction:xian:5"
+          ]
+        }
+      },
+      "quality": {
+        "total_cost_cny": 2756.07,
+        "city_transit_minutes": 167,
+        "access_walk_minutes": 0,
+        "visit_minutes": 480,
+        "distinct_attractions": 4
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "大兴善寺",
+          "id": "attraction:xian:1",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 0,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "monument"
+          ],
+          "start_time": "11:44",
+          "end_time": "12:44"
+        },
+        {
+          "day": 1,
+          "name": "雷记绿豆馅饼(中贸广场店)",
+          "id": "restaurant:xian:26",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 13,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "12:47",
+          "end_time": "13:47"
+        },
+        {
+          "day": 1,
+          "name": "陕西历史博物馆",
+          "id": "attraction:xian:5",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 4,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "13:50",
+          "end_time": "16:20"
+        },
+        {
+          "day": 1,
+          "name": "壹览江南花雕酒馆(西荷花园店)",
+          "id": "restaurant:xian:27",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 14,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "江浙菜"
+          ],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 1,
+          "name": "自在森林青年旅社(大雁塔大唐不夜城店)",
+          "id": "accommodation:xian:686",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+            "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 631,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "青年旅舍"
+          ],
+          "start_time": "18:05",
+          "end_time": "24:00"
+        },
+        {
+          "day": 2,
+          "name": "大明宫国家遗址公园",
+          "id": "attraction:xian:15",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 13,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "08:41",
+          "end_time": "10:41"
+        },
+        {
+          "day": 2,
+          "name": "捞一碗biangbiang面(交大店)",
+          "id": "restaurant:xian:29",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 16,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "面馆"
+          ],
+          "start_time": "11:00",
+          "end_time": "12:00"
+        },
+        {
+          "day": 2,
+          "name": "秦始皇兵马俑",
+          "id": "attraction:xian:3",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "12:46",
+          "end_time": "15:16"
+        },
+        {
+          "day": 2,
+          "name": "阿晴煲仔饭(交大店)",
+          "id": "restaurant:xian:33",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 20,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 2,
+          "name": "自在森林青年旅社(大雁塔大唐不夜城店)",
+          "id": "accommodation:xian:686",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+            "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 631,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "青年旅舍"
+          ],
+          "start_time": "18:05",
+          "end_time": "24:00"
+        }
+      ],
+      "adoption": [
+        {
+          "day": 1,
+          "proposed_core": [
+            "attraction:xian:1",
+            "attraction:xian:5"
+          ],
+          "adopted_core": [
+            "attraction:xian:1",
+            "attraction:xian:5"
+          ]
+        },
+        {
+          "day": 2,
+          "proposed_core": [
+            "attraction:xian:3",
+            "attraction:xian:15"
+          ],
+          "adopted_core": [
+            "attraction:xian:3",
+            "attraction:xian:15"
+          ]
+        },
+        {
+          "day": 3,
+          "proposed_core": [
+            "attraction:xian:4"
+          ],
+          "adopted_core": []
+        }
+      ]
+    },
+    {
+      "id": "97b6c19df1d73765bb2ba7af",
+      "sketch_id": "f74cb462019d93f0fee10fd7",
+      "source": "program",
+      "itinerary": {
+        "people_number": 2,
+        "start_city": "北京",
+        "target_city": "西安",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "07:00",
+                "end_time": "11:20",
+                "start": "北京西",
+                "end": "西安北",
+                "price": 618.0,
+                "cost": 1236.0,
+                "tickets": 2,
+                "transports": [],
+                "TrainID": "G321"
+              },
+              {
+                "position": "汉长安城未央宫遗址公园",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "11:36",
+                "end_time": "12:36",
+                "transports": [
+                  {
+                    "start": "西安北",
+                    "end": "汉长安城未央宫遗址公园",
+                    "mode": "taxi",
+                    "start_time": "11:20",
+                    "end_time": "11:36",
+                    "cost": 42.74,
+                    "distance": 10.68,
+                    "price": 42.74,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "捞一碗biangbiang面(交大店)",
+                "type": "lunch",
+                "price": 14.0,
+                "cost": 28.0,
+                "start_time": "12:56",
+                "end_time": "13:56",
+                "transports": [
+                  {
+                    "start": "汉长安城未央宫遗址公园",
+                    "end": "捞一碗biangbiang面(交大店)",
+                    "mode": "taxi",
+                    "start_time": "12:36",
+                    "end_time": "12:56",
+                    "cost": 54.78,
+                    "distance": 13.35,
+                    "price": 54.78,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "大明宫国家遗址公园",
+                "type": "attraction",
+                "price": 60.0,
+                "cost": 120.0,
+                "start_time": "14:04",
+                "end_time": "16:04",
+                "transports": [
+                  {
+                    "start": "捞一碗biangbiang面(交大店)",
+                    "end": "大明宫国家遗址公园",
+                    "mode": "taxi",
+                    "start_time": "13:56",
+                    "end_time": "14:04",
+                    "cost": 24.04,
+                    "distance": 5.53,
+                    "price": 24.04,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "阿晴煲仔饭(交大店)",
+                "type": "dinner",
+                "price": 26.0,
+                "cost": 52.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "大明宫国家遗址公园",
+                    "end": "阿晴煲仔饭(交大店)",
+                    "mode": "taxi",
+                    "start_time": "16:04",
+                    "end_time": "16:12",
+                    "cost": 24.09,
+                    "distance": 5.54,
+                    "price": 24.09,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "易休太空舱宾馆(西安咸宁店)",
+                "type": "accommodation",
+                "price": 25.0,
+                "cost": 25.0,
+                "rooms": 1,
+                "start_time": "18:02",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "阿晴煲仔饭(交大店)",
+                    "end": "易休太空舱宾馆(西安咸宁店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:02",
+                    "cost": 11.0,
+                    "distance": 1.65,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "大雁塔",
+                "type": "attraction",
+                "price": 10.0,
+                "cost": 20.0,
+                "start_time": "09:00",
+                "end_time": "10:30",
+                "transports": [
+                  {
+                    "start": "易休太空舱宾馆(西安咸宁店)",
+                    "end": "大雁塔",
+                    "mode": "taxi",
+                    "start_time": "08:30",
+                    "end_time": "08:35",
+                    "cost": 18.11,
+                    "distance": 3.83,
+                    "price": 18.11,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "咪咪小面",
+                "type": "lunch",
+                "price": 28.0,
+                "cost": 56.0,
+                "start_time": "11:00",
+                "end_time": "12:00",
+                "transports": [
+                  {
+                    "start": "大雁塔",
+                    "end": "咪咪小面",
+                    "mode": "taxi",
+                    "start_time": "10:30",
+                    "end_time": "10:33",
+                    "cost": 13.83,
+                    "distance": 2.61,
+                    "price": 13.83,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "大唐芙蓉园",
+                "type": "attraction",
+                "price": 120.0,
+                "cost": 240.0,
+                "start_time": "12:04",
+                "end_time": "14:04",
+                "transports": [
+                  {
+                    "start": "咪咪小面",
+                    "end": "大唐芙蓉园",
+                    "mode": "taxi",
+                    "start_time": "12:00",
+                    "end_time": "12:04",
+                    "cost": 15.29,
+                    "distance": 3.02,
+                    "price": 15.29,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "雷记绿豆馅饼(中贸广场店)",
+                "type": "dinner",
+                "price": 14.0,
+                "cost": 28.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "大唐芙蓉园",
+                    "end": "雷记绿豆馅饼(中贸广场店)",
+                    "mode": "taxi",
+                    "start_time": "16:54",
+                    "end_time": "17:00",
+                    "cost": 19.83,
+                    "distance": 4.32,
+                    "price": 19.83,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "易休太空舱宾馆(西安咸宁店)",
+                "type": "accommodation",
+                "price": 25.0,
+                "cost": 25.0,
+                "rooms": 1,
+                "start_time": "18:04",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "雷记绿豆馅饼(中贸广场店)",
+                    "end": "易休太空舱宾馆(西安咸宁店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:04",
+                    "cost": 14.45,
+                    "distance": 2.79,
+                    "price": 14.45,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 3,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "06:05",
+                "end_time": "21:38",
+                "start": "西安东",
+                "end": "北京西",
+                "price": 152.5,
+                "cost": 305.0,
+                "tickets": 2,
+                "transports": [
+                  {
+                    "start": "易休太空舱宾馆(西安咸宁店)",
+                    "end": "西安东",
+                    "mode": "taxi",
+                    "start_time": "04:52",
+                    "end_time": "05:05",
+                    "cost": 36.54,
+                    "distance": 9.1,
+                    "price": 36.54,
+                    "cars": 1
+                  }
+                ],
+                "TrainID": "K508"
+              }
+            ]
+          }
+        ]
+      },
+      "validation": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 2409.7,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "G321",
+              "records": [
+                {
+                  "id": "北京:西安:train:1:G321",
+                  "mode": "train",
+                  "service": "G321",
+                  "train_type": "高铁",
+                  "from": "北京西",
+                  "to": "西安北",
+                  "departure": "07:00",
+                  "arrival": "11:20",
+                  "source_duration_hours": 4.33,
+                  "duration_minutes": 260,
+                  "fare": {
+                    "value": 618.0,
+                    "unit": "CNY/person",
+                    "source_status": "12306_historical_benchmark_reference",
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "historical_conditional_benchmark",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_北京_to_西安.json",
+                    "sha256": "a5994db714441f449a1acbc1b4bf326b43dbe92f7898e86f0a7af6c8999324c1",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "G321",
+                      "From": "北京西",
+                      "To": "西安北",
+                      "BeginTime": "07:00"
+                    }
+                  },
+                  "extra_evidence": {
+                    "CostSource": "12306_historical_benchmark_reference",
+                    "CostDate": "2026-11-16",
+                    "CostSeatCode": "O"
+                  }
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "K508",
+              "records": [
+                {
+                  "id": "西安:北京:train:3:K508",
+                  "mode": "train",
+                  "service": "K508",
+                  "train_type": "普速",
+                  "from": "西安东",
+                  "to": "北京西",
+                  "departure": "06:05",
+                  "arrival": "21:38",
+                  "source_duration_hours": 15.55,
+                  "duration_minutes": 933,
+                  "fare": {
+                    "value": 152.5,
+                    "unit": "CNY/person",
+                    "source_status": "12306_historical_benchmark_reference",
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "historical_conditional_benchmark",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_西安_to_北京.json",
+                    "sha256": "563d24821286994291b9ea24fae429ff8aaa3f9fbc448693a1916f8d99ba2531",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K508",
+                      "From": "西安东",
+                      "To": "北京西",
+                      "BeginTime": "06:05"
+                    }
+                  },
+                  "extra_evidence": {
+                    "CostSource": "12306_historical_benchmark_reference",
+                    "CostDate": "2026-11-16",
+                    "CostSeatCode": "1"
+                  }
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:xian:94",
+              "name": "易休太空舱宾馆(西安咸宁店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+                "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 39,
+                "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+              },
+              "features": {
+                "values": [
+                  "旅馆"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "旅馆"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            },
+            {
+              "day": 2,
+              "id": "accommodation:xian:94",
+              "name": "易休太空舱宾馆(西安咸宁店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+                "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 39,
+                "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+              },
+              "features": {
+                "values": [
+                  "旅馆"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "旅馆"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:xian:14",
+            "attraction:xian:15",
+            "attraction:xian:22",
+            "attraction:xian:4"
+          ]
+        }
+      },
+      "quality": {
+        "total_cost_cny": 2409.7,
+        "city_transit_minutes": 89,
+        "access_walk_minutes": 0,
+        "visit_minutes": 390,
+        "distinct_attractions": 4
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "汉长安城未央宫遗址公园",
+          "id": "attraction:xian:22",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 19,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "11:36",
+          "end_time": "12:36"
+        },
+        {
+          "day": 1,
+          "name": "捞一碗biangbiang面(交大店)",
+          "id": "restaurant:xian:29",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 16,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "面馆"
+          ],
+          "start_time": "12:56",
+          "end_time": "13:56"
+        },
+        {
+          "day": 1,
+          "name": "大明宫国家遗址公园",
+          "id": "attraction:xian:15",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 13,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "14:04",
+          "end_time": "16:04"
+        },
+        {
+          "day": 1,
+          "name": "阿晴煲仔饭(交大店)",
+          "id": "restaurant:xian:33",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 20,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 1,
+          "name": "易休太空舱宾馆(西安咸宁店)",
+          "id": "accommodation:xian:94",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+            "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 39,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "旅馆"
+          ],
+          "start_time": "18:02",
+          "end_time": "24:00"
+        },
+        {
+          "day": 2,
+          "name": "大雁塔",
+          "id": "attraction:xian:4",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 3,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "09:00",
+          "end_time": "10:30"
+        },
+        {
+          "day": 2,
+          "name": "咪咪小面",
+          "id": "restaurant:xian:30",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 17,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "川菜"
+          ],
+          "start_time": "11:00",
+          "end_time": "12:00"
+        },
+        {
+          "day": 2,
+          "name": "大唐芙蓉园",
+          "id": "attraction:xian:14",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/xian/attractions.csv",
+            "sha256": "959c31b84b5781ece468c9e2621239eaffee609c3473d347d259f9f56dde2134",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 12,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "12:04",
+          "end_time": "14:04"
+        },
+        {
+          "day": 2,
+          "name": "雷记绿豆馅饼(中贸广场店)",
+          "id": "restaurant:xian:26",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/xian/restaurants_xian.csv",
+            "sha256": "2f48a79d7b2d1a935cdb239982dc39979571b95c1c9a05ee5999e281f8462815",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 13,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 2,
+          "name": "易休太空舱宾馆(西安咸宁店)",
+          "id": "accommodation:xian:94",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/xian/accommodations.csv",
+            "sha256": "d2506c6c2093bc7c8fa65c2d629566063125819b9801c42e832827f030e9ca85",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 39,
+            "poi_file_sha256": "598aac759aadbda5c94f88ba78a40ee445d8d9283ae7e86127f0584eedd77ab2"
+          },
+          "tags": [
+            "旅馆"
+          ],
+          "start_time": "18:04",
+          "end_time": "24:00"
+        }
+      ],
+      "adoption": [
+        {
+          "day": 1,
+          "proposed_core": [
+            "attraction:xian:3",
+            "attraction:xian:11"
+          ],
+          "adopted_core": []
+        },
+        {
+          "day": 2,
+          "proposed_core": [
+            "attraction:xian:4",
+            "attraction:xian:14"
+          ],
+          "adopted_core": [
+            "attraction:xian:4",
+            "attraction:xian:14"
+          ]
+        },
+        {
+          "day": 3,
+          "proposed_core": [
+            "attraction:xian:6"
+          ],
+          "adopted_core": []
+        }
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "sketch_id": "37f28df60fa8142ae2eb9763",
+      "passed": true,
+      "issues": [],
+      "seconds": 0.050118400002247654
+    },
+    {
+      "sketch_id": "548f5dc1ec3814f23814bebb",
+      "passed": true,
+      "issues": [],
+      "seconds": 0.039978299999347655
+    }
+  ],
+  "diagnostics": [
+    {
+      "sketch_id": "37f28df60fa8142ae2eb9763",
+      "source": "program",
+      "supplemented_for_pace": false,
+      "slice_seconds": 6.0,
+      "metrics": {
+        "seconds": 1.0380680999987817,
+        "route_calls": 295,
+        "attempts": 22,
+        "candidates": 1,
+        "budget_exhausted": false
+      },
+      "reasons": {
+        "arrival_return_window": 21
+      },
+      "meal_rejections": {},
+      "first_meal_failure": null
+    },
+    {
+      "sketch_id": "548f5dc1ec3814f23814bebb",
+      "source": "program",
+      "supplemented_for_pace": false,
+      "slice_seconds": 6.0,
+      "metrics": {
+        "seconds": 0.3121275000012247,
+        "route_calls": 310,
+        "attempts": 22,
+        "candidates": 1,
+        "budget_exhausted": false
+      },
+      "reasons": {
+        "arrival_return_window": 21
+      },
+      "meal_rejections": {},
+      "first_meal_failure": null
+    }
+  ],
+  "first_verified_seconds": 4.24008429999958,
+  "planning_seconds": 4.602249899999151,
+  "preparation_seconds": 3.2516262999997707,
+  "search_seconds": 2.8896238999986963,
+  "verification_seconds": 0.09009670000159531,
+  "route_calls": 1653,
+  "model_calls": 0,
+  "initial_recommended_id": "9f3fe8f14eeb1de45c114ec3",
+  "extended_search": {
+    "stop_reason": "trial_completed",
+    "added": 5,
+    "diagnostics": [
+      {
+        "sketch_id": "94f80e2417fd66edfe524cdb",
+        "source": "nearby_regions",
+        "supplemented_for_pace": false,
+        "slice_seconds": 4.9527,
+        "metrics": {
+          "seconds": 0.43691910000052303,
+          "route_calls": 235,
+          "attempts": 2,
+          "candidates": 2,
+          "budget_exhausted": false
+        },
+        "reasons": {},
+        "meal_rejections": {},
+        "first_meal_failure": null
+      },
+      {
+        "sketch_id": "079dc289edc67c2be1f43937",
+        "source": "program",
+        "supplemented_for_pace": false,
+        "slice_seconds": 5.4544,
+        "metrics": {
+          "seconds": 0.27373399999851245,
+          "route_calls": 302,
+          "attempts": 22,
+          "candidates": 1,
+          "budget_exhausted": false
+        },
+        "reasons": {
+          "arrival_return_window": 21
+        },
+        "meal_rejections": {},
+        "first_meal_failure": null
+      },
+      {
+        "sketch_id": "ddaad335b1d5c7c6cced72c3",
+        "source": "program",
+        "supplemented_for_pace": false,
+        "slice_seconds": 6.0,
+        "metrics": {
+          "seconds": 0.17310819999693194,
+          "route_calls": 150,
+          "attempts": 22,
+          "candidates": 1,
+          "budget_exhausted": false
+        },
+        "reasons": {
+          "arrival_return_window": 21
+        },
+        "meal_rejections": {},
+        "first_meal_failure": null
+      },
+      {
+        "sketch_id": "bbe5d3b4fa9d97430387662a",
+        "source": "program",
+        "supplemented_for_pace": false,
+        "slice_seconds": 6.0,
+        "metrics": {
+          "seconds": 0.07715200000166078,
+          "route_calls": 12,
+          "attempts": 22,
+          "candidates": 1,
+          "budget_exhausted": false
+        },
+        "reasons": {
+          "arrival_return_window": 21
+        },
+        "meal_rejections": {},
+        "first_meal_failure": null
+      },
+      {
+        "sketch_id": "942f57fac0d35a47714c2779",
+        "source": "program",
+        "supplemented_for_pace": false,
+        "slice_seconds": 6.0,
+        "metrics": {
+          "seconds": 0.151898699998128,
+          "route_calls": 274,
+          "attempts": 22,
+          "candidates": 1,
+          "budget_exhausted": false
+        },
+        "reasons": {
+          "arrival_return_window": 21
+        },
+        "meal_rejections": {},
+        "first_meal_failure": null
+      },
+      {
+        "sketch_id": "f74cb462019d93f0fee10fd7",
+        "source": "program",
+        "supplemented_for_pace": false,
+        "slice_seconds": 6.0,
+        "metrics": {
+          "seconds": 0.18211449999944307,
+          "route_calls": 75,
+          "attempts": 22,
+          "candidates": 1,
+          "budget_exhausted": false
+        },
+        "reasons": {
+          "arrival_return_window": 21
+        },
+        "meal_rejections": {},
+        "first_meal_failure": null
+      },
+      {
+        "sketch_id": "2c31b732a4e229bc55191061",
+        "source": "program",
+        "supplemented_for_pace": false,
+        "slice_seconds": 6.0,
+        "metrics": {
+          "seconds": 0.07485920000181068,
+          "route_calls": 0,
+          "attempts": 22,
+          "candidates": 1,
+          "budget_exhausted": false
+        },
+        "reasons": {
+          "arrival_return_window": 21
+        },
+        "meal_rejections": {},
+        "first_meal_failure": null
+      },
+      {
+        "sketch_id": "37f28df60fa8142ae2eb9763",
+        "source": "program",
+        "supplemented_for_pace": false,
+        "slice_seconds": 6.0,
+        "metrics": {
+          "seconds": 0.08331080000061775,
+          "route_calls": 0,
+          "attempts": 40,
+          "candidates": 1,
+          "budget_exhausted": false
+        },
+        "reasons": {
+          "arrival_return_window": 39
+        },
+        "meal_rejections": {},
+        "first_meal_failure": null
+      },
+      {
+        "sketch_id": "548f5dc1ec3814f23814bebb",
+        "source": "program",
+        "supplemented_for_pace": false,
+        "slice_seconds": 6.0,
+        "metrics": {
+          "seconds": 0.0842506000008143,
+          "route_calls": 0,
+          "attempts": 40,
+          "candidates": 1,
+          "budget_exhausted": false
+        },
+        "reasons": {
+          "arrival_return_window": 39
+        },
+        "meal_rejections": {},
+        "first_meal_failure": null
+      }
+    ],
+    "checked": [
+      {
+        "sketch_id": "94f80e2417fd66edfe524cdb",
+        "passed": true,
+        "issues": [],
+        "seconds": 0.041860599998472026
+      },
+      {
+        "sketch_id": "94f80e2417fd66edfe524cdb",
+        "passed": true,
+        "issues": [],
+        "seconds": 0.08145700000022771
+      },
+      {
+        "sketch_id": "079dc289edc67c2be1f43937",
+        "passed": true,
+        "issues": [],
+        "seconds": 0.03986989999975776
+      },
+      {
+        "sketch_id": "ddaad335b1d5c7c6cced72c3",
+        "passed": true,
+        "issues": [],
+        "seconds": 0.039666299999225885
+      },
+      {
+        "sketch_id": "f74cb462019d93f0fee10fd7",
+        "passed": true,
+        "issues": [],
+        "seconds": 0.037781200000608806
+      }
+    ]
+  }
+}

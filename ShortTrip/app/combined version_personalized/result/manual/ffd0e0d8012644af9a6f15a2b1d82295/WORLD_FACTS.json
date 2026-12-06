@@ -1,0 +1,3615 @@
+{
+  "schema_version": "world_snapshot_v1",
+  "selection_policy": "confirmed_trip_v1",
+  "data": {
+    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+    "profile": "xiamen12_historical_v20_completion",
+    "source": "installed_snapshot",
+    "live_lookup": false
+  },
+  "request_id": "fb8ccc54c88740fc8780c5fba6624977",
+  "request_revision": 1,
+  "origin": "上海",
+  "destination": "武汉",
+  "days": 3,
+  "people": 1,
+  "requested_start_date": "2026-11-22",
+  "requested_return_date": "2026-11-24",
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "origin_city",
+      "value": "上海",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      }
+    },
+    {
+      "id": "requirement-2",
+      "field": "destination_city",
+      "value": "武汉",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      }
+    },
+    {
+      "id": "requirement-3",
+      "field": "days",
+      "value": 3,
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": "day",
+      "source": {
+        "type": "form",
+        "path": "days"
+      }
+    },
+    {
+      "id": "requirement-4",
+      "field": "people",
+      "value": 1,
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": "person",
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      }
+    },
+    {
+      "id": "requirement-5",
+      "field": "start_date",
+      "value": "2026-11-22",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      }
+    },
+    {
+      "id": "requirement-6",
+      "field": "attraction",
+      "value": "汉口新四军军部旧址",
+      "strength": "soft",
+      "operator": "prefer",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "original_text",
+        "text": "想去汉口新四军军部旧址",
+        "start": 19,
+        "end": 30
+      }
+    }
+  ],
+  "place_groundings": [
+    {
+      "requirement_id": "requirement-6",
+      "status": "found",
+      "query": "汉口新四军军部旧址",
+      "records": [
+        {
+          "id": "attraction:wuhan:326",
+          "kind": "attraction",
+          "name": "汉口新四军军部旧址",
+          "city": "武汉",
+          "aliases": [
+            {
+              "name": "Former Site of the New Fourth Army Headquarters in Hankou",
+              "source_id": "659",
+              "source_row_index": 659,
+              "evidence": "same_native_source_id_and_selected_fields",
+              "native_name": "汉口新四军军部旧址",
+              "native_id": "326",
+              "source_zh_sha256": "85a7baf41fe6f5a1ae630eb66a88c7e8c204bee57db00b8deb8b632669b5e062",
+              "source_en_sha256": "fe65c4bd909a7cd69f2b94385cdb2de4ed4c3ad15b1cc6578872fe695b54a8e7"
+            }
+          ],
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+            "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 326,
+            "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+          },
+          "supplemental_sources": {},
+          "location": {
+            "lat": 30.612212,
+            "lon": 114.31763,
+            "basis": "snapshot_reference"
+          },
+          "routable_in_snapshot": true,
+          "planning_catalog": true,
+          "tags": {
+            "values": [
+              "红色景点"
+            ],
+            "source_field": "type",
+            "raw": "红色景点"
+          },
+          "opening": {
+            "status": "snapshot_reference",
+            "windows_minutes": [
+              [
+                0,
+                1020
+              ]
+            ],
+            "verified_for_date": false,
+            "reported_clock": {
+              "open": "00:00",
+              "close": "17:00"
+            },
+            "source_fields": [
+              "opentime",
+              "endtime"
+            ],
+            "observed_at": null,
+            "source_sha256": null
+          },
+          "price": {
+            "value": 0.0,
+            "currency": "CNY",
+            "unit": "per_person",
+            "status": "snapshot_reference",
+            "unit_basis": "benchmark_convention",
+            "source_status": "not_exposed_by_frozen_csv",
+            "source_context": null,
+            "usable_for_snapshot_budget": true,
+            "verified_for_date": false,
+            "inventory": "unknown"
+          },
+          "recommended_stay_hours": [
+            2.0,
+            3.5
+          ],
+          "benchmark_bed_count": null,
+          "missing_fields": []
+        }
+      ]
+    }
+  ],
+  "candidates": {
+    "attraction": [
+      {
+        "id": "attraction:wuhan:326",
+        "kind": "attraction",
+        "name": "汉口新四军军部旧址",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Former Site of the New Fourth Army Headquarters in Hankou",
+            "source_id": "659",
+            "source_row_index": 659,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "汉口新四军军部旧址",
+            "native_id": "326",
+            "source_zh_sha256": "85a7baf41fe6f5a1ae630eb66a88c7e8c204bee57db00b8deb8b632669b5e062",
+            "source_en_sha256": "fe65c4bd909a7cd69f2b94385cdb2de4ed4c3ad15b1cc6578872fe695b54a8e7"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+          "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 326,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.612212,
+          "lon": 114.31763,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "红色景点"
+          ],
+          "source_field": "type",
+          "raw": "红色景点"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              0,
+              1020
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "00:00",
+            "close": "17:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          3.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:wuhan:0",
+        "kind": "attraction",
+        "name": "黄鹤楼",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Yellow Crane Tower",
+            "source_id": "334",
+            "source_row_index": 334,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "黄鹤楼",
+            "native_id": "0",
+            "source_zh_sha256": "85a7baf41fe6f5a1ae630eb66a88c7e8c204bee57db00b8deb8b632669b5e062",
+            "source_en_sha256": "fe65c4bd909a7cd69f2b94385cdb2de4ed4c3ad15b1cc6578872fe695b54a8e7"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+          "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.550317,
+          "lon": 114.309043,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "历史古迹"
+          ],
+          "source_field": "type",
+          "raw": "历史古迹"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              510,
+              1080
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:30",
+            "close": "18:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 65.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          1.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:wuhan:1",
+        "kind": "attraction",
+        "name": "晴川阁",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Qingchuan Pavilion",
+            "source_id": "335",
+            "source_row_index": 335,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "晴川阁",
+            "native_id": "1",
+            "source_zh_sha256": "85a7baf41fe6f5a1ae630eb66a88c7e8c204bee57db00b8deb8b632669b5e062",
+            "source_en_sha256": "fe65c4bd909a7cd69f2b94385cdb2de4ed4c3ad15b1cc6578872fe695b54a8e7"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+          "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.561283,
+          "lon": 114.291314,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "历史古迹"
+          ],
+          "source_field": "type",
+          "raw": "历史古迹"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              540,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:00",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          3.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:wuhan:2",
+        "kind": "attraction",
+        "name": "湖北省博物馆",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Hubei Provincial Museum",
+            "source_id": "336",
+            "source_row_index": 336,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "湖北省博物馆",
+            "native_id": "2",
+            "source_zh_sha256": "85a7baf41fe6f5a1ae630eb66a88c7e8c204bee57db00b8deb8b632669b5e062",
+            "source_en_sha256": "fe65c4bd909a7cd69f2b94385cdb2de4ed4c3ad15b1cc6578872fe695b54a8e7"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+          "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.567827,
+          "lon": 114.371879,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "博物馆/纪念馆"
+          ],
+          "source_field": "type",
+          "raw": "博物馆/纪念馆"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              540,
+              1020
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:00",
+            "close": "17:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:wuhan:3",
+        "kind": "attraction",
+        "name": "武汉欢乐谷",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Wuhan Happy Valley",
+            "source_id": "337",
+            "source_row_index": 337,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "武汉欢乐谷",
+            "native_id": "3",
+            "source_zh_sha256": "85a7baf41fe6f5a1ae630eb66a88c7e8c204bee57db00b8deb8b632669b5e062",
+            "source_en_sha256": "fe65c4bd909a7cd69f2b94385cdb2de4ed4c3ad15b1cc6578872fe695b54a8e7"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+          "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.597669,
+          "lon": 114.400799,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "游乐园/体育娱乐"
+          ],
+          "source_field": "type",
+          "raw": "游乐园/体育娱乐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              570,
+              1080
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:30",
+            "close": "18:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 200.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.5,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:wuhan:4",
+        "kind": "attraction",
+        "name": "汉口江滩",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Hankou Riverside Park",
+            "source_id": "338",
+            "source_row_index": 338,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "汉口江滩",
+            "native_id": "4",
+            "source_zh_sha256": "85a7baf41fe6f5a1ae630eb66a88c7e8c204bee57db00b8deb8b632669b5e062",
+            "source_en_sha256": "fe65c4bd909a7cd69f2b94385cdb2de4ed4c3ad15b1cc6578872fe695b54a8e7"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+          "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.61254,
+          "lon": 114.322857,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "公园"
+          ],
+          "source_field": "type",
+          "raw": "公园"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              0,
+              1440
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "00:00",
+            "close": "24:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          1.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:wuhan:5",
+        "kind": "attraction",
+        "name": "武汉文旅集团·夜游长江",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Wuhan Cultural Tourism Group: Night Cruise on the Yangtze River",
+            "source_id": "339",
+            "source_row_index": 339,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "武汉文旅集团·夜游长江",
+            "native_id": "5",
+            "source_zh_sha256": "85a7baf41fe6f5a1ae630eb66a88c7e8c204bee57db00b8deb8b632669b5e062",
+            "source_en_sha256": "fe65c4bd909a7cd69f2b94385cdb2de4ed4c3ad15b1cc6578872fe695b54a8e7"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+          "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.59431,
+          "lon": 114.314937,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "游乐园/体育娱乐"
+          ],
+          "source_field": "type",
+          "raw": "游乐园/体育娱乐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              1080,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "18:00",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 68.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          1.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:wuhan:6",
+        "kind": "attraction",
+        "name": "东湖",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "East Lake",
+            "source_id": "340",
+            "source_row_index": 340,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "东湖",
+            "native_id": "6",
+            "source_zh_sha256": "85a7baf41fe6f5a1ae630eb66a88c7e8c204bee57db00b8deb8b632669b5e062",
+            "source_en_sha256": "fe65c4bd909a7cd69f2b94385cdb2de4ed4c3ad15b1cc6578872fe695b54a8e7"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+          "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.557869,
+          "lon": 114.420005,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "公园"
+          ],
+          "source_field": "type",
+          "raw": "公园"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              0,
+              1440
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "00:00",
+            "close": "24:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.0,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:wuhan:7",
+        "kind": "attraction",
+        "name": "知音号",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "The Zhiyin Cruise",
+            "source_id": "341",
+            "source_row_index": 341,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "知音号",
+            "native_id": "7",
+            "source_zh_sha256": "85a7baf41fe6f5a1ae630eb66a88c7e8c204bee57db00b8deb8b632669b5e062",
+            "source_en_sha256": "fe65c4bd909a7cd69f2b94385cdb2de4ed4c3ad15b1cc6578872fe695b54a8e7"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+          "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.602236,
+          "lon": 114.317824,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "游乐园/体育娱乐"
+          ],
+          "source_field": "type",
+          "raw": "游乐园/体育娱乐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              600,
+              990
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:00",
+            "close": "16:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 268.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.5,
+          4.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:wuhan:8",
+        "kind": "attraction",
+        "name": "武汉大学",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Wuhan University",
+            "source_id": "342",
+            "source_row_index": 342,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "武汉大学",
+            "native_id": "8",
+            "source_zh_sha256": "85a7baf41fe6f5a1ae630eb66a88c7e8c204bee57db00b8deb8b632669b5e062",
+            "source_en_sha256": "fe65c4bd909a7cd69f2b94385cdb2de4ed4c3ad15b1cc6578872fe695b54a8e7"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+          "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.544219,
+          "lon": 114.37213,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "大学校园"
+          ],
+          "source_field": "type",
+          "raw": "大学校园"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              480,
+              1080
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:00",
+            "close": "18:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.5,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:wuhan:9",
+        "kind": "attraction",
+        "name": "武汉极地海洋公园",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Wuhan Polar Ocean Park",
+            "source_id": "343",
+            "source_row_index": 343,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "武汉极地海洋公园",
+            "native_id": "9",
+            "source_zh_sha256": "85a7baf41fe6f5a1ae630eb66a88c7e8c204bee57db00b8deb8b632669b5e062",
+            "source_en_sha256": "fe65c4bd909a7cd69f2b94385cdb2de4ed4c3ad15b1cc6578872fe695b54a8e7"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+          "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 9,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.670265,
+          "lon": 114.284434,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "游乐园/体育娱乐"
+          ],
+          "source_field": "type",
+          "raw": "游乐园/体育娱乐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              570,
+              1050
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:30",
+            "close": "17:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 275.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          3.0,
+          4.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:wuhan:10",
+        "kind": "attraction",
+        "name": "夜上黄鹤楼",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Yellow Crane Tower at Night",
+            "source_id": "344",
+            "source_row_index": 344,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "夜上黄鹤楼",
+            "native_id": "10",
+            "source_zh_sha256": "85a7baf41fe6f5a1ae630eb66a88c7e8c204bee57db00b8deb8b632669b5e062",
+            "source_en_sha256": "fe65c4bd909a7cd69f2b94385cdb2de4ed4c3ad15b1cc6578872fe695b54a8e7"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/wuhan/attractions.csv",
+          "sha256": "133908e31abc9d021dc47e4c0c5ce4dccbd215c66043d5aa12d71b61949ffb6d",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.550317,
+          "lon": 114.309043,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "人文景观"
+          ],
+          "source_field": "type",
+          "raw": "人文景观"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              1170,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "19:30",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 120.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.5,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      }
+    ],
+    "restaurant": [
+      {
+        "id": "restaurant:wuhan:0",
+        "kind": "restaurant",
+        "name": "百分之五洋房餐厅",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Five Percent Villa Restaurant",
+            "source_id": "457",
+            "source_row_index": 457,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "百分之五洋房餐厅",
+            "native_id": "0",
+            "source_zh_sha256": "0cc4388460c477f9a23265f9b60493f8dac904e43a9fee807514f6e24e83d6f4",
+            "source_en_sha256": "307fd73cfdeeed2c2945d0dd50a64b899fd500102c0effedf21f250c76a2d9d5"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/wuhan/restaurants_wuhan.csv",
+          "sha256": "dee38f4a23efab5292dc36db6c17fda149b2ffa93f40727b7fba33e7797dc725",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.5815702,
+          "lon": 114.2998943,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "融合菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "融合菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 298.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:wuhan:1",
+        "kind": "restaurant",
+        "name": "青禾餐厅(东湖店)",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Green Grain Restaurant (East Lake Branch)",
+            "source_id": "458",
+            "source_row_index": 458,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "青禾餐厅(东湖店)",
+            "native_id": "1",
+            "source_zh_sha256": "0cc4388460c477f9a23265f9b60493f8dac904e43a9fee807514f6e24e83d6f4",
+            "source_en_sha256": "307fd73cfdeeed2c2945d0dd50a64b899fd500102c0effedf21f250c76a2d9d5"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/wuhan/restaurants_wuhan.csv",
+          "sha256": "dee38f4a23efab5292dc36db6c17fda149b2ffa93f40727b7fba33e7797dc725",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.5842434,
+          "lon": 114.3842047,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "湖北菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "湖北菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              630,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:30",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 306.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:wuhan:2",
+        "kind": "restaurant",
+        "name": "武汉光谷希尔顿酒店·御玺中餐厅",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Wuhan Optics Valley Hilton Hotel - Imperial Seal Chinese Restaurant",
+            "source_id": "459",
+            "source_row_index": 459,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "武汉光谷希尔顿酒店·御玺中餐厅",
+            "native_id": "2",
+            "source_zh_sha256": "0cc4388460c477f9a23265f9b60493f8dac904e43a9fee807514f6e24e83d6f4",
+            "source_en_sha256": "307fd73cfdeeed2c2945d0dd50a64b899fd500102c0effedf21f250c76a2d9d5"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/wuhan/restaurants_wuhan.csv",
+          "sha256": "dee38f4a23efab5292dc36db6c17fda149b2ffa93f40727b7fba33e7797dc725",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.5510527,
+          "lon": 114.4906558,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "粤菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "粤菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 218.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:wuhan:3",
+        "kind": "restaurant",
+        "name": "武汉光谷凯悦酒店·当米亚诺意大利餐厅",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Wuhan Optics Valley Hyatt Hotel · Damiano Italian Restaurant",
+            "source_id": "460",
+            "source_row_index": 460,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "武汉光谷凯悦酒店·当米亚诺意大利餐厅",
+            "native_id": "3",
+            "source_zh_sha256": "0cc4388460c477f9a23265f9b60493f8dac904e43a9fee807514f6e24e83d6f4",
+            "source_en_sha256": "307fd73cfdeeed2c2945d0dd50a64b899fd500102c0effedf21f250c76a2d9d5"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/wuhan/restaurants_wuhan.csv",
+          "sha256": "dee38f4a23efab5292dc36db6c17fda149b2ffa93f40727b7fba33e7797dc725",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.5071278,
+          "lon": 114.4232879,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "西餐"
+          ],
+          "source_field": "cuisine",
+          "raw": "西餐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 322.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:wuhan:4",
+        "kind": "restaurant",
+        "name": "粗茶淡饭·壹号餐房",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Simple Fare · First Dining Room",
+            "source_id": "461",
+            "source_row_index": 461,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "粗茶淡饭·壹号餐房",
+            "native_id": "4",
+            "source_zh_sha256": "0cc4388460c477f9a23265f9b60493f8dac904e43a9fee807514f6e24e83d6f4",
+            "source_en_sha256": "307fd73cfdeeed2c2945d0dd50a64b899fd500102c0effedf21f250c76a2d9d5"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/wuhan/restaurants_wuhan.csv",
+          "sha256": "dee38f4a23efab5292dc36db6c17fda149b2ffa93f40727b7fba33e7797dc725",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.5883389,
+          "lon": 114.3031979,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "创意菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "创意菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 398.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:wuhan:5",
+        "kind": "restaurant",
+        "name": "武汉香格里拉大酒店·香宫中餐厅",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Wuhan Shangri-La Hotel · Shang Palace Chinese Restaurant",
+            "source_id": "462",
+            "source_row_index": 462,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "武汉香格里拉大酒店·香宫中餐厅",
+            "native_id": "5",
+            "source_zh_sha256": "0cc4388460c477f9a23265f9b60493f8dac904e43a9fee807514f6e24e83d6f4",
+            "source_en_sha256": "307fd73cfdeeed2c2945d0dd50a64b899fd500102c0effedf21f250c76a2d9d5"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/wuhan/restaurants_wuhan.csv",
+          "sha256": "dee38f4a23efab5292dc36db6c17fda149b2ffa93f40727b7fba33e7797dc725",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.6027797,
+          "lon": 114.282845,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "粤菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "粤菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 194.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:wuhan:6",
+        "kind": "restaurant",
+        "name": "喜舍(江滩店)",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Joyful Abode (Riverside Branch)",
+            "source_id": "463",
+            "source_row_index": 463,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "喜舍(江滩店)",
+            "native_id": "6",
+            "source_zh_sha256": "0cc4388460c477f9a23265f9b60493f8dac904e43a9fee807514f6e24e83d6f4",
+            "source_en_sha256": "307fd73cfdeeed2c2945d0dd50a64b899fd500102c0effedf21f250c76a2d9d5"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/wuhan/restaurants_wuhan.csv",
+          "sha256": "dee38f4a23efab5292dc36db6c17fda149b2ffa93f40727b7fba33e7797dc725",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.5861811,
+          "lon": 114.3021129,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "创意菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "创意菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 317.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:wuhan:7",
+        "kind": "restaurant",
+        "name": "水樂棠江景餐厅(绿地江滩店)",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Shuiletang Riverside View Restaurant (Greenbelt Riverside Branch)",
+            "source_id": "464",
+            "source_row_index": 464,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "水樂棠江景餐厅(绿地江滩店)",
+            "native_id": "7",
+            "source_zh_sha256": "0cc4388460c477f9a23265f9b60493f8dac904e43a9fee807514f6e24e83d6f4",
+            "source_en_sha256": "307fd73cfdeeed2c2945d0dd50a64b899fd500102c0effedf21f250c76a2d9d5"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/wuhan/restaurants_wuhan.csv",
+          "sha256": "dee38f4a23efab5292dc36db6c17fda149b2ffa93f40727b7fba33e7797dc725",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.5854395,
+          "lon": 114.3215082,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "湖北菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "湖北菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              630,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:30",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 297.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:wuhan:8",
+        "kind": "restaurant",
+        "name": "粗茶淡饭·汉口公馆(循礼门店)",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Simple Meals · Hankow Mansion (Xunlimen Branch)",
+            "source_id": "465",
+            "source_row_index": 465,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "粗茶淡饭·汉口公馆(循礼门店)",
+            "native_id": "8",
+            "source_zh_sha256": "0cc4388460c477f9a23265f9b60493f8dac904e43a9fee807514f6e24e83d6f4",
+            "source_en_sha256": "307fd73cfdeeed2c2945d0dd50a64b899fd500102c0effedf21f250c76a2d9d5"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/wuhan/restaurants_wuhan.csv",
+          "sha256": "dee38f4a23efab5292dc36db6c17fda149b2ffa93f40727b7fba33e7797dc725",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.5874858,
+          "lon": 114.2831614,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "湖北菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "湖北菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1260
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 122.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:wuhan:9",
+        "kind": "restaurant",
+        "name": "虾皇(虎泉店)",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Shrimp King (Huquan Branch)",
+            "source_id": "466",
+            "source_row_index": 466,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "虾皇(虎泉店)",
+            "native_id": "9",
+            "source_zh_sha256": "0cc4388460c477f9a23265f9b60493f8dac904e43a9fee807514f6e24e83d6f4",
+            "source_en_sha256": "307fd73cfdeeed2c2945d0dd50a64b899fd500102c0effedf21f250c76a2d9d5"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/wuhan/restaurants_wuhan.csv",
+          "sha256": "dee38f4a23efab5292dc36db6c17fda149b2ffa93f40727b7fba33e7797dc725",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 9,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.5091559,
+          "lon": 114.3745421,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "小吃"
+          ],
+          "source_field": "cuisine",
+          "raw": "小吃"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              600,
+              1440
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:00",
+            "close": "24:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 129.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:wuhan:10",
+        "kind": "restaurant",
+        "name": "夏氏砂锅(万松园店)",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Xia's Clay Pot (Wansongyuan Branch)",
+            "source_id": "467",
+            "source_row_index": 467,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "夏氏砂锅(万松园店)",
+            "native_id": "10",
+            "source_zh_sha256": "0cc4388460c477f9a23265f9b60493f8dac904e43a9fee807514f6e24e83d6f4",
+            "source_en_sha256": "307fd73cfdeeed2c2945d0dd50a64b899fd500102c0effedf21f250c76a2d9d5"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/wuhan/restaurants_wuhan.csv",
+          "sha256": "dee38f4a23efab5292dc36db6c17fda149b2ffa93f40727b7fba33e7797dc725",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.5929476,
+          "lon": 114.2692705,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "湖北菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "湖北菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1560
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "02:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 107.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:wuhan:11",
+        "kind": "restaurant",
+        "name": "靓靓蒸虾(雪松路创始店)",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Liangliang Steamed Shrimp (Xuesong Road Original Store)",
+            "source_id": "468",
+            "source_row_index": 468,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "靓靓蒸虾(雪松路创始店)",
+            "native_id": "11",
+            "source_zh_sha256": "0cc4388460c477f9a23265f9b60493f8dac904e43a9fee807514f6e24e83d6f4",
+            "source_en_sha256": "307fd73cfdeeed2c2945d0dd50a64b899fd500102c0effedf21f250c76a2d9d5"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/wuhan/restaurants_wuhan.csv",
+          "sha256": "dee38f4a23efab5292dc36db6c17fda149b2ffa93f40727b7fba33e7797dc725",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 11,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.5928893,
+          "lon": 114.2690347,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "小吃"
+          ],
+          "source_field": "cuisine",
+          "raw": "小吃"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              990,
+              1560
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "16:30",
+            "close": "02:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 147.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      }
+    ],
+    "accommodation": [
+      {
+        "id": "accommodation:wuhan:0",
+        "kind": "accommodation",
+        "name": "臻程酒店(武汉汉阳江滩国博店)",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Yucheng Hotel (Wuhan Hanyang Jiangtan Guobo)",
+            "source_id": "368",
+            "source_row_index": 368,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "臻程酒店(武汉汉阳江滩国博店)",
+            "native_id": "0",
+            "source_zh_sha256": "3886e45c906faf200dee25cc206b1e87f252fcdc98079ac7ef6b4a9cba0e30a5",
+            "source_en_sha256": "0bb04d93a9a059c2f55c5d475aa8d0f5c7693947ee4db4167ca59b553e3d3fd5"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/wuhan/accommodations.csv",
+          "sha256": "4acc911ef27ac9205ff1a9e02643554c456a87a0a56abebbe71d94435bcd9b42",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.533848,
+          "lon": 114.271243,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 308.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:wuhan:1",
+        "kind": "accommodation",
+        "name": "武汉江滩好百年美仑国际酒店",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Grand Madison Wuhan Hankou on the Bund",
+            "source_id": "369",
+            "source_row_index": 369,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "武汉江滩好百年美仑国际酒店",
+            "native_id": "1",
+            "source_zh_sha256": "3886e45c906faf200dee25cc206b1e87f252fcdc98079ac7ef6b4a9cba0e30a5",
+            "source_en_sha256": "0bb04d93a9a059c2f55c5d475aa8d0f5c7693947ee4db4167ca59b553e3d3fd5"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/wuhan/accommodations.csv",
+          "sha256": "4acc911ef27ac9205ff1a9e02643554c456a87a0a56abebbe71d94435bcd9b42",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.57657,
+          "lon": 114.297248,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江河景房"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "江河景房"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 499.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:wuhan:2",
+        "kind": "accommodation",
+        "name": "武汉汉口温德姆花园酒店",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Wyndham Garden Wuhan Hankou",
+            "source_id": "370",
+            "source_row_index": 370,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "武汉汉口温德姆花园酒店",
+            "native_id": "2",
+            "source_zh_sha256": "3886e45c906faf200dee25cc206b1e87f252fcdc98079ac7ef6b4a9cba0e30a5",
+            "source_en_sha256": "0bb04d93a9a059c2f55c5d475aa8d0f5c7693947ee4db4167ca59b553e3d3fd5"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/wuhan/accommodations.csv",
+          "sha256": "4acc911ef27ac9205ff1a9e02643554c456a87a0a56abebbe71d94435bcd9b42",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.613822,
+          "lon": 114.247295,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 498.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:wuhan:3",
+        "kind": "accommodation",
+        "name": "武汉会议中心",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Wuhan Conference Center",
+            "source_id": "371",
+            "source_row_index": 371,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "武汉会议中心",
+            "native_id": "3",
+            "source_zh_sha256": "3886e45c906faf200dee25cc206b1e87f252fcdc98079ac7ef6b4a9cba0e30a5",
+            "source_en_sha256": "0bb04d93a9a059c2f55c5d475aa8d0f5c7693947ee4db4167ca59b553e3d3fd5"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/wuhan/accommodations.csv",
+          "sha256": "4acc911ef27ac9205ff1a9e02643554c456a87a0a56abebbe71d94435bcd9b42",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.612458,
+          "lon": 114.29597,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 518.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:wuhan:4",
+        "kind": "accommodation",
+        "name": "武汉江滩世茂凡象酒店",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Ethos Hotel Wuhan Riverside",
+            "source_id": "372",
+            "source_row_index": 372,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "武汉江滩世茂凡象酒店",
+            "native_id": "4",
+            "source_zh_sha256": "3886e45c906faf200dee25cc206b1e87f252fcdc98079ac7ef6b4a9cba0e30a5",
+            "source_en_sha256": "0bb04d93a9a059c2f55c5d475aa8d0f5c7693947ee4db4167ca59b553e3d3fd5"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/wuhan/accommodations.csv",
+          "sha256": "4acc911ef27ac9205ff1a9e02643554c456a87a0a56abebbe71d94435bcd9b42",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.586202,
+          "lon": 114.302012,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 471.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:wuhan:5",
+        "kind": "accommodation",
+        "name": "武汉万科瞻云酒店",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "The Yun Hotel Hankou",
+            "source_id": "373",
+            "source_row_index": 373,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "武汉万科瞻云酒店",
+            "native_id": "5",
+            "source_zh_sha256": "3886e45c906faf200dee25cc206b1e87f252fcdc98079ac7ef6b4a9cba0e30a5",
+            "source_en_sha256": "0bb04d93a9a059c2f55c5d475aa8d0f5c7693947ee4db4167ca59b553e3d3fd5"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/wuhan/accommodations.csv",
+          "sha256": "4acc911ef27ac9205ff1a9e02643554c456a87a0a56abebbe71d94435bcd9b42",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.626677,
+          "lon": 114.23768,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "泳池"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "泳池"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 469.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:wuhan:6",
+        "kind": "accommodation",
+        "name": "水云岚酒店(武汉江汉路步行街店)",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Shuiyunlan Hotel",
+            "source_id": "374",
+            "source_row_index": 374,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "水云岚酒店(武汉江汉路步行街店)",
+            "native_id": "6",
+            "source_zh_sha256": "3886e45c906faf200dee25cc206b1e87f252fcdc98079ac7ef6b4a9cba0e30a5",
+            "source_en_sha256": "0bb04d93a9a059c2f55c5d475aa8d0f5c7693947ee4db4167ca59b553e3d3fd5"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/wuhan/accommodations.csv",
+          "sha256": "4acc911ef27ac9205ff1a9e02643554c456a87a0a56abebbe71d94435bcd9b42",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.580917,
+          "lon": 114.288128,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "机器人服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "机器人服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 361.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:wuhan:7",
+        "kind": "accommodation",
+        "name": "武汉中交五洲皇冠酒店",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "V-Continent WuHan Hotel",
+            "source_id": "375",
+            "source_row_index": 375,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "武汉中交五洲皇冠酒店",
+            "native_id": "7",
+            "source_zh_sha256": "3886e45c906faf200dee25cc206b1e87f252fcdc98079ac7ef6b4a9cba0e30a5",
+            "source_en_sha256": "0bb04d93a9a059c2f55c5d475aa8d0f5c7693947ee4db4167ca59b553e3d3fd5"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/wuhan/accommodations.csv",
+          "sha256": "4acc911ef27ac9205ff1a9e02643554c456a87a0a56abebbe71d94435bcd9b42",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.505159,
+          "lon": 114.202726,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "行政酒廊"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "行政酒廊"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 410.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:wuhan:8",
+        "kind": "accommodation",
+        "name": "武汉洪山宾馆",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Hongshan Hotel",
+            "source_id": "376",
+            "source_row_index": 376,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "武汉洪山宾馆",
+            "native_id": "8",
+            "source_zh_sha256": "3886e45c906faf200dee25cc206b1e87f252fcdc98079ac7ef6b4a9cba0e30a5",
+            "source_en_sha256": "0bb04d93a9a059c2f55c5d475aa8d0f5c7693947ee4db4167ca59b553e3d3fd5"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/wuhan/accommodations.csv",
+          "sha256": "4acc911ef27ac9205ff1a9e02643554c456a87a0a56abebbe71d94435bcd9b42",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.54656,
+          "lon": 114.336871,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "泳池"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "泳池"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 496.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:wuhan:9",
+        "kind": "accommodation",
+        "name": "开元大酒店(武汉高铁站欢乐谷店)",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "New Century Hotel (Wuhan High-speed Railway Station, Happy Valley)",
+            "source_id": "377",
+            "source_row_index": 377,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "开元大酒店(武汉高铁站欢乐谷店)",
+            "native_id": "9",
+            "source_zh_sha256": "3886e45c906faf200dee25cc206b1e87f252fcdc98079ac7ef6b4a9cba0e30a5",
+            "source_en_sha256": "0bb04d93a9a059c2f55c5d475aa8d0f5c7693947ee4db4167ca59b553e3d3fd5"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/wuhan/accommodations.csv",
+          "sha256": "4acc911ef27ac9205ff1a9e02643554c456a87a0a56abebbe71d94435bcd9b42",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 9,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.630145,
+          "lon": 114.391357,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "管家服务"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "管家服务"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 439.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:wuhan:10",
+        "kind": "accommodation",
+        "name": "臻程酒店(武汉汉口火车站泛海CBD店)",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Zhencheng Hotel (Wuhan Hankou Railway Station Fanhai CBD Branch)",
+            "source_id": "378",
+            "source_row_index": 378,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "臻程酒店(武汉汉口火车站泛海CBD店)",
+            "native_id": "10",
+            "source_zh_sha256": "3886e45c906faf200dee25cc206b1e87f252fcdc98079ac7ef6b4a9cba0e30a5",
+            "source_en_sha256": "0bb04d93a9a059c2f55c5d475aa8d0f5c7693947ee4db4167ca59b553e3d3fd5"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/wuhan/accommodations.csv",
+          "sha256": "4acc911ef27ac9205ff1a9e02643554c456a87a0a56abebbe71d94435bcd9b42",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.610597,
+          "lon": 114.252982,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 322.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:wuhan:11",
+        "kind": "accommodation",
+        "name": "武汉高铁站希尔顿欢朋酒店",
+        "city": "武汉",
+        "aliases": [
+          {
+            "name": "Hampton by Hilton Wuhan railway Station",
+            "source_id": "379",
+            "source_row_index": 379,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "武汉高铁站希尔顿欢朋酒店",
+            "native_id": "11",
+            "source_zh_sha256": "3886e45c906faf200dee25cc206b1e87f252fcdc98079ac7ef6b4a9cba0e30a5",
+            "source_en_sha256": "0bb04d93a9a059c2f55c5d475aa8d0f5c7693947ee4db4167ca59b553e3d3fd5"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/wuhan/accommodations.csv",
+          "sha256": "4acc911ef27ac9205ff1a9e02643554c456a87a0a56abebbe71d94435bcd9b42",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 11,
+          "poi_file_sha256": "ab992b85386fc24e7d2531db32f692d94dda47d30ee2d60a1dc5a2aa3a945348"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 30.60948,
+          "lon": 114.411733,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 428.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      }
+    ]
+  },
+  "coverage": {
+    "attraction": {
+      "discoverable": 334,
+      "planning_catalog": 334,
+      "matched": 334,
+      "returned": 12
+    },
+    "restaurant": {
+      "discoverable": 457,
+      "planning_catalog": 457,
+      "matched": 457,
+      "returned": 12
+    },
+    "accommodation": {
+      "discoverable": 368,
+      "planning_catalog": 368,
+      "matched": 368,
+      "returned": 12
+    }
+  },
+  "intercity": {
+    "outbound": [
+      {
+        "origin": "上海",
+        "destination": "武汉",
+        "requested_date": "2026-11-22",
+        "status": "evidence_found",
+        "counts": {
+          "snapshot_records": 45,
+          "dated_observations": 0,
+          "conditional_records": 0,
+          "other_references": 0
+        },
+        "records": [
+          {
+            "id": "上海:武汉:train:0:G1786",
+            "mode": "train",
+            "service": "G1786",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "武汉站",
+            "departure": "06:00",
+            "arrival": "10:45",
+            "source_duration_hours": 4.75,
+            "duration_minutes": 285,
+            "fare": {
+              "value": 446.81,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_武汉.json",
+              "sha256": "53cec90b952e083b1fa5ace61b3f687aa084f477fb6d7813d395d1f021c2501f",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1786",
+                "From": "上海虹桥站",
+                "To": "武汉站",
+                "BeginTime": "06:00"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:武汉:train:1:G1787",
+            "mode": "train",
+            "service": "G1787",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "武汉站",
+            "departure": "06:00",
+            "arrival": "10:45",
+            "source_duration_hours": 4.75,
+            "duration_minutes": 285,
+            "fare": {
+              "value": 446.81,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_武汉.json",
+              "sha256": "53cec90b952e083b1fa5ace61b3f687aa084f477fb6d7813d395d1f021c2501f",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1787",
+                "From": "上海虹桥站",
+                "To": "武汉站",
+                "BeginTime": "06:00"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:武汉:train:2:G3125",
+            "mode": "train",
+            "service": "G3125",
+            "train_type": "高铁",
+            "from": "上海站",
+            "to": "武汉站",
+            "departure": "06:06",
+            "arrival": "12:35",
+            "source_duration_hours": 6.48,
+            "duration_minutes": 389,
+            "fare": {
+              "value": 446.81,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_武汉.json",
+              "sha256": "53cec90b952e083b1fa5ace61b3f687aa084f477fb6d7813d395d1f021c2501f",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G3125",
+                "From": "上海站",
+                "To": "武汉站",
+                "BeginTime": "06:06"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:武汉:train:3:G3124",
+            "mode": "train",
+            "service": "G3124",
+            "train_type": "高铁",
+            "from": "上海站",
+            "to": "武汉站",
+            "departure": "06:06",
+            "arrival": "12:35",
+            "source_duration_hours": 6.48,
+            "duration_minutes": 389,
+            "fare": {
+              "value": 446.81,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_武汉.json",
+              "sha256": "53cec90b952e083b1fa5ace61b3f687aa084f477fb6d7813d395d1f021c2501f",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G3124",
+                "From": "上海站",
+                "To": "武汉站",
+                "BeginTime": "06:06"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:武汉:train:4:G1772",
+            "mode": "train",
+            "service": "G1772",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "武汉站",
+            "departure": "06:53",
+            "arrival": "11:11",
+            "source_duration_hours": 4.3,
+            "duration_minutes": 258,
+            "fare": {
+              "value": 446.81,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_武汉.json",
+              "sha256": "53cec90b952e083b1fa5ace61b3f687aa084f477fb6d7813d395d1f021c2501f",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1772",
+                "From": "上海虹桥站",
+                "To": "武汉站",
+                "BeginTime": "06:53"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:武汉:train:5:D2217",
+            "mode": "train",
+            "service": "D2217",
+            "train_type": "动车",
+            "from": "上海虹桥站",
+            "to": "武汉站",
+            "departure": "07:34",
+            "arrival": "14:40",
+            "source_duration_hours": 7.1,
+            "duration_minutes": 426,
+            "fare": {
+              "value": 412.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_武汉.json",
+              "sha256": "53cec90b952e083b1fa5ace61b3f687aa084f477fb6d7813d395d1f021c2501f",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D2217",
+                "From": "上海虹桥站",
+                "To": "武汉站",
+                "BeginTime": "07:34"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:武汉:train:6:D2216",
+            "mode": "train",
+            "service": "D2216",
+            "train_type": "动车",
+            "from": "上海虹桥站",
+            "to": "武汉站",
+            "departure": "07:34",
+            "arrival": "14:40",
+            "source_duration_hours": 7.1,
+            "duration_minutes": 426,
+            "fare": {
+              "value": 412.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_武汉.json",
+              "sha256": "53cec90b952e083b1fa5ace61b3f687aa084f477fb6d7813d395d1f021c2501f",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D2216",
+                "From": "上海虹桥站",
+                "To": "武汉站",
+                "BeginTime": "07:34"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:武汉:train:7:G586",
+            "mode": "train",
+            "service": "G586",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "武汉站",
+            "departure": "08:25",
+            "arrival": "13:26",
+            "source_duration_hours": 5.02,
+            "duration_minutes": 301,
+            "fare": {
+              "value": 446.81,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_武汉.json",
+              "sha256": "53cec90b952e083b1fa5ace61b3f687aa084f477fb6d7813d395d1f021c2501f",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G586",
+                "From": "上海虹桥站",
+                "To": "武汉站",
+                "BeginTime": "08:25"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:武汉:train:8:G587",
+            "mode": "train",
+            "service": "G587",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "武汉站",
+            "departure": "08:25",
+            "arrival": "13:26",
+            "source_duration_hours": 5.02,
+            "duration_minutes": 301,
+            "fare": {
+              "value": 446.81,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_武汉.json",
+              "sha256": "53cec90b952e083b1fa5ace61b3f687aa084f477fb6d7813d395d1f021c2501f",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G587",
+                "From": "上海虹桥站",
+                "To": "武汉站",
+                "BeginTime": "08:25"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:武汉:train:9:G3272",
+            "mode": "train",
+            "service": "G3272",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "武汉站",
+            "departure": "08:34",
+            "arrival": "14:34",
+            "source_duration_hours": 6.0,
+            "duration_minutes": 360,
+            "fare": {
+              "value": 446.81,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_武汉.json",
+              "sha256": "53cec90b952e083b1fa5ace61b3f687aa084f477fb6d7813d395d1f021c2501f",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G3272",
+                "From": "上海虹桥站",
+                "To": "武汉站",
+                "BeginTime": "08:34"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:武汉:train:10:G676",
+            "mode": "train",
+            "service": "G676",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "武汉站",
+            "departure": "08:38",
+            "arrival": "13:31",
+            "source_duration_hours": 4.88,
+            "duration_minutes": 293,
+            "fare": {
+              "value": 446.81,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_武汉.json",
+              "sha256": "53cec90b952e083b1fa5ace61b3f687aa084f477fb6d7813d395d1f021c2501f",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G676",
+                "From": "上海虹桥站",
+                "To": "武汉站",
+                "BeginTime": "08:38"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "上海:武汉:train:11:D3090",
+            "mode": "train",
+            "service": "D3090",
+            "train_type": "动车",
+            "from": "上海虹桥站",
+            "to": "武汉站",
+            "departure": "09:00",
+            "arrival": "15:22",
+            "source_duration_hours": 6.37,
+            "duration_minutes": 382,
+            "fare": {
+              "value": 412.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_武汉.json",
+              "sha256": "53cec90b952e083b1fa5ace61b3f687aa084f477fb6d7813d395d1f021c2501f",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D3090",
+                "From": "上海虹桥站",
+                "To": "武汉站",
+                "BeginTime": "09:00"
+              }
+            },
+            "extra_evidence": {}
+          }
+        ],
+        "dated_observations": [],
+        "conditional_records": [],
+        "other_references": [],
+        "errors": [],
+        "current_availability": "unknown"
+      }
+    ],
+    "return": [
+      {
+        "origin": "武汉",
+        "destination": "上海",
+        "requested_date": "2026-11-24",
+        "status": "evidence_found",
+        "counts": {
+          "snapshot_records": 43,
+          "dated_observations": 0,
+          "conditional_records": 0,
+          "other_references": 0
+        },
+        "records": [
+          {
+            "id": "武汉:上海:train:0:G1722",
+            "mode": "train",
+            "service": "G1722",
+            "train_type": "高铁",
+            "from": "武汉站",
+            "to": "上海虹桥站",
+            "departure": "08:00",
+            "arrival": "11:30",
+            "source_duration_hours": 3.5,
+            "duration_minutes": 210,
+            "fare": {
+              "value": 446.81,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_武汉_to_上海.json",
+              "sha256": "afd68a84237515edb74ebc81f39ef0644eefd1328ad2ac2b7ad93a23d4e2d537",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1722",
+                "From": "武汉站",
+                "To": "上海虹桥站",
+                "BeginTime": "08:00"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "武汉:上海:train:1:G1738",
+            "mode": "train",
+            "service": "G1738",
+            "train_type": "高铁",
+            "from": "武汉站",
+            "to": "上海虹桥站",
+            "departure": "08:25",
+            "arrival": "12:54",
+            "source_duration_hours": 4.48,
+            "duration_minutes": 269,
+            "fare": {
+              "value": 446.81,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_武汉_to_上海.json",
+              "sha256": "afd68a84237515edb74ebc81f39ef0644eefd1328ad2ac2b7ad93a23d4e2d537",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1738",
+                "From": "武汉站",
+                "To": "上海虹桥站",
+                "BeginTime": "08:25"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "武汉:上海:train:2:G2820",
+            "mode": "train",
+            "service": "G2820",
+            "train_type": "高铁",
+            "from": "武汉站",
+            "to": "上海虹桥站",
+            "departure": "08:27",
+            "arrival": "14:22",
+            "source_duration_hours": 5.92,
+            "duration_minutes": 355,
+            "fare": {
+              "value": 446.81,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_武汉_to_上海.json",
+              "sha256": "afd68a84237515edb74ebc81f39ef0644eefd1328ad2ac2b7ad93a23d4e2d537",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G2820",
+                "From": "武汉站",
+                "To": "上海虹桥站",
+                "BeginTime": "08:27"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "武汉:上海:train:3:G2817",
+            "mode": "train",
+            "service": "G2817",
+            "train_type": "高铁",
+            "from": "武汉站",
+            "to": "上海虹桥站",
+            "departure": "08:27",
+            "arrival": "14:22",
+            "source_duration_hours": 5.92,
+            "duration_minutes": 355,
+            "fare": {
+              "value": 446.81,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_武汉_to_上海.json",
+              "sha256": "afd68a84237515edb74ebc81f39ef0644eefd1328ad2ac2b7ad93a23d4e2d537",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G2817",
+                "From": "武汉站",
+                "To": "上海虹桥站",
+                "BeginTime": "08:27"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "武汉:上海:train:4:G1715",
+            "mode": "train",
+            "service": "G1715",
+            "train_type": "高铁",
+            "from": "武汉站",
+            "to": "上海虹桥站",
+            "departure": "09:32",
+            "arrival": "13:29",
+            "source_duration_hours": 4.3,
+            "duration_minutes": 258,
+            "fare": {
+              "value": 446.81,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_武汉_to_上海.json",
+              "sha256": "afd68a84237515edb74ebc81f39ef0644eefd1328ad2ac2b7ad93a23d4e2d537",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1715",
+                "From": "武汉站",
+                "To": "上海虹桥站",
+                "BeginTime": "09:32"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "武汉:上海:train:5:G1775",
+            "mode": "train",
+            "service": "G1775",
+            "train_type": "高铁",
+            "from": "武汉站",
+            "to": "上海虹桥站",
+            "departure": "09:37",
+            "arrival": "14:06",
+            "source_duration_hours": 4.53,
+            "duration_minutes": 272,
+            "fare": {
+              "value": 446.81,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_武汉_to_上海.json",
+              "sha256": "afd68a84237515edb74ebc81f39ef0644eefd1328ad2ac2b7ad93a23d4e2d537",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1775",
+                "From": "武汉站",
+                "To": "上海虹桥站",
+                "BeginTime": "09:37"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "武汉:上海:train:6:G1778",
+            "mode": "train",
+            "service": "G1778",
+            "train_type": "高铁",
+            "from": "武汉站",
+            "to": "上海虹桥站",
+            "departure": "09:37",
+            "arrival": "14:06",
+            "source_duration_hours": 4.53,
+            "duration_minutes": 272,
+            "fare": {
+              "value": 446.81,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_武汉_to_上海.json",
+              "sha256": "afd68a84237515edb74ebc81f39ef0644eefd1328ad2ac2b7ad93a23d4e2d537",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1778",
+                "From": "武汉站",
+                "To": "上海虹桥站",
+                "BeginTime": "09:37"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "武汉:上海:train:7:G2386",
+            "mode": "train",
+            "service": "G2386",
+            "train_type": "高铁",
+            "from": "武汉站",
+            "to": "上海站",
+            "departure": "09:56",
+            "arrival": "15:39",
+            "source_duration_hours": 5.92,
+            "duration_minutes": 355,
+            "fare": {
+              "value": 446.81,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_武汉_to_上海.json",
+              "sha256": "afd68a84237515edb74ebc81f39ef0644eefd1328ad2ac2b7ad93a23d4e2d537",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G2386",
+                "From": "武汉站",
+                "To": "上海站",
+                "BeginTime": "09:56"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "武汉:上海:train:8:G3122",
+            "mode": "train",
+            "service": "G3122",
+            "train_type": "高铁",
+            "from": "武汉站",
+            "to": "上海站",
+            "departure": "10:12",
+            "arrival": "16:16",
+            "source_duration_hours": 6.38,
+            "duration_minutes": 383,
+            "fare": {
+              "value": 446.81,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_武汉_to_上海.json",
+              "sha256": "afd68a84237515edb74ebc81f39ef0644eefd1328ad2ac2b7ad93a23d4e2d537",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G3122",
+                "From": "武汉站",
+                "To": "上海站",
+                "BeginTime": "10:12"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "武汉:上海:train:9:G3119",
+            "mode": "train",
+            "service": "G3119",
+            "train_type": "高铁",
+            "from": "武汉站",
+            "to": "上海站",
+            "departure": "10:12",
+            "arrival": "16:16",
+            "source_duration_hours": 6.38,
+            "duration_minutes": 383,
+            "fare": {
+              "value": 446.81,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_武汉_to_上海.json",
+              "sha256": "afd68a84237515edb74ebc81f39ef0644eefd1328ad2ac2b7ad93a23d4e2d537",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G3119",
+                "From": "武汉站",
+                "To": "上海站",
+                "BeginTime": "10:12"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "武汉:上海:train:10:D3044",
+            "mode": "train",
+            "service": "D3044",
+            "train_type": "动车",
+            "from": "武汉站",
+            "to": "上海虹桥站",
+            "departure": "10:15",
+            "arrival": "16:00",
+            "source_duration_hours": 5.75,
+            "duration_minutes": 345,
+            "fare": {
+              "value": 412.44,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_武汉_to_上海.json",
+              "sha256": "afd68a84237515edb74ebc81f39ef0644eefd1328ad2ac2b7ad93a23d4e2d537",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D3044",
+                "From": "武汉站",
+                "To": "上海虹桥站",
+                "BeginTime": "10:15"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "武汉:上海:train:11:G1730",
+            "mode": "train",
+            "service": "G1730",
+            "train_type": "高铁",
+            "from": "武汉站",
+            "to": "上海虹桥站",
+            "departure": "10:48",
+            "arrival": "15:47",
+            "source_duration_hours": 5.13,
+            "duration_minutes": 308,
+            "fare": {
+              "value": 446.81,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_武汉_to_上海.json",
+              "sha256": "afd68a84237515edb74ebc81f39ef0644eefd1328ad2ac2b7ad93a23d4e2d537",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1730",
+                "From": "武汉站",
+                "To": "上海虹桥站",
+                "BeginTime": "10:48"
+              }
+            },
+            "extra_evidence": {}
+          }
+        ],
+        "dated_observations": [],
+        "conditional_records": [],
+        "other_references": [],
+        "errors": [],
+        "current_availability": "unknown"
+      }
+    ]
+  },
+  "unapplied_fact_filters": [],
+  "verification_scope": {
+    "kind": "snapshot_reference",
+    "current_inventory": "unknown",
+    "actual_room_type_and_occupancy_verified": false,
+    "room_type_policy": "booking_note"
+  },
+  "snapshot_id": "841554966e3ce987171a4d589e436c2c3d357818f9faed094135f67a1070f4fb"
+}

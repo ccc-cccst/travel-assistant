@@ -1,0 +1,196 @@
+{
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "origin_city",
+      "value": "上海",
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-2",
+      "field": "destination_city",
+      "value": "北京",
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-3",
+      "field": "days",
+      "value": 3,
+      "source": {
+        "type": "form",
+        "path": "days"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-4",
+      "field": "people",
+      "value": 1,
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-5",
+      "field": "start_date",
+      "value": "2026-11-22",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-6",
+      "field": "experience_theme",
+      "value": "名胜古迹",
+      "source": {
+        "type": "original_text",
+        "text": "希望看一些名胜古迹",
+        "start": 43,
+        "end": 52
+      },
+      "strength": "soft",
+      "treatment": "preference",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-7",
+      "field": "cuisine",
+      "value": "当地特色",
+      "source": {
+        "type": "original_text",
+        "text": "吃一些当地特色",
+        "start": 53,
+        "end": 60
+      },
+      "strength": "soft",
+      "treatment": "preference",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-8",
+      "field": "budget_attitude",
+      "value": "预算充分",
+      "source": {
+        "type": "original_text",
+        "text": "预算充分",
+        "start": 61,
+        "end": 65
+      },
+      "strength": "soft",
+      "treatment": "preference",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    }
+  ],
+  "issues": [],
+  "hard_pins": {},
+  "candidate_id": "fb743d83df4a10bd33ccdf10",
+  "hard_checks": [],
+  "goals": [
+    {
+      "requirement_id": "requirement-6",
+      "field": "experience_theme",
+      "operator": "include",
+      "value": "名胜古迹",
+      "source": {
+        "type": "original_text",
+        "text": "希望看一些名胜古迹",
+        "start": 43,
+        "end": 52
+      },
+      "status": "unmet",
+      "reason": null,
+      "matched_places": [],
+      "metric": null,
+      "direction": null,
+      "observed": null,
+      "primary": false,
+      "maximize_matches": false,
+      "resolved_tags": [],
+      "literal_terms": [
+        "名胜古迹"
+      ]
+    },
+    {
+      "requirement_id": "requirement-7",
+      "field": "cuisine",
+      "operator": "prefer",
+      "value": "当地特色",
+      "source": {
+        "type": "original_text",
+        "text": "吃一些当地特色",
+        "start": 53,
+        "end": 60
+      },
+      "status": "unmet",
+      "reason": null,
+      "matched_places": [],
+      "metric": null,
+      "direction": null,
+      "observed": null,
+      "primary": false,
+      "maximize_matches": false,
+      "resolved_tags": [],
+      "literal_terms": [
+        "当地特色"
+      ]
+    },
+    {
+      "requirement_id": "requirement-8",
+      "field": "budget_attitude",
+      "operator": "eq",
+      "value": "预算充分",
+      "source": {
+        "type": "original_text",
+        "text": "预算充分",
+        "start": 61,
+        "end": 65
+      },
+      "status": "insufficient_evidence",
+      "reason": "goal_not_measurable_from_snapshot",
+      "matched_places": [],
+      "metric": null,
+      "direction": null,
+      "observed": null,
+      "primary": false,
+      "maximize_matches": false
+    }
+  ]
+}

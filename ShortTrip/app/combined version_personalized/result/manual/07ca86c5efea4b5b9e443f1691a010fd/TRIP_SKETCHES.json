@@ -1,0 +1,550 @@
+{
+  "schema_version": "trip_sketch_v1",
+  "snapshot_id": "fbaf274b477326852f4a883c15210d0dafca84b2ca5bf0914e2d31a7b38c4c6d",
+  "request_id": "ab605cc6f46e49b99cbc4e7f84108657",
+  "request_revision": 1,
+  "state": "ready_for_trial",
+  "fixed_appointments": [],
+  "issues": [],
+  "sketches": [
+    {
+      "id": "f442417cbedd33ed4fe72d6b",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:wuhan:0",
+            "attraction:wuhan:10"
+          ],
+          "alternative_ids": [
+            "attraction:wuhan:11",
+            "attraction:wuhan:1"
+          ],
+          "restaurant_ids": [
+            "restaurant:wuhan:0",
+            "restaurant:wuhan:6"
+          ],
+          "lodging_ids": [
+            "accommodation:wuhan:8",
+            "accommodation:wuhan:1"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:wuhan:1",
+            "attraction:wuhan:11"
+          ],
+          "alternative_ids": [
+            "attraction:wuhan:5",
+            "attraction:wuhan:7"
+          ],
+          "restaurant_ids": [
+            "restaurant:wuhan:0",
+            "restaurant:wuhan:6"
+          ],
+          "lodging_ids": [
+            "accommodation:wuhan:1",
+            "accommodation:wuhan:6"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [
+            "attraction:wuhan:2",
+            "attraction:wuhan:8"
+          ],
+          "alternative_ids": [
+            "attraction:wuhan:3",
+            "attraction:wuhan:6"
+          ],
+          "restaurant_ids": [
+            "restaurant:wuhan:1",
+            "restaurant:wuhan:7"
+          ],
+          "lodging_ids": [
+            "accommodation:wuhan:8",
+            "accommodation:wuhan:11"
+          ]
+        },
+        {
+          "day": 4,
+          "core_ids": [
+            "attraction:wuhan:3"
+          ],
+          "alternative_ids": [
+            "attraction:wuhan:6",
+            "attraction:wuhan:4"
+          ],
+          "restaurant_ids": [
+            "restaurant:wuhan:1",
+            "restaurant:wuhan:7"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "named_goals_and_geographic_proximity",
+      "goal_evidence": []
+    },
+    {
+      "id": "f8f0a934427ed36e93014c91",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:wuhan:1",
+            "attraction:wuhan:11"
+          ],
+          "alternative_ids": [
+            "attraction:wuhan:10",
+            "attraction:wuhan:0"
+          ],
+          "restaurant_ids": [
+            "restaurant:wuhan:0",
+            "restaurant:wuhan:6"
+          ],
+          "lodging_ids": [
+            "accommodation:wuhan:1",
+            "accommodation:wuhan:6"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:wuhan:2",
+            "attraction:wuhan:8"
+          ],
+          "alternative_ids": [
+            "attraction:wuhan:3",
+            "attraction:wuhan:6"
+          ],
+          "restaurant_ids": [
+            "restaurant:wuhan:1",
+            "restaurant:wuhan:7"
+          ],
+          "lodging_ids": [
+            "accommodation:wuhan:8",
+            "accommodation:wuhan:11"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [
+            "attraction:wuhan:3",
+            "attraction:wuhan:6"
+          ],
+          "alternative_ids": [
+            "attraction:wuhan:4",
+            "attraction:wuhan:7"
+          ],
+          "restaurant_ids": [
+            "restaurant:wuhan:1",
+            "restaurant:wuhan:7"
+          ],
+          "lodging_ids": [
+            "accommodation:wuhan:11",
+            "accommodation:wuhan:9"
+          ]
+        },
+        {
+          "day": 4,
+          "core_ids": [
+            "attraction:wuhan:4"
+          ],
+          "alternative_ids": [
+            "attraction:wuhan:7",
+            "attraction:wuhan:5"
+          ],
+          "restaurant_ids": [
+            "restaurant:wuhan:7",
+            "restaurant:wuhan:4"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "named_goals_and_geographic_proximity",
+      "goal_evidence": []
+    },
+    {
+      "id": "a0e4f36a44f54e9e63772245",
+      "source": "model",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:wuhan:0",
+            "attraction:wuhan:11"
+          ],
+          "alternative_ids": [
+            "attraction:wuhan:10"
+          ],
+          "restaurant_ids": [
+            "restaurant:wuhan:8",
+            "restaurant:wuhan:10"
+          ],
+          "lodging_ids": [
+            "accommodation:wuhan:6",
+            "accommodation:wuhan:1"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:wuhan:2",
+            "attraction:wuhan:8"
+          ],
+          "alternative_ids": [
+            "attraction:wuhan:6"
+          ],
+          "restaurant_ids": [
+            "restaurant:wuhan:1",
+            "restaurant:wuhan:9"
+          ],
+          "lodging_ids": [
+            "accommodation:wuhan:8",
+            "accommodation:wuhan:4"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [
+            "attraction:wuhan:1",
+            "attraction:wuhan:4",
+            "attraction:wuhan:7"
+          ],
+          "alternative_ids": [
+            "attraction:wuhan:5"
+          ],
+          "restaurant_ids": [
+            "restaurant:wuhan:6",
+            "restaurant:wuhan:7"
+          ],
+          "lodging_ids": [
+            "accommodation:wuhan:1",
+            "accommodation:wuhan:4"
+          ]
+        },
+        {
+          "day": 4,
+          "core_ids": [
+            "attraction:wuhan:3"
+          ],
+          "alternative_ids": [
+            "attraction:wuhan:9"
+          ],
+          "restaurant_ids": [
+            "restaurant:wuhan:0",
+            "restaurant:wuhan:4"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "model_proposal",
+      "goal_evidence": []
+    },
+    {
+      "id": "1176bac434984d8fb640186c",
+      "source": "model",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:wuhan:1",
+            "attraction:wuhan:4"
+          ],
+          "alternative_ids": [
+            "attraction:wuhan:7"
+          ],
+          "restaurant_ids": [
+            "restaurant:wuhan:6",
+            "restaurant:wuhan:7"
+          ],
+          "lodging_ids": [
+            "accommodation:wuhan:1",
+            "accommodation:wuhan:4"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:wuhan:0",
+            "attraction:wuhan:10"
+          ],
+          "alternative_ids": [
+            "attraction:wuhan:11"
+          ],
+          "restaurant_ids": [
+            "restaurant:wuhan:8",
+            "restaurant:wuhan:10"
+          ],
+          "lodging_ids": [
+            "accommodation:wuhan:6",
+            "accommodation:wuhan:2"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [
+            "attraction:wuhan:2",
+            "attraction:wuhan:6"
+          ],
+          "alternative_ids": [
+            "attraction:wuhan:8"
+          ],
+          "restaurant_ids": [
+            "restaurant:wuhan:1",
+            "restaurant:wuhan:9"
+          ],
+          "lodging_ids": [
+            "accommodation:wuhan:8",
+            "accommodation:wuhan:9"
+          ]
+        },
+        {
+          "day": 4,
+          "core_ids": [
+            "attraction:wuhan:3"
+          ],
+          "alternative_ids": [
+            "attraction:wuhan:9"
+          ],
+          "restaurant_ids": [
+            "restaurant:wuhan:0",
+            "restaurant:wuhan:4"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "model_proposal",
+      "goal_evidence": []
+    }
+  ],
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 2.06338,
+    "usage": {
+      "prompt_tokens": 1544,
+      "completion_tokens": 586,
+      "total_tokens": 2130,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1416
+    },
+    "error": null,
+    "name": "deepseek-flash",
+    "draft": {
+      "layouts": [
+        [
+          {
+            "day": 1,
+            "core_ids": [
+              "attraction:wuhan:0",
+              "attraction:wuhan:11"
+            ],
+            "alternative_ids": [
+              "attraction:wuhan:10"
+            ],
+            "restaurant_ids": [
+              "restaurant:wuhan:8",
+              "restaurant:wuhan:10"
+            ],
+            "lodging_ids": [
+              "accommodation:wuhan:6",
+              "accommodation:wuhan:1"
+            ]
+          },
+          {
+            "day": 2,
+            "core_ids": [
+              "attraction:wuhan:2",
+              "attraction:wuhan:8"
+            ],
+            "alternative_ids": [
+              "attraction:wuhan:6"
+            ],
+            "restaurant_ids": [
+              "restaurant:wuhan:1",
+              "restaurant:wuhan:9"
+            ],
+            "lodging_ids": [
+              "accommodation:wuhan:8",
+              "accommodation:wuhan:4"
+            ]
+          },
+          {
+            "day": 3,
+            "core_ids": [
+              "attraction:wuhan:1",
+              "attraction:wuhan:4",
+              "attraction:wuhan:7"
+            ],
+            "alternative_ids": [
+              "attraction:wuhan:5"
+            ],
+            "restaurant_ids": [
+              "restaurant:wuhan:6",
+              "restaurant:wuhan:7"
+            ],
+            "lodging_ids": [
+              "accommodation:wuhan:1",
+              "accommodation:wuhan:4"
+            ]
+          },
+          {
+            "day": 4,
+            "core_ids": [
+              "attraction:wuhan:3"
+            ],
+            "alternative_ids": [
+              "attraction:wuhan:9"
+            ],
+            "restaurant_ids": [
+              "restaurant:wuhan:0",
+              "restaurant:wuhan:4"
+            ],
+            "lodging_ids": []
+          }
+        ],
+        [
+          {
+            "day": 1,
+            "core_ids": [
+              "attraction:wuhan:1",
+              "attraction:wuhan:4"
+            ],
+            "alternative_ids": [
+              "attraction:wuhan:7"
+            ],
+            "restaurant_ids": [
+              "restaurant:wuhan:6",
+              "restaurant:wuhan:7"
+            ],
+            "lodging_ids": [
+              "accommodation:wuhan:1",
+              "accommodation:wuhan:4"
+            ]
+          },
+          {
+            "day": 2,
+            "core_ids": [
+              "attraction:wuhan:0",
+              "attraction:wuhan:10"
+            ],
+            "alternative_ids": [
+              "attraction:wuhan:11"
+            ],
+            "restaurant_ids": [
+              "restaurant:wuhan:8",
+              "restaurant:wuhan:10"
+            ],
+            "lodging_ids": [
+              "accommodation:wuhan:6",
+              "accommodation:wuhan:2"
+            ]
+          },
+          {
+            "day": 3,
+            "core_ids": [
+              "attraction:wuhan:2",
+              "attraction:wuhan:6"
+            ],
+            "alternative_ids": [
+              "attraction:wuhan:8"
+            ],
+            "restaurant_ids": [
+              "restaurant:wuhan:1",
+              "restaurant:wuhan:9"
+            ],
+            "lodging_ids": [
+              "accommodation:wuhan:8",
+              "accommodation:wuhan:9"
+            ]
+          },
+          {
+            "day": 4,
+            "core_ids": [
+              "attraction:wuhan:3"
+            ],
+            "alternative_ids": [
+              "attraction:wuhan:9"
+            ],
+            "restaurant_ids": [
+              "restaurant:wuhan:0",
+              "restaurant:wuhan:4"
+            ],
+            "lodging_ids": []
+          }
+        ]
+      ]
+    },
+    "rejected": []
+  },
+  "regional_alternative": {
+    "id": "f95ff65fb8de932f128befa9",
+    "source": "nearby_regions",
+    "days": [
+      {
+        "day": 1,
+        "core_ids": [
+          "attraction:wuhan:1"
+        ],
+        "alternative_ids": [
+          "attraction:wuhan:11",
+          "attraction:wuhan:0"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:wuhan:1",
+          "accommodation:wuhan:6"
+        ]
+      },
+      {
+        "day": 2,
+        "core_ids": [
+          "attraction:wuhan:11",
+          "attraction:wuhan:0"
+        ],
+        "alternative_ids": [
+          "attraction:wuhan:10",
+          "attraction:wuhan:5"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:wuhan:1",
+          "accommodation:wuhan:6"
+        ]
+      },
+      {
+        "day": 3,
+        "core_ids": [
+          "attraction:wuhan:5",
+          "attraction:wuhan:7"
+        ],
+        "alternative_ids": [
+          "attraction:wuhan:4",
+          "attraction:wuhan:10"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:wuhan:1",
+          "accommodation:wuhan:6"
+        ]
+      },
+      {
+        "day": 4,
+        "core_ids": [
+          "attraction:wuhan:10"
+        ],
+        "alternative_ids": [
+          "attraction:wuhan:8",
+          "attraction:wuhan:4"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": []
+      }
+    ],
+    "basis": "daily_visit_clusters_and_shared_lodging",
+    "goal_evidence": []
+  }
+}

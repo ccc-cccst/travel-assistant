@@ -1,0 +1,179 @@
+{
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "origin_city",
+      "value": "南京",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置南京",
+        "start": 1,
+        "end": 7
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-2",
+      "field": "destination_city",
+      "value": "苏州",
+      "source": {
+        "type": "original_text",
+        "text": "目标位置苏州",
+        "start": 8,
+        "end": 14
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-3",
+      "field": "people",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "旅行人数2",
+        "start": 15,
+        "end": 20
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-4",
+      "field": "days",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "旅行天数2",
+        "start": 21,
+        "end": 26
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-5",
+      "field": "attraction",
+      "value": "苏州古运河游船",
+      "source": {
+        "type": "original_text",
+        "text": "想乘坐苏州古运河游船",
+        "start": 44,
+        "end": 54
+      },
+      "strength": "soft",
+      "treatment": "preference",
+      "target": null,
+      "primary": false,
+      "grounding": [
+        {
+          "status": "ambiguous",
+          "places": [
+            "苏州古运河游船(山塘街白居易码头)",
+            "苏州古运河游船(新市桥码头)",
+            "苏州古运河游船（盘门码头）",
+            "苏州古运河游船(相门码头)",
+            "苏州古运河游船(齐门码头)",
+            "苏州古运河游船（胥门码头）",
+            "苏州古运河游船（十全河码头）"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "requirement-6",
+      "field": "experience_theme",
+      "value": "水乡风情",
+      "source": {
+        "type": "original_text",
+        "text": "感受水乡风情",
+        "start": 55,
+        "end": 61
+      },
+      "strength": "soft",
+      "treatment": "preference",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    }
+  ],
+  "issues": [],
+  "hard_pins": {},
+  "candidate_id": "67f154171e18c7deee019238",
+  "hard_checks": [],
+  "goals": [
+    {
+      "requirement_id": "requirement-5",
+      "field": "attraction",
+      "operator": "prefer",
+      "value": "苏州古运河游船",
+      "source": {
+        "type": "original_text",
+        "text": "想乘坐苏州古运河游船",
+        "start": 44,
+        "end": 54
+      },
+      "status": "insufficient_evidence",
+      "reason": "ambiguous_reference",
+      "matched_places": [
+        {
+          "day": 1,
+          "name": "苏州古运河游船(山塘街白居易码头)",
+          "id": "attraction:suzhou:16",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/suzhou/attractions.csv",
+            "sha256": "6c81cf710b02f1f81ab8e38b5b61edafa0c5ff11863eb92f469c7eec838c0166",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 16,
+            "poi_file_sha256": "6fd44bbfd36f441a2860f6ec5eab4783c0ee3127e31965f19b7e5d00e5a395db"
+          },
+          "tags": [
+            "人文景观"
+          ]
+        }
+      ],
+      "metric": null,
+      "direction": null,
+      "observed": null,
+      "primary": false,
+      "maximize_matches": false
+    },
+    {
+      "requirement_id": "requirement-6",
+      "field": "experience_theme",
+      "operator": "eq",
+      "value": "水乡风情",
+      "source": {
+        "type": "original_text",
+        "text": "感受水乡风情",
+        "start": 55,
+        "end": 61
+      },
+      "status": "unmet",
+      "reason": null,
+      "matched_places": [],
+      "metric": null,
+      "direction": null,
+      "observed": null,
+      "primary": false,
+      "maximize_matches": false,
+      "resolved_tags": [],
+      "literal_terms": [
+        "水乡风情"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "当前位置重庆。我计划去深圳玩两天，选择飞机出行。请给我一个旅行规划。",
+  "form": {
+    "start_city": "重庆",
+    "target_city": "深圳",
+    "days": 2,
+    "people_number": 1,
+    "start_date": "2026-11-22"
+  },
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "重庆",
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "当前位置重庆",
+          "start": 0,
+          "end": 6
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "深圳",
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "去深圳",
+          "start": 10,
+          "end": 13
+        },
+        {
+          "type": "original_text",
+          "text": "去深圳玩",
+          "start": 10,
+          "end": 14
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "form",
+        "path": "days"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "玩两天",
+          "start": 13,
+          "end": 16
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 1,
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我计划",
+          "start": 7,
+          "end": 10
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "start_date",
+      "label": "出发日期",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "2026-11-22",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [
+    {
+      "code": "unverified_requirement",
+      "field": "start_date",
+      "message": "请检查出发日期的来源或值。",
+      "blocking": true,
+      "id": "q1"
+    },
+    {
+      "code": "conflicting_values",
+      "field": "intercity_mode",
+      "message": "请确认城际交通方式采用哪一项。",
+      "blocking": true,
+      "choices": [
+        {
+          "field": "intercity_mode",
+          "label": "城际交通方式",
+          "operator": "select",
+          "unit": null,
+          "scope": "intercity_trip",
+          "strength": "hard",
+          "value": "飞机",
+          "source": {
+            "type": "original_text",
+            "text": "选择飞机出行",
+            "start": 17,
+            "end": 23
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        },
+        {
+          "field": "intercity_mode",
+          "label": "城际交通方式",
+          "operator": "select",
+          "unit": "mode",
+          "scope": "intercity_trip",
+          "strength": "hard",
+          "value": "飞机",
+          "source": {
+            "type": "original_text",
+            "text": "选择飞机出行",
+            "start": 17,
+            "end": 23
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        }
+      ],
+      "id": "q2"
+    }
+  ],
+  "state": "needs_confirmation",
+  "ready": false,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 7.79585,
+    "usage": {
+      "completion_tokens": 276,
+      "prompt_tokens": 1323,
+      "total_tokens": 1599
+    },
+    "error": null,
+    "name": "qwen3.5-4b-q8"
+  },
+  "model_provider": "qwen",
+  "request_id": "dd5d7bcb161348a58a7d437f01d5dea9"
+}

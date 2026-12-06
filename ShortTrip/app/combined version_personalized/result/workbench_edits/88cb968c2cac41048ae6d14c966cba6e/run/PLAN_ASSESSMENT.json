@@ -1,0 +1,333 @@
+{
+  "schema_version": "plan_assessment_v1",
+  "snapshot_id": "fd8ba6b200c5f2882c9738375570b25c0431ea3b9f8933229b4530d057e6205e",
+  "state": "no_verified_candidate",
+  "candidate_count": 1,
+  "verified_count": 0,
+  "candidates": [
+    {
+      "id": "1eb0f81c3d91fceca24b3710",
+      "source": "workbench_edit",
+      "validation_report": {
+        "passed": false,
+        "issues": [
+          {
+            "code": "meal_window",
+            "message": "午晚餐须在餐窗内保留一小时"
+          }
+        ],
+        "total_cost": 3856.14,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "G7001",
+              "records": [
+                {
+                  "id": "南京:上海:train:40:G7001",
+                  "mode": "train",
+                  "service": "G7001",
+                  "train_type": "高铁",
+                  "from": "南京站",
+                  "to": "上海站",
+                  "departure": "07:00",
+                  "arrival": "08:39",
+                  "source_duration_hours": 1.65,
+                  "duration_minutes": 99,
+                  "fare": {
+                    "value": 175.28,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_上海.json",
+                    "sha256": "7e49a3755e3f4b76542583737e2339d4c877c3d1ef2790894ff2906ab09f2bf1",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "G7001",
+                      "From": "南京站",
+                      "To": "上海站",
+                      "BeginTime": "07:00"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "G7114",
+              "records": [
+                {
+                  "id": "上海:南京:train:300:G7114",
+                  "mode": "train",
+                  "service": "G7114",
+                  "train_type": "高铁",
+                  "from": "上海虹桥站",
+                  "to": "南京南站",
+                  "departure": "17:57",
+                  "arrival": "20:14",
+                  "source_duration_hours": 2.2800000000000002,
+                  "duration_minutes": 137,
+                  "fare": {
+                    "value": 175.28,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_南京.json",
+                    "sha256": "8faab5437587973646c6d8499b37431326ba9b1f519651e3387cded3113dd8fe",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "G7114",
+                      "From": "上海虹桥站",
+                      "To": "南京南站",
+                      "BeginTime": "17:57"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:shanghai:3",
+              "name": "美豪丽致酒店(上海徐家汇衡山路店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+                "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 3,
+                "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+              },
+              "features": {
+                "values": [
+                  "管家服务"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "管家服务"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            },
+            {
+              "day": 2,
+              "id": "accommodation:shanghai:3",
+              "name": "美豪丽致酒店(上海徐家汇衡山路店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+                "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 3,
+                "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+              },
+              "features": {
+                "values": [
+                  "管家服务"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "管家服务"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            },
+            {
+              "day": 3,
+              "id": "accommodation:shanghai:3",
+              "name": "美豪丽致酒店(上海徐家汇衡山路店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+                "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 3,
+                "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+              },
+              "features": {
+                "values": [
+                  "管家服务"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "管家服务"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:shanghai:22",
+            "attraction:shanghai:23",
+            "attraction:shanghai:39",
+            "attraction:shanghai:41",
+            "attraction:shanghai:44",
+            "attraction:shanghai:45",
+            "attraction:shanghai:47",
+            "attraction:shanghai:9"
+          ]
+        },
+        "hard_requirements": [
+          {
+            "requirement_id": "requirement-4",
+            "field": "budget",
+            "label": "整团参考总费用",
+            "status": "passed",
+            "reason": null,
+            "expected": 8000,
+            "observed": {
+              "cny_per_group": 3856.14,
+              "limit": 8000
+            },
+            "unit": "CNY/group",
+            "scope": "total_trip",
+            "source": {
+              "type": "original_text",
+              "text": "总预算不超过8000元",
+              "start": 22,
+              "end": 33
+            }
+          },
+          {
+            "requirement_id": "requirement-7",
+            "field": "intercity_mode",
+            "label": "往返班次类型",
+            "status": "passed",
+            "reason": null,
+            "expected": "高铁",
+            "observed": {
+              "outbound": [
+                {
+                  "id": "南京:上海:train:40:G7001",
+                  "mode": "train",
+                  "service": "G7001",
+                  "train_type": "高铁",
+                  "from": "南京站",
+                  "to": "上海站",
+                  "departure": "07:00",
+                  "arrival": "08:39",
+                  "source_duration_hours": 1.65,
+                  "duration_minutes": 99,
+                  "fare": {
+                    "value": 175.28,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_上海.json",
+                    "sha256": "7e49a3755e3f4b76542583737e2339d4c877c3d1ef2790894ff2906ab09f2bf1",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "G7001",
+                      "From": "南京站",
+                      "To": "上海站",
+                      "BeginTime": "07:00"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ],
+              "return": [
+                {
+                  "id": "上海:南京:train:300:G7114",
+                  "mode": "train",
+                  "service": "G7114",
+                  "train_type": "高铁",
+                  "from": "上海虹桥站",
+                  "to": "南京南站",
+                  "departure": "17:57",
+                  "arrival": "20:14",
+                  "source_duration_hours": 2.2800000000000002,
+                  "duration_minutes": 137,
+                  "fare": {
+                    "value": 175.28,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_南京.json",
+                    "sha256": "8faab5437587973646c6d8499b37431326ba9b1f519651e3387cded3113dd8fe",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "G7114",
+                      "From": "上海虹桥站",
+                      "To": "南京南站",
+                      "BeginTime": "17:57"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            },
+            "unit": null,
+            "scope": "round_trip",
+            "source": {
+              "type": "original_text",
+              "text": "从南京坐高铁往返上海",
+              "start": 5,
+              "end": 15
+            }
+          },
+          {
+            "requirement_id": "requirement-10",
+            "field": "appointment",
+            "label": "固定地点、日期和时段",
+            "status": "passed",
+            "reason": null,
+            "expected": {
+              "name": "上海博物馆",
+              "start_time": "15:00",
+              "duration_minutes": 60,
+              "day": 2
+            },
+            "observed": [
+              {
+                "day": 2,
+                "place": "上海博物馆",
+                "start_time": "15:00",
+                "end_time": "16:00"
+              }
+            ],
+            "unit": null,
+            "scope": "total_trip",
+            "source": {
+              "type": "original_text",
+              "text": "第二天15:00到16:00预约参观上海博物馆，这个时段必须保留",
+              "start": 54,
+              "end": 86
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "selection": {
+    "recommended_id": null,
+    "alternatives": [],
+    "frontier_ids": [],
+    "reason": "no_verified_candidates"
+  },
+  "preparation_seconds": 0.001354199999695993,
+  "assessment_seconds": 0.03975750000063272,
+  "model_calls": 0
+}

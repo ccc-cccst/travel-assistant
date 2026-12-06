@@ -1,0 +1,293 @@
+{
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "origin_city",
+      "value": "武汉",
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-2",
+      "field": "destination_city",
+      "value": "重庆",
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-3",
+      "field": "days",
+      "value": 4,
+      "source": {
+        "type": "form",
+        "path": "days"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-4",
+      "field": "people",
+      "value": 3,
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-5",
+      "field": "start_date",
+      "value": "2026-11-22",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-6",
+      "field": "budget",
+      "value": 8500,
+      "source": {
+        "type": "original_text",
+        "text": "预算8500人民币",
+        "start": 19,
+        "end": 28
+      },
+      "strength": "hard",
+      "treatment": "required",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-7",
+      "field": "room_count",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "住两间房",
+        "start": 29,
+        "end": 33
+      },
+      "strength": "hard",
+      "treatment": "required",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-8",
+      "field": "intercity_mode",
+      "value": "火车",
+      "source": {
+        "type": "original_text",
+        "text": "坐火车去",
+        "start": 34,
+        "end": 38
+      },
+      "strength": "hard",
+      "treatment": "required",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-9",
+      "field": "attraction",
+      "value": "重庆欢乐谷",
+      "source": {
+        "type": "original_text",
+        "text": "想去重庆欢乐谷",
+        "start": 39,
+        "end": 46
+      },
+      "strength": "soft",
+      "treatment": "preference",
+      "target": null,
+      "primary": false,
+      "grounding": [
+        {
+          "status": "found",
+          "places": [
+            "重庆欢乐谷"
+          ]
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "hard_pins": {},
+  "candidate_id": "af1bffba79abcf8068c99b6a",
+  "hard_checks": [
+    {
+      "requirement_id": "requirement-6",
+      "field": "budget",
+      "label": "整团参考总费用",
+      "status": "passed",
+      "reason": null,
+      "expected": 8500,
+      "observed": {
+        "cny_per_group": 6132.68,
+        "limit": 8500
+      },
+      "unit": "CNY/group",
+      "scope": "total_trip",
+      "source": {
+        "type": "original_text",
+        "text": "预算8500人民币",
+        "start": 19,
+        "end": 28
+      }
+    },
+    {
+      "requirement_id": "requirement-7",
+      "field": "room_count",
+      "label": "每晚房间数",
+      "status": "passed",
+      "reason": null,
+      "expected": 2,
+      "observed": [
+        {
+          "day": 1,
+          "value": 2
+        },
+        {
+          "day": 2,
+          "value": 2
+        },
+        {
+          "day": 3,
+          "value": 2
+        }
+      ],
+      "unit": "room",
+      "scope": "lodging",
+      "source": {
+        "type": "original_text",
+        "text": "住两间房",
+        "start": 29,
+        "end": 33
+      }
+    },
+    {
+      "requirement_id": "requirement-8",
+      "field": "intercity_mode",
+      "label": "往返班次类型",
+      "status": "passed",
+      "reason": null,
+      "expected": "火车",
+      "observed": {
+        "outbound": [
+          {
+            "id": "武汉:重庆:train:2:D618",
+            "mode": "train",
+            "service": "D618",
+            "train_type": "动车",
+            "from": "武汉站",
+            "to": "重庆北站",
+            "departure": "08:54",
+            "arrival": "16:27",
+            "source_duration_hours": 7.55,
+            "duration_minutes": 453,
+            "fare": {
+              "value": 452.8,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_武汉_to_重庆.json",
+              "sha256": "41fa9e0fd879235de3d94bab3dcab4ac229e380760a42948905c43f48abac8ca",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D618",
+                "From": "武汉站",
+                "To": "重庆北站",
+                "BeginTime": "08:54"
+              }
+            },
+            "extra_evidence": {}
+          }
+        ]
+      },
+      "unit": null,
+      "scope": "outbound",
+      "source": {
+        "type": "original_text",
+        "text": "坐火车去",
+        "start": 34,
+        "end": 38
+      }
+    }
+  ],
+  "goals": [
+    {
+      "requirement_id": "requirement-9",
+      "field": "attraction",
+      "operator": "prefer",
+      "value": "重庆欢乐谷",
+      "source": {
+        "type": "original_text",
+        "text": "想去重庆欢乐谷",
+        "start": 39,
+        "end": 46
+      },
+      "status": "matched",
+      "reason": null,
+      "matched_places": [
+        {
+          "day": 1,
+          "name": "重庆欢乐谷",
+          "id": "attraction:chongqing:12",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/chongqing/attractions.csv",
+            "sha256": "5bc0488eb1236b4ece49326c75be964d22df0f749b1d58612bbf76610845455c",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 12,
+            "poi_file_sha256": "a2d3b4aec4d05d45406c571a32a4d03e8d99d7f227977a5e97b16afd6b922362"
+          },
+          "tags": [
+            "游乐园/体育娱乐"
+          ],
+          "start_time": "18:15",
+          "end_time": "20:45"
+        }
+      ],
+      "metric": null,
+      "direction": null,
+      "observed": null,
+      "primary": false,
+      "maximize_matches": false
+    }
+  ]
+}

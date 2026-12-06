@@ -1,0 +1,42 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "90ca5d5c817846859ce474a0b3e13708",
+  "incident_file": "result/incidents/90ca5d5c817846859ce474a0b3e13708.json",
+  "occurred_at": "2026-11-20T04:04:06.065132+00:00",
+  "error_code": "TRIP-SEARCH-001",
+  "reason_code": "search_timeout",
+  "stage": "search",
+  "category": "search_limit",
+  "message": "规划时间已用尽，尚未找到通过核验的行程。可以重试或调整要求。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "stop_reason": "matched_wall_budget",
+    "worker_exit": 0,
+    "internal_candidates": 0,
+    "independent_legal_candidates": 0,
+    "evidence": {
+      "worker_error": null,
+      "worker_exit": 0,
+      "candidate_count": 0
+    }
+  },
+  "request": {
+    "id": "e20241028161015707983",
+    "trip": {
+      "origin_city": "上海",
+      "destination_city": "苏州",
+      "days": 2,
+      "people": 3,
+      "start_date": null
+    },
+    "money_budget": 2300.0
+  },
+  "lesson_ids": [
+    "L001",
+    "L007"
+  ],
+  "signature": "353a3852ae83b83f81ad",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P006_existing_prompts\\medium_034__baseline",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

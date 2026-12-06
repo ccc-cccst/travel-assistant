@@ -1,0 +1,1280 @@
+{
+  "recommended_id": "fb743d83df4a10bd33ccdf10",
+  "alternatives": [
+    {
+      "id": "cf3413e3a7cd84cb97e59667",
+      "delta_from_recommended": {
+        "total_cost_cny": 1412.69,
+        "city_transit_minutes": 160,
+        "access_walk_minutes": -34,
+        "visit_minutes": 210
+      },
+      "improvements": [
+        "access_walk_minutes",
+        "visit_minutes"
+      ],
+      "matched_named_goal_delta": 0
+    },
+    {
+      "id": "c2b85c8d5ef31d752cf6547f",
+      "delta_from_recommended": {
+        "total_cost_cny": -206.87,
+        "city_transit_minutes": 114,
+        "access_walk_minutes": 97,
+        "visit_minutes": -90
+      },
+      "improvements": [
+        "total_cost_cny"
+      ],
+      "matched_named_goal_delta": 0
+    }
+  ],
+  "candidates": [
+    {
+      "id": "fb743d83df4a10bd33ccdf10",
+      "source": "nearby_regions",
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "name": "上海虹桥国际机场 → 北京首都国际机场",
+              "kind": "airplane",
+              "service": "FL002",
+              "time": "07:27–08:46",
+              "incoming_minutes": 0,
+              "incoming_modes": [],
+              "group_cost_cny": 489.43
+            },
+            {
+              "name": "中国国家博物馆",
+              "kind": "attraction",
+              "incoming_minutes": 67,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 180,
+              "tags": [
+                "博物馆/纪念馆"
+              ],
+              "location": {
+                "lat": 39.911449,
+                "lon": 116.408018,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                3.0,
+                3.5
+              ],
+              "opening_windows": [
+                [
+                  540,
+                  1020
+                ]
+              ]
+            },
+            {
+              "name": "河沿春饼(王府井店)",
+              "kind": "lunch",
+              "incoming_minutes": 5,
+              "incoming_modes": [
+                "walk"
+              ],
+              "group_cost_cny": 58.0,
+              "stay_minutes": 60,
+              "tags": [
+                "小吃"
+              ],
+              "location": {
+                "lat": 39.9155741,
+                "lon": 116.4083039,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "炒合菜",
+                "老汤酱肘花",
+                "三色春饼"
+              ],
+              "opening_windows": [
+                [
+                  600,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "河沿肉饼Beijing Pie(锡拉胡同店)",
+              "kind": "dinner",
+              "incoming_minutes": 0,
+              "incoming_modes": [
+                "walk"
+              ],
+              "group_cost_cny": 64.0,
+              "stay_minutes": 60,
+              "tags": [
+                "北京菜"
+              ],
+              "location": {
+                "lat": 39.9162222,
+                "lon": 116.4085607,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "宫保鸡腿丁",
+                "牛肉饼",
+                "北京烤鸭肉饼"
+              ],
+              "opening_windows": [
+                [
+                  600,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "北京南京大饭店",
+              "kind": "accommodation",
+              "rooms": 1,
+              "estimated_rooms": true,
+              "incoming_minutes": 2,
+              "incoming_modes": [
+                "walk"
+              ],
+              "group_cost_cny": 495.0,
+              "tags": [
+                "多功能厅"
+              ],
+              "location": {
+                "lat": 39.914538,
+                "lon": 116.408566,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 180,
+          "transit_minutes": 74,
+          "group_cost_cny": 1112.43
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "name": "故宫博物院",
+              "kind": "attraction",
+              "incoming_minutes": 1,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 60,
+              "tags": [
+                "历史古迹"
+              ],
+              "location": {
+                "lat": 39.924091,
+                "lon": 116.403414,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                0.5,
+                1.0
+              ],
+              "opening_windows": [
+                [
+                  510,
+                  1020
+                ]
+              ]
+            },
+            {
+              "name": "增盛魁小吃店",
+              "kind": "lunch",
+              "incoming_minutes": 1,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 16.0,
+              "stay_minutes": 60,
+              "tags": [
+                "小吃"
+              ],
+              "location": {
+                "lat": 39.9276647,
+                "lon": 116.4110306,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "糖油饼",
+                "豆腐脑",
+                "羊肉烩面"
+              ],
+              "opening_windows": [
+                [
+                  360,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "恭王府",
+              "kind": "attraction",
+              "incoming_minutes": 3,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 40.0,
+              "stay_minutes": 60,
+              "tags": [
+                "历史古迹"
+              ],
+              "location": {
+                "lat": 39.943381,
+                "lon": 116.392599,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                1.0,
+                2.0
+              ],
+              "opening_windows": [
+                [
+                  510,
+                  1020
+                ]
+              ]
+            },
+            {
+              "name": "姚记炒肝店(鼓楼店)",
+              "kind": "dinner",
+              "incoming_minutes": 5,
+              "incoming_modes": [
+                "walk"
+              ],
+              "group_cost_cny": 33.0,
+              "stay_minutes": 60,
+              "tags": [
+                "小吃"
+              ],
+              "location": {
+                "lat": 39.9408837,
+                "lon": 116.3967527,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "炒肝",
+                "卤煮火烧",
+                "麻豆腐"
+              ],
+              "opening_windows": [
+                [
+                  360,
+                  1350
+                ]
+              ]
+            },
+            {
+              "name": "北京南京大饭店",
+              "kind": "accommodation",
+              "rooms": 1,
+              "estimated_rooms": true,
+              "incoming_minutes": 11,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 495.0,
+              "tags": [
+                "多功能厅"
+              ],
+              "location": {
+                "lat": 39.914538,
+                "lon": 116.408566,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 120,
+          "transit_minutes": 21,
+          "group_cost_cny": 620.93
+        },
+        {
+          "day": 3,
+          "activities": [
+            {
+              "name": "天坛",
+              "kind": "attraction",
+              "incoming_minutes": 4,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 34.0,
+              "stay_minutes": 150,
+              "tags": [
+                "历史古迹"
+              ],
+              "location": {
+                "lat": 39.889918,
+                "lon": 116.419289,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                2.5,
+                4.0
+              ],
+              "opening_windows": [
+                [
+                  360,
+                  1320
+                ]
+              ]
+            },
+            {
+              "name": "尹三豆汁(天坛店)",
+              "kind": "lunch",
+              "incoming_minutes": 0,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 17.0,
+              "stay_minutes": 60,
+              "tags": [
+                "小吃"
+              ],
+              "location": {
+                "lat": 39.8904993,
+                "lon": 116.4128003,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "豆汁",
+                "烧饼",
+                "焦圈"
+              ],
+              "opening_windows": [
+                [
+                  330,
+                  750
+                ]
+              ]
+            },
+            {
+              "name": "北京首都国际机场 → 上海浦东国际机场",
+              "kind": "airplane",
+              "service": "FL087",
+              "time": "19:43–21:02",
+              "incoming_minutes": 71,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 521.85
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 150,
+          "transit_minutes": 75,
+          "group_cost_cny": 605.64
+        }
+      ],
+      "city": "北京",
+      "guide_version": 1,
+      "metrics": {
+        "total_cost_cny": 2339.0,
+        "city_transit_minutes": 170,
+        "access_walk_minutes": 48,
+        "visit_minutes": 450,
+        "cost_breakdown_cny": {
+          "intercity": 1011.28,
+          "admission": 74.0,
+          "meals": 188.0,
+          "lodging": 990.0,
+          "city_transit": 75.72
+        },
+        "longest_transfer_minutes": 71
+      },
+      "goals": [
+        {
+          "field": "experience_theme",
+          "operator": "include",
+          "value": "名胜古迹",
+          "status": "unmet",
+          "reason": null,
+          "primary": false,
+          "preferred_start": null,
+          "full_visit_days": null,
+          "matched_count": null
+        },
+        {
+          "field": "cuisine",
+          "operator": "prefer",
+          "value": "当地特色",
+          "status": "unmet",
+          "reason": null,
+          "primary": false,
+          "preferred_start": null,
+          "full_visit_days": null,
+          "matched_count": null
+        },
+        {
+          "field": "budget_attitude",
+          "operator": "eq",
+          "value": "预算充分",
+          "status": "insufficient_evidence",
+          "reason": "goal_not_measurable_from_snapshot",
+          "primary": false,
+          "preferred_start": null,
+          "full_visit_days": null,
+          "matched_count": null
+        }
+      ],
+      "delivery_status": "complete",
+      "room_notes": [],
+      "pending": [
+        "current_ticket_and_room_availability",
+        "date_specific_prices_and_opening",
+        "inside_attraction_walking",
+        "actual_room_type_and_occupancy"
+      ],
+      "budget_checks": []
+    },
+    {
+      "id": "cf3413e3a7cd84cb97e59667",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "name": "上海虹桥国际机场 → 北京首都国际机场",
+              "kind": "airplane",
+              "service": "FL002",
+              "time": "07:27–08:46",
+              "incoming_minutes": 0,
+              "incoming_modes": [],
+              "group_cost_cny": 489.43
+            },
+            {
+              "name": "天坛",
+              "kind": "attraction",
+              "incoming_minutes": 68,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 34.0,
+              "stay_minutes": 150,
+              "tags": [
+                "历史古迹"
+              ],
+              "location": {
+                "lat": 39.889918,
+                "lon": 116.419289,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                2.5,
+                4.0
+              ],
+              "opening_windows": [
+                [
+                  360,
+                  1320
+                ]
+              ]
+            },
+            {
+              "name": "北平盛世烤鸭店(劲松店)",
+              "kind": "lunch",
+              "incoming_minutes": 5,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 105.0,
+              "stay_minutes": 60,
+              "tags": [
+                "北京菜"
+              ],
+              "location": {
+                "lat": 39.886167,
+                "lon": 116.464274,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [],
+              "opening_windows": [
+                [
+                  630,
+                  1320
+                ]
+              ]
+            },
+            {
+              "name": "北京环球度假区",
+              "kind": "attraction",
+              "incoming_minutes": 28,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 503.0,
+              "stay_minutes": 120,
+              "tags": [
+                "游乐园/体育娱乐"
+              ],
+              "location": {
+                "lat": 39.86099,
+                "lon": 116.68782,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                2.0,
+                3.0
+              ],
+              "opening_windows": [
+                [
+                  540,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "小吊梨汤(团结湖店)",
+              "kind": "dinner",
+              "incoming_minutes": 30,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 91.0,
+              "stay_minutes": 60,
+              "tags": [
+                "北京菜"
+              ],
+              "location": {
+                "lat": 39.929204,
+                "lon": 116.464044,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [],
+              "opening_windows": [
+                [
+                  660,
+                  1290
+                ]
+              ]
+            },
+            {
+              "name": "喆啡酒店(北京工体三里屯太古里店)",
+              "kind": "accommodation",
+              "rooms": 1,
+              "estimated_rooms": true,
+              "incoming_minutes": 1,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 445.0,
+              "tags": [
+                "家庭房"
+              ],
+              "location": {
+                "lat": 39.932412,
+                "lon": 116.452848,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 270,
+          "transit_minutes": 132,
+          "group_cost_cny": 1871.68
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "name": "故宫博物院",
+              "kind": "attraction",
+              "incoming_minutes": 6,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 60,
+              "tags": [
+                "历史古迹"
+              ],
+              "location": {
+                "lat": 39.924091,
+                "lon": 116.403414,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                0.5,
+                1.0
+              ],
+              "opening_windows": [
+                [
+                  510,
+                  1020
+                ]
+              ]
+            },
+            {
+              "name": "河沿肉饼Beijing Pie(锡拉胡同店)",
+              "kind": "lunch",
+              "incoming_minutes": 1,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 64.0,
+              "stay_minutes": 60,
+              "tags": [
+                "北京菜"
+              ],
+              "location": {
+                "lat": 39.9162222,
+                "lon": 116.4085607,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "宫保鸡腿丁",
+                "牛肉饼",
+                "北京烤鸭肉饼"
+              ],
+              "opening_windows": [
+                [
+                  600,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "中国国家博物馆",
+              "kind": "attraction",
+              "incoming_minutes": 0,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 180,
+              "tags": [
+                "博物馆/纪念馆"
+              ],
+              "location": {
+                "lat": 39.911449,
+                "lon": 116.408018,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                3.0,
+                3.5
+              ],
+              "opening_windows": [
+                [
+                  540,
+                  1020
+                ]
+              ]
+            },
+            {
+              "name": "南京大牌档(王府井银泰in88店)",
+              "kind": "dinner",
+              "incoming_minutes": 0,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 74.0,
+              "stay_minutes": 60,
+              "tags": [
+                "江浙菜"
+              ],
+              "location": {
+                "lat": 39.9161907,
+                "lon": 116.4115732,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [],
+              "opening_windows": [
+                [
+                  660,
+                  1290
+                ]
+              ]
+            },
+            {
+              "name": "喆啡酒店(北京工体三里屯太古里店)",
+              "kind": "accommodation",
+              "rooms": 1,
+              "estimated_rooms": true,
+              "incoming_minutes": 5,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 445.0,
+              "tags": [
+                "家庭房"
+              ],
+              "location": {
+                "lat": 39.932412,
+                "lon": 116.452848,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 240,
+          "transit_minutes": 12,
+          "group_cost_cny": 654.41
+        },
+        {
+          "day": 3,
+          "activities": [
+            {
+              "name": "八达岭长城",
+              "kind": "attraction",
+              "incoming_minutes": 90,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 40.0,
+              "stay_minutes": 60,
+              "tags": [
+                "历史古迹"
+              ],
+              "location": {
+                "lat": 40.362639,
+                "lon": 116.024067,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                1.0,
+                2.5
+              ],
+              "opening_windows": [
+                [
+                  390,
+                  990
+                ]
+              ]
+            },
+            {
+              "name": "洪武·北平人家·烤鸭·新京菜(西关环岛店)",
+              "kind": "lunch",
+              "incoming_minutes": 34,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 87.0,
+              "stay_minutes": 60,
+              "tags": [
+                "北京菜"
+              ],
+              "location": {
+                "lat": 40.2241573,
+                "lon": 116.2220122,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "老北京卤煮",
+                "招牌酥皮虾",
+                "爆肚"
+              ],
+              "opening_windows": [
+                [
+                  630,
+                  1290
+                ]
+              ]
+            },
+            {
+              "name": "明十三陵",
+              "kind": "attraction",
+              "incoming_minutes": 6,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 30.0,
+              "stay_minutes": 90,
+              "tags": [
+                "历史古迹"
+              ],
+              "location": {
+                "lat": 40.263544,
+                "lon": 116.231846,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                1.5,
+                3.0
+              ],
+              "opening_windows": [
+                [
+                  510,
+                  1080
+                ]
+              ]
+            },
+            {
+              "name": "北京首都国际机场 → 上海浦东国际机场",
+              "kind": "airplane",
+              "service": "FL087",
+              "time": "19:43–21:02",
+              "incoming_minutes": 56,
+              "incoming_modes": [
+                "taxi"
+              ],
+              "group_cost_cny": 521.85
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 150,
+          "transit_minutes": 186,
+          "group_cost_cny": 1225.6
+        }
+      ],
+      "city": "北京",
+      "guide_version": 1,
+      "metrics": {
+        "total_cost_cny": 3751.69,
+        "city_transit_minutes": 330,
+        "access_walk_minutes": 14,
+        "visit_minutes": 660,
+        "cost_breakdown_cny": {
+          "intercity": 1011.28,
+          "admission": 607.0,
+          "meals": 421.0,
+          "lodging": 890.0,
+          "city_transit": 822.41
+        },
+        "longest_transfer_minutes": 90
+      },
+      "goals": [
+        {
+          "field": "experience_theme",
+          "operator": "include",
+          "value": "名胜古迹",
+          "status": "unmet",
+          "reason": null,
+          "primary": false,
+          "preferred_start": null,
+          "full_visit_days": null,
+          "matched_count": null
+        },
+        {
+          "field": "cuisine",
+          "operator": "prefer",
+          "value": "当地特色",
+          "status": "unmet",
+          "reason": null,
+          "primary": false,
+          "preferred_start": null,
+          "full_visit_days": null,
+          "matched_count": null
+        },
+        {
+          "field": "budget_attitude",
+          "operator": "eq",
+          "value": "预算充分",
+          "status": "insufficient_evidence",
+          "reason": "goal_not_measurable_from_snapshot",
+          "primary": false,
+          "preferred_start": null,
+          "full_visit_days": null,
+          "matched_count": null
+        }
+      ],
+      "delivery_status": "complete",
+      "room_notes": [],
+      "pending": [
+        "current_ticket_and_room_availability",
+        "date_specific_prices_and_opening",
+        "inside_attraction_walking",
+        "actual_room_type_and_occupancy"
+      ],
+      "budget_checks": []
+    },
+    {
+      "id": "c2b85c8d5ef31d752cf6547f",
+      "source": "nearby_regions",
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "name": "上海虹桥国际机场 → 北京首都国际机场",
+              "kind": "airplane",
+              "service": "FL002",
+              "time": "07:27–08:46",
+              "incoming_minutes": 0,
+              "incoming_modes": [],
+              "group_cost_cny": 489.43
+            },
+            {
+              "name": "中国国家博物馆",
+              "kind": "attraction",
+              "incoming_minutes": 67,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 180,
+              "tags": [
+                "博物馆/纪念馆"
+              ],
+              "location": {
+                "lat": 39.911449,
+                "lon": 116.408018,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                3.0,
+                3.5
+              ],
+              "opening_windows": [
+                [
+                  540,
+                  1020
+                ]
+              ]
+            },
+            {
+              "name": "和禄德冰糖葫芦",
+              "kind": "lunch",
+              "incoming_minutes": 9,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 7.0,
+              "stay_minutes": 60,
+              "tags": [
+                "小吃"
+              ],
+              "location": {
+                "lat": 39.9246179,
+                "lon": 116.4178817,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [],
+              "opening_windows": [
+                [
+                  480,
+                  1200
+                ]
+              ]
+            },
+            {
+              "name": "增盛魁小吃店",
+              "kind": "dinner",
+              "incoming_minutes": 8,
+              "incoming_modes": [
+                "walk"
+              ],
+              "group_cost_cny": 16.0,
+              "stay_minutes": 60,
+              "tags": [
+                "小吃"
+              ],
+              "location": {
+                "lat": 39.9276647,
+                "lon": 116.4110306,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "糖油饼",
+                "豆腐脑",
+                "羊肉烩面"
+              ],
+              "opening_windows": [
+                [
+                  360,
+                  1260
+                ]
+              ]
+            },
+            {
+              "name": "北京南京大饭店",
+              "kind": "accommodation",
+              "rooms": 1,
+              "estimated_rooms": true,
+              "incoming_minutes": 8,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 495.0,
+              "tags": [
+                "多功能厅"
+              ],
+              "location": {
+                "lat": 39.914538,
+                "lon": 116.408566,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 180,
+          "transit_minutes": 92,
+          "group_cost_cny": 1017.43
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "name": "故宫博物院",
+              "kind": "attraction",
+              "incoming_minutes": 13,
+              "incoming_modes": [
+                "walk"
+              ],
+              "group_cost_cny": 0.0,
+              "stay_minutes": 60,
+              "tags": [
+                "历史古迹"
+              ],
+              "location": {
+                "lat": 39.924091,
+                "lon": 116.403414,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                0.5,
+                1.0
+              ],
+              "opening_windows": [
+                [
+                  510,
+                  1020
+                ]
+              ]
+            },
+            {
+              "name": "大华煎饼(交道口北剪子巷店)",
+              "kind": "lunch",
+              "incoming_minutes": 19,
+              "incoming_modes": [
+                "walk"
+              ],
+              "group_cost_cny": 12.0,
+              "stay_minutes": 60,
+              "tags": [
+                "快餐简餐"
+              ],
+              "location": {
+                "lat": 39.9367995,
+                "lon": 116.4120199,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "招牌双蛋煎饼",
+                "双蛋煎饼加肠",
+                "纯肉肠煎饼"
+              ],
+              "opening_windows": [
+                [
+                  360,
+                  780
+                ]
+              ]
+            },
+            {
+              "name": "恭王府",
+              "kind": "attraction",
+              "incoming_minutes": 21,
+              "incoming_modes": [
+                "walk"
+              ],
+              "group_cost_cny": 40.0,
+              "stay_minutes": 60,
+              "tags": [
+                "历史古迹"
+              ],
+              "location": {
+                "lat": 39.943381,
+                "lon": 116.392599,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                1.0,
+                2.0
+              ],
+              "opening_windows": [
+                [
+                  510,
+                  1020
+                ]
+              ]
+            },
+            {
+              "name": "天泽祥·鼓楼馒头(鼓楼店)",
+              "kind": "dinner",
+              "incoming_minutes": 10,
+              "incoming_modes": [
+                "walk"
+              ],
+              "group_cost_cny": 16.0,
+              "stay_minutes": 60,
+              "tags": [
+                "小吃"
+              ],
+              "location": {
+                "lat": 39.9409841,
+                "lon": 116.4026185,
+                "basis": "snapshot_reference"
+              },
+              "reference_dishes": [
+                "豆包",
+                "糖三角",
+                "黄米凉糕"
+              ],
+              "opening_windows": [
+                [
+                  450,
+                  1140
+                ]
+              ]
+            },
+            {
+              "name": "北京南京大饭店",
+              "kind": "accommodation",
+              "rooms": 1,
+              "estimated_rooms": true,
+              "incoming_minutes": 14,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 495.0,
+              "tags": [
+                "多功能厅"
+              ],
+              "location": {
+                "lat": 39.914538,
+                "lon": 116.408566,
+                "basis": "snapshot_reference"
+              }
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 120,
+          "transit_minutes": 77,
+          "group_cost_cny": 565.0
+        },
+        {
+          "day": 3,
+          "activities": [
+            {
+              "name": "北京动物园",
+              "kind": "attraction",
+              "incoming_minutes": 31,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 15.0,
+              "stay_minutes": 60,
+              "tags": [
+                "公园"
+              ],
+              "location": {
+                "lat": 39.947726,
+                "lon": 116.342331,
+                "basis": "snapshot_reference"
+              },
+              "reference_stay_hours": [
+                1.0,
+                2.0
+              ],
+              "opening_windows": [
+                [
+                  450,
+                  1140
+                ]
+              ]
+            },
+            {
+              "name": "北京首都国际机场 → 上海浦东国际机场",
+              "kind": "airplane",
+              "service": "FL086",
+              "time": "13:32–14:51",
+              "incoming_minutes": 84,
+              "incoming_modes": [
+                "walk",
+                "metro"
+              ],
+              "group_cost_cny": 524.7
+            }
+          ],
+          "ordered": true,
+          "visit_minutes": 60,
+          "transit_minutes": 115,
+          "group_cost_cny": 549.7
+        }
+      ],
+      "city": "北京",
+      "guide_version": 1,
+      "metrics": {
+        "total_cost_cny": 2132.13,
+        "city_transit_minutes": 284,
+        "access_walk_minutes": 145,
+        "visit_minutes": 360,
+        "cost_breakdown_cny": {
+          "intercity": 1014.13,
+          "admission": 55.0,
+          "meals": 51.0,
+          "lodging": 990.0,
+          "city_transit": 22.0
+        },
+        "longest_transfer_minutes": 84
+      },
+      "goals": [
+        {
+          "field": "experience_theme",
+          "operator": "include",
+          "value": "名胜古迹",
+          "status": "unmet",
+          "reason": null,
+          "primary": false,
+          "preferred_start": null,
+          "full_visit_days": null,
+          "matched_count": null
+        },
+        {
+          "field": "cuisine",
+          "operator": "prefer",
+          "value": "当地特色",
+          "status": "unmet",
+          "reason": null,
+          "primary": false,
+          "preferred_start": null,
+          "full_visit_days": null,
+          "matched_count": null
+        },
+        {
+          "field": "budget_attitude",
+          "operator": "eq",
+          "value": "预算充分",
+          "status": "insufficient_evidence",
+          "reason": "goal_not_measurable_from_snapshot",
+          "primary": false,
+          "preferred_start": null,
+          "full_visit_days": null,
+          "matched_count": null
+        }
+      ],
+      "delivery_status": "complete",
+      "room_notes": [],
+      "pending": [
+        "current_ticket_and_room_availability",
+        "date_specific_prices_and_opening",
+        "inside_attraction_walking",
+        "actual_room_type_and_occupancy"
+      ],
+      "budget_checks": []
+    }
+  ],
+  "verified_count": 15
+}

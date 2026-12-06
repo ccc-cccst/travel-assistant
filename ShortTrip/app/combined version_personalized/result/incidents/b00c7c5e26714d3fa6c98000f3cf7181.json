@@ -1,0 +1,25 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "b00c7c5e26714d3fa6c98000f3cf7181",
+  "incident_file": "result/incidents/b00c7c5e26714d3fa6c98000f3cf7181.json",
+  "occurred_at": "2026-11-22T11:23:30.530234+00:00",
+  "error_code": "TRIP-RUNTIME-001",
+  "reason_code": "edit_conflict",
+  "stage": "itinerary_edit",
+  "category": "runtime",
+  "message": "计入往返接驳后，所选时段没有足够空档。其他活动、预约和返程保留原时刻，可缩短停留或换一天。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "evidence": {}
+  },
+  "request": {
+    "id": "8514da04947849c9abaaa057b619e8e6",
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [],
+  "signature": "26b88d983ee7a47589a8",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\ShortTrip-Fusion-Dev\\combined version_personalized\\result\\workbench_edits\\1ade6a7805d3425a9ca7386621f13f49\\run",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

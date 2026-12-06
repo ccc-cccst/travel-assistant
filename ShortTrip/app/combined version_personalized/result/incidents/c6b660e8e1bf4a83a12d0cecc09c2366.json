@@ -1,0 +1,45 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "c6b660e8e1bf4a83a12d0cecc09c2366",
+  "incident_file": "result/incidents/c6b660e8e1bf4a83a12d0cecc09c2366.json",
+  "occurred_at": "2026-11-21T03:29:20.907622+00:00",
+  "error_code": "TRIP-INPUT-006",
+  "reason_code": "planning_constraint_unsupported",
+  "stage": "input",
+  "category": "product_scope",
+  "message": "当前规划器无法核验以下要求。",
+  "diagnosis_status": "confirmed",
+  "evidence": {
+    "evidence": {
+      "unsupported_requirements": [
+        {
+          "field": "near_anchor",
+          "label": "游览区域",
+          "operator": "eq",
+          "unit": null,
+          "scope": "total_trip",
+          "strength": "fact",
+          "value": "浣花北路",
+          "source": {
+            "type": "original_text",
+            "text": "浣花北路附近的国土六扇门",
+            "start": 21,
+            "end": 33
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        }
+      ]
+    }
+  },
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [],
+  "signature": "5d125faa5e2abae4ed20",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P034_delivery_and_quality\\web_live_01\\easy_92",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

@@ -1,0 +1,449 @@
+{
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "start_date",
+      "value": "2026-11-27",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-2",
+      "field": "people",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "两个人",
+        "start": 2,
+        "end": 5
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-3",
+      "field": "days",
+      "value": 4,
+      "source": {
+        "type": "original_text",
+        "text": "玩四天",
+        "start": 16,
+        "end": 19
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-4",
+      "field": "budget",
+      "value": 8000,
+      "source": {
+        "type": "original_text",
+        "text": "总预算不超过8000元",
+        "start": 22,
+        "end": 33
+      },
+      "strength": "hard",
+      "treatment": "required",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-5",
+      "field": "origin_city",
+      "value": "南京",
+      "source": {
+        "type": "original_text",
+        "text": "从南京坐高铁往返上海",
+        "start": 5,
+        "end": 15
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-6",
+      "field": "destination_city",
+      "value": "上海",
+      "source": {
+        "type": "original_text",
+        "text": "从南京坐高铁往返上海",
+        "start": 5,
+        "end": 15
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-7",
+      "field": "intercity_mode",
+      "value": "高铁",
+      "source": {
+        "type": "original_text",
+        "text": "从南京坐高铁往返上海",
+        "start": 5,
+        "end": 15
+      },
+      "strength": "hard",
+      "treatment": "required",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-8",
+      "field": "experience_theme",
+      "value": "博物馆",
+      "source": {
+        "type": "original_text",
+        "text": "想逛博物馆",
+        "start": 34,
+        "end": 39
+      },
+      "strength": "soft",
+      "treatment": "preference",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-9",
+      "field": "cuisine",
+      "value": "本帮菜",
+      "source": {
+        "type": "original_text",
+        "text": "品尝本帮菜",
+        "start": 40,
+        "end": 45
+      },
+      "strength": "soft",
+      "treatment": "preference",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-10",
+      "field": "appointment",
+      "value": {
+        "name": "上海博物馆",
+        "start_time": "15:00",
+        "duration_minutes": 60,
+        "day": 2
+      },
+      "source": {
+        "type": "original_text",
+        "text": "第二天15:00到16:00预约参观上海博物馆，这个时段必须保留",
+        "start": 54,
+        "end": 86
+      },
+      "strength": "hard",
+      "treatment": "required",
+      "target": null,
+      "primary": false,
+      "grounding": [
+        {
+          "status": "found",
+          "places": [
+            "上海博物馆"
+          ]
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "hard_pins": {},
+  "candidate_id": "4b5e8489579132d87f795a8c",
+  "hard_checks": [
+    {
+      "requirement_id": "requirement-4",
+      "field": "budget",
+      "label": "整团参考总费用",
+      "status": "passed",
+      "reason": null,
+      "expected": 8000,
+      "observed": {
+        "cny_per_group": 3856.14,
+        "limit": 8000
+      },
+      "unit": "CNY/group",
+      "scope": "total_trip",
+      "source": {
+        "type": "original_text",
+        "text": "总预算不超过8000元",
+        "start": 22,
+        "end": 33
+      }
+    },
+    {
+      "requirement_id": "requirement-7",
+      "field": "intercity_mode",
+      "label": "往返班次类型",
+      "status": "passed",
+      "reason": null,
+      "expected": "高铁",
+      "observed": {
+        "outbound": [
+          {
+            "id": "南京:上海:train:40:G7001",
+            "mode": "train",
+            "service": "G7001",
+            "train_type": "高铁",
+            "from": "南京站",
+            "to": "上海站",
+            "departure": "07:00",
+            "arrival": "08:39",
+            "source_duration_hours": 1.65,
+            "duration_minutes": 99,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_上海.json",
+              "sha256": "7e49a3755e3f4b76542583737e2339d4c877c3d1ef2790894ff2906ab09f2bf1",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G7001",
+                "From": "南京站",
+                "To": "上海站",
+                "BeginTime": "07:00"
+              }
+            },
+            "extra_evidence": {}
+          }
+        ],
+        "return": [
+          {
+            "id": "上海:南京:train:300:G7114",
+            "mode": "train",
+            "service": "G7114",
+            "train_type": "高铁",
+            "from": "上海虹桥站",
+            "to": "南京南站",
+            "departure": "17:57",
+            "arrival": "20:14",
+            "source_duration_hours": 2.2800000000000002,
+            "duration_minutes": 137,
+            "fare": {
+              "value": 175.28,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_南京.json",
+              "sha256": "8faab5437587973646c6d8499b37431326ba9b1f519651e3387cded3113dd8fe",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G7114",
+                "From": "上海虹桥站",
+                "To": "南京南站",
+                "BeginTime": "17:57"
+              }
+            },
+            "extra_evidence": {}
+          }
+        ]
+      },
+      "unit": null,
+      "scope": "round_trip",
+      "source": {
+        "type": "original_text",
+        "text": "从南京坐高铁往返上海",
+        "start": 5,
+        "end": 15
+      }
+    },
+    {
+      "requirement_id": "requirement-10",
+      "field": "appointment",
+      "label": "固定地点、日期和时段",
+      "status": "passed",
+      "reason": null,
+      "expected": {
+        "name": "上海博物馆",
+        "start_time": "15:00",
+        "duration_minutes": 60,
+        "day": 2
+      },
+      "observed": [
+        {
+          "day": 2,
+          "place": "上海博物馆",
+          "start_time": "15:00",
+          "end_time": "16:00"
+        }
+      ],
+      "unit": null,
+      "scope": "total_trip",
+      "source": {
+        "type": "original_text",
+        "text": "第二天15:00到16:00预约参观上海博物馆，这个时段必须保留",
+        "start": 54,
+        "end": 86
+      }
+    }
+  ],
+  "goals": [
+    {
+      "requirement_id": "requirement-8",
+      "field": "experience_theme",
+      "operator": "prefer",
+      "value": "博物馆",
+      "source": {
+        "type": "original_text",
+        "text": "想逛博物馆",
+        "start": 34,
+        "end": 39
+      },
+      "status": "matched",
+      "reason": null,
+      "matched_places": [
+        {
+          "day": 1,
+          "name": "世博会博物馆",
+          "id": "attraction:shanghai:47",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 47,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "博物馆/纪念馆"
+          ],
+          "start_time": "09:00",
+          "end_time": "10:30"
+        },
+        {
+          "day": 2,
+          "name": "上海博物馆",
+          "id": "attraction:shanghai:9",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 9,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "博物馆/纪念馆"
+          ],
+          "start_time": "15:00",
+          "end_time": "16:00"
+        },
+        {
+          "day": 3,
+          "name": "上海电影博物馆",
+          "id": "attraction:shanghai:45",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 45,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "博物馆/纪念馆"
+          ],
+          "start_time": "09:30",
+          "end_time": "12:00"
+        },
+        {
+          "day": 4,
+          "name": "上海自然博物馆",
+          "id": "attraction:shanghai:22",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 22,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "博物馆/纪念馆"
+          ],
+          "start_time": "09:00",
+          "end_time": "10:00"
+        }
+      ],
+      "metric": null,
+      "direction": null,
+      "observed": 4,
+      "primary": false,
+      "maximize_matches": false
+    },
+    {
+      "requirement_id": "requirement-9",
+      "field": "cuisine",
+      "operator": "prefer",
+      "value": "本帮菜",
+      "source": {
+        "type": "original_text",
+        "text": "品尝本帮菜",
+        "start": 40,
+        "end": 45
+      },
+      "status": "matched",
+      "reason": null,
+      "matched_places": [
+        {
+          "day": 3,
+          "name": "人和馆(肇嘉浜路店)",
+          "id": "restaurant:shanghai:5",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 5,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "本帮菜"
+          ],
+          "start_time": "12:02",
+          "end_time": "13:02"
+        }
+      ],
+      "metric": null,
+      "direction": null,
+      "observed": null,
+      "primary": false,
+      "maximize_matches": false,
+      "resolved_tags": [],
+      "literal_terms": [
+        "本帮菜"
+      ]
+    }
+  ]
+}

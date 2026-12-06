@@ -1,0 +1,23 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "52aba70a8d3e4088a9558555f106729e",
+  "incident_file": "result/incidents/52aba70a8d3e4088a9558555f106729e.json",
+  "occurred_at": "2026-11-19T14:45:25.363283+00:00",
+  "error_code": "TRIP-JOB-001",
+  "reason_code": "task_not_found",
+  "stage": "job_lookup",
+  "category": "request",
+  "message": "未找到该规划任务，任务可能不存在或服务已重启。请重新规划。",
+  "diagnosis_status": "undetermined",
+  "evidence": {},
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [],
+  "signature": "a7a1f03e7a6fb465ec4b",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\api_errors\\80591b5982114dda930706439ede76a9",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

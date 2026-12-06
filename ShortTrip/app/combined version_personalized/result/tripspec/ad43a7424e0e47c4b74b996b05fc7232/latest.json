@@ -1,0 +1,209 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 2,
+  "raw_text": "[当前位置南京,目标位置成都,旅行人数3,旅行天数5] 我们一家三口想去成都旅游一周，主要想逛一些适合带小朋友的景点，预算8000元，然后品尝一些当地的美食",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置南京",
+        "start": 1,
+        "end": 7
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "成都",
+      "source": {
+        "type": "original_text",
+        "text": "目标位置成都",
+        "start": 8,
+        "end": 14
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "去成都",
+          "start": 35,
+          "end": 38
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "旅行人数3",
+        "start": 15,
+        "end": 20
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "一家三口",
+          "start": 30,
+          "end": 34
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "budget",
+      "label": "预算上限",
+      "operator": "lte",
+      "unit": "CNY/group",
+      "scope": "total_trip",
+      "strength": "hard",
+      "value": 8000,
+      "source": {
+        "type": "original_text",
+        "text": "预算8000元",
+        "start": 59,
+        "end": 66
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "party_context",
+      "label": "同行情况",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "一家三口",
+      "source": {
+        "type": "original_text",
+        "text": "我们一家三口",
+        "start": 28,
+        "end": 34
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "attraction",
+      "label": "景点",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "适合带小朋友的景点",
+      "source": {
+        "type": "original_text",
+        "text": "主要想逛一些适合带小朋友的景点",
+        "start": 43,
+        "end": 58
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "cuisine",
+      "label": "菜系",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "当地美食",
+      "source": {
+        "type": "original_text",
+        "text": "品尝一些当地的美食",
+        "start": 69,
+        "end": 78
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 7,
+      "source": {
+        "type": "original_text",
+        "text": "旅游一周",
+        "start": 38,
+        "end": 42
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "想去成都旅游一周",
+          "start": 34,
+          "end": 42
+        },
+        {
+          "type": "user_confirmation",
+          "issue": "q1"
+        }
+      ],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 2.10211,
+    "usage": {
+      "prompt_tokens": 1359,
+      "completion_tokens": 360,
+      "total_tokens": 1719,
+      "prompt_cache_hit_tokens": 1152,
+      "prompt_cache_miss_tokens": 207
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "seconds": 2.10227,
+  "grading": {
+    "hard_total": 4,
+    "hard_matched": 4,
+    "soft_total": 2,
+    "soft_matched": 0,
+    "unsafe_ready_proxy": false,
+    "false_block": false,
+    "clear_case": false,
+    "expected_confirmation_fields": [
+      "days"
+    ],
+    "recognized_confirmation_fields": [
+      "days"
+    ],
+    "missing_hard": [],
+    "missing_soft": [
+      "experience_theme",
+      "cuisine"
+    ],
+    "extra_hard": [],
+    "ready": false
+  },
+  "request_id": "ad43a7424e0e47c4b74b996b05fc7232"
+}

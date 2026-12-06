@@ -1,0 +1,64 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "66262691167642b7a60875ca0bd71393",
+  "incident_file": "result/incidents/66262691167642b7a60875ca0bd71393.json",
+  "occurred_at": "2026-11-20T14:39:59.635209+00:00",
+  "error_code": "TRIP-INPUT-001",
+  "reason_code": "needs_confirmation",
+  "stage": "input",
+  "category": "input",
+  "message": "当前规划器还无法核验部分要求。请查看具体条目。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "evidence": {
+      "unsupported_requirements": [
+        {
+          "field": "experience_theme",
+          "label": "体验主题",
+          "operator": "eq",
+          "unit": null,
+          "scope": "total_trip",
+          "strength": "fact",
+          "value": "游乐园",
+          "source": {
+            "type": "original_text",
+            "text": "想去上海迪士尼度假区这样的游乐园",
+            "start": 41,
+            "end": 57
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        },
+        {
+          "field": "experience_example",
+          "label": "同类景点示例",
+          "operator": "eq",
+          "unit": null,
+          "scope": "total_trip",
+          "strength": "fact",
+          "value": "上海迪士尼度假区",
+          "source": {
+            "type": "original_text",
+            "text": "想去上海迪士尼度假区这样的游乐园",
+            "start": 41,
+            "end": 57
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        }
+      ]
+    }
+  },
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L006"
+  ],
+  "signature": "88eac6b493d89cf5856f",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P016_meal_refinement\\paired_02\\medium_114\\baseline",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

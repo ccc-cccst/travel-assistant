@@ -1,0 +1,64 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "02a19b59f8f24002bc22a702ec18b474",
+  "incident_file": "result/incidents/02a19b59f8f24002bc22a702ec18b474.json",
+  "occurred_at": "2026-11-20T13:40:35.052990+00:00",
+  "error_code": "TRIP-INPUT-001",
+  "reason_code": "needs_confirmation",
+  "stage": "input",
+  "category": "input",
+  "message": "当前规划器还无法核验部分要求。请查看具体条目。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "evidence": {
+      "unsupported_requirements": [
+        {
+          "field": "lodging_in_plan",
+          "label": "安排住宿",
+          "operator": "include",
+          "unit": null,
+          "scope": "lodging",
+          "strength": "hard",
+          "value": true,
+          "source": {
+            "type": "original_text",
+            "text": "推荐一下行程和住宿",
+            "start": 86,
+            "end": 95
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        },
+        {
+          "field": "party_context",
+          "label": "同行情况",
+          "operator": "eq",
+          "unit": null,
+          "scope": "total_trip",
+          "strength": "fact",
+          "value": "我和两个同事",
+          "source": {
+            "type": "original_text",
+            "text": "行程有我和两个同事",
+            "start": 46,
+            "end": 55
+          },
+          "additional_sources": [],
+          "expected_action": "record"
+        }
+      ]
+    }
+  },
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L006"
+  ],
+  "signature": "88eac6b493d89cf5856f",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P014_integrated_planning\\frozen30_01\\human_120",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

@@ -1,0 +1,657 @@
+{
+  "schema_version": "sketch_trial_v1",
+  "snapshot_id": "1e02ad7e727421d64f21c298a7d54e711a486c2d358f4d522b9d2d487584ff3f",
+  "archive": [
+    {
+      "id": "8f522b887693ce6c3b25d133",
+      "source": "workbench_edit",
+      "itinerary": {
+        "people_number": 3,
+        "start_city": "北京",
+        "target_city": "上海",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "airplane",
+                "start_time": "07:02",
+                "end_time": "08:21",
+                "start": "北京首都国际机场",
+                "end": "上海浦东国际机场",
+                "price": 550.5,
+                "cost": 1651.5,
+                "tickets": 3,
+                "transports": [],
+                "FlightID": "FL084"
+              },
+              {
+                "position": "上海迪士尼度假区",
+                "type": "attraction",
+                "price": 399.0,
+                "cost": 1197.0,
+                "start_time": "08:41",
+                "end_time": "10:41",
+                "transports": [
+                  {
+                    "start": "上海浦东国际机场",
+                    "end": "上海迪士尼度假区",
+                    "mode": "taxi",
+                    "start_time": "08:21",
+                    "end_time": "08:41",
+                    "cost": 55.37,
+                    "distance": 13.48,
+                    "price": 55.37,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 3
+              },
+              {
+                "position": "上海浦东丽晶酒店·尚席中餐厅·粤菜",
+                "type": "lunch",
+                "price": 460.0,
+                "cost": 1380.0,
+                "start_time": "11:40",
+                "end_time": "12:40",
+                "transports": [
+                  {
+                    "start": "上海迪士尼度假区",
+                    "end": "上海浦东丽晶酒店·尚席中餐厅·粤菜",
+                    "mode": "taxi",
+                    "start_time": "10:41",
+                    "end_time": "11:08",
+                    "cost": 76.31,
+                    "distance": 18.14,
+                    "price": 76.31,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "上海中心大厦",
+                "type": "attraction",
+                "price": 180.0,
+                "cost": 540.0,
+                "start_time": "12:40",
+                "end_time": "14:10",
+                "transports": [
+                  {
+                    "start": "上海浦东丽晶酒店·尚席中餐厅·粤菜",
+                    "end": "上海中心大厦",
+                    "mode": "taxi",
+                    "start_time": "12:40",
+                    "end_time": "12:40",
+                    "cost": 11.0,
+                    "distance": 0.59,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 3
+              },
+              {
+                "position": "Kathleen's Waitan 凯圣琳K外滩西餐厅(外滩店)",
+                "type": "dinner",
+                "price": 735.0,
+                "cost": 2205.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "上海中心大厦",
+                    "end": "Kathleen's Waitan 凯圣琳K外滩西餐厅(外滩店)",
+                    "mode": "taxi",
+                    "start_time": "14:10",
+                    "end_time": "14:13",
+                    "cost": 12.68,
+                    "distance": 2.28,
+                    "price": 12.68,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "时光漫步S酒店(上海火车站苏州河店)",
+                "type": "accommodation",
+                "price": 501.0,
+                "cost": 1002.0,
+                "rooms": 2,
+                "start_time": "18:07",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "Kathleen's Waitan 凯圣琳K外滩西餐厅(外滩店)",
+                    "end": "时光漫步S酒店(上海火车站苏州河店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:07",
+                    "cost": 22.36,
+                    "distance": 5.05,
+                    "price": 22.36,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "上海海洋水族馆",
+                "type": "attraction",
+                "price": 155.0,
+                "cost": 465.0,
+                "start_time": "09:00",
+                "end_time": "10:00",
+                "transports": [
+                  {
+                    "start": "时光漫步S酒店(上海火车站苏州河店)",
+                    "end": "上海海洋水族馆",
+                    "mode": "taxi",
+                    "start_time": "08:30",
+                    "end_time": "08:36",
+                    "cost": 20.87,
+                    "distance": 4.62,
+                    "price": 20.87,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 3
+              },
+              {
+                "position": "东方明珠·空中旋转餐厅",
+                "type": "lunch",
+                "price": 375.0,
+                "cost": 1125.0,
+                "start_time": "11:00",
+                "end_time": "12:00",
+                "transports": [
+                  {
+                    "start": "上海海洋水族馆",
+                    "end": "东方明珠·空中旋转餐厅",
+                    "mode": "taxi",
+                    "start_time": "10:00",
+                    "end_time": "10:01",
+                    "cost": 11.0,
+                    "distance": 1.13,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "东方明珠",
+                "type": "attraction",
+                "price": 199.0,
+                "cost": 597.0,
+                "start_time": "12:01",
+                "end_time": "13:01",
+                "transports": [
+                  {
+                    "start": "东方明珠·空中旋转餐厅",
+                    "end": "东方明珠",
+                    "mode": "taxi",
+                    "start_time": "12:00",
+                    "end_time": "12:01",
+                    "cost": 11.0,
+                    "distance": 0.88,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 3
+              },
+              {
+                "position": "Large Eight Italy Lounge&Restaurant大八意大利酒廊西餐厅(1862时尚艺术中心店)",
+                "type": "dinner",
+                "price": 498.0,
+                "cost": 1494.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "东方明珠",
+                    "end": "Large Eight Italy Lounge&Restaurant大八意大利酒廊西餐厅(1862时尚艺术中心店)",
+                    "mode": "taxi",
+                    "start_time": "13:01",
+                    "end_time": "13:02",
+                    "cost": 11.0,
+                    "distance": 0.73,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "时光漫步S酒店(上海火车站苏州河店)",
+                "type": "accommodation",
+                "price": 501.0,
+                "cost": 1002.0,
+                "rooms": 2,
+                "start_time": "18:07",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "Large Eight Italy Lounge&Restaurant大八意大利酒廊西餐厅(1862时尚艺术中心店)",
+                    "end": "时光漫步S酒店(上海火车站苏州河店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:07",
+                    "cost": 22.57,
+                    "distance": 5.11,
+                    "price": 22.57,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 3,
+            "activities": [
+              {
+                "position": "外滩",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "08:35",
+                "end_time": "10:05",
+                "transports": [
+                  {
+                    "start": "时光漫步S酒店(上海火车站苏州河店)",
+                    "end": "外滩",
+                    "mode": "taxi",
+                    "start_time": "08:30",
+                    "end_time": "08:35",
+                    "cost": 16.97,
+                    "distance": 3.51,
+                    "price": 16.97,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 3
+              },
+              {
+                "position": "上海浦东丽思卡尔顿酒店·金轩中餐厅",
+                "type": "lunch",
+                "price": 1026.0,
+                "cost": 3078.0,
+                "start_time": "11:30",
+                "end_time": "12:30",
+                "transports": [
+                  {
+                    "start": "外滩",
+                    "end": "上海浦东丽思卡尔顿酒店·金轩中餐厅",
+                    "mode": "taxi",
+                    "start_time": "10:05",
+                    "end_time": "10:06",
+                    "cost": 11.0,
+                    "distance": 0.87,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "黄浦江",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "12:31",
+                "end_time": "13:31",
+                "transports": [
+                  {
+                    "start": "上海浦东丽思卡尔顿酒店·金轩中餐厅",
+                    "end": "黄浦江",
+                    "mode": "taxi",
+                    "start_time": "12:30",
+                    "end_time": "12:31",
+                    "cost": 11.0,
+                    "distance": 0.87,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 3
+              },
+              {
+                "position": "大壶春(四川中路店)",
+                "type": "dinner",
+                "price": 29.0,
+                "cost": 87.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "黄浦江",
+                    "end": "大壶春(四川中路店)",
+                    "mode": "taxi",
+                    "start_time": "13:31",
+                    "end_time": "13:33",
+                    "cost": 11.0,
+                    "distance": 1.43,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "时光漫步S酒店(上海火车站苏州河店)",
+                "type": "accommodation",
+                "price": 501.0,
+                "cost": 1002.0,
+                "rooms": 2,
+                "start_time": "18:04",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "大壶春(四川中路店)",
+                    "end": "时光漫步S酒店(上海火车站苏州河店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:04",
+                    "cost": 14.66,
+                    "distance": 2.85,
+                    "price": 14.66,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 4,
+            "activities": [
+              {
+                "type": "airplane",
+                "start_time": "07:27",
+                "end_time": "08:46",
+                "start": "上海虹桥国际机场",
+                "end": "北京首都国际机场",
+                "price": 489.43,
+                "cost": 1468.29,
+                "tickets": 3,
+                "transports": [
+                  {
+                    "start": "时光漫步S酒店(上海火车站苏州河店)",
+                    "end": "上海虹桥国际机场",
+                    "mode": "taxi",
+                    "start_time": "05:09",
+                    "end_time": "05:27",
+                    "cost": 50.7,
+                    "distance": 12.44,
+                    "price": 50.7,
+                    "cars": 1
+                  }
+                ],
+                "FlightID": "FL002"
+              }
+            ]
+          }
+        ]
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "上海迪士尼度假区",
+          "id": "attraction:shanghai:0",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 0,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "游乐园/体育娱乐"
+          ],
+          "start_time": "08:41",
+          "end_time": "10:41"
+        },
+        {
+          "day": 1,
+          "name": "上海浦东丽晶酒店·尚席中餐厅·粤菜",
+          "id": "restaurant:shanghai:11",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 11,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "粤菜"
+          ],
+          "start_time": "11:40",
+          "end_time": "12:40"
+        },
+        {
+          "day": 1,
+          "name": "上海中心大厦",
+          "id": "attraction:shanghai:11",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 11,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "商业街区"
+          ],
+          "start_time": "12:40",
+          "end_time": "14:10"
+        },
+        {
+          "day": 1,
+          "name": "Kathleen's Waitan 凯圣琳K外滩西餐厅(外滩店)",
+          "id": "restaurant:shanghai:10",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 10,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "西餐"
+          ],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 1,
+          "name": "时光漫步S酒店(上海火车站苏州河店)",
+          "id": "accommodation:shanghai:134",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+            "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 134,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "江河景房"
+          ],
+          "start_time": "18:07",
+          "end_time": "24:00"
+        },
+        {
+          "day": 2,
+          "name": "上海海洋水族馆",
+          "id": "attraction:shanghai:10",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 10,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "游乐园/体育娱乐"
+          ],
+          "start_time": "09:00",
+          "end_time": "10:00"
+        },
+        {
+          "day": 2,
+          "name": "东方明珠·空中旋转餐厅",
+          "id": "restaurant:shanghai:9",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 9,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "自助餐"
+          ],
+          "start_time": "11:00",
+          "end_time": "12:00"
+        },
+        {
+          "day": 2,
+          "name": "东方明珠",
+          "id": "attraction:shanghai:1",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 1,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "人文景观"
+          ],
+          "start_time": "12:01",
+          "end_time": "13:01"
+        },
+        {
+          "day": 2,
+          "name": "Large Eight Italy Lounge&Restaurant大八意大利酒廊西餐厅(1862时尚艺术中心店)",
+          "id": "restaurant:shanghai:8",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 8,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "西餐"
+          ],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 2,
+          "name": "时光漫步S酒店(上海火车站苏州河店)",
+          "id": "accommodation:shanghai:134",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+            "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 134,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "江河景房"
+          ],
+          "start_time": "18:07",
+          "end_time": "24:00"
+        },
+        {
+          "day": 3,
+          "name": "外滩",
+          "id": "attraction:shanghai:2",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "人文景观"
+          ],
+          "start_time": "08:35",
+          "end_time": "10:05"
+        },
+        {
+          "day": 3,
+          "name": "上海浦东丽思卡尔顿酒店·金轩中餐厅",
+          "id": "restaurant:shanghai:3",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 3,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "粤菜"
+          ],
+          "start_time": "11:30",
+          "end_time": "12:30"
+        },
+        {
+          "day": 3,
+          "name": "黄浦江",
+          "id": "attraction:shanghai:7",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 7,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "人文景观"
+          ],
+          "start_time": "12:31",
+          "end_time": "13:31"
+        },
+        {
+          "day": 3,
+          "name": "大壶春(四川中路店)",
+          "id": "restaurant:shanghai:22",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 22,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "小吃"
+          ],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 3,
+          "name": "时光漫步S酒店(上海火车站苏州河店)",
+          "id": "accommodation:shanghai:134",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+            "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 134,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "江河景房"
+          ],
+          "start_time": "18:04",
+          "end_time": "24:00"
+        }
+      ]
+    }
+  ]
+}

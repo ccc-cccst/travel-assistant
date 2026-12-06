@@ -1,0 +1,3574 @@
+{
+  "schema_version": "world_snapshot_v1",
+  "selection_policy": "confirmed_trip_v1",
+  "data": {
+    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+    "profile": "xiamen12_historical_v20_completion",
+    "source": "installed_snapshot",
+    "live_lookup": false
+  },
+  "request_id": "7da5a24f45534bc0b89bd0f5e897a0ca",
+  "request_revision": 1,
+  "origin": "重庆",
+  "destination": "南京",
+  "days": 2,
+  "people": 4,
+  "requested_start_date": "2026-11-22",
+  "requested_return_date": "2026-11-23",
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "origin_city",
+      "value": "重庆",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      }
+    },
+    {
+      "id": "requirement-2",
+      "field": "destination_city",
+      "value": "南京",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      }
+    },
+    {
+      "id": "requirement-3",
+      "field": "days",
+      "value": 2,
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": "day",
+      "source": {
+        "type": "form",
+        "path": "days"
+      }
+    },
+    {
+      "id": "requirement-4",
+      "field": "people",
+      "value": 4,
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": "person",
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      }
+    },
+    {
+      "id": "requirement-5",
+      "field": "start_date",
+      "value": "2026-11-22",
+      "strength": "fact",
+      "operator": "eq",
+      "scope": "total_trip",
+      "unit": null,
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      }
+    },
+    {
+      "id": "requirement-6",
+      "field": "budget",
+      "value": 6900,
+      "strength": "hard",
+      "operator": "lte",
+      "scope": "total_trip",
+      "unit": "CNY/group",
+      "source": {
+        "type": "original_text",
+        "text": "预算6900元",
+        "start": 21,
+        "end": 28
+      }
+    },
+    {
+      "id": "requirement-7",
+      "field": "room_count",
+      "value": 2,
+      "strength": "hard",
+      "operator": "eq",
+      "scope": "lodging",
+      "unit": "room",
+      "source": {
+        "type": "original_text",
+        "text": "开两间双床房",
+        "start": 35,
+        "end": 41
+      }
+    },
+    {
+      "id": "requirement-8",
+      "field": "cuisine",
+      "value": "清真菜",
+      "strength": "soft",
+      "operator": "prefer",
+      "scope": "food",
+      "unit": null,
+      "source": {
+        "type": "original_text",
+        "text": "想吃清真菜",
+        "start": 29,
+        "end": 34
+      }
+    },
+    {
+      "id": "requirement-9",
+      "field": "room_type",
+      "value": "双床房",
+      "strength": "fact",
+      "operator": "record",
+      "scope": "lodging",
+      "unit": null,
+      "source": {
+        "type": "original_text",
+        "text": "开两间双床房",
+        "start": 35,
+        "end": 41
+      }
+    }
+  ],
+  "place_groundings": [],
+  "candidates": {
+    "attraction": [
+      {
+        "id": "attraction:nanjing:0",
+        "kind": "attraction",
+        "name": "牛首山文化旅游区",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Niushou Mountain Cultural Tourism Area",
+            "source_id": "323",
+            "source_row_index": 323,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "牛首山文化旅游区",
+            "native_id": "0",
+            "source_zh_sha256": "2520d8aee10e9c6b84facd3b1b2a9b11836aa66e7c4cd91cb0509f3e275df08c",
+            "source_en_sha256": "1f0864ebb101e60ca763baa34d6d9c96fc837114bf38969e4c8b4bbc3ff5841c"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/nanjing/attractions.csv",
+          "sha256": "bf1f7172ccd22ed89ff2423ce01c62396e2a7ea04ef1bb12127af85604f36281",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.909151,
+          "lon": 118.754905,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "文化旅游区"
+          ],
+          "source_field": "type",
+          "raw": "文化旅游区"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              510,
+              1050
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:30",
+            "close": "17:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 145.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          2.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:nanjing:1",
+        "kind": "attraction",
+        "name": "夫子庙",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Confucius Temple",
+            "source_id": "324",
+            "source_row_index": 324,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "夫子庙",
+            "native_id": "1",
+            "source_zh_sha256": "2520d8aee10e9c6b84facd3b1b2a9b11836aa66e7c4cd91cb0509f3e275df08c",
+            "source_en_sha256": "1f0864ebb101e60ca763baa34d6d9c96fc837114bf38969e4c8b4bbc3ff5841c"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/nanjing/attractions.csv",
+          "sha256": "bf1f7172ccd22ed89ff2423ce01c62396e2a7ea04ef1bb12127af85604f36281",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.026937,
+          "lon": 118.795273,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "文化旅游区"
+          ],
+          "source_field": "type",
+          "raw": "文化旅游区"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              0,
+              1440
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "00:00",
+            "close": "24:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.0,
+          2.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:nanjing:2",
+        "kind": "attraction",
+        "name": "夫子庙秦淮风光带",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Confucius Temple and Qinhuai River Scenic Area",
+            "source_id": "325",
+            "source_row_index": 325,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "夫子庙秦淮风光带",
+            "native_id": "2",
+            "source_zh_sha256": "2520d8aee10e9c6b84facd3b1b2a9b11836aa66e7c4cd91cb0509f3e275df08c",
+            "source_en_sha256": "1f0864ebb101e60ca763baa34d6d9c96fc837114bf38969e4c8b4bbc3ff5841c"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/nanjing/attractions.csv",
+          "sha256": "bf1f7172ccd22ed89ff2423ce01c62396e2a7ea04ef1bb12127af85604f36281",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.026208,
+          "lon": 118.795961,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "文化旅游区"
+          ],
+          "source_field": "type",
+          "raw": "文化旅游区"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              0,
+              1440
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "00:00",
+            "close": "24:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.0,
+          2.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:nanjing:3",
+        "kind": "attraction",
+        "name": "红山森林动物园",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Hongshan Forest Zoo",
+            "source_id": "326",
+            "source_row_index": 326,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "红山森林动物园",
+            "native_id": "3",
+            "source_zh_sha256": "2520d8aee10e9c6b84facd3b1b2a9b11836aa66e7c4cd91cb0509f3e275df08c",
+            "source_en_sha256": "1f0864ebb101e60ca763baa34d6d9c96fc837114bf38969e4c8b4bbc3ff5841c"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/nanjing/attractions.csv",
+          "sha256": "bf1f7172ccd22ed89ff2423ce01c62396e2a7ea04ef1bb12127af85604f36281",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.098132,
+          "lon": 118.808087,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "游乐园/体育娱乐"
+          ],
+          "source_field": "type",
+          "raw": "游乐园/体育娱乐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              510,
+              990
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:30",
+            "close": "16:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 39.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.5,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:nanjing:4",
+        "kind": "attraction",
+        "name": "明孝陵",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Ming Xiaoling Mausoleum",
+            "source_id": "327",
+            "source_row_index": 327,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "明孝陵",
+            "native_id": "4",
+            "source_zh_sha256": "2520d8aee10e9c6b84facd3b1b2a9b11836aa66e7c4cd91cb0509f3e275df08c",
+            "source_en_sha256": "1f0864ebb101e60ca763baa34d6d9c96fc837114bf38969e4c8b4bbc3ff5841c"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/nanjing/attractions.csv",
+          "sha256": "bf1f7172ccd22ed89ff2423ce01c62396e2a7ea04ef1bb12127af85604f36281",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.052625,
+          "lon": 118.841221,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "历史古迹"
+          ],
+          "source_field": "type",
+          "raw": "历史古迹"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              390,
+              1110
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "06:30",
+            "close": "18:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 65.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          3.0,
+          4.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:nanjing:5",
+        "kind": "attraction",
+        "name": "钟山风景名胜区",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Zhongshan Scenic Area",
+            "source_id": "328",
+            "source_row_index": 328,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "钟山风景名胜区",
+            "native_id": "5",
+            "source_zh_sha256": "2520d8aee10e9c6b84facd3b1b2a9b11836aa66e7c4cd91cb0509f3e275df08c",
+            "source_en_sha256": "1f0864ebb101e60ca763baa34d6d9c96fc837114bf38969e4c8b4bbc3ff5841c"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/nanjing/attractions.csv",
+          "sha256": "bf1f7172ccd22ed89ff2423ce01c62396e2a7ea04ef1bb12127af85604f36281",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.069291,
+          "lon": 118.859406,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "自然风光"
+          ],
+          "source_field": "type",
+          "raw": "自然风光"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              0,
+              1440
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "00:00",
+            "close": "24:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          1.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:nanjing:6",
+        "kind": "attraction",
+        "name": "南京博物院",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Nanjing Museum",
+            "source_id": "329",
+            "source_row_index": 329,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "南京博物院",
+            "native_id": "6",
+            "source_zh_sha256": "2520d8aee10e9c6b84facd3b1b2a9b11836aa66e7c4cd91cb0509f3e275df08c",
+            "source_en_sha256": "1f0864ebb101e60ca763baa34d6d9c96fc837114bf38969e4c8b4bbc3ff5841c"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/nanjing/attractions.csv",
+          "sha256": "bf1f7172ccd22ed89ff2423ce01c62396e2a7ea04ef1bb12127af85604f36281",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.046791,
+          "lon": 118.831617,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "博物馆/纪念馆"
+          ],
+          "source_field": "type",
+          "raw": "博物馆/纪念馆"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              540,
+              1020
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:00",
+            "close": "17:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.5,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:nanjing:7",
+        "kind": "attraction",
+        "name": "南京总统府",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Nanjing Presidential Palace",
+            "source_id": "330",
+            "source_row_index": 330,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "南京总统府",
+            "native_id": "7",
+            "source_zh_sha256": "2520d8aee10e9c6b84facd3b1b2a9b11836aa66e7c4cd91cb0509f3e275df08c",
+            "source_en_sha256": "1f0864ebb101e60ca763baa34d6d9c96fc837114bf38969e4c8b4bbc3ff5841c"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/nanjing/attractions.csv",
+          "sha256": "bf1f7172ccd22ed89ff2423ce01c62396e2a7ea04ef1bb12127af85604f36281",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.050564,
+          "lon": 118.803834,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "历史古迹"
+          ],
+          "source_field": "type",
+          "raw": "历史古迹"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              510,
+              1080
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:30",
+            "close": "18:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          3.0,
+          4.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:nanjing:8",
+        "kind": "attraction",
+        "name": "秦淮河画舫",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Qinhuai River Painted Boat",
+            "source_id": "331",
+            "source_row_index": 331,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "秦淮河画舫",
+            "native_id": "8",
+            "source_zh_sha256": "2520d8aee10e9c6b84facd3b1b2a9b11836aa66e7c4cd91cb0509f3e275df08c",
+            "source_en_sha256": "1f0864ebb101e60ca763baa34d6d9c96fc837114bf38969e4c8b4bbc3ff5841c"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/nanjing/attractions.csv",
+          "sha256": "bf1f7172ccd22ed89ff2423ce01c62396e2a7ea04ef1bb12127af85604f36281",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.026295,
+          "lon": 118.796311,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "文化旅游区"
+          ],
+          "source_field": "type",
+          "raw": "文化旅游区"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              540,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "09:00",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 100.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.0,
+          1.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:nanjing:9",
+        "kind": "attraction",
+        "name": "中山陵景区",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Sun Yat-sen Mausoleum Scenic Area",
+            "source_id": "332",
+            "source_row_index": 332,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "中山陵景区",
+            "native_id": "9",
+            "source_zh_sha256": "2520d8aee10e9c6b84facd3b1b2a9b11836aa66e7c4cd91cb0509f3e275df08c",
+            "source_en_sha256": "1f0864ebb101e60ca763baa34d6d9c96fc837114bf38969e4c8b4bbc3ff5841c"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/nanjing/attractions.csv",
+          "sha256": "bf1f7172ccd22ed89ff2423ce01c62396e2a7ea04ef1bb12127af85604f36281",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 9,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.060275,
+          "lon": 118.86104,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "红色景点"
+          ],
+          "source_field": "type",
+          "raw": "红色景点"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              480,
+              1020
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:00",
+            "close": "17:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 0.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          1.5,
+          3.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:nanjing:10",
+        "kind": "attraction",
+        "name": "大报恩寺遗址景区",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Great Bao'en Temple Ruins Scenic Area",
+            "source_id": "333",
+            "source_row_index": 333,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "大报恩寺遗址景区",
+            "native_id": "10",
+            "source_zh_sha256": "2520d8aee10e9c6b84facd3b1b2a9b11836aa66e7c4cd91cb0509f3e275df08c",
+            "source_en_sha256": "1f0864ebb101e60ca763baa34d6d9c96fc837114bf38969e4c8b4bbc3ff5841c"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/nanjing/attractions.csv",
+          "sha256": "bf1f7172ccd22ed89ff2423ce01c62396e2a7ea04ef1bb12127af85604f36281",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.015453,
+          "lon": 118.789543,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "历史古迹"
+          ],
+          "source_field": "type",
+          "raw": "历史古迹"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              510,
+              1170
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "08:30",
+            "close": "19:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 87.0,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          2.0,
+          2.5
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "attraction:nanjing:11",
+        "kind": "attraction",
+        "name": "美龄宫",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Meiling Palace",
+            "source_id": "334",
+            "source_row_index": 334,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "美龄宫",
+            "native_id": "11",
+            "source_zh_sha256": "2520d8aee10e9c6b84facd3b1b2a9b11836aa66e7c4cd91cb0509f3e275df08c",
+            "source_en_sha256": "1f0864ebb101e60ca763baa34d6d9c96fc837114bf38969e4c8b4bbc3ff5841c"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/nanjing/attractions.csv",
+          "sha256": "bf1f7172ccd22ed89ff2423ce01c62396e2a7ea04ef1bb12127af85604f36281",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 11,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.051265,
+          "lon": 118.85321,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "历史古迹"
+          ],
+          "source_field": "type",
+          "raw": "历史古迹"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              450,
+              1080
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "07:30",
+            "close": "18:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 29.5,
+          "currency": "CNY",
+          "unit": "per_person",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": [
+          0.5,
+          2.0
+        ],
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      }
+    ],
+    "restaurant": [
+      {
+        "id": "restaurant:nanjing:2",
+        "kind": "restaurant",
+        "name": "李记清真馆(打钉巷店)",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Li's Halal Restaurant (Dading Lane Branch)",
+            "source_id": "470",
+            "source_row_index": 470,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "李记清真馆(打钉巷店)",
+            "native_id": "2",
+            "source_zh_sha256": "238ff75809bebbc2166bae9db6f4ecda991c5771bde77e79788e7d0da8ee5d24",
+            "source_en_sha256": "920b25d575bbea372ecc62a7ffa078ce2aa64aae5baa110e522b87fed4725b1a"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/nanjing/restaurants_nanjing.csv",
+          "sha256": "120d13b24948d3738e057c737b7c758539e947756d9d13a238d2fd4f1abfa763",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.0291914,
+          "lon": 118.779762,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "清真菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "清真菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              330,
+              1170
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "05:30",
+            "close": "19:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 29.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:nanjing:38",
+        "kind": "restaurant",
+        "name": "清真·安乐园火锅(王府大街店)",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Halal Anleyuan Hot Pot (Wangfu Street Branch)",
+            "source_id": "506",
+            "source_row_index": 506,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "清真·安乐园火锅(王府大街店)",
+            "native_id": "38",
+            "source_zh_sha256": "238ff75809bebbc2166bae9db6f4ecda991c5771bde77e79788e7d0da8ee5d24",
+            "source_en_sha256": "920b25d575bbea372ecc62a7ffa078ce2aa64aae5baa110e522b87fed4725b1a"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/nanjing/restaurants_nanjing.csv",
+          "sha256": "120d13b24948d3738e057c737b7c758539e947756d9d13a238d2fd4f1abfa763",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 38,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.0352864,
+          "lon": 118.7772229,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "清真菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "清真菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              600,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "10:00",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 67.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:nanjing:47",
+        "kind": "restaurant",
+        "name": "古南都·清真绿柳居菜馆(太平南路店)",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Gunandu Halal Green Willow House Restaurant (Taiping South Road Branch)",
+            "source_id": "515",
+            "source_row_index": 515,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "古南都·清真绿柳居菜馆(太平南路店)",
+            "native_id": "47",
+            "source_zh_sha256": "238ff75809bebbc2166bae9db6f4ecda991c5771bde77e79788e7d0da8ee5d24",
+            "source_en_sha256": "920b25d575bbea372ecc62a7ffa078ce2aa64aae5baa110e522b87fed4725b1a"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/nanjing/restaurants_nanjing.csv",
+          "sha256": "120d13b24948d3738e057c737b7c758539e947756d9d13a238d2fd4f1abfa763",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 47,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.0345026,
+          "lon": 118.7922593,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "清真菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "清真菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              420,
+              1230
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "07:00",
+            "close": "20:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 48.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:nanjing:61",
+        "kind": "restaurant",
+        "name": "清真马祥兴菜馆(云南北路店)",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Halal Ma Xiang Xing Restaurant (Yunnan North Road Branch)",
+            "source_id": "529",
+            "source_row_index": 529,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "清真马祥兴菜馆(云南北路店)",
+            "native_id": "61",
+            "source_zh_sha256": "238ff75809bebbc2166bae9db6f4ecda991c5771bde77e79788e7d0da8ee5d24",
+            "source_en_sha256": "920b25d575bbea372ecc62a7ffa078ce2aa64aae5baa110e522b87fed4725b1a"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/nanjing/restaurants_nanjing.csv",
+          "sha256": "120d13b24948d3738e057c737b7c758539e947756d9d13a238d2fd4f1abfa763",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 61,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.0664806,
+          "lon": 118.7793551,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "清真菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "清真菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              420,
+              1200
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "07:00",
+            "close": "20:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 63.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:nanjing:76",
+        "kind": "restaurant",
+        "name": "清真·金宏兴鸭子店",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Halal Jin Hong Xing Duck Restaurant",
+            "source_id": "544",
+            "source_row_index": 544,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "清真·金宏兴鸭子店",
+            "native_id": "76",
+            "source_zh_sha256": "238ff75809bebbc2166bae9db6f4ecda991c5771bde77e79788e7d0da8ee5d24",
+            "source_en_sha256": "920b25d575bbea372ecc62a7ffa078ce2aa64aae5baa110e522b87fed4725b1a"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/nanjing/restaurants_nanjing.csv",
+          "sha256": "120d13b24948d3738e057c737b7c758539e947756d9d13a238d2fd4f1abfa763",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 76,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.0340063,
+          "lon": 118.7818633,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "清真菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "清真菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              420,
+              1140
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "07:00",
+            "close": "19:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 46.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:nanjing:104",
+        "kind": "restaurant",
+        "name": "清真·金同記 JinTongJi(夫子庙站店)",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "JinTongJi Halal Restaurant (Fuzimiao Station Branch)",
+            "source_id": "572",
+            "source_row_index": 572,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "清真·金同記 JinTongJi(夫子庙站店)",
+            "native_id": "104",
+            "source_zh_sha256": "238ff75809bebbc2166bae9db6f4ecda991c5771bde77e79788e7d0da8ee5d24",
+            "source_en_sha256": "920b25d575bbea372ecc62a7ffa078ce2aa64aae5baa110e522b87fed4725b1a"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/nanjing/restaurants_nanjing.csv",
+          "sha256": "120d13b24948d3738e057c737b7c758539e947756d9d13a238d2fd4f1abfa763",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 104,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.0246451,
+          "lon": 118.790985,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "清真菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "清真菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              360,
+              1200
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "06:00",
+            "close": "20:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 35.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:nanjing:0",
+        "kind": "restaurant",
+        "name": "南京大牌档(夫子庙平江府店)",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Nanjing Grand Restaurant (Fuzimiao Pingjiangfu Branch)",
+            "source_id": "468",
+            "source_row_index": 468,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "南京大牌档(夫子庙平江府店)",
+            "native_id": "0",
+            "source_zh_sha256": "238ff75809bebbc2166bae9db6f4ecda991c5771bde77e79788e7d0da8ee5d24",
+            "source_en_sha256": "920b25d575bbea372ecc62a7ffa078ce2aa64aae5baa110e522b87fed4725b1a"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/nanjing/restaurants_nanjing.csv",
+          "sha256": "120d13b24948d3738e057c737b7c758539e947756d9d13a238d2fd4f1abfa763",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.0208996,
+          "lon": 118.7926679,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              660,
+              1320
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:00",
+            "close": "22:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 74.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:nanjing:1",
+        "kind": "restaurant",
+        "name": "南京金陵饭店·梅苑",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Nanjing Jinling Hotel - Plum Garden",
+            "source_id": "469",
+            "source_row_index": 469,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "南京金陵饭店·梅苑",
+            "native_id": "1",
+            "source_zh_sha256": "238ff75809bebbc2166bae9db6f4ecda991c5771bde77e79788e7d0da8ee5d24",
+            "source_en_sha256": "920b25d575bbea372ecc62a7ffa078ce2aa64aae5baa110e522b87fed4725b1a"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/nanjing/restaurants_nanjing.csv",
+          "sha256": "120d13b24948d3738e057c737b7c758539e947756d9d13a238d2fd4f1abfa763",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.0425787,
+          "lon": 118.7828017,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 423.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:nanjing:3",
+        "kind": "restaurant",
+        "name": "南京香格里拉大酒店·江南灶",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Nanjing Shangri-La Hotel · Jiangnan Kitchen",
+            "source_id": "471",
+            "source_row_index": 471,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "南京香格里拉大酒店·江南灶",
+            "native_id": "3",
+            "source_zh_sha256": "238ff75809bebbc2166bae9db6f4ecda991c5771bde77e79788e7d0da8ee5d24",
+            "source_en_sha256": "920b25d575bbea372ecc62a7ffa078ce2aa64aae5baa110e522b87fed4725b1a"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/nanjing/restaurants_nanjing.csv",
+          "sha256": "120d13b24948d3738e057c737b7c758539e947756d9d13a238d2fd4f1abfa763",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.0782506,
+          "lon": 118.7828654,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 334.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:nanjing:4",
+        "kind": "restaurant",
+        "name": "南京紫峰绿地洲际酒店·云端餐厅",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Nanjing Zifeng Greenland InterContinental Hotel · Cloud Nine Restaurant",
+            "source_id": "472",
+            "source_row_index": 472,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "南京紫峰绿地洲际酒店·云端餐厅",
+            "native_id": "4",
+            "source_zh_sha256": "238ff75809bebbc2166bae9db6f4ecda991c5771bde77e79788e7d0da8ee5d24",
+            "source_en_sha256": "920b25d575bbea372ecc62a7ffa078ce2aa64aae5baa110e522b87fed4725b1a"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/nanjing/restaurants_nanjing.csv",
+          "sha256": "120d13b24948d3738e057c737b7c758539e947756d9d13a238d2fd4f1abfa763",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.0608006,
+          "lon": 118.7831487,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "西餐"
+          ],
+          "source_field": "cuisine",
+          "raw": "西餐"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              840,
+              1440
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "14:00",
+            "close": "24:00"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 736.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:nanjing:5",
+        "kind": "restaurant",
+        "name": "南京苏宁钟山国际高尔夫酒店·紫金阁中餐厅",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Nanjing Suning Zhongshan International Golf Hotel - Zijin Pavilion Chinese Restaurant",
+            "source_id": "473",
+            "source_row_index": 473,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "南京苏宁钟山国际高尔夫酒店·紫金阁中餐厅",
+            "native_id": "5",
+            "source_zh_sha256": "238ff75809bebbc2166bae9db6f4ecda991c5771bde77e79788e7d0da8ee5d24",
+            "source_en_sha256": "920b25d575bbea372ecc62a7ffa078ce2aa64aae5baa110e522b87fed4725b1a"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/nanjing/restaurants_nanjing.csv",
+          "sha256": "120d13b24948d3738e057c737b7c758539e947756d9d13a238d2fd4f1abfa763",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.0788597,
+          "lon": 118.8774732,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 368.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      },
+      {
+        "id": "restaurant:nanjing:6",
+        "kind": "restaurant",
+        "name": "金鹰世界G酒店·品煨江南",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Golden Eagle World G Hotel · Jiangnan Flavors",
+            "source_id": "474",
+            "source_row_index": 474,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "金鹰世界G酒店·品煨江南",
+            "native_id": "6",
+            "source_zh_sha256": "238ff75809bebbc2166bae9db6f4ecda991c5771bde77e79788e7d0da8ee5d24",
+            "source_en_sha256": "920b25d575bbea372ecc62a7ffa078ce2aa64aae5baa110e522b87fed4725b1a"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/nanjing/restaurants_nanjing.csv",
+          "sha256": "120d13b24948d3738e057c737b7c758539e947756d9d13a238d2fd4f1abfa763",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.0243721,
+          "lon": 118.7408323,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "江浙菜"
+          ],
+          "source_field": "cuisine",
+          "raw": "江浙菜"
+        },
+        "opening": {
+          "status": "snapshot_reference",
+          "windows_minutes": [
+            [
+              690,
+              1290
+            ]
+          ],
+          "verified_for_date": false,
+          "reported_clock": {
+            "open": "11:30",
+            "close": "21:30"
+          },
+          "source_fields": [
+            "opentime",
+            "endtime"
+          ],
+          "observed_at": null,
+          "source_sha256": null
+        },
+        "price": {
+          "value": 470.0,
+          "currency": "CNY",
+          "unit": "per_person_per_meal",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": null,
+        "missing_fields": []
+      }
+    ],
+    "accommodation": [
+      {
+        "id": "accommodation:nanjing:0",
+        "kind": "accommodation",
+        "name": "南京南站逸扉酒店",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "UrCove by HYATT Nanjing South Railway Station",
+            "source_id": "373",
+            "source_row_index": 373,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "南京南站逸扉酒店",
+            "native_id": "0",
+            "source_zh_sha256": "657951ada973394e842451ec7bb2529a66632ca63de89322a6fe4776d6ec80ab",
+            "source_en_sha256": "9b30cccd3b0948240584648c48833a918d2eb9317413c514bf859834bd9db09d"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/nanjing/accommodations.csv",
+          "sha256": "60b36a51baa8d18f04ce1dcc933cc2b49ab1173b6a85b620b264d71baf82d12e",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 0,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.965803,
+          "lon": 118.801942,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "健身室"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "健身室"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 379.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:nanjing:1",
+        "kind": "accommodation",
+        "name": "南京玄武饭店",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Lakeview Xuanwu Hotel",
+            "source_id": "374",
+            "source_row_index": 374,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "南京玄武饭店",
+            "native_id": "1",
+            "source_zh_sha256": "657951ada973394e842451ec7bb2529a66632ca63de89322a6fe4776d6ec80ab",
+            "source_en_sha256": "9b30cccd3b0948240584648c48833a918d2eb9317413c514bf859834bd9db09d"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/nanjing/accommodations.csv",
+          "sha256": "60b36a51baa8d18f04ce1dcc933cc2b49ab1173b6a85b620b264d71baf82d12e",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 1,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.070791,
+          "lon": 118.783697,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "桑拿"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "桑拿"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 556.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:nanjing:2",
+        "kind": "accommodation",
+        "name": "南京城市名人酒店",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Celebrity City Hotel Nanjing",
+            "source_id": "375",
+            "source_row_index": 375,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "南京城市名人酒店",
+            "native_id": "2",
+            "source_zh_sha256": "657951ada973394e842451ec7bb2529a66632ca63de89322a6fe4776d6ec80ab",
+            "source_en_sha256": "9b30cccd3b0948240584648c48833a918d2eb9317413c514bf859834bd9db09d"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/nanjing/accommodations.csv",
+          "sha256": "60b36a51baa8d18f04ce1dcc933cc2b49ab1173b6a85b620b264d71baf82d12e",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 2,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.062756,
+          "lon": 118.780628,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "湖景房"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "湖景房"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 431.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:nanjing:3",
+        "kind": "accommodation",
+        "name": "南京维景国际大酒店",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Grand Metropark Hotel Nanjing",
+            "source_id": "376",
+            "source_row_index": 376,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "南京维景国际大酒店",
+            "native_id": "3",
+            "source_zh_sha256": "657951ada973394e842451ec7bb2529a66632ca63de89322a6fe4776d6ec80ab",
+            "source_en_sha256": "9b30cccd3b0948240584648c48833a918d2eb9317413c514bf859834bd9db09d"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/nanjing/accommodations.csv",
+          "sha256": "60b36a51baa8d18f04ce1dcc933cc2b49ab1173b6a85b620b264d71baf82d12e",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 3,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.040158,
+          "lon": 118.823291,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "泳池"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "泳池"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 467.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:nanjing:4",
+        "kind": "accommodation",
+        "name": "南京高淳域见芳草地度假酒店",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Wonderland  Resort Nan Jing",
+            "source_id": "377",
+            "source_row_index": 377,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "南京高淳域见芳草地度假酒店",
+            "native_id": "4",
+            "source_zh_sha256": "657951ada973394e842451ec7bb2529a66632ca63de89322a6fe4776d6ec80ab",
+            "source_en_sha256": "9b30cccd3b0948240584648c48833a918d2eb9317413c514bf859834bd9db09d"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/nanjing/accommodations.csv",
+          "sha256": "60b36a51baa8d18f04ce1dcc933cc2b49ab1173b6a85b620b264d71baf82d12e",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 4,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.350625,
+          "lon": 119.051378,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "湖景房"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "湖景房"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 541.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:nanjing:5",
+        "kind": "accommodation",
+        "name": "美仑国际酒店(南京禄口机场店)",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Meilun International Hotel (Nanjing Lukou Airport)",
+            "source_id": "378",
+            "source_row_index": 378,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "美仑国际酒店(南京禄口机场店)",
+            "native_id": "5",
+            "source_zh_sha256": "657951ada973394e842451ec7bb2529a66632ca63de89322a6fe4776d6ec80ab",
+            "source_en_sha256": "9b30cccd3b0948240584648c48833a918d2eb9317413c514bf859834bd9db09d"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/nanjing/accommodations.csv",
+          "sha256": "60b36a51baa8d18f04ce1dcc933cc2b49ab1173b6a85b620b264d71baf82d12e",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 5,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.733677,
+          "lon": 118.957325,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 361.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:nanjing:6",
+        "kind": "accommodation",
+        "name": "南京古南都饭店",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Nanjing Grand Hotel",
+            "source_id": "379",
+            "source_row_index": 379,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "南京古南都饭店",
+            "native_id": "6",
+            "source_zh_sha256": "657951ada973394e842451ec7bb2529a66632ca63de89322a6fe4776d6ec80ab",
+            "source_en_sha256": "9b30cccd3b0948240584648c48833a918d2eb9317413c514bf859834bd9db09d"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/nanjing/accommodations.csv",
+          "sha256": "60b36a51baa8d18f04ce1dcc933cc2b49ab1173b6a85b620b264d71baf82d12e",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 6,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.051632,
+          "lon": 118.773456,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "泳池"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "泳池"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 527.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:nanjing:7",
+        "kind": "accommodation",
+        "name": "南京固城湾开元名都度假酒店",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Grand New Century Resort Gaochun Nanjing",
+            "source_id": "380",
+            "source_row_index": 380,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "南京固城湾开元名都度假酒店",
+            "native_id": "7",
+            "source_zh_sha256": "657951ada973394e842451ec7bb2529a66632ca63de89322a6fe4776d6ec80ab",
+            "source_en_sha256": "9b30cccd3b0948240584648c48833a918d2eb9317413c514bf859834bd9db09d"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/nanjing/accommodations.csv",
+          "sha256": "60b36a51baa8d18f04ce1dcc933cc2b49ab1173b6a85b620b264d71baf82d12e",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 7,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.317174,
+          "lon": 118.874748,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "泳池"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "泳池"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 552.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:nanjing:8",
+        "kind": "accommodation",
+        "name": "南京开元大酒店",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Dingye New Century Hotel Nanjing",
+            "source_id": "381",
+            "source_row_index": 381,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "南京开元大酒店",
+            "native_id": "8",
+            "source_zh_sha256": "657951ada973394e842451ec7bb2529a66632ca63de89322a6fe4776d6ec80ab",
+            "source_en_sha256": "9b30cccd3b0948240584648c48833a918d2eb9317413c514bf859834bd9db09d"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/nanjing/accommodations.csv",
+          "sha256": "60b36a51baa8d18f04ce1dcc933cc2b49ab1173b6a85b620b264d71baf82d12e",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 8,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.060854,
+          "lon": 118.631036,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "泳池"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "泳池"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 378.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:nanjing:9",
+        "kind": "accommodation",
+        "name": "南京汤山涵田·悦酒店",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Nanjing Tangshan Hentique Spring Valley Hotel",
+            "source_id": "382",
+            "source_row_index": 382,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "南京汤山涵田·悦酒店",
+            "native_id": "9",
+            "source_zh_sha256": "657951ada973394e842451ec7bb2529a66632ca63de89322a6fe4776d6ec80ab",
+            "source_en_sha256": "9b30cccd3b0948240584648c48833a918d2eb9317413c514bf859834bd9db09d"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/nanjing/accommodations.csv",
+          "sha256": "60b36a51baa8d18f04ce1dcc933cc2b49ab1173b6a85b620b264d71baf82d12e",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 9,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.046005,
+          "lon": 119.058134,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "SPA"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "SPA"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 499.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:nanjing:10",
+        "kind": "accommodation",
+        "name": "康铂酒店(南京江宁河海大学地铁站店)",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "Kangyi Hotel (Nanjing Jiangning Hehai University Subway Station)",
+            "source_id": "383",
+            "source_row_index": 383,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "康铂酒店(南京江宁河海大学地铁站店)",
+            "native_id": "10",
+            "source_zh_sha256": "657951ada973394e842451ec7bb2529a66632ca63de89322a6fe4776d6ec80ab",
+            "source_en_sha256": "9b30cccd3b0948240584648c48833a918d2eb9317413c514bf859834bd9db09d"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/nanjing/accommodations.csv",
+          "sha256": "60b36a51baa8d18f04ce1dcc933cc2b49ab1173b6a85b620b264d71baf82d12e",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 10,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 31.898445,
+          "lon": 118.790809,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "免费停车"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "免费停车"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 306.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 1.0,
+        "missing_fields": []
+      },
+      {
+        "id": "accommodation:nanjing:11",
+        "kind": "accommodation",
+        "name": "南京仁恒柏薇酒店公寓",
+        "city": "南京",
+        "aliases": [
+          {
+            "name": "ParcVue Hotel Residence Nanjing",
+            "source_id": "384",
+            "source_row_index": 384,
+            "evidence": "same_native_source_id_and_selected_fields",
+            "native_name": "南京仁恒柏薇酒店公寓",
+            "native_id": "11",
+            "source_zh_sha256": "657951ada973394e842451ec7bb2529a66632ca63de89322a6fe4776d6ec80ab",
+            "source_en_sha256": "9b30cccd3b0948240584648c48833a918d2eb9317413c514bf859834bd9db09d"
+          }
+        ],
+        "source": {
+          "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/nanjing/accommodations.csv",
+          "sha256": "60b36a51baa8d18f04ce1dcc933cc2b49ab1173b6a85b620b264d71baf82d12e",
+          "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+          "row_index_0based": 11,
+          "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+        },
+        "supplemental_sources": {},
+        "location": {
+          "lat": 32.028983,
+          "lon": 118.70421,
+          "basis": "snapshot_reference"
+        },
+        "routable_in_snapshot": true,
+        "planning_catalog": true,
+        "tags": {
+          "values": [
+            "桑拿"
+          ],
+          "source_field": "featurehoteltype",
+          "raw": "桑拿"
+        },
+        "opening": {
+          "status": "not_applicable",
+          "windows_minutes": [],
+          "verified_for_date": false
+        },
+        "price": {
+          "value": 552.0,
+          "currency": "CNY",
+          "unit": "per_room_per_night",
+          "status": "snapshot_reference",
+          "unit_basis": "benchmark_convention",
+          "source_status": "not_exposed_by_frozen_csv",
+          "source_context": null,
+          "usable_for_snapshot_budget": true,
+          "verified_for_date": false,
+          "inventory": "unknown"
+        },
+        "recommended_stay_hours": null,
+        "benchmark_bed_count": 2.0,
+        "missing_fields": []
+      }
+    ]
+  },
+  "coverage": {
+    "attraction": {
+      "discoverable": 323,
+      "planning_catalog": 323,
+      "matched": 323,
+      "returned": 12
+    },
+    "restaurant": {
+      "discoverable": 468,
+      "planning_catalog": 468,
+      "matched": 468,
+      "returned": 12
+    },
+    "accommodation": {
+      "discoverable": 373,
+      "planning_catalog": 373,
+      "matched": 373,
+      "returned": 12
+    }
+  },
+  "intercity": {
+    "outbound": [
+      {
+        "origin": "重庆",
+        "destination": "南京",
+        "requested_date": "2026-11-22",
+        "status": "evidence_found",
+        "counts": {
+          "snapshot_records": 42,
+          "dated_observations": 0,
+          "conditional_records": 0,
+          "other_references": 0
+        },
+        "records": [
+          {
+            "id": "重庆:南京:train:0:D3074",
+            "mode": "train",
+            "service": "D3074",
+            "train_type": "动车",
+            "from": "重庆北站",
+            "to": "南京南站",
+            "departure": "06:21",
+            "arrival": "16:12",
+            "source_duration_hours": 9.85,
+            "duration_minutes": 591,
+            "fare": {
+              "value": 720.72,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_重庆_to_南京.json",
+              "sha256": "12b0ded593d5b8841de6f4dde95705fc6f94db32f21d61daf17f2c71882c1b88",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D3074",
+                "From": "重庆北站",
+                "To": "南京南站",
+                "BeginTime": "06:21"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "重庆:南京:train:1:D2214",
+            "mode": "train",
+            "service": "D2214",
+            "train_type": "动车",
+            "from": "重庆北站",
+            "to": "南京南站",
+            "departure": "07:09",
+            "arrival": "16:53",
+            "source_duration_hours": 9.73,
+            "duration_minutes": 584,
+            "fare": {
+              "value": 720.72,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_重庆_to_南京.json",
+              "sha256": "12b0ded593d5b8841de6f4dde95705fc6f94db32f21d61daf17f2c71882c1b88",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D2214",
+                "From": "重庆北站",
+                "To": "南京南站",
+                "BeginTime": "07:09"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "重庆:南京:train:2:T235",
+            "mode": "train",
+            "service": "T235",
+            "train_type": "特快",
+            "from": "重庆西站",
+            "to": "南京站",
+            "departure": "07:28",
+            "arrival": "06:16",
+            "source_duration_hours": 22.8,
+            "duration_minutes": 1368,
+            "fare": {
+              "value": 600.6,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_重庆_to_南京.json",
+              "sha256": "12b0ded593d5b8841de6f4dde95705fc6f94db32f21d61daf17f2c71882c1b88",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "T235",
+                "From": "重庆西站",
+                "To": "南京站",
+                "BeginTime": "07:28"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "重庆:南京:train:3:T238",
+            "mode": "train",
+            "service": "T238",
+            "train_type": "特快",
+            "from": "重庆西站",
+            "to": "南京站",
+            "departure": "07:28",
+            "arrival": "06:16",
+            "source_duration_hours": 22.8,
+            "duration_minutes": 1368,
+            "fare": {
+              "value": 600.6,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_重庆_to_南京.json",
+              "sha256": "12b0ded593d5b8841de6f4dde95705fc6f94db32f21d61daf17f2c71882c1b88",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "T238",
+                "From": "重庆西站",
+                "To": "南京站",
+                "BeginTime": "07:28"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "重庆:南京:train:4:D2218",
+            "mode": "train",
+            "service": "D2218",
+            "train_type": "动车",
+            "from": "重庆北站",
+            "to": "南京南站",
+            "departure": "07:38",
+            "arrival": "19:21",
+            "source_duration_hours": 11.72,
+            "duration_minutes": 703,
+            "fare": {
+              "value": 720.72,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_重庆_to_南京.json",
+              "sha256": "12b0ded593d5b8841de6f4dde95705fc6f94db32f21d61daf17f2c71882c1b88",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D2218",
+                "From": "重庆北站",
+                "To": "南京南站",
+                "BeginTime": "07:38"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "重庆:南京:train:5:D958",
+            "mode": "train",
+            "service": "D958",
+            "train_type": "动车",
+            "from": "重庆北站",
+            "to": "南京南站",
+            "departure": "07:51",
+            "arrival": "16:27",
+            "source_duration_hours": 8.6,
+            "duration_minutes": 516,
+            "fare": {
+              "value": 720.72,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_重庆_to_南京.json",
+              "sha256": "12b0ded593d5b8841de6f4dde95705fc6f94db32f21d61daf17f2c71882c1b88",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D958",
+                "From": "重庆北站",
+                "To": "南京南站",
+                "BeginTime": "07:51"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "重庆:南京:train:6:D955",
+            "mode": "train",
+            "service": "D955",
+            "train_type": "动车",
+            "from": "重庆北站",
+            "to": "南京南站",
+            "departure": "07:51",
+            "arrival": "16:27",
+            "source_duration_hours": 8.6,
+            "duration_minutes": 516,
+            "fare": {
+              "value": 720.72,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_重庆_to_南京.json",
+              "sha256": "12b0ded593d5b8841de6f4dde95705fc6f94db32f21d61daf17f2c71882c1b88",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D955",
+                "From": "重庆北站",
+                "To": "南京南站",
+                "BeginTime": "07:51"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "重庆:南京:train:7:D2274",
+            "mode": "train",
+            "service": "D2274",
+            "train_type": "动车",
+            "from": "重庆北站",
+            "to": "南京南站",
+            "departure": "08:04",
+            "arrival": "17:58",
+            "source_duration_hours": 9.9,
+            "duration_minutes": 594,
+            "fare": {
+              "value": 720.72,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_重庆_to_南京.json",
+              "sha256": "12b0ded593d5b8841de6f4dde95705fc6f94db32f21d61daf17f2c71882c1b88",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D2274",
+                "From": "重庆北站",
+                "To": "南京南站",
+                "BeginTime": "08:04"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "重庆:南京:train:8:D2248",
+            "mode": "train",
+            "service": "D2248",
+            "train_type": "动车",
+            "from": "重庆北站",
+            "to": "南京南站",
+            "departure": "08:16",
+            "arrival": "18:19",
+            "source_duration_hours": 10.05,
+            "duration_minutes": 603,
+            "fare": {
+              "value": 720.72,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_重庆_to_南京.json",
+              "sha256": "12b0ded593d5b8841de6f4dde95705fc6f94db32f21d61daf17f2c71882c1b88",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D2248",
+                "From": "重庆北站",
+                "To": "南京南站",
+                "BeginTime": "08:16"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "重庆:南京:train:9:D3058",
+            "mode": "train",
+            "service": "D3058",
+            "train_type": "动车",
+            "from": "重庆北站",
+            "to": "南京南站",
+            "departure": "08:38",
+            "arrival": "18:53",
+            "source_duration_hours": 10.35,
+            "duration_minutes": 621,
+            "fare": {
+              "value": 720.72,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_重庆_to_南京.json",
+              "sha256": "12b0ded593d5b8841de6f4dde95705fc6f94db32f21d61daf17f2c71882c1b88",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D3058",
+                "From": "重庆北站",
+                "To": "南京南站",
+                "BeginTime": "08:38"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "重庆:南京:train:10:D3055",
+            "mode": "train",
+            "service": "D3055",
+            "train_type": "动车",
+            "from": "重庆北站",
+            "to": "南京南站",
+            "departure": "08:38",
+            "arrival": "18:53",
+            "source_duration_hours": 10.35,
+            "duration_minutes": 621,
+            "fare": {
+              "value": 720.72,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_重庆_to_南京.json",
+              "sha256": "12b0ded593d5b8841de6f4dde95705fc6f94db32f21d61daf17f2c71882c1b88",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D3055",
+                "From": "重庆北站",
+                "To": "南京南站",
+                "BeginTime": "08:38"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "重庆:南京:train:11:G1976",
+            "mode": "train",
+            "service": "G1976",
+            "train_type": "高铁",
+            "from": "重庆西站",
+            "to": "南京南站",
+            "departure": "09:20",
+            "arrival": "20:55",
+            "source_duration_hours": 11.58,
+            "duration_minutes": 695,
+            "fare": {
+              "value": 780.77,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_重庆_to_南京.json",
+              "sha256": "12b0ded593d5b8841de6f4dde95705fc6f94db32f21d61daf17f2c71882c1b88",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1976",
+                "From": "重庆西站",
+                "To": "南京南站",
+                "BeginTime": "09:20"
+              }
+            },
+            "extra_evidence": {}
+          }
+        ],
+        "dated_observations": [],
+        "conditional_records": [],
+        "other_references": [],
+        "errors": [],
+        "current_availability": "unknown"
+      }
+    ],
+    "return": [
+      {
+        "origin": "南京",
+        "destination": "重庆",
+        "requested_date": "2026-11-23",
+        "status": "evidence_found",
+        "counts": {
+          "snapshot_records": 51,
+          "dated_observations": 0,
+          "conditional_records": 0,
+          "other_references": 0
+        },
+        "records": [
+          {
+            "id": "南京:重庆:train:0:D2373",
+            "mode": "train",
+            "service": "D2373",
+            "train_type": "动车",
+            "from": "南京南站",
+            "to": "重庆北站",
+            "departure": "07:20",
+            "arrival": "16:49",
+            "source_duration_hours": 9.48,
+            "duration_minutes": 569,
+            "fare": {
+              "value": 720.72,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_重庆.json",
+              "sha256": "216e29ee38be7b6b6618d30145be430fa58e9681a113dba6fe99169863544552",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D2373",
+                "From": "南京南站",
+                "To": "重庆北站",
+                "BeginTime": "07:20"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:重庆:train:1:G1887",
+            "mode": "train",
+            "service": "G1887",
+            "train_type": "高铁",
+            "from": "南京南站",
+            "to": "重庆西站",
+            "departure": "07:39",
+            "arrival": "19:23",
+            "source_duration_hours": 11.73,
+            "duration_minutes": 704,
+            "fare": {
+              "value": 780.77,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_重庆.json",
+              "sha256": "216e29ee38be7b6b6618d30145be430fa58e9681a113dba6fe99169863544552",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1887",
+                "From": "南京南站",
+                "To": "重庆西站",
+                "BeginTime": "07:39"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:重庆:train:2:D3076",
+            "mode": "train",
+            "service": "D3076",
+            "train_type": "动车",
+            "from": "南京南站",
+            "to": "重庆北站",
+            "departure": "08:02",
+            "arrival": "17:35",
+            "source_duration_hours": 9.62,
+            "duration_minutes": 577,
+            "fare": {
+              "value": 720.72,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_重庆.json",
+              "sha256": "216e29ee38be7b6b6618d30145be430fa58e9681a113dba6fe99169863544552",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D3076",
+                "From": "南京南站",
+                "To": "重庆北站",
+                "BeginTime": "08:02"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:重庆:train:3:D3077",
+            "mode": "train",
+            "service": "D3077",
+            "train_type": "动车",
+            "from": "南京南站",
+            "to": "重庆北站",
+            "departure": "08:02",
+            "arrival": "17:35",
+            "source_duration_hours": 9.62,
+            "duration_minutes": 577,
+            "fare": {
+              "value": 720.72,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_重庆.json",
+              "sha256": "216e29ee38be7b6b6618d30145be430fa58e9681a113dba6fe99169863544552",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D3077",
+                "From": "南京南站",
+                "To": "重庆北站",
+                "BeginTime": "08:02"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:重庆:train:4:D2254",
+            "mode": "train",
+            "service": "D2254",
+            "train_type": "动车",
+            "from": "南京南站",
+            "to": "重庆北站",
+            "departure": "08:32",
+            "arrival": "18:22",
+            "source_duration_hours": 9.97,
+            "duration_minutes": 598,
+            "fare": {
+              "value": 720.72,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_重庆.json",
+              "sha256": "216e29ee38be7b6b6618d30145be430fa58e9681a113dba6fe99169863544552",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D2254",
+                "From": "南京南站",
+                "To": "重庆北站",
+                "BeginTime": "08:32"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:重庆:train:5:D2255",
+            "mode": "train",
+            "service": "D2255",
+            "train_type": "动车",
+            "from": "南京南站",
+            "to": "重庆北站",
+            "departure": "08:32",
+            "arrival": "18:22",
+            "source_duration_hours": 9.97,
+            "duration_minutes": 598,
+            "fare": {
+              "value": 720.72,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_重庆.json",
+              "sha256": "216e29ee38be7b6b6618d30145be430fa58e9681a113dba6fe99169863544552",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D2255",
+                "From": "南京南站",
+                "To": "重庆北站",
+                "BeginTime": "08:32"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:重庆:train:6:D352",
+            "mode": "train",
+            "service": "D352",
+            "train_type": "动车",
+            "from": "南京南站",
+            "to": "重庆北站",
+            "departure": "08:37",
+            "arrival": "18:09",
+            "source_duration_hours": 9.65,
+            "duration_minutes": 579,
+            "fare": {
+              "value": 720.72,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_重庆.json",
+              "sha256": "216e29ee38be7b6b6618d30145be430fa58e9681a113dba6fe99169863544552",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D352",
+                "From": "南京南站",
+                "To": "重庆北站",
+                "BeginTime": "08:37"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:重庆:train:7:D353",
+            "mode": "train",
+            "service": "D353",
+            "train_type": "动车",
+            "from": "南京南站",
+            "to": "重庆北站",
+            "departure": "08:37",
+            "arrival": "18:09",
+            "source_duration_hours": 9.65,
+            "duration_minutes": 579,
+            "fare": {
+              "value": 720.72,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_重庆.json",
+              "sha256": "216e29ee38be7b6b6618d30145be430fa58e9681a113dba6fe99169863544552",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D353",
+                "From": "南京南站",
+                "To": "重庆北站",
+                "BeginTime": "08:37"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:重庆:train:8:G1974",
+            "mode": "train",
+            "service": "G1974",
+            "train_type": "高铁",
+            "from": "南京南站",
+            "to": "重庆西站",
+            "departure": "08:46",
+            "arrival": "19:57",
+            "source_duration_hours": 11.28,
+            "duration_minutes": 677,
+            "fare": {
+              "value": 780.77,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_重庆.json",
+              "sha256": "216e29ee38be7b6b6618d30145be430fa58e9681a113dba6fe99169863544552",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1974",
+                "From": "南京南站",
+                "To": "重庆西站",
+                "BeginTime": "08:46"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:重庆:train:9:G1975",
+            "mode": "train",
+            "service": "G1975",
+            "train_type": "高铁",
+            "from": "南京南站",
+            "to": "重庆西站",
+            "departure": "08:46",
+            "arrival": "19:57",
+            "source_duration_hours": 11.28,
+            "duration_minutes": 677,
+            "fare": {
+              "value": 780.77,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_重庆.json",
+              "sha256": "216e29ee38be7b6b6618d30145be430fa58e9681a113dba6fe99169863544552",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "G1975",
+                "From": "南京南站",
+                "To": "重庆西站",
+                "BeginTime": "08:46"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:重庆:train:10:D637",
+            "mode": "train",
+            "service": "D637",
+            "train_type": "动车",
+            "from": "南京南站",
+            "to": "重庆北站",
+            "departure": "08:52",
+            "arrival": "18:30",
+            "source_duration_hours": 9.73,
+            "duration_minutes": 584,
+            "fare": {
+              "value": 720.72,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_重庆.json",
+              "sha256": "216e29ee38be7b6b6618d30145be430fa58e9681a113dba6fe99169863544552",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D637",
+                "From": "南京南站",
+                "To": "重庆北站",
+                "BeginTime": "08:52"
+              }
+            },
+            "extra_evidence": {}
+          },
+          {
+            "id": "南京:重庆:train:11:D636",
+            "mode": "train",
+            "service": "D636",
+            "train_type": "动车",
+            "from": "南京南站",
+            "to": "重庆北站",
+            "departure": "08:52",
+            "arrival": "18:30",
+            "source_duration_hours": 9.73,
+            "duration_minutes": 584,
+            "fare": {
+              "value": 720.72,
+              "unit": "CNY/person",
+              "source_status": null,
+              "usable_for_snapshot_budget": true,
+              "verified_for_date": false
+            },
+            "status": "static_benchmark_snapshot",
+            "availability": "unknown",
+            "source": {
+              "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_南京_to_重庆.json",
+              "sha256": "216e29ee38be7b6b6618d30145be430fa58e9681a113dba6fe99169863544552",
+              "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+              "record_key": {
+                "TrainID": "D636",
+                "From": "南京南站",
+                "To": "重庆北站",
+                "BeginTime": "08:52"
+              }
+            },
+            "extra_evidence": {}
+          }
+        ],
+        "dated_observations": [],
+        "conditional_records": [],
+        "other_references": [],
+        "errors": [],
+        "current_availability": "unknown"
+      }
+    ]
+  },
+  "unapplied_fact_filters": [],
+  "verification_scope": {
+    "kind": "snapshot_reference",
+    "current_inventory": "unknown",
+    "actual_room_type_and_occupancy_verified": false,
+    "room_type_policy": "booking_note"
+  },
+  "snapshot_id": "40ea30a84b050d3a2ae9c43f6488dd0a6439b83b5ae1a605429c3d7b49622f7b"
+}

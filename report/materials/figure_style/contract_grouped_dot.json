@@ -1,0 +1,62 @@
+{
+  "id": "grouped_dot",
+  "title": "多个条件的准确位置比较",
+  "intents": [
+    "comparison",
+    "ranking"
+  ],
+  "module": "ccfa_semantic_panels",
+  "function": "grouped_dot",
+  "required": [
+    "labels",
+    "values",
+    "series_labels"
+  ],
+  "signature": "(ax, labels, values, series_labels, *, colors=None, xlabel='Value')",
+  "why": "共享横向数值轴，不同符号和颜色区分系列，减少成组柱形的大面积墨水。",
+  "avoid_when": "系列过多会拥挤，需分面或只突出核心系列。",
+  "fusion_role": "接排名轨迹或效应差值",
+  "adaptation_controls": [
+    "panel width and aspect ratio",
+    "final-size typography",
+    "shared entity colors",
+    "axis meaning and units",
+    "selective annotations"
+  ],
+  "terms": [
+    "多个指标",
+    "分组比较"
+  ],
+  "source_ids": [
+    "figstudy-cvpr2026-poca-pareto-optimal-curriculum-alignment-for-visual-text-generation",
+    "figstudy-cvpr2026-ecoalign-an-economically-rational-framework-for-efficient-lvlm-alignment",
+    "figstudy-eccv2026-quantile-adaptive-temperature-scaling-for-confidence-calibration",
+    "nature-2026-alphagenome",
+    "figstudy-more-icml2026-agentic-confidence-calibration",
+    "figstudy-more-icml2026-model-merging-scaling-laws-in-large-language-models",
+    "figstudy-more-neurips2025-ai-research-agents-for-machine-learning-search-exploration-and-generalizati"
+  ],
+  "study_ids": [
+    "vision-poca-preference-composition",
+    "vision-ecoalign-policy-profile",
+    "vision-qats-baseline-gain",
+    "nature26-output-capability-matrix",
+    "icml26-agentic-calibration-base-model",
+    "icml26-merging-order-stability",
+    "neurips25-research-selection-gap"
+  ],
+  "basis": "Adaptable statistical grammar; linked source cards describe inspected designs and explicit adaptations.",
+  "data_requirements": {},
+  "horizontal_labels": false,
+  "input_types": [
+    "category_series",
+    "estimates_intervals"
+  ],
+  "chart_types": [
+    "scatter",
+    "interval"
+  ],
+  "analysis_elements": [
+    "group_estimates"
+  ]
+}

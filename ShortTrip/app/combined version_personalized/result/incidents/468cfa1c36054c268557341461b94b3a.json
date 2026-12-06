@@ -1,0 +1,29 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "468cfa1c36054c268557341461b94b3a",
+  "incident_file": "result/incidents/468cfa1c36054c268557341461b94b3a.json",
+  "occurred_at": "2026-11-19T14:46:47.920303+00:00",
+  "error_code": "TRIP-MODEL-001",
+  "reason_code": "missing_model_credentials",
+  "stage": "model_setup",
+  "category": "configuration",
+  "message": "模型服务密钥未配置，暂时无法生成行程。需求与编译结果已保存。",
+  "diagnosis_status": "confirmed",
+  "evidence": {},
+  "request": {
+    "id": "museum_example",
+    "trip": {
+      "origin_city": "南京",
+      "destination_city": "上海",
+      "days": 2,
+      "people": 2,
+      "start_date": null
+    },
+    "money_budget": null
+  },
+  "lesson_ids": [],
+  "signature": "115aae3507b6f9bf4d84",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P003_model_configuration",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

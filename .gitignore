@@ -41,3 +41,13 @@ Thumbs.db
 node_modules/
 dist/
 build/
+
+# Current complete application: no private settings, model weights or generated DB.
+**/config.env
+**/.secrets/
+*.dpapi
+*.pid
+*.gguf
+/ShortTrip/runtime/
+/ShortTrip/app/ShortTrip/artifacts/local/llama-b12211-cuda12.4/
+/ShortTrip/app/ShortTrip/artifacts/data/5e0ee8a/catalog_v1_1_20261022/catalog.sqlite3

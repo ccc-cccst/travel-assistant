@@ -1,0 +1,35 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "58db46cc620249ff8dc3897892bb0077",
+  "incident_file": "result/incidents/58db46cc620249ff8dc3897892bb0077.json",
+  "occurred_at": "2026-11-20T16:15:11.283481+00:00",
+  "error_code": "TRIP-INPUT-001",
+  "reason_code": "needs_confirmation",
+  "stage": "input",
+  "category": "input",
+  "message": "请先确认需求中的待处理事项。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "issues": [
+      {
+        "code": "clarification",
+        "field": "start_date",
+        "message": "请填写“明天”或相对日期对应的出发日期。",
+        "blocking": true,
+        "id": "q1"
+      }
+    ]
+  },
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L006"
+  ],
+  "signature": "88eac6b493d89cf5856f",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P024_sealed_planning_acceptance\\live_02\\human_22\\model_sketch",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

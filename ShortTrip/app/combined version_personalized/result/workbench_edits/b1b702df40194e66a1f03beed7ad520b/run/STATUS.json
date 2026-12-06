@@ -1,0 +1,150 @@
+{
+  "protocol": "integrated_planning_v1",
+  "stage": "itinerary_edit",
+  "request_id": "8188758926df41a282ca599c084e7578",
+  "request_revision": 1,
+  "state": "complete",
+  "message": "修改预览已通过核验。",
+  "edit": {
+    "action": "optimize",
+    "day": 2,
+    "original_order": [
+      "灵隐寺",
+      "知竹(天竺路店)",
+      "灵隐飞来峰景区",
+      "弄堂里(西湖龙井店)",
+      "白也民宿(西湖店)"
+    ],
+    "order": [
+      "灵隐飞来峰景区",
+      "知竹(天竺路店)",
+      "灵隐寺",
+      "弄堂里(西湖龙井店)",
+      "白也民宿(西湖店)"
+    ],
+    "before": {
+      "total_cost_cny": 3615.46,
+      "city_transit_minutes": 156,
+      "access_walk_minutes": 10,
+      "visit_minutes": 360,
+      "distinct_attractions": 5,
+      "cost_breakdown_cny": {
+        "intercity": 1960.6,
+        "admission": 340.0,
+        "meals": 714.0,
+        "lodging": 298.0,
+        "city_transit": 302.86
+      },
+      "meal_cost_cny": 714.0,
+      "lodging_cost_cny": 298.0,
+      "meal_share": 0.1975,
+      "meal_access_minutes": 5.0,
+      "highest_cost_meal": {
+        "day": 1,
+        "name": "绿茶餐厅(龙井路店)",
+        "cost_cny": 208.0,
+        "pax_cny": 104.0,
+        "approach_minutes": 5
+      },
+      "peak_daily_city_transit_minutes": 80,
+      "terminal_access_minutes": 109,
+      "other_city_transit_minutes": 47,
+      "longest_transfer_minutes": 73,
+      "full_visit_days": 2,
+      "days": [
+        {
+          "day": 1,
+          "visit_minutes": 180,
+          "city_transit_minutes": 80,
+          "access_walk_minutes": 10,
+          "attractions": 2,
+          "longest_transfer_minutes": 73,
+          "terminal_access_minutes": 73,
+          "other_city_transit_minutes": 7
+        },
+        {
+          "day": 2,
+          "visit_minutes": 120,
+          "city_transit_minutes": 13,
+          "access_walk_minutes": 0,
+          "attractions": 2,
+          "longest_transfer_minutes": 6,
+          "terminal_access_minutes": 0,
+          "other_city_transit_minutes": 13
+        },
+        {
+          "day": 3,
+          "visit_minutes": 60,
+          "city_transit_minutes": 63,
+          "access_walk_minutes": 0,
+          "attractions": 1,
+          "longest_transfer_minutes": 36,
+          "terminal_access_minutes": 36,
+          "other_city_transit_minutes": 27
+        }
+      ]
+    },
+    "after": {
+      "total_cost_cny": 3614.81,
+      "city_transit_minutes": 155,
+      "access_walk_minutes": 10,
+      "visit_minutes": 360,
+      "distinct_attractions": 5,
+      "cost_breakdown_cny": {
+        "intercity": 1960.6,
+        "admission": 340.0,
+        "meals": 714.0,
+        "lodging": 298.0,
+        "city_transit": 302.21
+      },
+      "meal_cost_cny": 714.0,
+      "lodging_cost_cny": 298.0,
+      "meal_share": 0.1975,
+      "meal_access_minutes": 5.0,
+      "highest_cost_meal": {
+        "day": 1,
+        "name": "绿茶餐厅(龙井路店)",
+        "cost_cny": 208.0,
+        "pax_cny": 104.0,
+        "approach_minutes": 5
+      },
+      "peak_daily_city_transit_minutes": 80,
+      "terminal_access_minutes": 109,
+      "other_city_transit_minutes": 46,
+      "longest_transfer_minutes": 73,
+      "full_visit_days": 2,
+      "days": [
+        {
+          "day": 1,
+          "visit_minutes": 180,
+          "city_transit_minutes": 80,
+          "access_walk_minutes": 10,
+          "attractions": 2,
+          "longest_transfer_minutes": 73,
+          "terminal_access_minutes": 73,
+          "other_city_transit_minutes": 7
+        },
+        {
+          "day": 2,
+          "visit_minutes": 120,
+          "city_transit_minutes": 12,
+          "access_walk_minutes": 0,
+          "attractions": 2,
+          "longest_transfer_minutes": 5,
+          "terminal_access_minutes": 0,
+          "other_city_transit_minutes": 12
+        },
+        {
+          "day": 3,
+          "visit_minutes": 60,
+          "city_transit_minutes": 63,
+          "access_walk_minutes": 0,
+          "attractions": 1,
+          "longest_transfer_minutes": 36,
+          "terminal_access_minutes": 36,
+          "other_city_transit_minutes": 27
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,575 @@
+{
+  "schema_version": "trip_sketch_v1",
+  "snapshot_id": "6f855bce494d245d351a070b6dd996f5e5fef7135a888be093b85a105dd004bc",
+  "request_id": "16bfb41896c84715aa057af1bade6a4f",
+  "request_revision": 1,
+  "state": "ready_for_trial",
+  "fixed_appointments": [],
+  "issues": [],
+  "sketches": [
+    {
+      "id": "e49a3df7e60bb7d146b46112",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:guangzhou:2",
+            "attraction:guangzhou:66"
+          ],
+          "alternative_ids": [
+            "attraction:guangzhou:99",
+            "attraction:guangzhou:91"
+          ],
+          "restaurant_ids": [
+            "restaurant:guangzhou:9",
+            "restaurant:guangzhou:11"
+          ],
+          "lodging_ids": [
+            "accommodation:guangzhou:11",
+            "accommodation:guangzhou:8"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:guangzhou:35",
+            "attraction:guangzhou:128"
+          ],
+          "alternative_ids": [
+            "attraction:guangzhou:99",
+            "attraction:guangzhou:93"
+          ],
+          "restaurant_ids": [
+            "restaurant:guangzhou:7",
+            "restaurant:guangzhou:4"
+          ],
+          "lodging_ids": [
+            "accommodation:guangzhou:0",
+            "accommodation:guangzhou:5"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [
+            "attraction:guangzhou:56"
+          ],
+          "alternative_ids": [
+            "attraction:guangzhou:99",
+            "attraction:guangzhou:91"
+          ],
+          "restaurant_ids": [
+            "restaurant:guangzhou:2",
+            "restaurant:guangzhou:8"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "named_goals_and_geographic_proximity",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-8",
+          "status": "proposed",
+          "places": [
+            {
+              "id": "attraction:guangzhou:2",
+              "days": [
+                1
+              ]
+            },
+            {
+              "id": "attraction:guangzhou:66",
+              "days": [
+                1
+              ]
+            },
+            {
+              "id": "attraction:guangzhou:35",
+              "days": [
+                2
+              ]
+            },
+            {
+              "id": "attraction:guangzhou:128",
+              "days": [
+                2
+              ]
+            },
+            {
+              "id": "attraction:guangzhou:56",
+              "days": [
+                3
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "78a2701ebcb4513b8fac2b3e",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:guangzhou:35",
+            "attraction:guangzhou:128"
+          ],
+          "alternative_ids": [
+            "attraction:guangzhou:99",
+            "attraction:guangzhou:93"
+          ],
+          "restaurant_ids": [
+            "restaurant:guangzhou:7",
+            "restaurant:guangzhou:4"
+          ],
+          "lodging_ids": [
+            "accommodation:guangzhou:0",
+            "accommodation:guangzhou:5"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:guangzhou:56",
+            "attraction:guangzhou:2"
+          ],
+          "alternative_ids": [
+            "attraction:guangzhou:66",
+            "attraction:guangzhou:99"
+          ],
+          "restaurant_ids": [
+            "restaurant:guangzhou:2",
+            "restaurant:guangzhou:8"
+          ],
+          "lodging_ids": [
+            "accommodation:guangzhou:4",
+            "accommodation:guangzhou:1"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [
+            "attraction:guangzhou:59"
+          ],
+          "alternative_ids": [
+            "attraction:guangzhou:72",
+            "attraction:guangzhou:114"
+          ],
+          "restaurant_ids": [
+            "restaurant:guangzhou:0",
+            "restaurant:guangzhou:10"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "named_goals_and_geographic_proximity",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-8",
+          "status": "proposed",
+          "places": [
+            {
+              "id": "attraction:guangzhou:35",
+              "days": [
+                1
+              ]
+            },
+            {
+              "id": "attraction:guangzhou:128",
+              "days": [
+                1
+              ]
+            },
+            {
+              "id": "attraction:guangzhou:56",
+              "days": [
+                2
+              ]
+            },
+            {
+              "id": "attraction:guangzhou:2",
+              "days": [
+                2
+              ]
+            },
+            {
+              "id": "attraction:guangzhou:59",
+              "days": [
+                3
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e154fb5eae8bb17744d0c9c1",
+      "source": "model",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:guangzhou:2",
+            "attraction:guangzhou:66",
+            "attraction:guangzhou:56"
+          ],
+          "alternative_ids": [
+            "attraction:guangzhou:93",
+            "attraction:guangzhou:99"
+          ],
+          "restaurant_ids": [
+            "restaurant:guangzhou:9",
+            "restaurant:guangzhou:2"
+          ],
+          "lodging_ids": [
+            "accommodation:guangzhou:11",
+            "accommodation:guangzhou:8"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:guangzhou:114",
+            "attraction:guangzhou:59"
+          ],
+          "alternative_ids": [
+            "attraction:guangzhou:72",
+            "attraction:guangzhou:91"
+          ],
+          "restaurant_ids": [
+            "restaurant:guangzhou:10",
+            "restaurant:guangzhou:0"
+          ],
+          "lodging_ids": [
+            "accommodation:guangzhou:4",
+            "accommodation:guangzhou:6"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [],
+          "alternative_ids": [],
+          "restaurant_ids": [],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "model_proposal",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-8",
+          "status": "proposed",
+          "places": [
+            {
+              "id": "attraction:guangzhou:2",
+              "days": [
+                1
+              ]
+            },
+            {
+              "id": "attraction:guangzhou:66",
+              "days": [
+                1
+              ]
+            },
+            {
+              "id": "attraction:guangzhou:56",
+              "days": [
+                1
+              ]
+            },
+            {
+              "id": "attraction:guangzhou:114",
+              "days": [
+                2
+              ]
+            },
+            {
+              "id": "attraction:guangzhou:59",
+              "days": [
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7374cb81d73c7ba8303dc6da",
+      "source": "model",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:guangzhou:2",
+            "attraction:guangzhou:56"
+          ],
+          "alternative_ids": [
+            "attraction:guangzhou:93",
+            "attraction:guangzhou:91"
+          ],
+          "restaurant_ids": [
+            "restaurant:guangzhou:3",
+            "restaurant:guangzhou:11"
+          ],
+          "lodging_ids": [
+            "accommodation:guangzhou:11",
+            "accommodation:guangzhou:1"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:guangzhou:59",
+            "attraction:guangzhou:114"
+          ],
+          "alternative_ids": [
+            "attraction:guangzhou:72",
+            "attraction:guangzhou:99"
+          ],
+          "restaurant_ids": [
+            "restaurant:guangzhou:10",
+            "restaurant:guangzhou:0"
+          ],
+          "lodging_ids": [
+            "accommodation:guangzhou:4",
+            "accommodation:guangzhou:6"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [],
+          "alternative_ids": [],
+          "restaurant_ids": [],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "model_proposal",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-8",
+          "status": "proposed",
+          "places": [
+            {
+              "id": "attraction:guangzhou:2",
+              "days": [
+                1
+              ]
+            },
+            {
+              "id": "attraction:guangzhou:56",
+              "days": [
+                1
+              ]
+            },
+            {
+              "id": "attraction:guangzhou:59",
+              "days": [
+                2
+              ]
+            },
+            {
+              "id": "attraction:guangzhou:114",
+              "days": [
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 2.2267,
+    "usage": {
+      "prompt_tokens": 1803,
+      "completion_tokens": 470,
+      "total_tokens": 2273,
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 1547
+    },
+    "error": null,
+    "name": "deepseek-flash",
+    "draft": {
+      "layouts": [
+        [
+          {
+            "day": 1,
+            "core_ids": [
+              "attraction:guangzhou:2",
+              "attraction:guangzhou:66",
+              "attraction:guangzhou:56"
+            ],
+            "alternative_ids": [
+              "attraction:guangzhou:93",
+              "attraction:guangzhou:99"
+            ],
+            "restaurant_ids": [
+              "restaurant:guangzhou:9",
+              "restaurant:guangzhou:2"
+            ],
+            "lodging_ids": [
+              "accommodation:guangzhou:11",
+              "accommodation:guangzhou:8"
+            ]
+          },
+          {
+            "day": 2,
+            "core_ids": [
+              "attraction:guangzhou:114",
+              "attraction:guangzhou:59"
+            ],
+            "alternative_ids": [
+              "attraction:guangzhou:72",
+              "attraction:guangzhou:91"
+            ],
+            "restaurant_ids": [
+              "restaurant:guangzhou:10",
+              "restaurant:guangzhou:0"
+            ],
+            "lodging_ids": [
+              "accommodation:guangzhou:4",
+              "accommodation:guangzhou:6"
+            ]
+          },
+          {
+            "day": 3,
+            "core_ids": [],
+            "alternative_ids": [],
+            "restaurant_ids": [],
+            "lodging_ids": []
+          }
+        ],
+        [
+          {
+            "day": 1,
+            "core_ids": [
+              "attraction:guangzhou:2",
+              "attraction:guangzhou:56"
+            ],
+            "alternative_ids": [
+              "attraction:guangzhou:93",
+              "attraction:guangzhou:91"
+            ],
+            "restaurant_ids": [
+              "restaurant:guangzhou:3",
+              "restaurant:guangzhou:11"
+            ],
+            "lodging_ids": [
+              "accommodation:guangzhou:11",
+              "accommodation:guangzhou:1"
+            ]
+          },
+          {
+            "day": 2,
+            "core_ids": [
+              "attraction:guangzhou:59",
+              "attraction:guangzhou:114"
+            ],
+            "alternative_ids": [
+              "attraction:guangzhou:72",
+              "attraction:guangzhou:99"
+            ],
+            "restaurant_ids": [
+              "restaurant:guangzhou:10",
+              "restaurant:guangzhou:0"
+            ],
+            "lodging_ids": [
+              "accommodation:guangzhou:4",
+              "accommodation:guangzhou:6"
+            ]
+          },
+          {
+            "day": 3,
+            "core_ids": [],
+            "alternative_ids": [],
+            "restaurant_ids": [],
+            "lodging_ids": []
+          }
+        ]
+      ]
+    },
+    "rejected": []
+  },
+  "regional_alternative": {
+    "id": "8a60928c52a57f2619dbb83c",
+    "source": "nearby_regions",
+    "days": [
+      {
+        "day": 1,
+        "core_ids": [
+          "attraction:guangzhou:93"
+        ],
+        "alternative_ids": [
+          "attraction:guangzhou:91",
+          "attraction:guangzhou:66"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:guangzhou:11"
+        ]
+      },
+      {
+        "day": 2,
+        "core_ids": [
+          "attraction:guangzhou:91",
+          "attraction:guangzhou:2"
+        ],
+        "alternative_ids": [
+          "attraction:guangzhou:66",
+          "attraction:guangzhou:99"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:guangzhou:11"
+        ]
+      },
+      {
+        "day": 3,
+        "core_ids": [
+          "attraction:guangzhou:66"
+        ],
+        "alternative_ids": [
+          "attraction:guangzhou:99",
+          "attraction:guangzhou:56"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": []
+      }
+    ],
+    "basis": "daily_visit_clusters_and_shared_lodging",
+    "goal_evidence": [
+      {
+        "requirement_id": "requirement-8",
+        "status": "proposed",
+        "places": [
+          {
+            "id": "attraction:guangzhou:93",
+            "days": [
+              1
+            ]
+          },
+          {
+            "id": "attraction:guangzhou:91",
+            "days": [
+              2
+            ]
+          },
+          {
+            "id": "attraction:guangzhou:2",
+            "days": [
+              2
+            ]
+          },
+          {
+            "id": "attraction:guangzhou:66",
+            "days": [
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

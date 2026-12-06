@@ -1,0 +1,124 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "当前位置广州。我一个人想去重庆玩2天，想吃久久日本料理，请给我一个旅行规划。",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "广州",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置广州",
+        "start": 0,
+        "end": 6
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "重庆",
+      "source": {
+        "type": "original_text",
+        "text": "去重庆",
+        "start": 12,
+        "end": 15
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "想去重庆玩",
+          "start": 11,
+          "end": 16
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 1,
+      "source": {
+        "type": "original_text",
+        "text": "一个人",
+        "start": 8,
+        "end": 11
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我一个人",
+          "start": 7,
+          "end": 11
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "玩2天",
+        "start": 15,
+        "end": 18
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "restaurant",
+      "label": "餐馆",
+      "operator": "prefer",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": "久久日本料理",
+      "source": {
+        "type": "original_text",
+        "text": "想吃久久日本料理",
+        "start": 19,
+        "end": 27
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.44482,
+    "usage": {
+      "prompt_tokens": 1504,
+      "completion_tokens": 178,
+      "total_tokens": 1682,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 224
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "940342b7223d4bafa854325f37e0600f"
+}

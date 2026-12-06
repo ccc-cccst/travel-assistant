@@ -1,0 +1,192 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 2,
+  "raw_text": "[当前位置南京,目标位置上海,旅行人数2,旅行天数3] 我想从北京出发去上海游玩3天左右，本人对于乐器店感兴趣，想要多逛一些钢琴乐器店，并且去游乐园游玩，预算2000元左右。",
+  "form": {},
+  "items": [
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "上海",
+      "source": {
+        "type": "original_text",
+        "text": "目标位置上海",
+        "start": 8,
+        "end": 14
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "去上海",
+          "start": 35,
+          "end": 38
+        },
+        {
+          "type": "original_text",
+          "text": "我想从北京出发去上海游玩3天左右",
+          "start": 28,
+          "end": 44
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "旅行人数2",
+        "start": 15,
+        "end": 20
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "旅行天数3",
+        "start": 21,
+        "end": 26
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "游玩3天",
+          "start": 38,
+          "end": 42
+        },
+        {
+          "type": "original_text",
+          "text": "去上海游玩3天左右",
+          "start": 35,
+          "end": 44
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "budget_target",
+      "label": "预算目标",
+      "operator": "approx",
+      "unit": "CNY/group",
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": 2000,
+      "source": {
+        "type": "original_text",
+        "text": "预算2000元左右",
+        "start": 77,
+        "end": 86
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "experience_theme",
+      "label": "体验主题",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "乐器店",
+      "source": {
+        "type": "original_text",
+        "text": "本人对于乐器店感兴趣",
+        "start": 45,
+        "end": 55
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "experience_example",
+      "label": "同类景点示例",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "钢琴乐器店",
+      "source": {
+        "type": "original_text",
+        "text": "想要多逛一些钢琴乐器店",
+        "start": 56,
+        "end": 67
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "experience_theme",
+      "label": "体验主题",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "游乐园",
+      "source": {
+        "type": "original_text",
+        "text": "并且去游乐园游玩",
+        "start": 68,
+        "end": 76
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置南京",
+        "start": 1,
+        "end": 7
+      },
+      "additional_sources": [
+        {
+          "type": "user_confirmation",
+          "issue": "q1"
+        }
+      ],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 2.0077,
+    "usage": {
+      "prompt_tokens": 1425,
+      "completion_tokens": 405,
+      "total_tokens": 1830,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 145
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "7c665a849f9e47c28404d1c98b011511"
+}

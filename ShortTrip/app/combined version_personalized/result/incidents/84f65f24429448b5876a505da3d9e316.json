@@ -1,0 +1,54 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "84f65f24429448b5876a505da3d9e316",
+  "incident_file": "result/incidents/84f65f24429448b5876a505da3d9e316.json",
+  "occurred_at": "2026-11-21T04:26:26.700401+00:00",
+  "error_code": "TRIP-INPUT-001",
+  "reason_code": "needs_confirmation",
+  "stage": "input",
+  "category": "input",
+  "message": "请先确认需求中的待处理事项。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "issues": [
+      {
+        "code": "area_scope_confirmation",
+        "field": "destination_city",
+        "message": "“北深圳”的具体范围不明确。可以确认按深圳全市规划，或返回输入具体区域。",
+        "blocking": true,
+        "choices": [
+          {
+            "field": "trip_context",
+            "label": "旅行背景",
+            "operator": "eq",
+            "unit": null,
+            "scope": "total_trip",
+            "strength": "fact",
+            "value": "按全市范围规划",
+            "source": {
+              "type": "original_text",
+              "text": "北深圳",
+              "start": 36,
+              "end": 39
+            },
+            "additional_sources": [],
+            "expected_action": "record"
+          }
+        ],
+        "id": "area_scope"
+      }
+    ]
+  },
+  "request": {
+    "id": "45ce61a6396a441c993634a06aa2f75d",
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L006"
+  ],
+  "signature": "88eac6b493d89cf5856f",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P036_delivery_adoption\\dev_03\\human_143\\direct",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

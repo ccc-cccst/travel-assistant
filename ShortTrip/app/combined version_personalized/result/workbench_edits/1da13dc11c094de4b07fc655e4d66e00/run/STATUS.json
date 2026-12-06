@@ -1,0 +1,46 @@
+{
+  "protocol": "integrated_planning_v1",
+  "stage": "itinerary_edit",
+  "request_id": "e8c542a5a37a4d73a0543c1eb06c50d9",
+  "request_revision": 1,
+  "state": "edit_conflict",
+  "message": "上一站最早 12:18 出发，已晚于「人民广场」开始要求的 12:07。",
+  "reason_code": "edit_conflict",
+  "evidence": {
+    "day": 2,
+    "earliest_departure": "12:18",
+    "deadline": "12:07"
+  },
+  "diagnostic": {
+    "schema_version": "trip_error_v1",
+    "incident_id": "836cb8f013fb462eb0e13f98472f5da2",
+    "incident_file": "result/incidents/836cb8f013fb462eb0e13f98472f5da2.json",
+    "occurred_at": "2026-12-06T07:06:22.222389+00:00",
+    "error_code": "TRIP-RUNTIME-001",
+    "reason_code": "edit_conflict",
+    "stage": "itinerary_edit",
+    "category": "runtime",
+    "message": "上一站最早 12:18 出发，已晚于「人民广场」开始要求的 12:07。",
+    "diagnosis_status": "undetermined",
+    "evidence": {
+      "evidence": {
+        "day": 2,
+        "earliest_departure": "12:18",
+        "deadline": "12:07"
+      }
+    },
+    "request": {
+      "id": "e8c542a5a37a4d73a0543c1eb06c50d9",
+      "trip": {},
+      "money_budget": null
+    },
+    "lesson_ids": [],
+    "signature": "26b88d983ee7a47589a8",
+    "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\ShortTrip-完整交付-20261206\\combined version_personalized\\result\\workbench_edits\\1da13dc11c094de4b07fc655e4d66e00\\run",
+    "review_status": "needs_review",
+    "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+  },
+  "error_code": "TRIP-RUNTIME-001",
+  "incident_id": "836cb8f013fb462eb0e13f98472f5da2",
+  "lesson_ids": []
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "100ae92be3834a97b0cce637b2b0de5f",
+  "incident_file": "result/incidents/100ae92be3834a97b0cce637b2b0de5f.json",
+  "occurred_at": "2026-11-23T06:37:15.175206+00:00",
+  "error_code": "TRIP-INPUT-001",
+  "reason_code": "needs_confirmation",
+  "stage": "input",
+  "category": "input",
+  "message": "请先确认需求中的待处理事项。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "issues": [
+      {
+        "code": "conflicting_values",
+        "field": "destination_city",
+        "message": "请确认目的地采用哪一项。",
+        "blocking": true,
+        "choices": [
+          {
+            "field": "destination_city",
+            "label": "目的地",
+            "operator": "eq",
+            "unit": null,
+            "scope": "total_trip",
+            "strength": "fact",
+            "value": "上海",
+            "source": {
+              "type": "original_text",
+              "text": "去上海",
+              "start": 12,
+              "end": 15
+            },
+            "additional_sources": [
+              {
+                "type": "original_text",
+                "text": "从南京坐高铁去上海玩四天",
+                "start": 6,
+                "end": 18
+              }
+            ],
+            "expected_action": "record"
+          },
+          {
+            "field": "destination_city",
+            "label": "目的地",
+            "operator": "eq",
+            "unit": null,
+            "scope": "total_trip",
+            "strength": "fact",
+            "value": "南京",
+            "source": {
+              "type": "original_text",
+              "text": "到南京",
+              "start": 89,
+              "end": 92
+            },
+            "additional_sources": [],
+            "expected_action": "record"
+          }
+        ],
+        "id": "q1"
+      }
+    ]
+  },
+  "request": {
+    "id": "b9b956b07fe4401492fb014fb90277db",
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L006"
+  ],
+  "signature": "88eac6b493d89cf5856f",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\ShortTrip-Fusion-Dev\\combined version_personalized\\result\\manual\\ff5ee43224db43a6aecc4272b5e489c3",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

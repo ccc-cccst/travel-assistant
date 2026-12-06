@@ -1,0 +1,246 @@
+{
+  "requirements": [
+    {
+      "id": "requirement-1",
+      "field": "origin_city",
+      "value": "重庆",
+      "source": {
+        "type": "form",
+        "path": "start_city"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-2",
+      "field": "destination_city",
+      "value": "南京",
+      "source": {
+        "type": "form",
+        "path": "target_city"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-3",
+      "field": "days",
+      "value": 2,
+      "source": {
+        "type": "form",
+        "path": "days"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-4",
+      "field": "people",
+      "value": 4,
+      "source": {
+        "type": "form",
+        "path": "people_number"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-5",
+      "field": "start_date",
+      "value": "2026-11-22",
+      "source": {
+        "type": "form",
+        "path": "start_date"
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-6",
+      "field": "budget",
+      "value": 6900,
+      "source": {
+        "type": "original_text",
+        "text": "预算6900元",
+        "start": 21,
+        "end": 28
+      },
+      "strength": "hard",
+      "treatment": "required",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-7",
+      "field": "room_count",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "开两间双床房",
+        "start": 35,
+        "end": 41
+      },
+      "strength": "hard",
+      "treatment": "required",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-8",
+      "field": "cuisine",
+      "value": "清真菜",
+      "source": {
+        "type": "original_text",
+        "text": "想吃清真菜",
+        "start": 29,
+        "end": 34
+      },
+      "strength": "soft",
+      "treatment": "preference",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    },
+    {
+      "id": "requirement-9",
+      "field": "room_type",
+      "value": "双床房",
+      "source": {
+        "type": "original_text",
+        "text": "开两间双床房",
+        "start": 35,
+        "end": 41
+      },
+      "strength": "fact",
+      "treatment": "fact_or_context",
+      "target": null,
+      "primary": false,
+      "grounding": []
+    }
+  ],
+  "issues": [],
+  "hard_pins": {},
+  "candidate_id": "c60572ca322874af01066e1e",
+  "hard_checks": [
+    {
+      "requirement_id": "requirement-6",
+      "field": "budget",
+      "label": "整团参考总费用",
+      "status": "passed",
+      "reason": null,
+      "expected": 6900,
+      "observed": {
+        "cny_per_group": 5616.7,
+        "limit": 6900
+      },
+      "unit": "CNY/group",
+      "scope": "total_trip",
+      "source": {
+        "type": "original_text",
+        "text": "预算6900元",
+        "start": 21,
+        "end": 28
+      }
+    },
+    {
+      "requirement_id": "requirement-7",
+      "field": "room_count",
+      "label": "每晚房间数",
+      "status": "passed",
+      "reason": null,
+      "expected": 2,
+      "observed": [
+        {
+          "day": 1,
+          "value": 2
+        }
+      ],
+      "unit": "room",
+      "scope": "lodging",
+      "source": {
+        "type": "original_text",
+        "text": "开两间双床房",
+        "start": 35,
+        "end": 41
+      }
+    }
+  ],
+  "goals": [
+    {
+      "requirement_id": "requirement-8",
+      "field": "cuisine",
+      "operator": "prefer",
+      "value": "清真菜",
+      "source": {
+        "type": "original_text",
+        "text": "想吃清真菜",
+        "start": 29,
+        "end": 34
+      },
+      "status": "matched",
+      "reason": null,
+      "matched_places": [
+        {
+          "day": 1,
+          "name": "古南都·清真绿柳居菜馆(太平南路店)",
+          "id": "restaurant:nanjing:47",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/nanjing/restaurants_nanjing.csv",
+            "sha256": "120d13b24948d3738e057c737b7c758539e947756d9d13a238d2fd4f1abfa763",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 47,
+            "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+          },
+          "tags": [
+            "清真菜"
+          ],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 2,
+          "name": "清真·金同記 JinTongJi(夫子庙站店)",
+          "id": "restaurant:nanjing:104",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/nanjing/restaurants_nanjing.csv",
+            "sha256": "120d13b24948d3738e057c737b7c758539e947756d9d13a238d2fd4f1abfa763",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 104,
+            "poi_file_sha256": "ed03b14a4180cc694fbdb999c2e3e60bd30d14a13190e43640c7f427acc7d88b"
+          },
+          "tags": [
+            "清真菜"
+          ],
+          "start_time": "11:43",
+          "end_time": "12:43"
+        }
+      ],
+      "metric": null,
+      "direction": null,
+      "observed": null,
+      "primary": false,
+      "maximize_matches": false,
+      "resolved_tags": [],
+      "literal_terms": [
+        "清真菜"
+      ]
+    }
+  ]
+}

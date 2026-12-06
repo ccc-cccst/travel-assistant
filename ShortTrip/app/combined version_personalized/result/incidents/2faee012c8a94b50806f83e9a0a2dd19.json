@@ -1,0 +1,78 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "2faee012c8a94b50806f83e9a0a2dd19",
+  "incident_file": "result/incidents/2faee012c8a94b50806f83e9a0a2dd19.json",
+  "occurred_at": "2026-11-21T06:23:26.229806+00:00",
+  "error_code": "TRIP-INPUT-001",
+  "reason_code": "needs_confirmation",
+  "stage": "input",
+  "category": "input",
+  "message": "请先确认需求中的待处理事项。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "issues": [
+      {
+        "code": "conflicting_values",
+        "field": "destination_city",
+        "message": "请确认目的地采用哪一项。",
+        "blocking": true,
+        "choices": [
+          {
+            "field": "destination_city",
+            "label": "目的地",
+            "operator": "eq",
+            "unit": null,
+            "scope": "total_trip",
+            "strength": "fact",
+            "value": "南京",
+            "source": {
+              "type": "original_text",
+              "text": "目标位置南京",
+              "start": 8,
+              "end": 14
+            },
+            "additional_sources": [],
+            "expected_action": "record"
+          },
+          {
+            "field": "destination_city",
+            "label": "目的地",
+            "operator": "eq",
+            "unit": null,
+            "scope": "total_trip",
+            "strength": "fact",
+            "value": "苏州",
+            "source": {
+              "type": "original_text",
+              "text": "去苏州",
+              "start": 30,
+              "end": 33
+            },
+            "additional_sources": [
+              {
+                "type": "original_text",
+                "text": "我想去苏州旅行两天",
+                "start": 28,
+                "end": 37
+              }
+            ],
+            "expected_action": "record"
+          }
+        ],
+        "id": "q1"
+      }
+    ]
+  },
+  "request": {
+    "id": "1097aadf5b2743ce8d98547d008ab82e",
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L006"
+  ],
+  "signature": "88eac6b493d89cf5856f",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P037_open_requirements\\regression_01\\human_56\\direct",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

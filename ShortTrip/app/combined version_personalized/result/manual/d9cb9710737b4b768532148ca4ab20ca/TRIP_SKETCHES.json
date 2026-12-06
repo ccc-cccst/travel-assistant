@@ -1,0 +1,193 @@
+{
+  "schema_version": "trip_sketch_v1",
+  "snapshot_id": "061688b288a1d07689165440fcbee8da345720f15ec370c7ee7b321eefac7f61",
+  "request_id": "17b0a01ccdd744ef9edba277dd4e15d3",
+  "request_revision": 1,
+  "state": "ready_for_trial",
+  "fixed_appointments": [],
+  "issues": [],
+  "sketches": [
+    {
+      "id": "37f28df60fa8142ae2eb9763",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:xian:1",
+            "attraction:xian:5"
+          ],
+          "alternative_ids": [
+            "attraction:xian:4",
+            "attraction:xian:12"
+          ],
+          "restaurant_ids": [
+            "restaurant:xian:27",
+            "restaurant:xian:26"
+          ],
+          "lodging_ids": [
+            "accommodation:xian:77",
+            "accommodation:xian:68"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:xian:3",
+            "attraction:xian:11"
+          ],
+          "alternative_ids": [
+            "attraction:xian:15",
+            "attraction:xian:13"
+          ],
+          "restaurant_ids": [
+            "restaurant:xian:33",
+            "restaurant:xian:29"
+          ],
+          "lodging_ids": [
+            "accommodation:xian:69",
+            "accommodation:xian:76"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [
+            "attraction:xian:4"
+          ],
+          "alternative_ids": [
+            "attraction:xian:14",
+            "attraction:xian:12"
+          ],
+          "restaurant_ids": [
+            "restaurant:xian:30",
+            "restaurant:xian:26"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "named_goals_and_geographic_proximity",
+      "goal_evidence": []
+    },
+    {
+      "id": "548f5dc1ec3814f23814bebb",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:xian:3",
+            "attraction:xian:11"
+          ],
+          "alternative_ids": [
+            "attraction:xian:15",
+            "attraction:xian:13"
+          ],
+          "restaurant_ids": [
+            "restaurant:xian:33",
+            "restaurant:xian:29"
+          ],
+          "lodging_ids": [
+            "accommodation:xian:69",
+            "accommodation:xian:76"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:xian:4",
+            "attraction:xian:5"
+          ],
+          "alternative_ids": [
+            "attraction:xian:14",
+            "attraction:xian:1"
+          ],
+          "restaurant_ids": [
+            "restaurant:xian:30",
+            "restaurant:xian:26"
+          ],
+          "lodging_ids": [
+            "accommodation:xian:68",
+            "accommodation:xian:77"
+          ]
+        },
+        {
+          "day": 3,
+          "core_ids": [
+            "attraction:xian:6"
+          ],
+          "alternative_ids": [
+            "attraction:xian:7",
+            "attraction:xian:8"
+          ],
+          "restaurant_ids": [
+            "restaurant:xian:7",
+            "restaurant:xian:23"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "named_goals_and_geographic_proximity",
+      "goal_evidence": []
+    }
+  ],
+  "model": {
+    "attempts": 0,
+    "elapsed_seconds": 0,
+    "usage": {},
+    "error": null,
+    "name": null,
+    "draft": null,
+    "rejected": []
+  },
+  "regional_alternative": {
+    "id": "94f80e2417fd66edfe524cdb",
+    "source": "nearby_regions",
+    "days": [
+      {
+        "day": 1,
+        "core_ids": [
+          "attraction:xian:7"
+        ],
+        "alternative_ids": [
+          "attraction:xian:6",
+          "attraction:xian:8"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:xian:74",
+          "accommodation:xian:70"
+        ]
+      },
+      {
+        "day": 2,
+        "core_ids": [
+          "attraction:xian:6",
+          "attraction:xian:8"
+        ],
+        "alternative_ids": [
+          "attraction:xian:12",
+          "attraction:xian:1"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:xian:74",
+          "accommodation:xian:70"
+        ]
+      },
+      {
+        "day": 3,
+        "core_ids": [
+          "attraction:xian:12"
+        ],
+        "alternative_ids": [
+          "attraction:xian:1",
+          "attraction:xian:5"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": []
+      }
+    ],
+    "basis": "daily_visit_clusters_and_shared_lodging",
+    "goal_evidence": []
+  }
+}

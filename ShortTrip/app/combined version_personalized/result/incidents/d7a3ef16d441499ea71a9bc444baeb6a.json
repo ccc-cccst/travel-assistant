@@ -1,0 +1,85 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "d7a3ef16d441499ea71a9bc444baeb6a",
+  "incident_file": "result/incidents/d7a3ef16d441499ea71a9bc444baeb6a.json",
+  "occurred_at": "2026-11-21T06:27:19.875965+00:00",
+  "error_code": "TRIP-SEARCH-002",
+  "reason_code": "search_exhausted",
+  "stage": "search",
+  "category": "search_result",
+  "message": "本轮试排没有得到通过核验的候选。本地可用于试排的住宿均未通过当前住宿条件。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "stop_reason": "trial_completed",
+    "evidence": {
+      "search_diagnostics": [
+        {
+          "sketch_id": "c103a2071afc4aad00915de4",
+          "source": "program",
+          "slice_seconds": 6.0,
+          "metrics": {
+            "seconds": 0.04292900000291411,
+            "route_calls": 0,
+            "attempts": 1,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "no_compatible_hotel": 1
+          },
+          "meal_rejections": {},
+          "first_meal_failure": null
+        },
+        {
+          "sketch_id": "c256124cd50558253885e759",
+          "source": "program",
+          "slice_seconds": 6.0,
+          "metrics": {
+            "seconds": 0.03768619999755174,
+            "route_calls": 0,
+            "attempts": 1,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "no_compatible_hotel": 1
+          },
+          "meal_rejections": {},
+          "first_meal_failure": null
+        },
+        {
+          "sketch_id": null,
+          "source": "fallback",
+          "slice_seconds": 23.919,
+          "metrics": {
+            "seconds": 0.03860439998970833,
+            "route_calls": 0,
+            "attempts": 1,
+            "candidates": 0,
+            "budget_exhausted": false
+          },
+          "reasons": {
+            "no_compatible_hotel": 1
+          },
+          "meal_rejections": {},
+          "first_meal_failure": null
+        }
+      ],
+      "issues": [],
+      "verification_rejections": {}
+    }
+  },
+  "request": {
+    "id": null,
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L001",
+    "L007"
+  ],
+  "signature": "04fc5f9fbc484f32471a",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P037_open_requirements\\live_01\\easy_130",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

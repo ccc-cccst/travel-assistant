@@ -1,0 +1,159 @@
+{
+  "protocol": "integrated_planning_v1",
+  "stage": "itinerary_edit",
+  "request_id": "a5b6e4375687492f833c8a50e89dd204",
+  "request_revision": 1,
+  "state": "complete",
+  "message": "修改预览已通过核验。",
+  "edit": {
+    "old_hotel": "宿适轻奢酒店(上海火车站汉中路地铁站店)",
+    "new_hotel": "时光漫步S酒店(上海火车站苏州河店)",
+    "day": 1,
+    "last_day": 3,
+    "action": "replace",
+    "before": {
+      "total_cost_cny": 17444.6,
+      "city_transit_minutes": 138,
+      "access_walk_minutes": 16,
+      "visit_minutes": 480,
+      "distinct_attractions": 6,
+      "cost_breakdown_cny": {
+        "intercity": 3119.79,
+        "admission": 2799.0,
+        "meals": 9369.0,
+        "lodging": 1842.0,
+        "city_transit": 314.81
+      },
+      "meal_cost_cny": 9369.0,
+      "lodging_cost_cny": 1842.0,
+      "meal_share": 0.5371,
+      "meal_access_minutes": 11.2,
+      "highest_cost_meal": {
+        "day": 3,
+        "name": "上海浦东丽思卡尔顿酒店·金轩中餐厅",
+        "cost_cny": 3078.0,
+        "pax_cny": 1026.0,
+        "approach_minutes": 1
+      },
+      "peak_daily_city_transit_minutes": 89,
+      "terminal_access_minutes": 38,
+      "other_city_transit_minutes": 100,
+      "longest_transfer_minutes": 59,
+      "full_visit_days": 3,
+      "days": [
+        {
+          "day": 1,
+          "visit_minutes": 210,
+          "city_transit_minutes": 89,
+          "access_walk_minutes": 16,
+          "attractions": 2,
+          "longest_transfer_minutes": 59,
+          "terminal_access_minutes": 20,
+          "other_city_transit_minutes": 69
+        },
+        {
+          "day": 2,
+          "visit_minutes": 120,
+          "city_transit_minutes": 18,
+          "access_walk_minutes": 0,
+          "attractions": 2,
+          "longest_transfer_minutes": 8,
+          "terminal_access_minutes": 0,
+          "other_city_transit_minutes": 18
+        },
+        {
+          "day": 3,
+          "visit_minutes": 150,
+          "city_transit_minutes": 13,
+          "access_walk_minutes": 0,
+          "attractions": 2,
+          "longest_transfer_minutes": 5,
+          "terminal_access_minutes": 0,
+          "other_city_transit_minutes": 13
+        },
+        {
+          "day": 4,
+          "visit_minutes": 0,
+          "city_transit_minutes": 18,
+          "access_walk_minutes": 0,
+          "attractions": 0,
+          "longest_transfer_minutes": 18,
+          "terminal_access_minutes": 18,
+          "other_city_transit_minutes": 0
+        }
+      ]
+    },
+    "after": {
+      "total_cost_cny": 18663.28,
+      "city_transit_minutes": 104,
+      "access_walk_minutes": 0,
+      "visit_minutes": 480,
+      "distinct_attractions": 6,
+      "cost_breakdown_cny": {
+        "intercity": 3119.79,
+        "admission": 2799.0,
+        "meals": 9369.0,
+        "lodging": 3006.0,
+        "city_transit": 369.49
+      },
+      "meal_cost_cny": 9369.0,
+      "lodging_cost_cny": 3006.0,
+      "meal_share": 0.502,
+      "meal_access_minutes": 5.8,
+      "highest_cost_meal": {
+        "day": 3,
+        "name": "上海浦东丽思卡尔顿酒店·金轩中餐厅",
+        "cost_cny": 3078.0,
+        "pax_cny": 1026.0,
+        "approach_minutes": 1
+      },
+      "peak_daily_city_transit_minutes": 57,
+      "terminal_access_minutes": 38,
+      "other_city_transit_minutes": 66,
+      "longest_transfer_minutes": 27,
+      "full_visit_days": 3,
+      "days": [
+        {
+          "day": 1,
+          "visit_minutes": 210,
+          "city_transit_minutes": 57,
+          "access_walk_minutes": 0,
+          "attractions": 2,
+          "longest_transfer_minutes": 27,
+          "terminal_access_minutes": 20,
+          "other_city_transit_minutes": 37
+        },
+        {
+          "day": 2,
+          "visit_minutes": 120,
+          "city_transit_minutes": 16,
+          "access_walk_minutes": 0,
+          "attractions": 2,
+          "longest_transfer_minutes": 7,
+          "terminal_access_minutes": 0,
+          "other_city_transit_minutes": 16
+        },
+        {
+          "day": 3,
+          "visit_minutes": 150,
+          "city_transit_minutes": 13,
+          "access_walk_minutes": 0,
+          "attractions": 2,
+          "longest_transfer_minutes": 5,
+          "terminal_access_minutes": 0,
+          "other_city_transit_minutes": 13
+        },
+        {
+          "day": 4,
+          "visit_minutes": 0,
+          "city_transit_minutes": 18,
+          "access_walk_minutes": 0,
+          "attractions": 0,
+          "longest_transfer_minutes": 18,
+          "terminal_access_minutes": 18,
+          "other_city_transit_minutes": 0
+        }
+      ]
+    }
+  }
+}

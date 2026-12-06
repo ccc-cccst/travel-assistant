@@ -1,0 +1,812 @@
+{
+  "schema_version": "sketch_trial_v1",
+  "snapshot_id": "fd8ba6b200c5f2882c9738375570b25c0431ea3b9f8933229b4530d057e6205e",
+  "archive": [
+    {
+      "id": "d0e013b95938dda1fa6367b4",
+      "source": "workbench_edit",
+      "itinerary": {
+        "people_number": 2,
+        "start_city": "南京",
+        "target_city": "上海",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "07:00",
+                "end_time": "08:39",
+                "start": "南京站",
+                "end": "上海站",
+                "price": 175.28,
+                "cost": 350.56,
+                "tickets": 2,
+                "transports": [],
+                "TrainID": "G7001"
+              },
+              {
+                "position": "世博会博物馆",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "09:00",
+                "end_time": "10:30",
+                "transports": [
+                  {
+                    "start": "上海站",
+                    "end": "上海火车站-地铁站",
+                    "mode": "walk",
+                    "start_time": "08:39",
+                    "end_time": "08:41",
+                    "cost": 0.0,
+                    "distance": 0.21,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "上海火车站-地铁站",
+                    "end": "西藏南路-地铁站",
+                    "mode": "metro",
+                    "start_time": "08:41",
+                    "end_time": "08:55",
+                    "cost": 6.0,
+                    "distance": 7.38,
+                    "price": 3.0,
+                    "tickets": 2
+                  },
+                  {
+                    "start": "西藏南路-地铁站",
+                    "end": "世博会博物馆",
+                    "mode": "walk",
+                    "start_time": "08:55",
+                    "end_time": "08:57",
+                    "cost": 0.0,
+                    "distance": 0.23,
+                    "price": 0.0
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "胖子面",
+                "type": "lunch",
+                "price": 41.0,
+                "cost": 82.0,
+                "start_time": "11:00",
+                "end_time": "12:00",
+                "transports": [
+                  {
+                    "start": "世博会博物馆",
+                    "end": "胖子面",
+                    "mode": "taxi",
+                    "start_time": "10:30",
+                    "end_time": "10:32",
+                    "cost": 11.2,
+                    "distance": 1.86,
+                    "price": 11.2,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "田子坊",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "12:00",
+                "end_time": "14:30",
+                "transports": [
+                  {
+                    "start": "胖子面",
+                    "end": "田子坊",
+                    "mode": "taxi",
+                    "start_time": "12:00",
+                    "end_time": "12:00",
+                    "cost": 11.0,
+                    "distance": 0.33,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "大肠面",
+                "type": "dinner",
+                "price": 40.0,
+                "cost": 80.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "田子坊",
+                    "end": "大肠面",
+                    "mode": "taxi",
+                    "start_time": "14:30",
+                    "end_time": "14:31",
+                    "cost": 11.0,
+                    "distance": 0.85,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "美豪丽致酒店(上海徐家汇衡山路店)",
+                "type": "accommodation",
+                "price": 615.0,
+                "cost": 615.0,
+                "rooms": 1,
+                "start_time": "18:06",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "大肠面",
+                    "end": "美豪丽致酒店(上海徐家汇衡山路店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:06",
+                    "cost": 19.24,
+                    "distance": 4.16,
+                    "price": 19.24,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "海金滋(陕西南路店)",
+                "type": "lunch",
+                "price": 70.0,
+                "cost": 140.0,
+                "start_time": "11:03",
+                "end_time": "12:03",
+                "transports": [
+                  {
+                    "start": "美豪丽致酒店(上海徐家汇衡山路店)",
+                    "end": "海金滋(陕西南路店)",
+                    "mode": "taxi",
+                    "start_time": "11:00",
+                    "end_time": "11:03",
+                    "cost": 14.02,
+                    "distance": 2.66,
+                    "price": 14.02,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "人民广场",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "12:07",
+                "end_time": "12:52",
+                "transports": [
+                  {
+                    "start": "海金滋(陕西南路店)",
+                    "end": "人民广场",
+                    "mode": "taxi",
+                    "start_time": "12:03",
+                    "end_time": "12:07",
+                    "cost": 14.29,
+                    "distance": 2.74,
+                    "price": 14.29,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "上海博物馆",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "15:00",
+                "end_time": "16:00",
+                "transports": [
+                  {
+                    "start": "人民广场",
+                    "end": "上海博物馆",
+                    "mode": "taxi",
+                    "start_time": "13:37",
+                    "end_time": "13:37",
+                    "cost": 11.0,
+                    "distance": 0.17,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "三玛璐酒楼(汉口路店)",
+                "type": "dinner",
+                "price": 99.0,
+                "cost": 198.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "上海博物馆",
+                    "end": "三玛璐酒楼(汉口路店)",
+                    "mode": "walk",
+                    "start_time": "16:00",
+                    "end_time": "16:01",
+                    "cost": 0.0,
+                    "distance": 0.0955772330673543,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "美豪丽致酒店(上海徐家汇衡山路店)",
+                "type": "accommodation",
+                "price": 615.0,
+                "cost": 615.0,
+                "rooms": 1,
+                "start_time": "18:07",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "三玛璐酒楼(汉口路店)",
+                    "end": "美豪丽致酒店(上海徐家汇衡山路店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:07",
+                    "cost": 23.31,
+                    "distance": 5.32,
+                    "price": 23.31,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 3,
+            "activities": [
+              {
+                "position": "上海电影博物馆",
+                "type": "attraction",
+                "price": 60.0,
+                "cost": 120.0,
+                "start_time": "09:30",
+                "end_time": "12:00",
+                "transports": [
+                  {
+                    "start": "美豪丽致酒店(上海徐家汇衡山路店)",
+                    "end": "上海电影博物馆",
+                    "mode": "taxi",
+                    "start_time": "08:30",
+                    "end_time": "08:31",
+                    "cost": 11.0,
+                    "distance": 0.83,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "人和馆(肇嘉浜路店)",
+                "type": "lunch",
+                "price": 203.0,
+                "cost": 406.0,
+                "start_time": "12:02",
+                "end_time": "13:02",
+                "transports": [
+                  {
+                    "start": "上海电影博物馆",
+                    "end": "人和馆(肇嘉浜路店)",
+                    "mode": "taxi",
+                    "start_time": "12:00",
+                    "end_time": "12:02",
+                    "cost": 11.0,
+                    "distance": 1.65,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "武康路",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "13:04",
+                "end_time": "14:04",
+                "transports": [
+                  {
+                    "start": "人和馆(肇嘉浜路店)",
+                    "end": "武康路",
+                    "mode": "taxi",
+                    "start_time": "13:02",
+                    "end_time": "13:04",
+                    "cost": 11.0,
+                    "distance": 1.72,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "Cafe del Volcan(永康路店)",
+                "type": "dinner",
+                "price": 37.0,
+                "cost": 74.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "武康路",
+                    "end": "Cafe del Volcan(永康路店)",
+                    "mode": "taxi",
+                    "start_time": "14:04",
+                    "end_time": "14:05",
+                    "cost": 11.0,
+                    "distance": 1.13,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "美豪丽致酒店(上海徐家汇衡山路店)",
+                "type": "accommodation",
+                "price": 615.0,
+                "cost": 615.0,
+                "rooms": 1,
+                "start_time": "18:02",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "Cafe del Volcan(永康路店)",
+                    "end": "美豪丽致酒店(上海徐家汇衡山路店)",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:02",
+                    "cost": 11.0,
+                    "distance": 1.76,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 4,
+            "activities": [
+              {
+                "position": "上海自然博物馆",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "09:00",
+                "end_time": "10:00",
+                "transports": [
+                  {
+                    "start": "美豪丽致酒店(上海徐家汇衡山路店)",
+                    "end": "上海自然博物馆",
+                    "mode": "taxi",
+                    "start_time": "08:30",
+                    "end_time": "08:37",
+                    "cost": 22.7,
+                    "distance": 5.14,
+                    "price": 22.7,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "position": "馋三尺蟹粉小笼(人民广场店)",
+                "type": "lunch",
+                "price": 45.0,
+                "cost": 90.0,
+                "start_time": "11:00",
+                "end_time": "12:00",
+                "transports": [
+                  {
+                    "start": "上海自然博物馆",
+                    "end": "馋三尺蟹粉小笼(人民广场店)",
+                    "mode": "taxi",
+                    "start_time": "10:00",
+                    "end_time": "10:01",
+                    "cost": 11.0,
+                    "distance": 0.73,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "静安雕塑公园",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "12:00",
+                "end_time": "13:00",
+                "transports": [
+                  {
+                    "start": "馋三尺蟹粉小笼(人民广场店)",
+                    "end": "静安雕塑公园",
+                    "mode": "taxi",
+                    "start_time": "12:00",
+                    "end_time": "12:00",
+                    "cost": 11.0,
+                    "distance": 0.62,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 2
+              },
+              {
+                "type": "train",
+                "start_time": "17:57",
+                "end_time": "20:14",
+                "start": "上海虹桥站",
+                "end": "南京南站",
+                "price": 175.28,
+                "cost": 350.56,
+                "tickets": 2,
+                "transports": [
+                  {
+                    "start": "静安雕塑公园",
+                    "end": "曲阜路-地铁站",
+                    "mode": "walk",
+                    "start_time": "13:00",
+                    "end_time": "13:02",
+                    "cost": 0.0,
+                    "distance": 0.18,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "曲阜路-地铁站",
+                    "end": "虹桥火车站-地铁站",
+                    "mode": "metro",
+                    "start_time": "13:02",
+                    "end_time": "13:38",
+                    "cost": 10.0,
+                    "distance": 18.12,
+                    "price": 5.0,
+                    "tickets": 2
+                  },
+                  {
+                    "start": "虹桥火车站-地铁站",
+                    "end": "上海虹桥站",
+                    "mode": "walk",
+                    "start_time": "13:38",
+                    "end_time": "13:39",
+                    "cost": 0.0,
+                    "distance": 0.12,
+                    "price": 0.0
+                  }
+                ],
+                "TrainID": "G7114"
+              }
+            ]
+          }
+        ]
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "世博会博物馆",
+          "id": "attraction:shanghai:47",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 47,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "博物馆/纪念馆"
+          ],
+          "start_time": "09:00",
+          "end_time": "10:30"
+        },
+        {
+          "day": 1,
+          "name": "胖子面",
+          "id": "restaurant:shanghai:208",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 208,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "小吃"
+          ],
+          "start_time": "11:00",
+          "end_time": "12:00"
+        },
+        {
+          "day": 1,
+          "name": "田子坊",
+          "id": "attraction:shanghai:39",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 39,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "商业街区"
+          ],
+          "start_time": "12:00",
+          "end_time": "14:30"
+        },
+        {
+          "day": 1,
+          "name": "大肠面",
+          "id": "restaurant:shanghai:289",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 289,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "小吃"
+          ],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 1,
+          "name": "美豪丽致酒店(上海徐家汇衡山路店)",
+          "id": "accommodation:shanghai:3",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+            "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 3,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "管家服务"
+          ],
+          "start_time": "18:06",
+          "end_time": "24:00"
+        },
+        {
+          "day": 2,
+          "name": "海金滋(陕西南路店)",
+          "id": "restaurant:shanghai:411",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 411,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "江浙菜"
+          ],
+          "start_time": "11:03",
+          "end_time": "12:03"
+        },
+        {
+          "day": 2,
+          "name": "人民广场",
+          "id": "attraction:shanghai:44",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 44,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "公园"
+          ],
+          "start_time": "12:07",
+          "end_time": "12:52"
+        },
+        {
+          "day": 2,
+          "name": "上海博物馆",
+          "id": "attraction:shanghai:9",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 9,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "博物馆/纪念馆"
+          ],
+          "start_time": "15:00",
+          "end_time": "16:00"
+        },
+        {
+          "day": 2,
+          "name": "三玛璐酒楼(汉口路店)",
+          "id": "restaurant:shanghai:161",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 161,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "本帮菜"
+          ],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 2,
+          "name": "美豪丽致酒店(上海徐家汇衡山路店)",
+          "id": "accommodation:shanghai:3",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+            "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 3,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "管家服务"
+          ],
+          "start_time": "18:07",
+          "end_time": "24:00"
+        },
+        {
+          "day": 3,
+          "name": "上海电影博物馆",
+          "id": "attraction:shanghai:45",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 45,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "博物馆/纪念馆"
+          ],
+          "start_time": "09:30",
+          "end_time": "12:00"
+        },
+        {
+          "day": 3,
+          "name": "人和馆(肇嘉浜路店)",
+          "id": "restaurant:shanghai:5",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 5,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "本帮菜"
+          ],
+          "start_time": "12:02",
+          "end_time": "13:02"
+        },
+        {
+          "day": 3,
+          "name": "武康路",
+          "id": "attraction:shanghai:41",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 41,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "商业街区"
+          ],
+          "start_time": "13:04",
+          "end_time": "14:04"
+        },
+        {
+          "day": 3,
+          "name": "Cafe del Volcan(永康路店)",
+          "id": "restaurant:shanghai:298",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 298,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "咖啡店"
+          ],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 3,
+          "name": "美豪丽致酒店(上海徐家汇衡山路店)",
+          "id": "accommodation:shanghai:3",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+            "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 3,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "管家服务"
+          ],
+          "start_time": "18:02",
+          "end_time": "24:00"
+        },
+        {
+          "day": 4,
+          "name": "上海自然博物馆",
+          "id": "attraction:shanghai:22",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 22,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "博物馆/纪念馆"
+          ],
+          "start_time": "09:00",
+          "end_time": "10:00"
+        },
+        {
+          "day": 4,
+          "name": "馋三尺蟹粉小笼(人民广场店)",
+          "id": "restaurant:shanghai:279",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 279,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "快餐简餐"
+          ],
+          "start_time": "11:00",
+          "end_time": "12:00"
+        },
+        {
+          "day": 4,
+          "name": "静安雕塑公园",
+          "id": "attraction:shanghai:23",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 23,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "公园"
+          ],
+          "start_time": "12:00",
+          "end_time": "13:00"
+        }
+      ]
+    }
+  ]
+}

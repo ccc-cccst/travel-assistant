@@ -1,0 +1,55 @@
+ShortTrip 类 TripScore 评分代码包
+基于本地 Git 提交 dc9c4bcfcd769258736559ab4b161a003a6166b5。
+
+一、内容
+experiments/evaluation/ 包含五项规则评分、偏好评分、可信性校验包装、批量入口、报告与测试。
+chinatravel/ 和 experiments/c_only/ 包含可信性校验需要的源码依赖。
+score_itinerary.py 是本包提供的可移植单行程入口，封装当前实验的直接评分方式及零游览总分为零的约定。
+
+二、安装与直接评分
+使用 Python 3.12，在解压后的根目录运行：
+
+python -m pip install -r requirements.txt
+python -B score_itinerary.py --plan examples/plan.json --query examples/query.json --out example_score.json
+
+实际使用时将 plan 和 query 换成你的完整行程与原始结构化需求 JSON。
+可添加 --resources resources.json 和 --requirements requirements.json。
+输出文件必须为新文件。
+示例为计算演示用的虚构数据，不能用来验证数据库事实。
+
+三、当前实验口径
+默认直接评分，不检查行程可行性。
+Q = 25% × 交通 + 25% × 日程密度 + 15% × 白天利用 + 15% × 住宿稳定 + 20% × 景点不重复。
+每项为 0–100 分；确实不适用时按剩余权重归一化；缺少适用指标数据时总分留空。
+已有活动但可确定游览分钟为 0 时，总质量分 Q 直接记 0。该规则封装在 score_itinerary.py 中，并保留原分项作为证据。
+空行程不按上述零游览规则补零。
+
+交通 T = 100 × max(0, 1 - 市内接驳分钟 / 可安排分钟)。
+日程密度 R：景点、餐饮和市内交通时间求并集，与可安排窗口交集后算占用率。默认 40%–80% 为满分，低于 40% 按 r/0.4 计分，高于 80% 按 (1-r)/0.2 计分。各天按可安排分钟加权。
+白天利用 D：检查上午08:00–12:00和下午12:00–18:00，含连续60分钟可安排时间的半天才适用，窗口内存在景点或餐饮就计为利用；已利用数/适用数乘100。
+住宿 H = 100 × max(0, 1 - 非必要同城换店次数 / 住宿夜数)。
+不重复 U = 100 × (1 - 非必要重复访问次数 / 景点访问次数)。
+跨夜活动使用 end_day 明确结束日，所有位置移动提供 transports 分段及其时刻、方式、distance。
+默认活动窗口08:00–21:00，按抵离、接驳和预先冻结的时间配置计算可安排时间。
+该分数属于自定义工程质量指标，权重尚未完成人工校准。
+
+四、带可信性门槛的仓库口径
+添加 --gate 后使用仓库原有可信性门槛，全部通过才出分；invalid/unknown 留空。
+此模式需另外安装与行程匹配的 ChinaTravel 数据库，并按需要设置：
+CHINATRAVEL_DATABASE_ROOT 指向中文 database 目录。
+CHINATRAVEL_DATABASE_ROOT_EN 指向英文 database_en 目录。
+query 中提供已复核的 hard_logic_py。
+可信性门槛模式沿用仓库口径，不应用实验入口的零游览覆盖规则。
+
+仓库批量/完整单行程入口：
+python -B -m experiments.evaluation.run --plan plan.json --query query.json --out artifacts/evaluation/new_run --profile tripscore_rules_v1
+python -B -m experiments.evaluation.run --input manifest.json --out artifacts/evaluation/new_batch --profile tripscore_rules_v1
+
+五、测试
+python -B -m unittest discover -s experiments/evaluation -p "test_*.py"
+部分真实数据测试因缺少历史实验产物会跳过。
+
+六、交付范围
+包内提供源码、配置、文档、测试、仓库自带测试样本及演示数据。数据库、模型权重、API密钥、真实实验行程和缓存需从原项目另行提供。
+默认质量分不调用模型。偏好语义评分的配置、显式请求开关和模型版本要求沿用 experiments/evaluation/README.md。
+源码文件哈希见 PACKAGE_MANIFEST.json；本包的验证记录见 VERIFICATION.txt。

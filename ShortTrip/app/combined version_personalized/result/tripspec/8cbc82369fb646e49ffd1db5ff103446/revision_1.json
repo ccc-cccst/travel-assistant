@@ -1,0 +1,165 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "当前位置深圳。我们三个人想去上海玩3天，住两间双床房，酒店要是有历史名宅的感觉，请给我一个旅行规划。",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "深圳",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置深圳",
+        "start": 0,
+        "end": 6
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "上海",
+      "source": {
+        "type": "original_text",
+        "text": "去上海",
+        "start": 13,
+        "end": 16
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "想去上海玩3天",
+          "start": 12,
+          "end": 19
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "三个人",
+        "start": 9,
+        "end": 12
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我们三个人",
+          "start": 7,
+          "end": 12
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "玩3天",
+        "start": 16,
+        "end": 19
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "想去上海玩3天",
+          "start": 12,
+          "end": 19
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "room_count",
+      "label": "房间数量",
+      "operator": "eq",
+      "unit": "room",
+      "scope": "lodging",
+      "strength": "hard",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "住两间双床房",
+        "start": 20,
+        "end": 26
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "room_type",
+      "label": "房型意向",
+      "operator": "record",
+      "unit": null,
+      "scope": "lodging",
+      "strength": "fact",
+      "value": "双床房",
+      "source": {
+        "type": "original_text",
+        "text": "住两间双床房",
+        "start": 20,
+        "end": 26
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "hotel_feature",
+      "label": "酒店设施",
+      "operator": "require",
+      "unit": null,
+      "scope": "lodging",
+      "strength": "hard",
+      "value": "历史名宅的感觉",
+      "source": {
+        "type": "original_text",
+        "text": "酒店要是有历史名宅的感觉",
+        "start": 27,
+        "end": 39
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.28338,
+    "usage": {
+      "prompt_tokens": 1515,
+      "completion_tokens": 265,
+      "total_tokens": 1780,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 235
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "8cbc82369fb646e49ffd1db5ff103446"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "pareto_scatter",
+  "title": "双指标非支配关系",
+  "intents": [
+    "tradeoff",
+    "comparison"
+  ],
+  "module": "ccfa_analysis_panels",
+  "function": "pareto_scatter",
+  "required": [
+    "x",
+    "y",
+    "labels"
+  ],
+  "signature": "(ax, x, y, labels, *, colors=None, x_direction='min', y_direction='max', connect=True, sizes=None, xlabel='', ylabel='', annotate=True)",
+  "why": "点位置保留两项指标，明确优化方向后仅连接非支配点，展示取舍。",
+  "avoid_when": "未指明最大化/最小化方向不能解释为前沿。",
+  "fusion_role": "接实际预算或机制剖面",
+  "adaptation_controls": [
+    "panel width and aspect ratio",
+    "final-size typography",
+    "shared entity colors",
+    "axis meaning and units",
+    "selective annotations"
+  ],
+  "terms": [
+    "Pareto",
+    "前沿",
+    "非支配"
+  ],
+  "source_ids": [
+    "figstudy-cvpr2026-poca-pareto-optimal-curriculum-alignment-for-visual-text-generation",
+    "acl-2025-m-rewardbench",
+    "nmi-2025-visual-language-alignment",
+    "figstudy-icml2025-pareto-merging-multi-objective-optimization-for-preference-aware-model-m"
+  ],
+  "study_ids": [
+    "vision-poca-reward-conflict",
+    "acl25-cross-domain-identity-scatter",
+    "nmi25-data-scale-versus-alignment",
+    "ml25-pareto-preference-frontiers"
+  ],
+  "basis": "Adaptable statistical grammar; linked source cards describe inspected designs and explicit adaptations.",
+  "data_requirements": {},
+  "horizontal_labels": false,
+  "input_types": [
+    "estimates_intervals",
+    "raw_xy"
+  ],
+  "chart_types": [
+    "scatter"
+  ],
+  "analysis_elements": [
+    "joint_metrics"
+  ]
+}

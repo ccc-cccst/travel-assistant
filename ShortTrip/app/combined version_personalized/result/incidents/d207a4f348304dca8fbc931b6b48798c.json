@@ -1,0 +1,1268 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "d207a4f348304dca8fbc931b6b48798c",
+  "incident_file": "result/incidents/d207a4f348304dca8fbc931b6b48798c.json",
+  "occurred_at": "2026-11-21T04:25:41.478651+00:00",
+  "error_code": "TRIP-RUNTIME-001",
+  "reason_code": "visit_evidence_unavailable",
+  "stage": "world_facts",
+  "category": "runtime",
+  "message": "请确认具体景点或入口：故宫、长城",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "evidence": {
+      "unresolved_visits": [
+        {
+          "id": "requirement-9",
+          "field": "attraction",
+          "value": "故宫",
+          "strength": "fact",
+          "operator": "eq",
+          "scope": "total_trip",
+          "unit": null,
+          "source": {
+            "type": "original_text",
+            "text": "参观故宫圆明园天坛",
+            "start": 62,
+            "end": 71
+          }
+        },
+        {
+          "id": "requirement-12",
+          "field": "attraction",
+          "value": "长城",
+          "strength": "fact",
+          "operator": "eq",
+          "scope": "total_trip",
+          "unit": null,
+          "source": {
+            "type": "original_text",
+            "text": "并爬长城",
+            "start": 72,
+            "end": 76
+          }
+        }
+      ],
+      "place_groundings": [
+        {
+          "requirement_id": "requirement-8",
+          "status": "no_catalog_match",
+          "query": "天安门升旗",
+          "records": []
+        },
+        {
+          "requirement_id": "requirement-9",
+          "status": "ambiguous",
+          "query": "故宫",
+          "records": [
+            {
+              "id": "attraction:beijing:1",
+              "kind": "attraction",
+              "name": "故宫博物院",
+              "city": "北京",
+              "aliases": [
+                {
+                  "name": "The Palace Museum",
+                  "source_id": "336",
+                  "source_row_index": 336,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "故宫博物院",
+                  "native_id": "1",
+                  "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+                  "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+                "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 1,
+                "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 39.924091,
+                "lon": 116.403414,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "历史古迹"
+                ],
+                "source_field": "type",
+                "raw": "历史古迹"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    510,
+                    1020
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "08:30",
+                  "close": "17:00"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 0.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                0.5,
+                1.0
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            },
+            {
+              "id": "attraction:beijing:44",
+              "kind": "attraction",
+              "name": "故宫珍宝馆",
+              "city": "北京",
+              "aliases": [
+                {
+                  "name": "Palace Museum Treasure Gallery",
+                  "source_id": "379",
+                  "source_row_index": 379,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "故宫珍宝馆",
+                  "native_id": "44",
+                  "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+                  "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+                "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 44,
+                "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 39.925979,
+                "lon": 116.406346,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "博物馆/纪念馆"
+                ],
+                "source_field": "type",
+                "raw": "博物馆/纪念馆"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    510,
+                    1020
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "08:30",
+                  "close": "17:00"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 0.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                2.0,
+                3.0
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            },
+            {
+              "id": "attraction:beijing:106",
+              "kind": "attraction",
+              "name": "故宫钟表馆",
+              "city": "北京",
+              "aliases": [
+                {
+                  "name": "Palace Museum Clock Gallery",
+                  "source_id": "441",
+                  "source_row_index": 441,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "故宫钟表馆",
+                  "native_id": "106",
+                  "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+                  "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+                "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 106,
+                "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 39.925225,
+                "lon": 116.405192,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "博物馆/纪念馆"
+                ],
+                "source_field": "type",
+                "raw": "博物馆/纪念馆"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    510,
+                    1020
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "08:30",
+                  "close": "17:00"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 0.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                1.0,
+                2.5
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            }
+          ],
+          "match_basis": "name_or_alias_contains_text",
+          "matched_count": 3
+        },
+        {
+          "requirement_id": "requirement-10",
+          "status": "found",
+          "query": "圆明园",
+          "records": [
+            {
+              "id": "attraction:beijing:7",
+              "kind": "attraction",
+              "name": "圆明园",
+              "city": "北京",
+              "aliases": [
+                {
+                  "name": "Old Summer Palace",
+                  "source_id": "342",
+                  "source_row_index": 342,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "圆明园",
+                  "native_id": "7",
+                  "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+                  "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+                "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 7,
+                "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 40.016191,
+                "lon": 116.309736,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "历史古迹"
+                ],
+                "source_field": "type",
+                "raw": "历史古迹"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    420,
+                    1140
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "07:00",
+                  "close": "19:00"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 0.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                0.5,
+                2.0
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            }
+          ]
+        },
+        {
+          "requirement_id": "requirement-11",
+          "status": "found",
+          "query": "天坛",
+          "records": [
+            {
+              "id": "attraction:beijing:6",
+              "kind": "attraction",
+              "name": "天坛",
+              "city": "北京",
+              "aliases": [
+                {
+                  "name": "Temple of Heaven",
+                  "source_id": "341",
+                  "source_row_index": 341,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "天坛",
+                  "native_id": "6",
+                  "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+                  "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+                "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 6,
+                "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 39.889918,
+                "lon": 116.419289,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "历史古迹"
+                ],
+                "source_field": "type",
+                "raw": "历史古迹"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    360,
+                    1320
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "06:00",
+                  "close": "22:00"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 34.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                2.5,
+                4.0
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            }
+          ]
+        },
+        {
+          "requirement_id": "requirement-12",
+          "status": "ambiguous",
+          "query": "长城",
+          "records": [
+            {
+              "id": "attraction:beijing:2",
+              "kind": "attraction",
+              "name": "八达岭长城",
+              "city": "北京",
+              "aliases": [
+                {
+                  "name": "Badaling Great Wall",
+                  "source_id": "337",
+                  "source_row_index": 337,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "八达岭长城",
+                  "native_id": "2",
+                  "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+                  "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+                "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 2,
+                "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 40.362639,
+                "lon": 116.024067,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "历史古迹"
+                ],
+                "source_field": "type",
+                "raw": "历史古迹"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    390,
+                    990
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "06:30",
+                  "close": "16:30"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 40.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                1.0,
+                2.5
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            },
+            {
+              "id": "attraction:beijing:8",
+              "kind": "attraction",
+              "name": "慕田峪长城",
+              "city": "北京",
+              "aliases": [
+                {
+                  "name": "Mutianyu Great Wall",
+                  "source_id": "343",
+                  "source_row_index": 343,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "慕田峪长城",
+                  "native_id": "8",
+                  "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+                  "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+                "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 8,
+                "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 40.440146,
+                "lon": 116.575896,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "历史古迹"
+                ],
+                "source_field": "type",
+                "raw": "历史古迹"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    450,
+                    1080
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "07:30",
+                  "close": "18:00"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 45.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                0.5,
+                1.5
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            },
+            {
+              "id": "attraction:beijing:30",
+              "kind": "attraction",
+              "name": "居庸关长城",
+              "city": "北京",
+              "aliases": [
+                {
+                  "name": "Juyongguan Great Wall",
+                  "source_id": "365",
+                  "source_row_index": 365,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "居庸关长城",
+                  "native_id": "30",
+                  "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+                  "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+                "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 30,
+                "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 40.297394,
+                "lon": 116.078214,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "历史古迹"
+                ],
+                "source_field": "type",
+                "raw": "历史古迹"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    390,
+                    1080
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "06:30",
+                  "close": "18:00"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 40.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                1.0,
+                2.0
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            },
+            {
+              "id": "attraction:beijing:53",
+              "kind": "attraction",
+              "name": "慕田峪长城索道滑道",
+              "city": "北京",
+              "aliases": [
+                {
+                  "name": "Mutianyu Great Wall Cable Car and Toboggan",
+                  "source_id": "388",
+                  "source_row_index": 388,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "慕田峪长城索道滑道",
+                  "native_id": "53",
+                  "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+                  "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+                "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 53,
+                "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 40.437922,
+                "lon": 116.570303,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "游乐园/体育娱乐"
+                ],
+                "source_field": "type",
+                "raw": "游乐园/体育娱乐"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    480,
+                    1020
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "08:00",
+                  "close": "17:00"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 0.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                1.5,
+                2.0
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            },
+            {
+              "id": "attraction:beijing:58",
+              "kind": "attraction",
+              "name": "黄花城水长城",
+              "city": "北京",
+              "aliases": [
+                {
+                  "name": "Huanghuacheng Water Great Wall",
+                  "source_id": "393",
+                  "source_row_index": 393,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "黄花城水长城",
+                  "native_id": "58",
+                  "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+                  "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+                "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 58,
+                "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 40.419287,
+                "lon": 116.307167,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "历史古迹"
+                ],
+                "source_field": "type",
+                "raw": "历史古迹"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    510,
+                    1020
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "08:30",
+                  "close": "17:00"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 58.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                3.0,
+                3.5
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            },
+            {
+              "id": "attraction:beijing:73",
+              "kind": "attraction",
+              "name": "司马台长城",
+              "city": "北京",
+              "aliases": [
+                {
+                  "name": "Simatai Great Wall",
+                  "source_id": "408",
+                  "source_row_index": 408,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "司马台长城",
+                  "native_id": "73",
+                  "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+                  "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+                "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 73,
+                "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 40.663649,
+                "lon": 117.292856,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "历史古迹"
+                ],
+                "source_field": "type",
+                "raw": "历史古迹"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    540,
+                    970
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "09:00",
+                  "close": "16:10"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 40.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                1.5,
+                2.0
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            },
+            {
+              "id": "attraction:beijing:93",
+              "kind": "attraction",
+              "name": "八达岭古长城(残长城)",
+              "city": "北京",
+              "aliases": [
+                {
+                  "name": "Badaling Ancient Great Wall (Ruined Section)",
+                  "source_id": "428",
+                  "source_row_index": 428,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "八达岭古长城(残长城)",
+                  "native_id": "93",
+                  "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+                  "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+                "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 93,
+                "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 40.356556,
+                "lon": 115.979423,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "历史古迹"
+                ],
+                "source_field": "type",
+                "raw": "历史古迹"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    540,
+                    990
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "09:00",
+                  "close": "16:30"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 54.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                2.0,
+                3.0
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            },
+            {
+              "id": "attraction:beijing:119",
+              "kind": "attraction",
+              "name": "水关长城",
+              "city": "北京",
+              "aliases": [
+                {
+                  "name": "Shuiguan Great Wall",
+                  "source_id": "454",
+                  "source_row_index": 454,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "水关长城",
+                  "native_id": "119",
+                  "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+                  "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+                "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 119,
+                "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 40.343181,
+                "lon": 116.044886,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "历史古迹"
+                ],
+                "source_field": "type",
+                "raw": "历史古迹"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    540,
+                    990
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "09:00",
+                  "close": "16:30"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 35.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                0.5,
+                2.0
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            },
+            {
+              "id": "attraction:beijing:145",
+              "kind": "attraction",
+              "name": "箭扣长城",
+              "city": "北京",
+              "aliases": [
+                {
+                  "name": "Jiankou Great Wall",
+                  "source_id": "480",
+                  "source_row_index": 480,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "箭扣长城",
+                  "native_id": "145",
+                  "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+                  "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+                "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 145,
+                "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 40.449159,
+                "lon": 116.541112,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "历史古迹"
+                ],
+                "source_field": "type",
+                "raw": "历史古迹"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    0,
+                    1440
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "00:00",
+                  "close": "24:00"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 0.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                0.5,
+                1.0
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            },
+            {
+              "id": "attraction:beijing:155",
+              "kind": "attraction",
+              "name": "长城之漫观景台",
+              "city": "北京",
+              "aliases": [
+                {
+                  "name": "The Great Wall Panoramic Viewing Platform",
+                  "source_id": "490",
+                  "source_row_index": 490,
+                  "evidence": "same_native_source_id_and_selected_fields",
+                  "native_name": "长城之漫观景台",
+                  "native_id": "155",
+                  "source_zh_sha256": "e1f384acd54303041d386c8abf119ae16674841cda079cb248ce3aa3fdd7eddf",
+                  "source_en_sha256": "fb5806c225732f522fb483a50e555a15d45f32b2b9a7d7e516861a4b302070ad"
+                }
+              ],
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/beijing/attractions.csv",
+                "sha256": "99d44a7a722d7bfbd1e5d082314d546cbd3bb98f67f56e5767a52ed5a61920e9",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 155,
+                "poi_file_sha256": "9c530706dcac09f875b5111b011ab5a24270824bfb9d3f491fe1f9bdc6626c78"
+              },
+              "supplemental_sources": {},
+              "location": {
+                "lat": 40.36194,
+                "lon": 116.01666,
+                "basis": "snapshot_reference"
+              },
+              "routable_in_snapshot": true,
+              "planning_catalog": true,
+              "tags": {
+                "values": [
+                  "人文景观"
+                ],
+                "source_field": "type",
+                "raw": "人文景观"
+              },
+              "opening": {
+                "status": "snapshot_reference",
+                "windows_minutes": [
+                  [
+                    360,
+                    1350
+                  ]
+                ],
+                "verified_for_date": false,
+                "reported_clock": {
+                  "open": "06:00",
+                  "close": "22:30"
+                },
+                "source_fields": [
+                  "opentime",
+                  "endtime"
+                ],
+                "observed_at": null,
+                "source_sha256": null
+              },
+              "price": {
+                "value": 0.0,
+                "currency": "CNY",
+                "unit": "per_person",
+                "status": "snapshot_reference",
+                "unit_basis": "benchmark_convention",
+                "source_status": "not_exposed_by_frozen_csv",
+                "source_context": null,
+                "usable_for_snapshot_budget": true,
+                "verified_for_date": false,
+                "inventory": "unknown"
+              },
+              "recommended_stay_hours": [
+                3.0,
+                4.0
+              ],
+              "benchmark_bed_count": null,
+              "missing_fields": []
+            }
+          ],
+          "match_basis": "name_or_alias_contains_text",
+          "matched_count": 10
+        }
+      ]
+    }
+  },
+  "request": {
+    "id": "0771bf6ad05e4b5284e6af6a513de8ff",
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [],
+  "signature": "1feebb4d23a346f5838a",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\experiments\\P036_delivery_adoption\\beijing_budget_01",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

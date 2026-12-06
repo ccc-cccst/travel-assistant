@@ -1,0 +1,352 @@
+{
+  "schema_version": "trip_sketch_v1",
+  "snapshot_id": "68e3b8eb2bf9a1b6f8d66613922b4c66dcd694aa76536bea9f5adc28a1a84584",
+  "request_id": "39849aaa0834475eb457a755ffef3b38",
+  "request_revision": 1,
+  "state": "ready_for_trial",
+  "fixed_appointments": [],
+  "issues": [],
+  "sketches": [
+    {
+      "id": "db510e1025b4e34d78cf369e",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:shenzhen:0",
+            "attraction:shenzhen:3"
+          ],
+          "alternative_ids": [
+            "attraction:shenzhen:1",
+            "attraction:shenzhen:4"
+          ],
+          "restaurant_ids": [
+            "restaurant:shenzhen:5",
+            "restaurant:shenzhen:1"
+          ],
+          "lodging_ids": [
+            "accommodation:shenzhen:106",
+            "accommodation:shenzhen:7"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:shenzhen:1"
+          ],
+          "alternative_ids": [
+            "attraction:shenzhen:2",
+            "attraction:shenzhen:4"
+          ],
+          "restaurant_ids": [
+            "restaurant:shenzhen:5",
+            "restaurant:shenzhen:1"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "named_goals_and_geographic_proximity",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-6",
+          "status": "proposed",
+          "places": [
+            {
+              "id": "accommodation:shenzhen:106",
+              "days": [
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "575d60126ee686b2b52e4de6",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:shenzhen:1",
+            "attraction:shenzhen:3"
+          ],
+          "alternative_ids": [
+            "attraction:shenzhen:0",
+            "attraction:shenzhen:2"
+          ],
+          "restaurant_ids": [
+            "restaurant:shenzhen:5",
+            "restaurant:shenzhen:1"
+          ],
+          "lodging_ids": [
+            "accommodation:shenzhen:106",
+            "accommodation:shenzhen:7"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:shenzhen:2"
+          ],
+          "alternative_ids": [
+            "attraction:shenzhen:9",
+            "attraction:shenzhen:0"
+          ],
+          "restaurant_ids": [
+            "restaurant:shenzhen:7",
+            "restaurant:shenzhen:6"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "named_goals_and_geographic_proximity",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-6",
+          "status": "proposed",
+          "places": [
+            {
+              "id": "accommodation:shenzhen:106",
+              "days": [
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dfb25ef24645e1d4e0643a36",
+      "source": "model",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:shenzhen:5",
+            "attraction:shenzhen:7"
+          ],
+          "alternative_ids": [
+            "attraction:shenzhen:11"
+          ],
+          "restaurant_ids": [
+            "restaurant:shenzhen:2"
+          ],
+          "lodging_ids": [
+            "accommodation:shenzhen:106"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:shenzhen:0",
+            "attraction:shenzhen:1"
+          ],
+          "alternative_ids": [
+            "attraction:shenzhen:3"
+          ],
+          "restaurant_ids": [
+            "restaurant:shenzhen:5"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "model_proposal",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-6",
+          "status": "proposed",
+          "places": [
+            {
+              "id": "accommodation:shenzhen:106",
+              "days": [
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "16bec23759339563d1aa710c",
+      "source": "model",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:shenzhen:7",
+            "attraction:shenzhen:5"
+          ],
+          "alternative_ids": [
+            "attraction:shenzhen:11"
+          ],
+          "restaurant_ids": [
+            "restaurant:shenzhen:2"
+          ],
+          "lodging_ids": [
+            "accommodation:shenzhen:106"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:shenzhen:2",
+            "attraction:shenzhen:9"
+          ],
+          "alternative_ids": [
+            "attraction:shenzhen:1"
+          ],
+          "restaurant_ids": [
+            "restaurant:shenzhen:4"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "model_proposal",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-6",
+          "status": "proposed",
+          "places": [
+            {
+              "id": "accommodation:shenzhen:106",
+              "days": [
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.86626,
+    "usage": {
+      "prompt_tokens": 1718,
+      "completion_tokens": 259,
+      "total_tokens": 1977,
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 182
+    },
+    "error": null,
+    "name": "deepseek-flash",
+    "draft": {
+      "layouts": [
+        [
+          {
+            "day": 1,
+            "core_ids": [
+              "attraction:shenzhen:5",
+              "attraction:shenzhen:7"
+            ],
+            "alternative_ids": [
+              "attraction:shenzhen:11"
+            ],
+            "restaurant_ids": [
+              "restaurant:shenzhen:2"
+            ],
+            "lodging_ids": [
+              "accommodation:shenzhen:106"
+            ]
+          },
+          {
+            "day": 2,
+            "core_ids": [
+              "attraction:shenzhen:0",
+              "attraction:shenzhen:1"
+            ],
+            "alternative_ids": [
+              "attraction:shenzhen:3"
+            ],
+            "restaurant_ids": [
+              "restaurant:shenzhen:5"
+            ],
+            "lodging_ids": []
+          }
+        ],
+        [
+          {
+            "day": 1,
+            "core_ids": [
+              "attraction:shenzhen:7",
+              "attraction:shenzhen:5"
+            ],
+            "alternative_ids": [
+              "attraction:shenzhen:11"
+            ],
+            "restaurant_ids": [
+              "restaurant:shenzhen:2"
+            ],
+            "lodging_ids": [
+              "accommodation:shenzhen:106"
+            ]
+          },
+          {
+            "day": 2,
+            "core_ids": [
+              "attraction:shenzhen:2",
+              "attraction:shenzhen:9"
+            ],
+            "alternative_ids": [
+              "attraction:shenzhen:1"
+            ],
+            "restaurant_ids": [
+              "restaurant:shenzhen:4"
+            ],
+            "lodging_ids": []
+          }
+        ]
+      ]
+    },
+    "rejected": []
+  },
+  "regional_alternative": {
+    "id": "7d618756c3d569937a02e1db",
+    "source": "nearby_regions",
+    "days": [
+      {
+        "day": 1,
+        "core_ids": [
+          "attraction:shenzhen:7"
+        ],
+        "alternative_ids": [
+          "attraction:shenzhen:5",
+          "attraction:shenzhen:11"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:shenzhen:106"
+        ]
+      },
+      {
+        "day": 2,
+        "core_ids": [
+          "attraction:shenzhen:5"
+        ],
+        "alternative_ids": [
+          "attraction:shenzhen:11",
+          "attraction:shenzhen:9"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": []
+      }
+    ],
+    "basis": "daily_visit_clusters_and_shared_lodging",
+    "goal_evidence": [
+      {
+        "requirement_id": "requirement-6",
+        "status": "proposed",
+        "places": [
+          {
+            "id": "accommodation:shenzhen:106",
+            "days": [
+              1
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

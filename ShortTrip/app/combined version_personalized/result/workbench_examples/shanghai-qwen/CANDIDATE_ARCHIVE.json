@@ -1,0 +1,3677 @@
+{
+  "schema_version": "sketch_trial_v1",
+  "state": "complete",
+  "snapshot_id": "600880acf0d70aa6a9dd09c841204311494c952bf3bf2d8ff979f64bef4d4661",
+  "message": "已产生快照下通过核验的候选。",
+  "stop_reason": "candidate_limit",
+  "archive": [
+    {
+      "id": "488aeb88fd133cb475555730",
+      "sketch_id": "3296a817ca3f7e6f489922fa",
+      "source": "program",
+      "itinerary": {
+        "people_number": 1,
+        "start_city": "杭州",
+        "target_city": "上海",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "09:39",
+                "end_time": "12:23",
+                "start": "杭州南站",
+                "end": "上海南站",
+                "price": 65.95,
+                "cost": 65.95,
+                "tickets": 1,
+                "transports": [],
+                "TrainID": "K73"
+              },
+              {
+                "position": "上海浦东丽晶酒店·尚席中餐厅·粤菜",
+                "type": "lunch",
+                "price": 460.0,
+                "cost": 460.0,
+                "start_time": "12:59",
+                "end_time": "13:59",
+                "transports": [
+                  {
+                    "start": "上海南站",
+                    "end": "上海南站-地铁站",
+                    "mode": "walk",
+                    "start_time": "12:23",
+                    "end_time": "12:25",
+                    "cost": 0.0,
+                    "distance": 0.18,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "上海南站-地铁站",
+                    "end": "浦东南路-地铁站",
+                    "mode": "metro",
+                    "start_time": "12:25",
+                    "end_time": "12:53",
+                    "cost": 5.0,
+                    "distance": 14.32,
+                    "price": 5.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "浦东南路-地铁站",
+                    "end": "上海浦东丽晶酒店·尚席中餐厅·粤菜",
+                    "mode": "walk",
+                    "start_time": "12:53",
+                    "end_time": "12:59",
+                    "cost": 0.0,
+                    "distance": 0.53,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "上海迪士尼度假区",
+                "type": "attraction",
+                "price": 399.0,
+                "cost": 399.0,
+                "start_time": "14:26",
+                "end_time": "16:26",
+                "transports": [
+                  {
+                    "start": "上海浦东丽晶酒店·尚席中餐厅·粤菜",
+                    "end": "上海迪士尼度假区",
+                    "mode": "taxi",
+                    "start_time": "13:59",
+                    "end_time": "14:26",
+                    "cost": 76.31,
+                    "distance": 18.14,
+                    "price": 76.31,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 1
+              },
+              {
+                "position": "Kathleen's Waitan 凯圣琳K外滩西餐厅(外滩店)",
+                "type": "dinner",
+                "price": 735.0,
+                "cost": 735.0,
+                "start_time": "17:30",
+                "end_time": "18:30",
+                "transports": [
+                  {
+                    "start": "上海迪士尼度假区",
+                    "end": "迪士尼-地铁站",
+                    "mode": "walk",
+                    "start_time": "16:26",
+                    "end_time": "16:36",
+                    "cost": 0.0,
+                    "distance": 0.87,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "迪士尼-地铁站",
+                    "end": "小南门-地铁站",
+                    "mode": "metro",
+                    "start_time": "16:36",
+                    "end_time": "17:21",
+                    "cost": 6.0,
+                    "distance": 22.73,
+                    "price": 6.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "小南门-地铁站",
+                    "end": "Kathleen's Waitan 凯圣琳K外滩西餐厅(外滩店)",
+                    "mode": "walk",
+                    "start_time": "17:21",
+                    "end_time": "17:30",
+                    "cost": 0.0,
+                    "distance": 0.82,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "上海野生动物园",
+                "type": "attraction",
+                "price": 165.0,
+                "cost": 165.0,
+                "start_time": "19:11",
+                "end_time": "20:41",
+                "transports": [
+                  {
+                    "start": "Kathleen's Waitan 凯圣琳K外滩西餐厅(外滩店)",
+                    "end": "上海野生动物园",
+                    "mode": "taxi",
+                    "start_time": "18:30",
+                    "end_time": "19:11",
+                    "cost": 118.07,
+                    "distance": 27.42,
+                    "price": 118.07,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 1
+              },
+              {
+                "position": "嘉虹酒店(上海浦东机场川沙地铁站店)",
+                "type": "accommodation",
+                "price": 303.0,
+                "cost": 303.0,
+                "rooms": 1,
+                "start_time": "21:01",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "上海野生动物园",
+                    "end": "嘉虹酒店(上海浦东机场川沙地铁站店)",
+                    "mode": "taxi",
+                    "start_time": "20:41",
+                    "end_time": "21:01",
+                    "cost": 57.22,
+                    "distance": 13.89,
+                    "price": 57.22,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 2
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "东方明珠",
+                "type": "attraction",
+                "price": 199.0,
+                "cost": 199.0,
+                "start_time": "09:00",
+                "end_time": "10:00",
+                "transports": [
+                  {
+                    "start": "嘉虹酒店(上海浦东机场川沙地铁站店)",
+                    "end": "东方明珠",
+                    "mode": "taxi",
+                    "start_time": "08:30",
+                    "end_time": "08:59",
+                    "cost": 83.52,
+                    "distance": 19.74,
+                    "price": 83.52,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 1
+              },
+              {
+                "position": "东方明珠·空中旋转餐厅",
+                "type": "lunch",
+                "price": 375.0,
+                "cost": 375.0,
+                "start_time": "11:00",
+                "end_time": "12:00",
+                "transports": [
+                  {
+                    "start": "东方明珠",
+                    "end": "东方明珠·空中旋转餐厅",
+                    "mode": "taxi",
+                    "start_time": "10:00",
+                    "end_time": "10:01",
+                    "cost": 11.0,
+                    "distance": 0.88,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "type": "train",
+                "start_time": "17:58",
+                "end_time": "20:22",
+                "start": "上海南站",
+                "end": "杭州南站",
+                "price": 65.95,
+                "cost": 65.95,
+                "tickets": 1,
+                "transports": [
+                  {
+                    "start": "东方明珠·空中旋转餐厅",
+                    "end": "陆家嘴-地铁站",
+                    "mode": "walk",
+                    "start_time": "16:27",
+                    "end_time": "16:30",
+                    "cost": 0.0,
+                    "distance": 0.28,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "陆家嘴-地铁站",
+                    "end": "上海南站-地铁站",
+                    "mode": "metro",
+                    "start_time": "16:30",
+                    "end_time": "16:56",
+                    "cost": 4.0,
+                    "distance": 13.45,
+                    "price": 4.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "上海南站-地铁站",
+                    "end": "上海南站",
+                    "mode": "walk",
+                    "start_time": "16:56",
+                    "end_time": "16:58",
+                    "cost": 0.0,
+                    "distance": 0.18,
+                    "price": 0.0
+                  }
+                ],
+                "TrainID": "K1127"
+              }
+            ]
+          }
+        ]
+      },
+      "validation": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 3129.02,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "K73",
+              "records": [
+                {
+                  "id": "杭州:上海:train:47:K73",
+                  "mode": "train",
+                  "service": "K73",
+                  "train_type": "快速",
+                  "from": "杭州南站",
+                  "to": "上海南站",
+                  "departure": "09:39",
+                  "arrival": "12:23",
+                  "source_duration_hours": 2.83,
+                  "duration_minutes": 170,
+                  "fare": {
+                    "value": 65.95,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_杭州_to_上海.json",
+                    "sha256": "b2dc6aa1078dbbdd1838ddf0cce2ccac6b6aef2d0109aae078dbec32e443f91f",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K73",
+                      "From": "杭州南站",
+                      "To": "上海南站",
+                      "BeginTime": "09:39"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "K1127",
+              "records": [
+                {
+                  "id": "上海:杭州:train:180:K1127",
+                  "mode": "train",
+                  "service": "K1127",
+                  "train_type": "快速",
+                  "from": "上海南站",
+                  "to": "杭州南站",
+                  "departure": "17:58",
+                  "arrival": "20:22",
+                  "source_duration_hours": 2.4,
+                  "duration_minutes": 144,
+                  "fare": {
+                    "value": 65.95,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_杭州.json",
+                    "sha256": "e5064d6d0d28ec96e25b09f8183bc3af5732403856d6ec0a9e7c253d7c9efbc0",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K1127",
+                      "From": "上海南站",
+                      "To": "杭州南站",
+                      "BeginTime": "17:58"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:shanghai:400",
+              "name": "嘉虹酒店(上海浦东机场川沙地铁站店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+                "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 400,
+                "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+              },
+              "features": {
+                "values": [
+                  "免费停车"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "免费停车"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 2.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:shanghai:0",
+            "attraction:shanghai:1",
+            "attraction:shanghai:5"
+          ]
+        }
+      },
+      "quality": {
+        "total_cost_cny": 3129.02,
+        "city_transit_minutes": 249,
+        "access_walk_minutes": 32,
+        "visit_minutes": 270,
+        "distinct_attractions": 3
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "上海浦东丽晶酒店·尚席中餐厅·粤菜",
+          "id": "restaurant:shanghai:11",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 11,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "粤菜"
+          ],
+          "start_time": "12:59",
+          "end_time": "13:59"
+        },
+        {
+          "day": 1,
+          "name": "上海迪士尼度假区",
+          "id": "attraction:shanghai:0",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 0,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "游乐园/体育娱乐"
+          ],
+          "start_time": "14:26",
+          "end_time": "16:26"
+        },
+        {
+          "day": 1,
+          "name": "Kathleen's Waitan 凯圣琳K外滩西餐厅(外滩店)",
+          "id": "restaurant:shanghai:10",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 10,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "西餐"
+          ],
+          "start_time": "17:30",
+          "end_time": "18:30"
+        },
+        {
+          "day": 1,
+          "name": "上海野生动物园",
+          "id": "attraction:shanghai:5",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 5,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "游乐园/体育娱乐"
+          ],
+          "start_time": "19:11",
+          "end_time": "20:41"
+        },
+        {
+          "day": 1,
+          "name": "嘉虹酒店(上海浦东机场川沙地铁站店)",
+          "id": "accommodation:shanghai:400",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+            "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 400,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "免费停车"
+          ],
+          "start_time": "21:01",
+          "end_time": "24:00"
+        },
+        {
+          "day": 2,
+          "name": "东方明珠",
+          "id": "attraction:shanghai:1",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 1,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "人文景观"
+          ],
+          "start_time": "09:00",
+          "end_time": "10:00"
+        },
+        {
+          "day": 2,
+          "name": "东方明珠·空中旋转餐厅",
+          "id": "restaurant:shanghai:9",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 9,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "自助餐"
+          ],
+          "start_time": "11:00",
+          "end_time": "12:00"
+        }
+      ],
+      "adoption": [
+        {
+          "day": 1,
+          "proposed_core": [
+            "attraction:shanghai:0",
+            "attraction:shanghai:5"
+          ],
+          "adopted_core": [
+            "attraction:shanghai:0",
+            "attraction:shanghai:5"
+          ]
+        },
+        {
+          "day": 2,
+          "proposed_core": [
+            "attraction:shanghai:1"
+          ],
+          "adopted_core": [
+            "attraction:shanghai:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "968a2a767cebecd9e8857465",
+      "sketch_id": "6103b218390cf5f34d98826b",
+      "source": "program",
+      "itinerary": {
+        "people_number": 1,
+        "start_city": "杭州",
+        "target_city": "上海",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "09:39",
+                "end_time": "12:23",
+                "start": "杭州南站",
+                "end": "上海南站",
+                "price": 65.95,
+                "cost": 65.95,
+                "tickets": 1,
+                "transports": [],
+                "TrainID": "K73"
+              },
+              {
+                "position": "东方明珠·空中旋转餐厅",
+                "type": "lunch",
+                "price": 375.0,
+                "cost": 375.0,
+                "start_time": "12:54",
+                "end_time": "13:54",
+                "transports": [
+                  {
+                    "start": "上海南站",
+                    "end": "上海南站-地铁站",
+                    "mode": "walk",
+                    "start_time": "12:23",
+                    "end_time": "12:25",
+                    "cost": 0.0,
+                    "distance": 0.18,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "上海南站-地铁站",
+                    "end": "陆家嘴-地铁站",
+                    "mode": "metro",
+                    "start_time": "12:25",
+                    "end_time": "12:51",
+                    "cost": 4.0,
+                    "distance": 13.34,
+                    "price": 4.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "陆家嘴-地铁站",
+                    "end": "东方明珠·空中旋转餐厅",
+                    "mode": "walk",
+                    "start_time": "12:51",
+                    "end_time": "12:54",
+                    "cost": 0.0,
+                    "distance": 0.28,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "上海海洋水族馆",
+                "type": "attraction",
+                "price": 155.0,
+                "cost": 155.0,
+                "start_time": "13:55",
+                "end_time": "14:55",
+                "transports": [
+                  {
+                    "start": "东方明珠·空中旋转餐厅",
+                    "end": "上海海洋水族馆",
+                    "mode": "taxi",
+                    "start_time": "13:54",
+                    "end_time": "13:55",
+                    "cost": 11.0,
+                    "distance": 1.13,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 1
+              },
+              {
+                "position": "Large Eight Italy Lounge&Restaurant大八意大利酒廊西餐厅(1862时尚艺术中心店)",
+                "type": "dinner",
+                "price": 498.0,
+                "cost": 498.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "上海海洋水族馆",
+                    "end": "Large Eight Italy Lounge&Restaurant大八意大利酒廊西餐厅(1862时尚艺术中心店)",
+                    "mode": "taxi",
+                    "start_time": "17:00",
+                    "end_time": "17:00",
+                    "cost": 11.0,
+                    "distance": 0.57,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "东方明珠",
+                "type": "attraction",
+                "price": 199.0,
+                "cost": 199.0,
+                "start_time": "18:01",
+                "end_time": "19:01",
+                "transports": [
+                  {
+                    "start": "Large Eight Italy Lounge&Restaurant大八意大利酒廊西餐厅(1862时尚艺术中心店)",
+                    "end": "东方明珠",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:01",
+                    "cost": 11.0,
+                    "distance": 0.73,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 1
+              },
+              {
+                "position": "宿适轻奢酒店(上海火车站汉中路地铁站店)",
+                "type": "accommodation",
+                "price": 307.0,
+                "cost": 307.0,
+                "rooms": 1,
+                "start_time": "19:08",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "东方明珠",
+                    "end": "宿适轻奢酒店(上海火车站汉中路地铁站店)",
+                    "mode": "taxi",
+                    "start_time": "19:01",
+                    "end_time": "19:08",
+                    "cost": 21.03,
+                    "distance": 4.67,
+                    "price": 21.03,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "外滩",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "08:35",
+                "end_time": "10:05",
+                "transports": [
+                  {
+                    "start": "宿适轻奢酒店(上海火车站汉中路地铁站店)",
+                    "end": "外滩",
+                    "mode": "taxi",
+                    "start_time": "08:30",
+                    "end_time": "08:35",
+                    "cost": 17.94,
+                    "distance": 3.78,
+                    "price": 17.94,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 1
+              },
+              {
+                "position": "上海浦东丽思卡尔顿酒店·金轩中餐厅",
+                "type": "lunch",
+                "price": 1026.0,
+                "cost": 1026.0,
+                "start_time": "11:30",
+                "end_time": "12:30",
+                "transports": [
+                  {
+                    "start": "外滩",
+                    "end": "上海浦东丽思卡尔顿酒店·金轩中餐厅",
+                    "mode": "taxi",
+                    "start_time": "11:29",
+                    "end_time": "11:30",
+                    "cost": 11.0,
+                    "distance": 0.87,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "type": "train",
+                "start_time": "17:58",
+                "end_time": "20:22",
+                "start": "上海南站",
+                "end": "杭州南站",
+                "price": 65.95,
+                "cost": 65.95,
+                "tickets": 1,
+                "transports": [
+                  {
+                    "start": "上海浦东丽思卡尔顿酒店·金轩中餐厅",
+                    "end": "陆家嘴-地铁站",
+                    "mode": "walk",
+                    "start_time": "16:28",
+                    "end_time": "16:30",
+                    "cost": 0.0,
+                    "distance": 0.22,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "陆家嘴-地铁站",
+                    "end": "上海南站-地铁站",
+                    "mode": "metro",
+                    "start_time": "16:30",
+                    "end_time": "16:56",
+                    "cost": 4.0,
+                    "distance": 13.45,
+                    "price": 4.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "上海南站-地铁站",
+                    "end": "上海南站",
+                    "mode": "walk",
+                    "start_time": "16:56",
+                    "end_time": "16:58",
+                    "cost": 0.0,
+                    "distance": 0.18,
+                    "price": 0.0
+                  }
+                ],
+                "TrainID": "K1127"
+              }
+            ]
+          }
+        ]
+      },
+      "validation": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 2782.87,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "K73",
+              "records": [
+                {
+                  "id": "杭州:上海:train:47:K73",
+                  "mode": "train",
+                  "service": "K73",
+                  "train_type": "快速",
+                  "from": "杭州南站",
+                  "to": "上海南站",
+                  "departure": "09:39",
+                  "arrival": "12:23",
+                  "source_duration_hours": 2.83,
+                  "duration_minutes": 170,
+                  "fare": {
+                    "value": 65.95,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_杭州_to_上海.json",
+                    "sha256": "b2dc6aa1078dbbdd1838ddf0cce2ccac6b6aef2d0109aae078dbec32e443f91f",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K73",
+                      "From": "杭州南站",
+                      "To": "上海南站",
+                      "BeginTime": "09:39"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "K1127",
+              "records": [
+                {
+                  "id": "上海:杭州:train:180:K1127",
+                  "mode": "train",
+                  "service": "K1127",
+                  "train_type": "快速",
+                  "from": "上海南站",
+                  "to": "杭州南站",
+                  "departure": "17:58",
+                  "arrival": "20:22",
+                  "source_duration_hours": 2.4,
+                  "duration_minutes": 144,
+                  "fare": {
+                    "value": 65.95,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_杭州.json",
+                    "sha256": "e5064d6d0d28ec96e25b09f8183bc3af5732403856d6ec0a9e7c253d7c9efbc0",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K1127",
+                      "From": "上海南站",
+                      "To": "杭州南站",
+                      "BeginTime": "17:58"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:shanghai:372",
+              "name": "宿适轻奢酒店(上海火车站汉中路地铁站店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+                "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 372,
+                "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+              },
+              "features": {
+                "values": [
+                  "会议厅"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "会议厅"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:shanghai:1",
+            "attraction:shanghai:10",
+            "attraction:shanghai:2"
+          ]
+        }
+      },
+      "quality": {
+        "total_cost_cny": 2782.87,
+        "city_transit_minutes": 76,
+        "access_walk_minutes": 9,
+        "visit_minutes": 210,
+        "distinct_attractions": 3
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "东方明珠·空中旋转餐厅",
+          "id": "restaurant:shanghai:9",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 9,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "自助餐"
+          ],
+          "start_time": "12:54",
+          "end_time": "13:54"
+        },
+        {
+          "day": 1,
+          "name": "上海海洋水族馆",
+          "id": "attraction:shanghai:10",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 10,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "游乐园/体育娱乐"
+          ],
+          "start_time": "13:55",
+          "end_time": "14:55"
+        },
+        {
+          "day": 1,
+          "name": "Large Eight Italy Lounge&Restaurant大八意大利酒廊西餐厅(1862时尚艺术中心店)",
+          "id": "restaurant:shanghai:8",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 8,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "西餐"
+          ],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 1,
+          "name": "东方明珠",
+          "id": "attraction:shanghai:1",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 1,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "人文景观"
+          ],
+          "start_time": "18:01",
+          "end_time": "19:01"
+        },
+        {
+          "day": 1,
+          "name": "宿适轻奢酒店(上海火车站汉中路地铁站店)",
+          "id": "accommodation:shanghai:372",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+            "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 372,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "会议厅"
+          ],
+          "start_time": "19:08",
+          "end_time": "24:00"
+        },
+        {
+          "day": 2,
+          "name": "外滩",
+          "id": "attraction:shanghai:2",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "人文景观"
+          ],
+          "start_time": "08:35",
+          "end_time": "10:05"
+        },
+        {
+          "day": 2,
+          "name": "上海浦东丽思卡尔顿酒店·金轩中餐厅",
+          "id": "restaurant:shanghai:3",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 3,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "粤菜"
+          ],
+          "start_time": "11:30",
+          "end_time": "12:30"
+        }
+      ],
+      "adoption": [
+        {
+          "day": 1,
+          "proposed_core": [
+            "attraction:shanghai:1",
+            "attraction:shanghai:10"
+          ],
+          "adopted_core": [
+            "attraction:shanghai:1",
+            "attraction:shanghai:10"
+          ]
+        },
+        {
+          "day": 2,
+          "proposed_core": [
+            "attraction:shanghai:2"
+          ],
+          "adopted_core": [
+            "attraction:shanghai:2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "202c3b2c05de84f76db2a487",
+      "sketch_id": "0a0a3516db43db53081c702e",
+      "source": "model",
+      "itinerary": {
+        "people_number": 1,
+        "start_city": "杭州",
+        "target_city": "上海",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "09:39",
+                "end_time": "12:23",
+                "start": "杭州南站",
+                "end": "上海南站",
+                "price": 65.95,
+                "cost": 65.95,
+                "tickets": 1,
+                "transports": [],
+                "TrainID": "K73"
+              },
+              {
+                "position": "上海王宝和大酒店·上海餐厅",
+                "type": "lunch",
+                "price": 290.0,
+                "cost": 290.0,
+                "start_time": "12:52",
+                "end_time": "13:52",
+                "transports": [
+                  {
+                    "start": "上海南站",
+                    "end": "上海南站-地铁站",
+                    "mode": "walk",
+                    "start_time": "12:23",
+                    "end_time": "12:25",
+                    "cost": 0.0,
+                    "distance": 0.18,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "上海南站-地铁站",
+                    "end": "人民广场-地铁站",
+                    "mode": "metro",
+                    "start_time": "12:25",
+                    "end_time": "12:46",
+                    "cost": 4.0,
+                    "distance": 10.69,
+                    "price": 4.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "人民广场-地铁站",
+                    "end": "上海王宝和大酒店·上海餐厅",
+                    "mode": "walk",
+                    "start_time": "12:46",
+                    "end_time": "12:52",
+                    "cost": 0.0,
+                    "distance": 0.55,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "上海博物馆",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "13:54",
+                "end_time": "14:54",
+                "transports": [
+                  {
+                    "start": "上海王宝和大酒店·上海餐厅",
+                    "end": "上海博物馆",
+                    "mode": "walk",
+                    "start_time": "13:52",
+                    "end_time": "13:54",
+                    "cost": 0.0,
+                    "distance": 0.19138203432532405,
+                    "price": 0.0
+                  }
+                ],
+                "tickets": 1
+              },
+              {
+                "position": "甬府(黄浦店)",
+                "type": "dinner",
+                "price": 600.0,
+                "cost": 600.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "上海博物馆",
+                    "end": "甬府(黄浦店)",
+                    "mode": "taxi",
+                    "start_time": "16:57",
+                    "end_time": "17:00",
+                    "cost": 13.37,
+                    "distance": 2.48,
+                    "price": 13.37,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "外滩",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "18:06",
+                "end_time": "19:36",
+                "transports": [
+                  {
+                    "start": "甬府(黄浦店)",
+                    "end": "外滩",
+                    "mode": "taxi",
+                    "start_time": "18:00",
+                    "end_time": "18:06",
+                    "cost": 19.5,
+                    "distance": 4.23,
+                    "price": 19.5,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 1
+              },
+              {
+                "position": "宿适轻奢酒店(上海火车站汉中路地铁站店)",
+                "type": "accommodation",
+                "price": 307.0,
+                "cost": 307.0,
+                "rooms": 1,
+                "start_time": "19:41",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "外滩",
+                    "end": "宿适轻奢酒店(上海火车站汉中路地铁站店)",
+                    "mode": "taxi",
+                    "start_time": "19:36",
+                    "end_time": "19:41",
+                    "cost": 17.94,
+                    "distance": 3.78,
+                    "price": 17.94,
+                    "cars": 1
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "上海海洋水族馆",
+                "type": "attraction",
+                "price": 155.0,
+                "cost": 155.0,
+                "start_time": "09:00",
+                "end_time": "10:00",
+                "transports": [
+                  {
+                    "start": "宿适轻奢酒店(上海火车站汉中路地铁站店)",
+                    "end": "上海海洋水族馆",
+                    "mode": "taxi",
+                    "start_time": "08:30",
+                    "end_time": "08:37",
+                    "cost": 21.83,
+                    "distance": 4.89,
+                    "price": 21.83,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 1
+              },
+              {
+                "position": "Large Eight Italy Lounge&Restaurant大八意大利酒廊西餐厅(1862时尚艺术中心店)",
+                "type": "lunch",
+                "price": 498.0,
+                "cost": 498.0,
+                "start_time": "11:00",
+                "end_time": "12:00",
+                "transports": [
+                  {
+                    "start": "上海海洋水族馆",
+                    "end": "Large Eight Italy Lounge&Restaurant大八意大利酒廊西餐厅(1862时尚艺术中心店)",
+                    "mode": "taxi",
+                    "start_time": "10:00",
+                    "end_time": "10:00",
+                    "cost": 11.0,
+                    "distance": 0.57,
+                    "price": 11.0,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "上海迪士尼度假区",
+                "type": "attraction",
+                "price": 399.0,
+                "cost": 399.0,
+                "start_time": "13:01",
+                "end_time": "15:01",
+                "transports": [
+                  {
+                    "start": "Large Eight Italy Lounge&Restaurant大八意大利酒廊西餐厅(1862时尚艺术中心店)",
+                    "end": "浦东南路-地铁站",
+                    "mode": "walk",
+                    "start_time": "12:00",
+                    "end_time": "12:08",
+                    "cost": 0.0,
+                    "distance": 0.69,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "浦东南路-地铁站",
+                    "end": "迪士尼-地铁站",
+                    "mode": "metro",
+                    "start_time": "12:08",
+                    "end_time": "12:51",
+                    "cost": 6.0,
+                    "distance": 21.59,
+                    "price": 6.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "迪士尼-地铁站",
+                    "end": "上海迪士尼度假区",
+                    "mode": "walk",
+                    "start_time": "12:51",
+                    "end_time": "13:01",
+                    "cost": 0.0,
+                    "distance": 0.87,
+                    "price": 0.0
+                  }
+                ],
+                "tickets": 1
+              },
+              {
+                "type": "train",
+                "start_time": "17:58",
+                "end_time": "20:22",
+                "start": "上海南站",
+                "end": "杭州南站",
+                "price": 65.95,
+                "cost": 65.95,
+                "tickets": 1,
+                "transports": [
+                  {
+                    "start": "上海迪士尼度假区",
+                    "end": "迪士尼-地铁站",
+                    "mode": "walk",
+                    "start_time": "15:52",
+                    "end_time": "16:02",
+                    "cost": 0.0,
+                    "distance": 0.87,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "迪士尼-地铁站",
+                    "end": "上海南站-地铁站",
+                    "mode": "metro",
+                    "start_time": "16:02",
+                    "end_time": "16:56",
+                    "cost": 6.0,
+                    "distance": 27.23,
+                    "price": 6.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "上海南站-地铁站",
+                    "end": "上海南站",
+                    "mode": "walk",
+                    "start_time": "16:56",
+                    "end_time": "16:58",
+                    "cost": 0.0,
+                    "distance": 0.18,
+                    "price": 0.0
+                  }
+                ],
+                "TrainID": "K1127"
+              }
+            ]
+          }
+        ]
+      },
+      "validation": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 2480.54,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "K73",
+              "records": [
+                {
+                  "id": "杭州:上海:train:47:K73",
+                  "mode": "train",
+                  "service": "K73",
+                  "train_type": "快速",
+                  "from": "杭州南站",
+                  "to": "上海南站",
+                  "departure": "09:39",
+                  "arrival": "12:23",
+                  "source_duration_hours": 2.83,
+                  "duration_minutes": 170,
+                  "fare": {
+                    "value": 65.95,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_杭州_to_上海.json",
+                    "sha256": "b2dc6aa1078dbbdd1838ddf0cce2ccac6b6aef2d0109aae078dbec32e443f91f",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K73",
+                      "From": "杭州南站",
+                      "To": "上海南站",
+                      "BeginTime": "09:39"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "K1127",
+              "records": [
+                {
+                  "id": "上海:杭州:train:180:K1127",
+                  "mode": "train",
+                  "service": "K1127",
+                  "train_type": "快速",
+                  "from": "上海南站",
+                  "to": "杭州南站",
+                  "departure": "17:58",
+                  "arrival": "20:22",
+                  "source_duration_hours": 2.4,
+                  "duration_minutes": 144,
+                  "fare": {
+                    "value": 65.95,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_杭州.json",
+                    "sha256": "e5064d6d0d28ec96e25b09f8183bc3af5732403856d6ec0a9e7c253d7c9efbc0",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K1127",
+                      "From": "上海南站",
+                      "To": "杭州南站",
+                      "BeginTime": "17:58"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:shanghai:372",
+              "name": "宿适轻奢酒店(上海火车站汉中路地铁站店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+                "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 372,
+                "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+              },
+              "features": {
+                "values": [
+                  "会议厅"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "会议厅"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:shanghai:0",
+            "attraction:shanghai:10",
+            "attraction:shanghai:2",
+            "attraction:shanghai:9"
+          ]
+        }
+      },
+      "quality": {
+        "total_cost_cny": 2480.54,
+        "city_transit_minutes": 179,
+        "access_walk_minutes": 40,
+        "visit_minutes": 330,
+        "distinct_attractions": 4
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "上海王宝和大酒店·上海餐厅",
+          "id": "restaurant:shanghai:4",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 4,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "本帮菜"
+          ],
+          "start_time": "12:52",
+          "end_time": "13:52"
+        },
+        {
+          "day": 1,
+          "name": "上海博物馆",
+          "id": "attraction:shanghai:9",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 9,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "博物馆/纪念馆"
+          ],
+          "start_time": "13:54",
+          "end_time": "14:54"
+        },
+        {
+          "day": 1,
+          "name": "甬府(黄浦店)",
+          "id": "restaurant:shanghai:2",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "江浙菜"
+          ],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 1,
+          "name": "外滩",
+          "id": "attraction:shanghai:2",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "人文景观"
+          ],
+          "start_time": "18:06",
+          "end_time": "19:36"
+        },
+        {
+          "day": 1,
+          "name": "宿适轻奢酒店(上海火车站汉中路地铁站店)",
+          "id": "accommodation:shanghai:372",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+            "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 372,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "会议厅"
+          ],
+          "start_time": "19:41",
+          "end_time": "24:00"
+        },
+        {
+          "day": 2,
+          "name": "上海海洋水族馆",
+          "id": "attraction:shanghai:10",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 10,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "游乐园/体育娱乐"
+          ],
+          "start_time": "09:00",
+          "end_time": "10:00"
+        },
+        {
+          "day": 2,
+          "name": "Large Eight Italy Lounge&Restaurant大八意大利酒廊西餐厅(1862时尚艺术中心店)",
+          "id": "restaurant:shanghai:8",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 8,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "西餐"
+          ],
+          "start_time": "11:00",
+          "end_time": "12:00"
+        },
+        {
+          "day": 2,
+          "name": "上海迪士尼度假区",
+          "id": "attraction:shanghai:0",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 0,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "游乐园/体育娱乐"
+          ],
+          "start_time": "13:01",
+          "end_time": "15:01"
+        }
+      ],
+      "adoption": [
+        {
+          "day": 1,
+          "proposed_core": [
+            "attraction:shanghai:2",
+            "attraction:shanghai:9"
+          ],
+          "adopted_core": [
+            "attraction:shanghai:2",
+            "attraction:shanghai:9"
+          ]
+        },
+        {
+          "day": 2,
+          "proposed_core": [
+            "attraction:shanghai:0",
+            "attraction:shanghai:10"
+          ],
+          "adopted_core": [
+            "attraction:shanghai:0",
+            "attraction:shanghai:10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "986be8f1d5bf7a2252f87712",
+      "sketch_id": "ecf02ec4bb632123426e0708",
+      "source": "model",
+      "itinerary": {
+        "people_number": 1,
+        "start_city": "杭州",
+        "target_city": "上海",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "09:39",
+                "end_time": "12:23",
+                "start": "杭州南站",
+                "end": "上海南站",
+                "price": 65.95,
+                "cost": 65.95,
+                "tickets": 1,
+                "transports": [],
+                "TrainID": "K73"
+              },
+              {
+                "position": "上海王宝和大酒店·上海餐厅",
+                "type": "lunch",
+                "price": 290.0,
+                "cost": 290.0,
+                "start_time": "12:52",
+                "end_time": "13:52",
+                "transports": [
+                  {
+                    "start": "上海南站",
+                    "end": "上海南站-地铁站",
+                    "mode": "walk",
+                    "start_time": "12:23",
+                    "end_time": "12:25",
+                    "cost": 0.0,
+                    "distance": 0.18,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "上海南站-地铁站",
+                    "end": "人民广场-地铁站",
+                    "mode": "metro",
+                    "start_time": "12:25",
+                    "end_time": "12:46",
+                    "cost": 4.0,
+                    "distance": 10.69,
+                    "price": 4.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "人民广场-地铁站",
+                    "end": "上海王宝和大酒店·上海餐厅",
+                    "mode": "walk",
+                    "start_time": "12:46",
+                    "end_time": "12:52",
+                    "cost": 0.0,
+                    "distance": 0.55,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "上海博物馆",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "13:54",
+                "end_time": "14:54",
+                "transports": [
+                  {
+                    "start": "上海王宝和大酒店·上海餐厅",
+                    "end": "上海博物馆",
+                    "mode": "walk",
+                    "start_time": "13:52",
+                    "end_time": "13:54",
+                    "cost": 0.0,
+                    "distance": 0.19138203432532405,
+                    "price": 0.0
+                  }
+                ],
+                "tickets": 1
+              },
+              {
+                "position": "甬府(黄浦店)",
+                "type": "dinner",
+                "price": 600.0,
+                "cost": 600.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "上海博物馆",
+                    "end": "甬府(黄浦店)",
+                    "mode": "taxi",
+                    "start_time": "16:57",
+                    "end_time": "17:00",
+                    "cost": 13.37,
+                    "distance": 2.48,
+                    "price": 13.37,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "上海中心大厦",
+                "type": "attraction",
+                "price": 180.0,
+                "cost": 180.0,
+                "start_time": "18:14",
+                "end_time": "19:44",
+                "transports": [
+                  {
+                    "start": "甬府(黄浦店)",
+                    "end": "淮海中路-地铁站",
+                    "mode": "walk",
+                    "start_time": "18:00",
+                    "end_time": "18:03",
+                    "cost": 0.0,
+                    "distance": 0.31,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "淮海中路-地铁站",
+                    "end": "浦东南路-地铁站",
+                    "mode": "metro",
+                    "start_time": "18:03",
+                    "end_time": "18:14",
+                    "cost": 3.0,
+                    "distance": 5.82,
+                    "price": 3.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "浦东南路-地铁站",
+                    "end": "上海中心大厦",
+                    "mode": "walk",
+                    "start_time": "18:14",
+                    "end_time": "18:14",
+                    "cost": 0.0,
+                    "distance": 0.08,
+                    "price": 0.0
+                  }
+                ],
+                "tickets": 1
+              },
+              {
+                "position": "宿适轻奢酒店(上海火车站汉中路地铁站店)",
+                "type": "accommodation",
+                "price": 307.0,
+                "cost": 307.0,
+                "rooms": 1,
+                "start_time": "19:58",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "上海中心大厦",
+                    "end": "浦东南路-地铁站",
+                    "mode": "walk",
+                    "start_time": "19:44",
+                    "end_time": "19:44",
+                    "cost": 0.0,
+                    "distance": 0.08,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "浦东南路-地铁站",
+                    "end": "汉中路-地铁站",
+                    "mode": "metro",
+                    "start_time": "19:44",
+                    "end_time": "19:57",
+                    "cost": 3.0,
+                    "distance": 6.55,
+                    "price": 3.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "汉中路-地铁站",
+                    "end": "宿适轻奢酒店(上海火车站汉中路地铁站店)",
+                    "mode": "walk",
+                    "start_time": "19:57",
+                    "end_time": "19:58",
+                    "cost": 0.0,
+                    "distance": 0.11,
+                    "price": 0.0
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "豫园",
+                "type": "attraction",
+                "price": 40.0,
+                "cost": 40.0,
+                "start_time": "09:00",
+                "end_time": "10:00",
+                "transports": [
+                  {
+                    "start": "宿适轻奢酒店(上海火车站汉中路地铁站店)",
+                    "end": "豫园",
+                    "mode": "taxi",
+                    "start_time": "08:30",
+                    "end_time": "08:36",
+                    "cost": 19.0,
+                    "distance": 4.09,
+                    "price": 19.0,
+                    "cars": 1
+                  }
+                ],
+                "tickets": 1
+              },
+              {
+                "position": "人和馆(肇嘉浜路店)",
+                "type": "lunch",
+                "price": 203.0,
+                "cost": 203.0,
+                "start_time": "11:00",
+                "end_time": "12:00",
+                "transports": [
+                  {
+                    "start": "豫园",
+                    "end": "人和馆(肇嘉浜路店)",
+                    "mode": "taxi",
+                    "start_time": "10:00",
+                    "end_time": "10:07",
+                    "cost": 22.83,
+                    "distance": 5.18,
+                    "price": 22.83,
+                    "cars": 1
+                  }
+                ]
+              },
+              {
+                "position": "上海迪士尼度假区",
+                "type": "attraction",
+                "price": 399.0,
+                "cost": 399.0,
+                "start_time": "13:07",
+                "end_time": "15:07",
+                "transports": [
+                  {
+                    "start": "人和馆(肇嘉浜路店)",
+                    "end": "嘉善路-地铁站",
+                    "mode": "walk",
+                    "start_time": "12:00",
+                    "end_time": "12:03",
+                    "cost": 0.0,
+                    "distance": 0.28,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "嘉善路-地铁站",
+                    "end": "迪士尼-地铁站",
+                    "mode": "metro",
+                    "start_time": "12:03",
+                    "end_time": "12:57",
+                    "cost": 6.0,
+                    "distance": 27.29,
+                    "price": 6.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "迪士尼-地铁站",
+                    "end": "上海迪士尼度假区",
+                    "mode": "walk",
+                    "start_time": "12:57",
+                    "end_time": "13:07",
+                    "cost": 0.0,
+                    "distance": 0.87,
+                    "price": 0.0
+                  }
+                ],
+                "tickets": 1
+              },
+              {
+                "type": "train",
+                "start_time": "17:58",
+                "end_time": "20:22",
+                "start": "上海南站",
+                "end": "杭州南站",
+                "price": 65.95,
+                "cost": 65.95,
+                "tickets": 1,
+                "transports": [
+                  {
+                    "start": "上海迪士尼度假区",
+                    "end": "迪士尼-地铁站",
+                    "mode": "walk",
+                    "start_time": "15:52",
+                    "end_time": "16:02",
+                    "cost": 0.0,
+                    "distance": 0.87,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "迪士尼-地铁站",
+                    "end": "上海南站-地铁站",
+                    "mode": "metro",
+                    "start_time": "16:02",
+                    "end_time": "16:56",
+                    "cost": 6.0,
+                    "distance": 27.23,
+                    "price": 6.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "上海南站-地铁站",
+                    "end": "上海南站",
+                    "mode": "walk",
+                    "start_time": "16:56",
+                    "end_time": "16:58",
+                    "cost": 0.0,
+                    "distance": 0.18,
+                    "price": 0.0
+                  }
+                ],
+                "TrainID": "K1127"
+              }
+            ]
+          }
+        ]
+      },
+      "validation": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 2228.1,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "K73",
+              "records": [
+                {
+                  "id": "杭州:上海:train:47:K73",
+                  "mode": "train",
+                  "service": "K73",
+                  "train_type": "快速",
+                  "from": "杭州南站",
+                  "to": "上海南站",
+                  "departure": "09:39",
+                  "arrival": "12:23",
+                  "source_duration_hours": 2.83,
+                  "duration_minutes": 170,
+                  "fare": {
+                    "value": 65.95,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_杭州_to_上海.json",
+                    "sha256": "b2dc6aa1078dbbdd1838ddf0cce2ccac6b6aef2d0109aae078dbec32e443f91f",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K73",
+                      "From": "杭州南站",
+                      "To": "上海南站",
+                      "BeginTime": "09:39"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "K1127",
+              "records": [
+                {
+                  "id": "上海:杭州:train:180:K1127",
+                  "mode": "train",
+                  "service": "K1127",
+                  "train_type": "快速",
+                  "from": "上海南站",
+                  "to": "杭州南站",
+                  "departure": "17:58",
+                  "arrival": "20:22",
+                  "source_duration_hours": 2.4,
+                  "duration_minutes": 144,
+                  "fare": {
+                    "value": 65.95,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_杭州.json",
+                    "sha256": "e5064d6d0d28ec96e25b09f8183bc3af5732403856d6ec0a9e7c253d7c9efbc0",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K1127",
+                      "From": "上海南站",
+                      "To": "杭州南站",
+                      "BeginTime": "17:58"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:shanghai:372",
+              "name": "宿适轻奢酒店(上海火车站汉中路地铁站店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+                "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 372,
+                "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+              },
+              "features": {
+                "values": [
+                  "会议厅"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "会议厅"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:shanghai:0",
+            "attraction:shanghai:11",
+            "attraction:shanghai:4",
+            "attraction:shanghai:9"
+          ]
+        }
+      },
+      "quality": {
+        "total_cost_cny": 2228.1,
+        "city_transit_minutes": 208,
+        "access_walk_minutes": 39,
+        "visit_minutes": 330,
+        "distinct_attractions": 4
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "上海王宝和大酒店·上海餐厅",
+          "id": "restaurant:shanghai:4",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 4,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "本帮菜"
+          ],
+          "start_time": "12:52",
+          "end_time": "13:52"
+        },
+        {
+          "day": 1,
+          "name": "上海博物馆",
+          "id": "attraction:shanghai:9",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 9,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "博物馆/纪念馆"
+          ],
+          "start_time": "13:54",
+          "end_time": "14:54"
+        },
+        {
+          "day": 1,
+          "name": "甬府(黄浦店)",
+          "id": "restaurant:shanghai:2",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "江浙菜"
+          ],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 1,
+          "name": "上海中心大厦",
+          "id": "attraction:shanghai:11",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 11,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "商业街区"
+          ],
+          "start_time": "18:14",
+          "end_time": "19:44"
+        },
+        {
+          "day": 1,
+          "name": "宿适轻奢酒店(上海火车站汉中路地铁站店)",
+          "id": "accommodation:shanghai:372",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+            "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 372,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "会议厅"
+          ],
+          "start_time": "19:58",
+          "end_time": "24:00"
+        },
+        {
+          "day": 2,
+          "name": "豫园",
+          "id": "attraction:shanghai:4",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 4,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "文化旅游区"
+          ],
+          "start_time": "09:00",
+          "end_time": "10:00"
+        },
+        {
+          "day": 2,
+          "name": "人和馆(肇嘉浜路店)",
+          "id": "restaurant:shanghai:5",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 5,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "本帮菜"
+          ],
+          "start_time": "11:00",
+          "end_time": "12:00"
+        },
+        {
+          "day": 2,
+          "name": "上海迪士尼度假区",
+          "id": "attraction:shanghai:0",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 0,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "游乐园/体育娱乐"
+          ],
+          "start_time": "13:07",
+          "end_time": "15:07"
+        }
+      ],
+      "adoption": [
+        {
+          "day": 1,
+          "proposed_core": [
+            "attraction:shanghai:9",
+            "attraction:shanghai:11"
+          ],
+          "adopted_core": [
+            "attraction:shanghai:9",
+            "attraction:shanghai:11"
+          ]
+        },
+        {
+          "day": 2,
+          "proposed_core": [
+            "attraction:shanghai:0",
+            "attraction:shanghai:4"
+          ],
+          "adopted_core": [
+            "attraction:shanghai:0",
+            "attraction:shanghai:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4737b20befe9f6ab8f450507",
+      "sketch_id": "3296a817ca3f7e6f489922fa",
+      "source": "program",
+      "itinerary": {
+        "people_number": 1,
+        "start_city": "杭州",
+        "target_city": "上海",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "09:39",
+                "end_time": "12:23",
+                "start": "杭州南站",
+                "end": "上海南站",
+                "price": 65.95,
+                "cost": 65.95,
+                "tickets": 1,
+                "transports": [],
+                "TrainID": "K73"
+              },
+              {
+                "position": "长征刨冰(控江路店)",
+                "type": "lunch",
+                "price": 16.0,
+                "cost": 16.0,
+                "start_time": "13:16",
+                "end_time": "14:16",
+                "transports": [
+                  {
+                    "start": "上海南站",
+                    "end": "上海南站-地铁站",
+                    "mode": "walk",
+                    "start_time": "12:23",
+                    "end_time": "12:25",
+                    "cost": 0.0,
+                    "distance": 0.18,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "上海南站-地铁站",
+                    "end": "延吉中路-地铁站",
+                    "mode": "metro",
+                    "start_time": "12:25",
+                    "end_time": "13:06",
+                    "cost": 5.0,
+                    "distance": 20.59,
+                    "price": 5.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "延吉中路-地铁站",
+                    "end": "长征刨冰(控江路店)",
+                    "mode": "walk",
+                    "start_time": "13:06",
+                    "end_time": "13:16",
+                    "cost": 0.0,
+                    "distance": 0.86,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "中国近现代新闻出版博物馆",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "14:23",
+                "end_time": "16:23",
+                "transports": [
+                  {
+                    "start": "长征刨冰(控江路店)",
+                    "end": "中国近现代新闻出版博物馆",
+                    "mode": "walk",
+                    "start_time": "14:16",
+                    "end_time": "14:23",
+                    "cost": 0.0,
+                    "distance": 0.6148448796387659,
+                    "price": 0.0
+                  }
+                ],
+                "tickets": 1
+              },
+              {
+                "position": "顺昌仁寿灌蛋(七宝老街店)",
+                "type": "dinner",
+                "price": 18.0,
+                "cost": 18.0,
+                "start_time": "17:32",
+                "end_time": "18:32",
+                "transports": [
+                  {
+                    "start": "中国近现代新闻出版博物馆",
+                    "end": "爱国路-地铁站",
+                    "mode": "walk",
+                    "start_time": "16:23",
+                    "end_time": "16:30",
+                    "cost": 0.0,
+                    "distance": 0.61,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "爱国路-地铁站",
+                    "end": "七宝-地铁站",
+                    "mode": "metro",
+                    "start_time": "16:30",
+                    "end_time": "17:24",
+                    "cost": 6.0,
+                    "distance": 27.24,
+                    "price": 6.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "七宝-地铁站",
+                    "end": "顺昌仁寿灌蛋(七宝老街店)",
+                    "mode": "walk",
+                    "start_time": "17:24",
+                    "end_time": "17:32",
+                    "cost": 0.0,
+                    "distance": 0.72,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "嘉虹酒店(上海浦东机场川沙地铁站店)",
+                "type": "accommodation",
+                "price": 303.0,
+                "cost": 303.0,
+                "rooms": 1,
+                "start_time": "20:45",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "顺昌仁寿灌蛋(七宝老街店)",
+                    "end": "七宝-地铁站",
+                    "mode": "walk",
+                    "start_time": "18:32",
+                    "end_time": "18:40",
+                    "cost": 0.0,
+                    "distance": 0.72,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "七宝-地铁站",
+                    "end": "川沙-地铁站",
+                    "mode": "metro",
+                    "start_time": "18:40",
+                    "end_time": "20:41",
+                    "cost": 9.0,
+                    "distance": 60.99,
+                    "price": 9.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "川沙-地铁站",
+                    "end": "嘉虹酒店(上海浦东机场川沙地铁站店)",
+                    "mode": "walk",
+                    "start_time": "20:41",
+                    "end_time": "20:45",
+                    "cost": 0.0,
+                    "distance": 0.36,
+                    "price": 0.0
+                  }
+                ],
+                "room_type": 2
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "东方明珠",
+                "type": "attraction",
+                "price": 199.0,
+                "cost": 199.0,
+                "start_time": "10:12",
+                "end_time": "11:12",
+                "transports": [
+                  {
+                    "start": "嘉虹酒店(上海浦东机场川沙地铁站店)",
+                    "end": "川沙-地铁站",
+                    "mode": "walk",
+                    "start_time": "08:30",
+                    "end_time": "08:34",
+                    "cost": 0.0,
+                    "distance": 0.36,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "川沙-地铁站",
+                    "end": "陆家嘴-地铁站",
+                    "mode": "metro",
+                    "start_time": "08:34",
+                    "end_time": "10:02",
+                    "cost": 8.0,
+                    "distance": 44.03,
+                    "price": 8.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "陆家嘴-地铁站",
+                    "end": "东方明珠",
+                    "mode": "walk",
+                    "start_time": "10:02",
+                    "end_time": "10:12",
+                    "cost": 0.0,
+                    "distance": 0.89,
+                    "price": 0.0
+                  }
+                ],
+                "tickets": 1
+              },
+              {
+                "position": "美新点心店(陕西北路店)",
+                "type": "lunch",
+                "price": 28.0,
+                "cost": 28.0,
+                "start_time": "11:37",
+                "end_time": "12:37",
+                "transports": [
+                  {
+                    "start": "东方明珠",
+                    "end": "陆家嘴-地铁站",
+                    "mode": "walk",
+                    "start_time": "11:12",
+                    "end_time": "11:22",
+                    "cost": 0.0,
+                    "distance": 0.89,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "陆家嘴-地铁站",
+                    "end": "南京西路-地铁站",
+                    "mode": "metro",
+                    "start_time": "11:22",
+                    "end_time": "11:30",
+                    "cost": 3.0,
+                    "distance": 4.23,
+                    "price": 3.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "南京西路-地铁站",
+                    "end": "美新点心店(陕西北路店)",
+                    "mode": "walk",
+                    "start_time": "11:30",
+                    "end_time": "11:37",
+                    "cost": 0.0,
+                    "distance": 0.59,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "君东记本帮面馆(天钥桥路店)",
+                "type": "dinner",
+                "price": 39.0,
+                "cost": 39.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "美新点心店(陕西北路店)",
+                    "end": "南京西路-地铁站",
+                    "mode": "walk",
+                    "start_time": "16:37",
+                    "end_time": "16:44",
+                    "cost": 0.0,
+                    "distance": 0.59,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "南京西路-地铁站",
+                    "end": "上海体育场-地铁站",
+                    "mode": "metro",
+                    "start_time": "16:44",
+                    "end_time": "16:56",
+                    "cost": 3.0,
+                    "distance": 6.12,
+                    "price": 3.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "上海体育场-地铁站",
+                    "end": "君东记本帮面馆(天钥桥路店)",
+                    "mode": "walk",
+                    "start_time": "16:56",
+                    "end_time": "17:00",
+                    "cost": 0.0,
+                    "distance": 0.39,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "type": "train",
+                "start_time": "19:07",
+                "end_time": "21:05",
+                "start": "上海南站",
+                "end": "杭州南站",
+                "price": 65.95,
+                "cost": 65.95,
+                "tickets": 1,
+                "transports": [
+                  {
+                    "start": "君东记本帮面馆(天钥桥路店)",
+                    "end": "上海南站",
+                    "mode": "taxi",
+                    "start_time": "18:01",
+                    "end_time": "18:07",
+                    "cost": 19.24,
+                    "distance": 4.15,
+                    "price": 19.24,
+                    "cars": 1
+                  }
+                ],
+                "TrainID": "K807"
+              }
+            ]
+          }
+        ]
+      },
+      "validation": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 788.14,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "K73",
+              "records": [
+                {
+                  "id": "杭州:上海:train:47:K73",
+                  "mode": "train",
+                  "service": "K73",
+                  "train_type": "快速",
+                  "from": "杭州南站",
+                  "to": "上海南站",
+                  "departure": "09:39",
+                  "arrival": "12:23",
+                  "source_duration_hours": 2.83,
+                  "duration_minutes": 170,
+                  "fare": {
+                    "value": 65.95,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_杭州_to_上海.json",
+                    "sha256": "b2dc6aa1078dbbdd1838ddf0cce2ccac6b6aef2d0109aae078dbec32e443f91f",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K73",
+                      "From": "杭州南站",
+                      "To": "上海南站",
+                      "BeginTime": "09:39"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "K807",
+              "records": [
+                {
+                  "id": "上海:杭州:train:199:K807",
+                  "mode": "train",
+                  "service": "K807",
+                  "train_type": "快速",
+                  "from": "上海南站",
+                  "to": "杭州南站",
+                  "departure": "19:07",
+                  "arrival": "21:05",
+                  "source_duration_hours": 2.67,
+                  "duration_minutes": 160,
+                  "fare": {
+                    "value": 65.95,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_杭州.json",
+                    "sha256": "e5064d6d0d28ec96e25b09f8183bc3af5732403856d6ec0a9e7c253d7c9efbc0",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K807",
+                      "From": "上海南站",
+                      "To": "杭州南站",
+                      "BeginTime": "19:07"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:shanghai:400",
+              "name": "嘉虹酒店(上海浦东机场川沙地铁站店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+                "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 400,
+                "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+              },
+              "features": {
+                "values": [
+                  "免费停车"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "免费停车"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 2.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:shanghai:1",
+            "attraction:shanghai:331"
+          ]
+        }
+      },
+      "quality": {
+        "total_cost_cny": 788.14,
+        "city_transit_minutes": 418,
+        "access_walk_minutes": 88,
+        "visit_minutes": 180,
+        "distinct_attractions": 2
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "长征刨冰(控江路店)",
+          "id": "restaurant:shanghai:450",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 450,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "面包甜点"
+          ],
+          "start_time": "13:16",
+          "end_time": "14:16"
+        },
+        {
+          "day": 1,
+          "name": "中国近现代新闻出版博物馆",
+          "id": "attraction:shanghai:331",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 331,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "博物馆/纪念馆"
+          ],
+          "start_time": "14:23",
+          "end_time": "16:23"
+        },
+        {
+          "day": 1,
+          "name": "顺昌仁寿灌蛋(七宝老街店)",
+          "id": "restaurant:shanghai:453",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 453,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "小吃"
+          ],
+          "start_time": "17:32",
+          "end_time": "18:32"
+        },
+        {
+          "day": 1,
+          "name": "嘉虹酒店(上海浦东机场川沙地铁站店)",
+          "id": "accommodation:shanghai:400",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+            "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 400,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "免费停车"
+          ],
+          "start_time": "20:45",
+          "end_time": "24:00"
+        },
+        {
+          "day": 2,
+          "name": "东方明珠",
+          "id": "attraction:shanghai:1",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 1,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "人文景观"
+          ],
+          "start_time": "10:12",
+          "end_time": "11:12"
+        },
+        {
+          "day": 2,
+          "name": "美新点心店(陕西北路店)",
+          "id": "restaurant:shanghai:349",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 349,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "小吃"
+          ],
+          "start_time": "11:37",
+          "end_time": "12:37"
+        },
+        {
+          "day": 2,
+          "name": "君东记本帮面馆(天钥桥路店)",
+          "id": "restaurant:shanghai:181",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 181,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "小吃"
+          ],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        }
+      ],
+      "adoption": [
+        {
+          "day": 1,
+          "proposed_core": [
+            "attraction:shanghai:0",
+            "attraction:shanghai:5"
+          ],
+          "adopted_core": []
+        },
+        {
+          "day": 2,
+          "proposed_core": [
+            "attraction:shanghai:1"
+          ],
+          "adopted_core": [
+            "attraction:shanghai:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "144583cc09b76be9bef4ed06",
+      "sketch_id": "6103b218390cf5f34d98826b",
+      "source": "program",
+      "itinerary": {
+        "people_number": 1,
+        "start_city": "杭州",
+        "target_city": "上海",
+        "itinerary": [
+          {
+            "day": 1,
+            "activities": [
+              {
+                "type": "train",
+                "start_time": "09:39",
+                "end_time": "12:23",
+                "start": "杭州南站",
+                "end": "上海南站",
+                "price": 65.95,
+                "cost": 65.95,
+                "tickets": 1,
+                "transports": [],
+                "TrainID": "K73"
+              },
+              {
+                "position": "长征刨冰(控江路店)",
+                "type": "lunch",
+                "price": 16.0,
+                "cost": 16.0,
+                "start_time": "13:16",
+                "end_time": "14:16",
+                "transports": [
+                  {
+                    "start": "上海南站",
+                    "end": "上海南站-地铁站",
+                    "mode": "walk",
+                    "start_time": "12:23",
+                    "end_time": "12:25",
+                    "cost": 0.0,
+                    "distance": 0.18,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "上海南站-地铁站",
+                    "end": "延吉中路-地铁站",
+                    "mode": "metro",
+                    "start_time": "12:25",
+                    "end_time": "13:06",
+                    "cost": 5.0,
+                    "distance": 20.59,
+                    "price": 5.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "延吉中路-地铁站",
+                    "end": "长征刨冰(控江路店)",
+                    "mode": "walk",
+                    "start_time": "13:06",
+                    "end_time": "13:16",
+                    "cost": 0.0,
+                    "distance": 0.86,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "上海海洋水族馆",
+                "type": "attraction",
+                "price": 155.0,
+                "cost": 155.0,
+                "start_time": "14:46",
+                "end_time": "15:46",
+                "transports": [
+                  {
+                    "start": "长征刨冰(控江路店)",
+                    "end": "延吉中路-地铁站",
+                    "mode": "walk",
+                    "start_time": "14:16",
+                    "end_time": "14:26",
+                    "cost": 0.0,
+                    "distance": 0.86,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "延吉中路-地铁站",
+                    "end": "提篮桥-地铁站",
+                    "mode": "metro",
+                    "start_time": "14:26",
+                    "end_time": "14:37",
+                    "cost": 3.0,
+                    "distance": 5.57,
+                    "price": 3.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "提篮桥-地铁站",
+                    "end": "上海海洋水族馆",
+                    "mode": "walk",
+                    "start_time": "14:37",
+                    "end_time": "14:46",
+                    "cost": 0.0,
+                    "distance": 0.77,
+                    "price": 0.0
+                  }
+                ],
+                "tickets": 1
+              },
+              {
+                "position": "顺昌仁寿灌蛋(七宝老街店)",
+                "type": "dinner",
+                "price": 18.0,
+                "cost": 18.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "上海海洋水族馆",
+                    "end": "提篮桥-地铁站",
+                    "mode": "walk",
+                    "start_time": "15:46",
+                    "end_time": "15:55",
+                    "cost": 0.0,
+                    "distance": 0.77,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "提篮桥-地铁站",
+                    "end": "七宝-地铁站",
+                    "mode": "metro",
+                    "start_time": "15:55",
+                    "end_time": "16:35",
+                    "cost": 5.0,
+                    "distance": 20.3,
+                    "price": 5.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "七宝-地铁站",
+                    "end": "顺昌仁寿灌蛋(七宝老街店)",
+                    "mode": "walk",
+                    "start_time": "16:35",
+                    "end_time": "16:43",
+                    "cost": 0.0,
+                    "distance": 0.72,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "宿适轻奢酒店(上海火车站汉中路地铁站店)",
+                "type": "accommodation",
+                "price": 307.0,
+                "cost": 307.0,
+                "rooms": 1,
+                "start_time": "18:41",
+                "end_time": "24:00",
+                "transports": [
+                  {
+                    "start": "顺昌仁寿灌蛋(七宝老街店)",
+                    "end": "七宝-地铁站",
+                    "mode": "walk",
+                    "start_time": "18:00",
+                    "end_time": "18:08",
+                    "cost": 0.0,
+                    "distance": 0.72,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "七宝-地铁站",
+                    "end": "汉中路-地铁站",
+                    "mode": "metro",
+                    "start_time": "18:08",
+                    "end_time": "18:40",
+                    "cost": 5.0,
+                    "distance": 16.29,
+                    "price": 5.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "汉中路-地铁站",
+                    "end": "宿适轻奢酒店(上海火车站汉中路地铁站店)",
+                    "mode": "walk",
+                    "start_time": "18:40",
+                    "end_time": "18:41",
+                    "cost": 0.0,
+                    "distance": 0.11,
+                    "price": 0.0
+                  }
+                ],
+                "room_type": 1
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "activities": [
+              {
+                "position": "外滩",
+                "type": "attraction",
+                "price": 0.0,
+                "cost": 0.0,
+                "start_time": "08:50",
+                "end_time": "10:20",
+                "transports": [
+                  {
+                    "start": "宿适轻奢酒店(上海火车站汉中路地铁站店)",
+                    "end": "汉中路-地铁站",
+                    "mode": "walk",
+                    "start_time": "08:30",
+                    "end_time": "08:31",
+                    "cost": 0.0,
+                    "distance": 0.11,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "汉中路-地铁站",
+                    "end": "陆家嘴-地铁站",
+                    "mode": "metro",
+                    "start_time": "08:31",
+                    "end_time": "08:42",
+                    "cost": 3.0,
+                    "distance": 5.57,
+                    "price": 3.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "陆家嘴-地铁站",
+                    "end": "外滩",
+                    "mode": "walk",
+                    "start_time": "08:42",
+                    "end_time": "08:50",
+                    "cost": 0.0,
+                    "distance": 0.74,
+                    "price": 0.0
+                  }
+                ],
+                "tickets": 1
+              },
+              {
+                "position": "美新点心店(陕西北路店)",
+                "type": "lunch",
+                "price": 28.0,
+                "cost": 28.0,
+                "start_time": "11:00",
+                "end_time": "12:00",
+                "transports": [
+                  {
+                    "start": "外滩",
+                    "end": "陆家嘴-地铁站",
+                    "mode": "walk",
+                    "start_time": "10:20",
+                    "end_time": "10:28",
+                    "cost": 0.0,
+                    "distance": 0.74,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "陆家嘴-地铁站",
+                    "end": "南京西路-地铁站",
+                    "mode": "metro",
+                    "start_time": "10:28",
+                    "end_time": "10:36",
+                    "cost": 3.0,
+                    "distance": 4.23,
+                    "price": 3.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "南京西路-地铁站",
+                    "end": "美新点心店(陕西北路店)",
+                    "mode": "walk",
+                    "start_time": "10:36",
+                    "end_time": "10:43",
+                    "cost": 0.0,
+                    "distance": 0.59,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "position": "君东记本帮面馆(天钥桥路店)",
+                "type": "dinner",
+                "price": 39.0,
+                "cost": 39.0,
+                "start_time": "17:00",
+                "end_time": "18:00",
+                "transports": [
+                  {
+                    "start": "美新点心店(陕西北路店)",
+                    "end": "南京西路-地铁站",
+                    "mode": "walk",
+                    "start_time": "16:37",
+                    "end_time": "16:44",
+                    "cost": 0.0,
+                    "distance": 0.59,
+                    "price": 0.0
+                  },
+                  {
+                    "start": "南京西路-地铁站",
+                    "end": "上海体育场-地铁站",
+                    "mode": "metro",
+                    "start_time": "16:44",
+                    "end_time": "16:56",
+                    "cost": 3.0,
+                    "distance": 6.12,
+                    "price": 3.0,
+                    "tickets": 1
+                  },
+                  {
+                    "start": "上海体育场-地铁站",
+                    "end": "君东记本帮面馆(天钥桥路店)",
+                    "mode": "walk",
+                    "start_time": "16:56",
+                    "end_time": "17:00",
+                    "cost": 0.0,
+                    "distance": 0.39,
+                    "price": 0.0
+                  }
+                ]
+              },
+              {
+                "type": "train",
+                "start_time": "19:07",
+                "end_time": "21:05",
+                "start": "上海南站",
+                "end": "杭州南站",
+                "price": 65.95,
+                "cost": 65.95,
+                "tickets": 1,
+                "transports": [
+                  {
+                    "start": "君东记本帮面馆(天钥桥路店)",
+                    "end": "上海南站",
+                    "mode": "taxi",
+                    "start_time": "18:01",
+                    "end_time": "18:07",
+                    "cost": 19.24,
+                    "distance": 4.15,
+                    "price": 19.24,
+                    "cars": 1
+                  }
+                ],
+                "TrainID": "K807"
+              }
+            ]
+          }
+        ]
+      },
+      "validation": {
+        "passed": true,
+        "issues": [],
+        "total_cost": 741.14,
+        "protocol": "typed_request_v2",
+        "scope": "same_day_intercity_tickets",
+        "snapshot_evidence": {
+          "tickets": [
+            {
+              "direction": "outbound",
+              "service": "K73",
+              "records": [
+                {
+                  "id": "杭州:上海:train:47:K73",
+                  "mode": "train",
+                  "service": "K73",
+                  "train_type": "快速",
+                  "from": "杭州南站",
+                  "to": "上海南站",
+                  "departure": "09:39",
+                  "arrival": "12:23",
+                  "source_duration_hours": 2.83,
+                  "duration_minutes": 170,
+                  "fare": {
+                    "value": 65.95,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_杭州_to_上海.json",
+                    "sha256": "b2dc6aa1078dbbdd1838ddf0cce2ccac6b6aef2d0109aae078dbec32e443f91f",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K73",
+                      "From": "杭州南站",
+                      "To": "上海南站",
+                      "BeginTime": "09:39"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            },
+            {
+              "direction": "return",
+              "service": "K807",
+              "records": [
+                {
+                  "id": "上海:杭州:train:199:K807",
+                  "mode": "train",
+                  "service": "K807",
+                  "train_type": "快速",
+                  "from": "上海南站",
+                  "to": "杭州南站",
+                  "departure": "19:07",
+                  "arrival": "21:05",
+                  "source_duration_hours": 2.67,
+                  "duration_minutes": 160,
+                  "fare": {
+                    "value": 65.95,
+                    "unit": "CNY/person",
+                    "source_status": null,
+                    "usable_for_snapshot_budget": true,
+                    "verified_for_date": false
+                  },
+                  "status": "static_benchmark_snapshot",
+                  "availability": "unknown",
+                  "source": {
+                    "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/intercity_transport/train/from_上海_to_杭州.json",
+                    "sha256": "e5064d6d0d28ec96e25b09f8183bc3af5732403856d6ec0a9e7c253d7c9efbc0",
+                    "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                    "record_key": {
+                      "TrainID": "K807",
+                      "From": "上海南站",
+                      "To": "杭州南站",
+                      "BeginTime": "19:07"
+                    }
+                  },
+                  "extra_evidence": {}
+                }
+              ]
+            }
+          ],
+          "overnight_stays": [
+            {
+              "day": 1,
+              "id": "accommodation:shanghai:372",
+              "name": "宿适轻奢酒店(上海火车站汉中路地铁站店)",
+              "source": {
+                "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+                "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+                "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+                "row_index_0based": 372,
+                "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+              },
+              "features": {
+                "values": [
+                  "会议厅"
+                ],
+                "source_field": "featurehoteltype",
+                "raw": "会议厅"
+              },
+              "rooms": 1,
+              "benchmark_bed_count": 1.0,
+              "actual_room_type_and_occupancy_verified": false
+            }
+          ],
+          "attraction_ids": [
+            "attraction:shanghai:10",
+            "attraction:shanghai:2"
+          ]
+        }
+      },
+      "quality": {
+        "total_cost_cny": 741.14,
+        "city_transit_minutes": 253,
+        "access_walk_minutes": 92,
+        "visit_minutes": 150,
+        "distinct_attractions": 2
+      },
+      "places": [
+        {
+          "day": 1,
+          "name": "长征刨冰(控江路店)",
+          "id": "restaurant:shanghai:450",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 450,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "面包甜点"
+          ],
+          "start_time": "13:16",
+          "end_time": "14:16"
+        },
+        {
+          "day": 1,
+          "name": "上海海洋水族馆",
+          "id": "attraction:shanghai:10",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 10,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "游乐园/体育娱乐"
+          ],
+          "start_time": "14:46",
+          "end_time": "15:46"
+        },
+        {
+          "day": 1,
+          "name": "顺昌仁寿灌蛋(七宝老街店)",
+          "id": "restaurant:shanghai:453",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 453,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "小吃"
+          ],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        },
+        {
+          "day": 1,
+          "name": "宿适轻奢酒店(上海火车站汉中路地铁站店)",
+          "id": "accommodation:shanghai:372",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/accommodations/shanghai/accommodations.csv",
+            "sha256": "aea8226b27d97b382acde1cf69fe2f761e0d97636df75c9f754ab68d809168cd",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 372,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "会议厅"
+          ],
+          "start_time": "18:41",
+          "end_time": "24:00"
+        },
+        {
+          "day": 2,
+          "name": "外滩",
+          "id": "attraction:shanghai:2",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/attractions/shanghai/attractions.csv",
+            "sha256": "4c73db61bc9a4fbbdae42c3d119031824503c2ca6465f33aa547ec5d9231a8ec",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 2,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "人文景观"
+          ],
+          "start_time": "08:50",
+          "end_time": "10:20"
+        },
+        {
+          "day": 2,
+          "name": "美新点心店(陕西北路店)",
+          "id": "restaurant:shanghai:349",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 349,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "小吃"
+          ],
+          "start_time": "11:00",
+          "end_time": "12:00"
+        },
+        {
+          "day": 2,
+          "name": "君东记本帮面馆(天钥桥路店)",
+          "id": "restaurant:shanghai:181",
+          "source": {
+            "file": "sandbox_profiles/xiamen12_historical_v20_completion/database/restaurants/shanghai/restaurants_shanghai.csv",
+            "sha256": "eed3b8e3ff2b6e950d0ef61cea925aead27c28ff9edeb0e8ec898a1eefaea3ac",
+            "commit": "6de12f41ce0e523afade7162807a5df3ea82b2bc",
+            "row_index_0based": 181,
+            "poi_file_sha256": "d802b36a047de414c827de21795f4eee53cf239a84d3e1fe7a951c3c71c20448"
+          },
+          "tags": [
+            "小吃"
+          ],
+          "start_time": "17:00",
+          "end_time": "18:00"
+        }
+      ],
+      "adoption": [
+        {
+          "day": 1,
+          "proposed_core": [
+            "attraction:shanghai:1",
+            "attraction:shanghai:10"
+          ],
+          "adopted_core": [
+            "attraction:shanghai:10"
+          ]
+        },
+        {
+          "day": 2,
+          "proposed_core": [
+            "attraction:shanghai:2"
+          ],
+          "adopted_core": [
+            "attraction:shanghai:2"
+          ]
+        }
+      ]
+    }
+  ],
+  "checked": [
+    {
+      "sketch_id": "3296a817ca3f7e6f489922fa",
+      "passed": true,
+      "issues": [],
+      "seconds": 0.31252340000355616
+    },
+    {
+      "sketch_id": "6103b218390cf5f34d98826b",
+      "passed": true,
+      "issues": [],
+      "seconds": 0.10251659999630647
+    },
+    {
+      "sketch_id": "0a0a3516db43db53081c702e",
+      "passed": true,
+      "issues": [],
+      "seconds": 0.17282569999952102
+    },
+    {
+      "sketch_id": "ecf02ec4bb632123426e0708",
+      "passed": true,
+      "issues": [],
+      "seconds": 0.24870340000052238
+    },
+    {
+      "sketch_id": "3296a817ca3f7e6f489922fa",
+      "passed": true,
+      "issues": [],
+      "seconds": 0.3538699999990058
+    },
+    {
+      "sketch_id": "6103b218390cf5f34d98826b",
+      "passed": true,
+      "issues": [],
+      "seconds": 0.16893479999998817
+    }
+  ],
+  "diagnostics": [
+    {
+      "sketch_id": "3296a817ca3f7e6f489922fa",
+      "source": "program",
+      "supplemented_for_pace": false,
+      "slice_seconds": 4.8,
+      "metrics": {
+        "seconds": 1.7980199000012362,
+        "route_calls": 188,
+        "attempts": 2,
+        "candidates": 1,
+        "budget_exhausted": false
+      },
+      "reasons": {
+        "meal_access": 1
+      },
+      "meal_rejections": {
+        "meal_to_next_required_stop": 14
+      },
+      "first_meal_failure": {
+        "day": 2,
+        "meal": "dinner",
+        "from": "东方明珠·空中旋转餐厅",
+        "previous_end": "12:00",
+        "window_end": "18:07",
+        "next_required_stop": "上海南站",
+        "next_deadline": "18:07",
+        "restaurant_rejections": {
+          "meal_to_next_required_stop": 14
+        }
+      }
+    },
+    {
+      "sketch_id": "6103b218390cf5f34d98826b",
+      "source": "program",
+      "supplemented_for_pace": false,
+      "slice_seconds": 5.5504,
+      "metrics": {
+        "seconds": 0.5259049999949639,
+        "route_calls": 180,
+        "attempts": 2,
+        "candidates": 1,
+        "budget_exhausted": false
+      },
+      "reasons": {
+        "meal_access": 1
+      },
+      "meal_rejections": {
+        "meal_to_next_required_stop": 14
+      },
+      "first_meal_failure": {
+        "day": 2,
+        "meal": "dinner",
+        "from": "上海浦东丽思卡尔顿酒店·金轩中餐厅",
+        "previous_end": "12:30",
+        "window_end": "18:07",
+        "next_required_stop": "上海南站",
+        "next_deadline": "18:07",
+        "restaurant_rejections": {
+          "meal_to_next_required_stop": 14
+        }
+      }
+    },
+    {
+      "sketch_id": "0a0a3516db43db53081c702e",
+      "source": "model",
+      "supplemented_for_pace": false,
+      "slice_seconds": 6.0,
+      "metrics": {
+        "seconds": 1.0896980999968946,
+        "route_calls": 178,
+        "attempts": 2,
+        "candidates": 1,
+        "budget_exhausted": false
+      },
+      "reasons": {
+        "meal_access": 1
+      },
+      "meal_rejections": {
+        "meal_to_next_required_stop": 13,
+        "opening_or_meal_window": 1
+      },
+      "first_meal_failure": {
+        "day": 2,
+        "meal": "dinner",
+        "from": "上海迪士尼度假区",
+        "previous_end": "15:01",
+        "window_end": "18:07",
+        "next_required_stop": "上海南站",
+        "next_deadline": "18:07",
+        "restaurant_rejections": {
+          "meal_to_next_required_stop": 13,
+          "opening_or_meal_window": 1
+        }
+      }
+    },
+    {
+      "sketch_id": "ecf02ec4bb632123426e0708",
+      "source": "model",
+      "supplemented_for_pace": false,
+      "slice_seconds": 6.0,
+      "metrics": {
+        "seconds": 0.4268794000017806,
+        "route_calls": 59,
+        "attempts": 2,
+        "candidates": 1,
+        "budget_exhausted": false
+      },
+      "reasons": {
+        "meal_access": 1
+      },
+      "meal_rejections": {
+        "meal_to_next_required_stop": 13,
+        "opening_or_meal_window": 1
+      },
+      "first_meal_failure": {
+        "day": 2,
+        "meal": "dinner",
+        "from": "上海迪士尼度假区",
+        "previous_end": "15:07",
+        "window_end": "18:07",
+        "next_required_stop": "上海南站",
+        "next_deadline": "18:07",
+        "restaurant_rejections": {
+          "meal_to_next_required_stop": 13,
+          "opening_or_meal_window": 1
+        }
+      }
+    },
+    {
+      "sketch_id": "3296a817ca3f7e6f489922fa",
+      "source": "program",
+      "supplemented_for_pace": false,
+      "slice_seconds": 3.0,
+      "metrics": {
+        "seconds": 1.2810046000013244,
+        "route_calls": 142,
+        "attempts": 1,
+        "candidates": 1,
+        "budget_exhausted": false
+      },
+      "reasons": {},
+      "meal_rejections": {},
+      "first_meal_failure": null
+    },
+    {
+      "sketch_id": "6103b218390cf5f34d98826b",
+      "source": "program",
+      "supplemented_for_pace": false,
+      "slice_seconds": 3.0,
+      "metrics": {
+        "seconds": 0.35334510000393493,
+        "route_calls": 83,
+        "attempts": 1,
+        "candidates": 1,
+        "budget_exhausted": false
+      },
+      "reasons": {},
+      "meal_rejections": {},
+      "first_meal_failure": null
+    }
+  ],
+  "first_verified_seconds": 1.7026062000004458,
+  "planning_seconds": 5.479996299996856,
+  "preparation_seconds": 0.0029746000000159256,
+  "search_seconds": 5.47702169999684,
+  "verification_seconds": 1.3593738999989,
+  "route_calls": 830,
+  "model_calls": 0
+}

@@ -1,0 +1,148 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "当前位置深圳。我和朋友计划去上海玩两天，选择火车出行，市内交通方式为地铁。请给我一个旅行规划。",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "深圳",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置深圳",
+        "start": 0,
+        "end": 6
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "上海",
+      "source": {
+        "type": "original_text",
+        "text": "去上海",
+        "start": 13,
+        "end": 16
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我和朋友计划去上海玩两天",
+          "start": 7,
+          "end": 19
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "我和朋友",
+        "start": 7,
+        "end": 11
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "我和朋友计划去上海玩两天",
+          "start": 7,
+          "end": 19
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "玩两天",
+        "start": 16,
+        "end": 19
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "去上海玩两天",
+          "start": 13,
+          "end": 19
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "intercity_mode",
+      "label": "城际交通方式",
+      "operator": "select",
+      "unit": null,
+      "scope": "intercity_trip",
+      "strength": "hard",
+      "value": "火车",
+      "source": {
+        "type": "original_text",
+        "text": "选择火车出行",
+        "start": 20,
+        "end": 26
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "local_mode",
+      "label": "市内交通方式",
+      "operator": "select",
+      "unit": null,
+      "scope": "local_travel",
+      "strength": "hard",
+      "value": "地铁",
+      "source": {
+        "type": "original_text",
+        "text": "市内交通方式为地铁",
+        "start": 27,
+        "end": 36
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.28632,
+    "usage": {
+      "prompt_tokens": 1400,
+      "completion_tokens": 223,
+      "total_tokens": 1623,
+      "prompt_cache_hit_tokens": 1152,
+      "prompt_cache_miss_tokens": 248
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "5eb01b61b89c449bbf2a1c341beb0961"
+}

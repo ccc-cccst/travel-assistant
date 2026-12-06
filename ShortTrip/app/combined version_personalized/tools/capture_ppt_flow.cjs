@@ -1,0 +1,46 @@
+// Read-only screenshots of one archived, actually completed request.
+const fs = require('node:fs');
+const path = require('node:path');
+const assert = require('node:assert/strict');
+const {chromium} = require(process.env.SHORTTRIP_PLAYWRIGHT || 'playwright');
+const out = path.resolve(process.argv[2]);
+const origin = 'http://127.0.0.1:8795';
+const ids = {job:'9b1392dd08a443939a67d0f62a157d81',request:'bdb36a4b367c483b829eef0315f9b462',candidate:'4b5e8489579132d87f795a8c'};
+const url = q => origin+'/?'+new URLSearchParams(q);
+const write = (n,v) => fs.writeFileSync(path.join(out,n),JSON.stringify(v,null,2),'utf8');
+(async()=>{
+  fs.mkdirSync(out,{recursive:true});
+  const browser=await chromium.launch({headless:true,channel:'chrome'});
+  const context=await browser.newContext({viewport:{width:1600,height:1000},deviceScaleFactor:1.5});
+  const page=await context.newPage();
+  const errors=[]; page.on('pageerror', e=>errors.push(String(e)));
+  const get=async(route,id)=>{const r=await context.request.get(origin+'/api/personalized/'+route+'?id='+id);assert.equal(r.status(),200);return r.json();};
+  const spec=await get('request',ids.request),job=await get('job',ids.job);
+  const version=job.group.versions.find(v=>v.id===ids.candidate);
+  assert.ok(version,'Same archived candidate must exist');
+  write('REQUEST.json',spec);write('JOB.json',job);write('PLAN.json',version.plan);
+  write('IDENTITY.json',{...ids,url:url({...ids,day:2}),capturedAt:new Date().toISOString(),workflow:'read-only replay; no new planning invocation',browserErrors:errors});
+  await page.goto(url({request:ids.request,new:1}),{waitUntil:'domcontentloaded'});
+  await page.getByRole('heading',{name:'确认旅行需求',exact:true}).waitFor({timeout:30000});
+  await page.locator('#onlineIntake').screenshot({path:path.join(out,'02_需求确认.png')});
+  await page.locator('[data-online="edit"]').first().click();
+  await page.locator('#planningRequest textarea[name="raw_text"]').waitFor();
+  assert.equal(await page.locator('[name="raw_text"]').inputValue(),spec.raw_text);
+  await page.locator('#onlineIntake').screenshot({path:path.join(out,'01_用户原话.png')});
+  await page.goto(url({...ids,day:2}),{waitUntil:'domcontentloaded'});
+  await page.locator('#archiveChoice').waitFor({timeout:30000});
+  await page.getByRole('heading',{name:'已核验的要求',exact:true}).waitFor();
+  const panel=page.getByRole('heading',{name:'已核验的要求',exact:true}).locator('..');
+  await panel.screenshot({path:path.join(out,'03_要求落实.png')});
+  await page.getByRole('button',{name:/^第2天/}).first().click();
+  const appointment=page.locator('.it').filter({hasText:'上海博物馆'}).first();
+  await appointment.scrollIntoViewIfNeeded();
+  // Scrolling the real timeline is the app's normal way to select the map day.
+  await page.waitForFunction(()=>location.search.includes('day=2'));
+  await page.locator('#map .leaflet-marker-icon').first().waitFor();
+  await page.waitForTimeout(1500);
+  await page.screenshot({path:path.join(out,'04_地图与时间线.png')});
+  write('BROWSER_CHECK.json',{capturedAt:new Date().toISOString(),errors,finalUrl:page.url(),body:await page.locator('body').innerText()});
+  await browser.close();
+  console.log(JSON.stringify({out,shots:4,errors}));
+})().catch(e=>{console.error(e);process.exit(1);});

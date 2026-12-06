@@ -1,0 +1,35 @@
+{
+  "schema_version": "trip_error_v1",
+  "incident_id": "bc7db148a708482abb4177491ec3ef76",
+  "incident_file": "result/incidents/bc7db148a708482abb4177491ec3ef76.json",
+  "occurred_at": "2026-11-21T06:27:22.530174+00:00",
+  "error_code": "TRIP-INPUT-001",
+  "reason_code": "needs_confirmation",
+  "stage": "input",
+  "category": "input",
+  "message": "请先确认需求中的待处理事项。",
+  "diagnosis_status": "undetermined",
+  "evidence": {
+    "issues": [
+      {
+        "code": "clarification",
+        "field": "people",
+        "message": "同行一共几人？",
+        "blocking": true,
+        "id": "q1"
+      }
+    ]
+  },
+  "request": {
+    "id": "5db94e24949c4f3cad2371ac529ed9ec",
+    "trip": {},
+    "money_budget": null
+  },
+  "lesson_ids": [
+    "L006"
+  ],
+  "signature": "88eac6b493d89cf5856f",
+  "run_dir": "D:\\大三上\\课程\\计算机导论\\旅游助手\\combined version_personalized\\result\\manual\\6e4f8b53f71c420eaecf21bf4f6a658a",
+  "review_status": "needs_review",
+  "next_action": "依证据核对原因；未知原因先复现，经验修订通过验证后才可启用。"
+}

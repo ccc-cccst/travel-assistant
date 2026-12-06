@@ -1,0 +1,141 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "我目前在南京，计划和三个朋友一起去武汉玩三天，希望住在华科附近武汉斯威特酒店，请帮我规划一下行程。",
+  "form": {},
+  "items": [
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "武汉",
+      "source": {
+        "type": "original_text",
+        "text": "去武汉",
+        "start": 16,
+        "end": 19
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "一起去武汉玩三天",
+          "start": 14,
+          "end": 22
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "玩三天",
+        "start": 19,
+        "end": 22
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "一起去武汉玩三天",
+          "start": 14,
+          "end": 22
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "original_text",
+        "text": "我目前在南京",
+        "start": 0,
+        "end": 6
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 4,
+      "source": {
+        "type": "original_text",
+        "text": "计划和三个朋友一起去武汉玩三天",
+        "start": 7,
+        "end": 22
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "hotel",
+      "label": "酒店",
+      "operator": "select",
+      "unit": null,
+      "scope": "lodging",
+      "strength": "hard",
+      "value": "武汉斯威特酒店",
+      "source": {
+        "type": "original_text",
+        "text": "希望住在华科附近武汉斯威特酒店",
+        "start": 23,
+        "end": 38
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "near_anchor",
+      "label": "游览区域",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "华科",
+      "source": {
+        "type": "original_text",
+        "text": "希望住在华科附近武汉斯威特酒店",
+        "start": 23,
+        "end": 38
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 2.06376,
+    "usage": {
+      "prompt_tokens": 1402,
+      "completion_tokens": 238,
+      "total_tokens": 1640,
+      "prompt_cache_hit_tokens": 1152,
+      "prompt_cache_miss_tokens": 250
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "7f5b1b45a1084b5d8626b28817a5772e"
+}

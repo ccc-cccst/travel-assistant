@@ -1,0 +1,326 @@
+{
+  "schema_version": "trip_sketch_v1",
+  "snapshot_id": "1147f1918de8383f191676f28a3effbb6d3d6de98f7e17025e9cad898d23b71f",
+  "request_id": "76925df9eecf41059ad66deab88b9a33",
+  "request_revision": 1,
+  "state": "ready_for_trial",
+  "fixed_appointments": [],
+  "issues": [],
+  "sketches": [
+    {
+      "id": "d4928af0474bb26d2b13cabd",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:hangzhou:30"
+          ],
+          "alternative_ids": [
+            "attraction:hangzhou:118",
+            "attraction:hangzhou:168"
+          ],
+          "restaurant_ids": [
+            "restaurant:hangzhou:2",
+            "restaurant:hangzhou:6"
+          ],
+          "lodging_ids": [
+            "accommodation:hangzhou:1",
+            "accommodation:hangzhou:2"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:hangzhou:40"
+          ],
+          "alternative_ids": [
+            "attraction:hangzhou:78",
+            "attraction:hangzhou:92"
+          ],
+          "restaurant_ids": [
+            "restaurant:hangzhou:8",
+            "restaurant:hangzhou:4"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "named_goals_and_geographic_proximity",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-6",
+          "status": "deferred_to_planning",
+          "places": []
+        },
+        {
+          "requirement_id": "requirement-7",
+          "status": "proposed",
+          "places": [
+            {
+              "id": "attraction:hangzhou:30",
+              "days": [
+                1
+              ]
+            },
+            {
+              "id": "attraction:hangzhou:40",
+              "days": [
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da68c7a246aabb01b1e7e4df",
+      "source": "program",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:hangzhou:40"
+          ],
+          "alternative_ids": [
+            "attraction:hangzhou:78",
+            "attraction:hangzhou:92"
+          ],
+          "restaurant_ids": [
+            "restaurant:hangzhou:8",
+            "restaurant:hangzhou:4"
+          ],
+          "lodging_ids": [
+            "accommodation:hangzhou:3",
+            "accommodation:hangzhou:0"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:hangzhou:78"
+          ],
+          "alternative_ids": [
+            "attraction:hangzhou:92",
+            "attraction:hangzhou:168"
+          ],
+          "restaurant_ids": [
+            "restaurant:hangzhou:8",
+            "restaurant:hangzhou:4"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "named_goals_and_geographic_proximity",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-6",
+          "status": "deferred_to_planning",
+          "places": []
+        },
+        {
+          "requirement_id": "requirement-7",
+          "status": "proposed",
+          "places": [
+            {
+              "id": "attraction:hangzhou:40",
+              "days": [
+                1
+              ]
+            },
+            {
+              "id": "attraction:hangzhou:78",
+              "days": [
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "603c98aa56c37abfbae63e48",
+      "source": "model",
+      "days": [
+        {
+          "day": 1,
+          "core_ids": [
+            "attraction:hangzhou:30",
+            "attraction:hangzhou:57"
+          ],
+          "alternative_ids": [
+            "attraction:hangzhou:168"
+          ],
+          "restaurant_ids": [
+            "restaurant:hangzhou:4",
+            "restaurant:hangzhou:8"
+          ],
+          "lodging_ids": [
+            "accommodation:hangzhou:0"
+          ]
+        },
+        {
+          "day": 2,
+          "core_ids": [
+            "attraction:hangzhou:40",
+            "attraction:hangzhou:78"
+          ],
+          "alternative_ids": [
+            "attraction:hangzhou:118"
+          ],
+          "restaurant_ids": [
+            "restaurant:hangzhou:5",
+            "restaurant:hangzhou:10"
+          ],
+          "lodging_ids": []
+        }
+      ],
+      "basis": "model_proposal",
+      "goal_evidence": [
+        {
+          "requirement_id": "requirement-6",
+          "status": "deferred_to_planning",
+          "places": []
+        },
+        {
+          "requirement_id": "requirement-7",
+          "status": "proposed",
+          "places": [
+            {
+              "id": "attraction:hangzhou:30",
+              "days": [
+                1
+              ]
+            },
+            {
+              "id": "attraction:hangzhou:57",
+              "days": [
+                1
+              ]
+            },
+            {
+              "id": "attraction:hangzhou:40",
+              "days": [
+                2
+              ]
+            },
+            {
+              "id": "attraction:hangzhou:78",
+              "days": [
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 5.56602,
+    "usage": {
+      "completion_tokens": 202,
+      "prompt_tokens": 1652,
+      "total_tokens": 1854
+    },
+    "error": null,
+    "name": "qwen3.5-4b-q8",
+    "draft": {
+      "layouts": [
+        [
+          {
+            "day": 1,
+            "core_ids": [
+              "attraction:hangzhou:30",
+              "attraction:hangzhou:57"
+            ],
+            "alternative_ids": [
+              "attraction:hangzhou:168"
+            ],
+            "restaurant_ids": [
+              "restaurant:hangzhou:4",
+              "restaurant:hangzhou:8"
+            ],
+            "lodging_ids": [
+              "accommodation:hangzhou:0"
+            ]
+          },
+          {
+            "day": 2,
+            "core_ids": [
+              "attraction:hangzhou:40",
+              "attraction:hangzhou:78"
+            ],
+            "alternative_ids": [
+              "attraction:hangzhou:118"
+            ],
+            "restaurant_ids": [
+              "restaurant:hangzhou:5",
+              "restaurant:hangzhou:10"
+            ],
+            "lodging_ids": []
+          }
+        ]
+      ]
+    },
+    "rejected": []
+  },
+  "regional_alternative": {
+    "id": "c81c9c2913cdec2ae6a55d00",
+    "source": "nearby_regions",
+    "days": [
+      {
+        "day": 1,
+        "core_ids": [
+          "attraction:hangzhou:168"
+        ],
+        "alternative_ids": [
+          "attraction:hangzhou:57",
+          "attraction:hangzhou:92"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": [
+          "accommodation:hangzhou:8",
+          "accommodation:hangzhou:0"
+        ]
+      },
+      {
+        "day": 2,
+        "core_ids": [
+          "attraction:hangzhou:57"
+        ],
+        "alternative_ids": [
+          "attraction:hangzhou:118",
+          "attraction:hangzhou:92"
+        ],
+        "restaurant_ids": [],
+        "lodging_ids": []
+      }
+    ],
+    "basis": "daily_visit_clusters_and_shared_lodging",
+    "goal_evidence": [
+      {
+        "requirement_id": "requirement-6",
+        "status": "deferred_to_planning",
+        "places": []
+      },
+      {
+        "requirement_id": "requirement-7",
+        "status": "proposed",
+        "places": [
+          {
+            "id": "attraction:hangzhou:168",
+            "days": [
+              1
+            ]
+          },
+          {
+            "id": "attraction:hangzhou:57",
+            "days": [
+              2
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

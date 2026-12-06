@@ -1,0 +1,143 @@
+{
+  "schema_version": "tripspec_v1",
+  "request_revision": 1,
+  "raw_text": "[当前位置南京,目标位置上海,旅行人数2,旅行天数3] 当前位置南京。我们两个人想去上海玩三天，请给我拟定一个预算较少的规划。",
+  "form": {},
+  "items": [
+    {
+      "field": "origin_city",
+      "label": "出发地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "南京",
+      "source": {
+        "type": "original_text",
+        "text": "当前位置南京",
+        "start": 1,
+        "end": 7
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    },
+    {
+      "field": "destination_city",
+      "label": "目的地",
+      "operator": "eq",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": "上海",
+      "source": {
+        "type": "original_text",
+        "text": "目标位置上海",
+        "start": 8,
+        "end": 14
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "去上海",
+          "start": 41,
+          "end": 44
+        },
+        {
+          "type": "original_text",
+          "text": "想去上海玩三天",
+          "start": 40,
+          "end": 47
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "people",
+      "label": "同行人数",
+      "operator": "eq",
+      "unit": "person",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 2,
+      "source": {
+        "type": "original_text",
+        "text": "旅行人数2",
+        "start": 15,
+        "end": 20
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "两个人",
+          "start": 37,
+          "end": 40
+        },
+        {
+          "type": "original_text",
+          "text": "我们两个人",
+          "start": 35,
+          "end": 40
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "days",
+      "label": "旅行天数",
+      "operator": "eq",
+      "unit": "day",
+      "scope": "total_trip",
+      "strength": "fact",
+      "value": 3,
+      "source": {
+        "type": "original_text",
+        "text": "旅行天数3",
+        "start": 21,
+        "end": 26
+      },
+      "additional_sources": [
+        {
+          "type": "original_text",
+          "text": "玩三天",
+          "start": 44,
+          "end": 47
+        }
+      ],
+      "expected_action": "record"
+    },
+    {
+      "field": "budget_attitude",
+      "label": "预算倾向",
+      "operator": "minimize",
+      "unit": null,
+      "scope": "total_trip",
+      "strength": "soft",
+      "value": true,
+      "source": {
+        "type": "original_text",
+        "text": "预算较少的规划",
+        "start": 55,
+        "end": 62
+      },
+      "additional_sources": [],
+      "expected_action": "record"
+    }
+  ],
+  "issues": [],
+  "state": "ready",
+  "ready": true,
+  "model": {
+    "attempts": 1,
+    "elapsed_seconds": 1.37355,
+    "usage": {
+      "prompt_tokens": 1518,
+      "completion_tokens": 256,
+      "total_tokens": 1774,
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 238
+    },
+    "error": null,
+    "name": "deepseek-flash"
+  },
+  "request_id": "195e9f2943fb4802bd3f6a298c12c502"
+}
